@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suite, obertura y danza · Listas del barroco</title>
+<meta name="claude:search" content="Listas de reproducción de música barroca (1600–1750) por forma musical e instrumento, en español: concerto grosso, concierto solista, suite, sonata, fuga, chacona y folía, ópera y zarzuela, oratorio y pasión, cantata, música sacra, canto solista, clave, órgano, violín, violonchelo, viola da gamba, laúd y guitarra, flauta, oboe y trompeta. Cada obra con compositor, catálogo y por qué escucharla, con enlaces a YouTube, Spotify y YouTube Music.">
+<meta name="description" content="La suite encadena danzas (allemande, courante, sarabande, giga, minuet, bourrée, gavota). En Francia, Lully le antepuso la obertura con su ritmo punteado y su fuga, y ese modelo de">
+<style>
+:root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#c9b79c;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b;--teal:#245e63;--sage:#4f6b3a;--note:#f3ead9;--hl:#ffe08a}
+:root[data-theme=dark]{color-scheme:dark;--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--wine)}
+header.top{padding:18px 20px 8px;max-width:900px;margin:0 auto}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(24px,4vw,34px);margin:0 0 4px;color:var(--wine)}
+.sub1{font-family:Georgia,serif;color:var(--gold);margin:0 0 8px;font-size:17px}
+.intro{margin:6px 0 10px}
+.stats{color:var(--muted);font-size:13px;margin:0 0 6px}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar>*{max-width:900px}
+.bar button,.bar input{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px}
+.bar button{cursor:pointer}
+.bar button:hover{border-color:var(--gold)}
+.bar input{flex:1 1 200px;min-width:160px;max-width:380px}
+main{max-width:900px;margin:0 auto;padding:6px 20px 30px}
+h2{font-family:Georgia,serif;color:var(--gold);font-weight:600;margin:24px 0 8px;font-size:20px;display:flex;gap:10px;align-items:baseline}
+h2 small{font-family:system-ui,sans-serif;font-size:12.5px;color:var(--muted);font-weight:400}
+ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.t{display:grid;grid-template-columns:2.2em 1fr auto;gap:4px 10px;align-items:start;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;cursor:pointer}
+.t:hover{border-color:var(--teal)}
+.t:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.no{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;padding-top:2px;text-align:right}
+.w{font-weight:600}
+.c{display:block;font-size:13px;color:var(--teal)}
+.y{display:block;font-size:13px;color:var(--muted);font-style:italic;line-height:1.35}
+.cat{font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:4px;padding:0 4px;white-space:nowrap;font-size:13px;font-weight:500}
+.pl{font:inherit;border:1px solid var(--line);background:var(--bg);color:var(--teal);border-radius:999px;width:32px;height:32px;cursor:pointer;font-size:12px}
+.t.open .pl{color:var(--wine)}
+.ls{grid-column:2/4;display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ls a{font-size:12.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink);background:var(--bg)}
+.ls a:hover{border-color:var(--wine)}
+.hide{display:none!important}
+.see{margin-top:28px;font-size:14px}
+.see a{display:inline-block;margin:3px 6px 3px 0;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--card)}
+footer{color:var(--muted);font-size:12.5px;padding:0 20px 30px;max-width:900px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.card:hover{border-color:var(--wine)}
+.ct{font-family:Georgia,serif;font-weight:600;font-size:17px;color:var(--wine)}
+.cs{font-size:13px;color:var(--muted)}
+.cm{font-size:12.5px;color:var(--teal)}
+#ok{font-size:13px;color:var(--sage)}
+@media (max-width:600px){main{padding:4px 12px 24px}.t{grid-template-columns:1.8em 1fr auto;padding:8px 10px}}
+</style></head>
+<body><header class="top"><p class="crumb"><a href="index.html">← Todas las listas</a></p>
+<h1>Suite, obertura y danza</h1><p class="sub1">Música para bailar y para la corte</p>
+<p class="stats">20 obras · 12 compositores · 4 secciones</p>
+<p class="intro">La suite encadena danzas (allemande, courante, sarabande, giga, minuet, bourrée, gavota). En Francia, Lully le antepuso la obertura con su ritmo punteado y su fuga, y ese modelo de «obertura francesa» se copió en toda Europa.</p></header>
+<div class="bar"><input id="q" type="search" placeholder="Buscar compositor, obra o catálogo…" aria-label="Buscar"><button id="cp">Copiar lista</button><span id="ok" role="status"></span></div>
+<main><section><h2>Danzas de principios de siglo<small>2 obras</small></h2><ol><li class="t" tabindex="0" data-q="Michael Praetorius Terpsichore"><span class="no">1</span><div><span class="w">Terpsichore</span><span class="c">Michael Praetorius (1571–1621) · 1612</span><span class="y">Más de 300 danzas francesas recogidas en Alemania.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Hermann Schein Banchetto musicale"><span class="no">2</span><div><span class="w">Banchetto musicale</span><span class="c">Johann Hermann Schein (1586–1630) · 1617</span><span class="y">Suites de danzas ligadas por un mismo tema.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li></ol></section><section><h2>La corte de Versalles<small>7 obras</small></h2><ol><li class="t" tabindex="0" data-q="Jean-Baptiste Lully Le Bourgeois gentilhomme LWV 43"><span class="no">3</span><div><span class="w">Le Bourgeois gentilhomme: Marche pour la cérémonie des Turcs</span> <span class="cat">LWV 43</span><span class="c">Jean-Baptiste Lully (1632–1687) · 1670</span><span class="y">Comedia-ballet con Molière; la marcha turca es famosa.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Muffat Florilegium primum"><span class="no">4</span><div><span class="w">Florilegium primum</span><span class="c">Georg Muffat (1653–1704) · 1695</span><span class="y">Suites a la francesa con prólogo sobre cómo tocarlas.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Caspar Ferdinand Fischer Le journal du printemps"><span class="no">5</span><div><span class="w">Le journal du printemps</span><span class="c">Johann Caspar Ferdinand Fischer (c. 1656–1746) · 1695</span><span class="y">Suites de estilo lulliano para la corte de Baden.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Marin Marais Suites de Alcione"><span class="no">6</span><div><span class="w">Suites de Alcione</span><span class="c">Marin Marais (1656–1728) · 1706</span><span class="y">Incluye la célebre tempestad de la ópera.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Mouret Rondeau Suite de symphonies"><span class="no">7</span><div><span class="w">Suites de symphonies: Rondeau</span><span class="c">Jean-Joseph Mouret (1682–1738) · 1729</span><span class="y">El rondó de fanfarria que hoy suena en bodas.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Jean-Philippe Rameau Suite de Les Indes galantes"><span class="no">8</span><div><span class="w">Suite de Les Indes galantes</span><span class="c">Jean-Philippe Rameau (1683–1764) · 1735</span><span class="y">Danzas exóticas, incluida la de los salvajes.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Jean-Philippe Rameau Suite de Les Boréades"><span class="no">9</span><div><span class="w">Suite de Les Boréades</span><span class="c">Jean-Philippe Rameau (1683–1764) · 1763</span><span class="y">La última ópera de Rameau, de orquesta brillante.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li></ol></section><section><h2>Inglaterra<small>4 obras</small></h2><ol><li class="t" tabindex="0" data-q="Henry Purcell Abdelazer Z 570"><span class="no">10</span><div><span class="w">Abdelazer: Rondeau</span> <span class="cat">Z 570</span><span class="c">Henry Purcell (1659–1695) · 1695</span><span class="y">El tema que usó Britten en su guía de orquesta.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Henry Purcell Z 629"><span class="no">11</span><div><span class="w">Suite de The Fairy-Queen</span> <span class="cat">Z 629</span><span class="c">Henry Purcell (1659–1695) · 1692</span><span class="y">Música de escena para una versión de Shakespeare.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Handel Water Music"><span class="no">12</span><div><span class="w">Música acuática</span> <span class="cat">HWV 348–350</span><span class="c">Georg Friedrich Händel (1685–1759) · 1717</span><span class="y">Para un paseo real por el Támesis.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Handel Music for the Royal Fireworks"><span class="no">13</span><div><span class="w">Música para los reales fuegos de artificio</span> <span class="cat">HWV 351</span><span class="c">Georg Friedrich Händel (1685–1759) · 1749</span><span class="y">Escrita para vientos en masa al aire libre.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li></ol></section><section><h2>Alemania<small>7 obras</small></h2><ol><li class="t" tabindex="0" data-q="Johann Sebastian Bach BWV 1066"><span class="no">14</span><div><span class="w">Suite orquestal n.º 1 en do mayor</span> <span class="cat">BWV 1066</span><span class="c">Johann Sebastian Bach (1685–1750)</span><span class="y">Obertura francesa con oboes y fagot.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Sebastian Bach BWV 1067"><span class="no">15</span><div><span class="w">Suite orquestal n.º 2 en si menor</span> <span class="cat">BWV 1067</span><span class="c">Johann Sebastian Bach (1685–1750)</span><span class="y">Termina con la Badinerie de la flauta.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Sebastian Bach BWV 1068"><span class="no">16</span><div><span class="w">Suite orquestal n.º 3 en re mayor</span> <span class="cat">BWV 1068</span><span class="c">Johann Sebastian Bach (1685–1750)</span><span class="y">Contiene el Aria conocido como «Aria en la cuerda de sol».</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Sebastian Bach BWV 1069"><span class="no">17</span><div><span class="w">Suite orquestal n.º 4 en re mayor</span> <span class="cat">BWV 1069</span><span class="c">Johann Sebastian Bach (1685–1750)</span><span class="y">Tres trompetas y timbales de fiesta.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Philipp Telemann Hamburger Ebb&#x27; und Fluth (Música acuática) TWV 55:C3"><span class="no">18</span><div><span class="w">Hamburger Ebb&#x27; und Fluth (Música acuática)</span> <span class="cat">TWV 55:C3</span><span class="c">Georg Philipp Telemann (1681–1767) · 1723</span><span class="y">Dioses del mar y mareas de Hamburgo.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Philipp Telemann Burlesque de Quixotte TWV 55:G10"><span class="no">19</span><div><span class="w">Burlesque de Quixotte</span> <span class="cat">TWV 55:G10</span><span class="c">Georg Philipp Telemann (1681–1767)</span><span class="y">Don Quijote, Rocinante y los molinos en música.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Philipp Telemann Tafelmusik"><span class="no">20</span><div><span class="w">Tafelmusik</span><span class="c">Georg Philipp Telemann (1681–1767) · 1733</span><span class="y">Música de banquete en tres producciones.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li></ol></section><p class="see">Ver también: <a href="clave.html">Clave</a><a href="opera.html">Ópera</a><a href="bajo-ostinato.html">Chacona, pasacalle, folía y ground</a></p></main>
+<footer>Toca una obra o su ▶ para buscarla en YouTube, Spotify o YouTube Music: los enlaces abren la plataforma con el compositor y la obra ya escritos. «Copiar lista» copia la lista en texto para pegarla donde quieras. Fuente: el «Mapa del barroco por escuelas» y comprobaciones de catálogo (24 de diciembre de 2026).</footer><script>
+(function(){
+ var m=document.querySelector('main');
+ function links(t){
+   var box=t.querySelector('.ls');
+   if(box){box.hidden=!box.hidden;t.classList.toggle('open',!box.hidden);return;}
+   var q=encodeURIComponent(t.dataset.q);
+   box=document.createElement('span');box.className='ls';
+   [['YouTube','https://www.youtube.com/results?search_query='+q],['Spotify','https://open.spotify.com/search/'+q],['YouTube Music','https://music.youtube.com/search?q='+q]].forEach(function(x){
+     var a=document.createElement('a');a.href=x[1];a.target='_blank';a.rel='noopener';a.textContent='▶ '+x[0];box.appendChild(a);});
+   t.appendChild(box);t.classList.add('open');
+ }
+ m.addEventListener('click',function(e){if(e.target.closest('a'))return;var t=e.target.closest('.t');if(t)links(t);});
+ m.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('t')){e.preventDefault();links(e.target);}});
+ var q=document.getElementById('q');
+ function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+ if(q)q.addEventListener('input',function(){
+   var v=norm(q.value.trim());
+   m.querySelectorAll('.t').forEach(function(t){t.classList.toggle('hide',!!v&&norm(t.textContent).indexOf(v)<0);});
+   m.querySelectorAll('section').forEach(function(s){s.classList.toggle('hide',!!v&&!s.querySelector('.t:not(.hide)'));});
+ });
+ var cp=document.getElementById('cp');
+ if(cp)cp.addEventListener('click',function(){
+   var out=[document.querySelector('h1').textContent,''];
+   m.querySelectorAll('section').forEach(function(s){out.push('— '+s.querySelector('h2').firstChild.textContent);
+     s.querySelectorAll('.t').forEach(function(t){out.push(t.querySelector('.no').textContent+'. '+t.dataset.q);});out.push('');});
+   var txt=out.join('\n');
+   function done(){var o=document.getElementById('ok');o.textContent='Lista copiada';setTimeout(function(){o.textContent='';},2500);}
+   function show(){var ta=document.getElementById('tx');if(!ta){ta=document.createElement('textarea');ta.id='tx';ta.rows=8;ta.style.cssText='width:100%;margin-top:8px;font:13px/1.4 system-ui;border-radius:10px;padding:8px';ta.setAttribute('aria-label','Lista en texto');m.insertBefore(ta,m.firstChild);}ta.value=txt;ta.focus();ta.select();}
+   try{navigator.clipboard.writeText(txt).then(done,show);}catch(e){show();}
+ });
+})();
+</script></body></html>
