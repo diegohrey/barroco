@@ -1,0 +1,1559 @@
+# Vocal Works
+## Cantatas
+0001;Wie schön leuchtet der Morgenstern;F major;3vv ch orch
+0002;Ach Gott, vom Himmel sieh darein;G minor;3vv ch orch
+0003;Ach Gott, wie manches Herzeleid;A major;4vv ch orch
+0004;Christ lag in Todesbanden;E minor;4vv ch orch
+0005;Wo soll ich fliehen hin;G minor;4vv ch orch
+0006;Bleib bei uns, denn es will Abend werden;C minor;4vv ch orch
+0007;Christ unser Herr zum Jordan kam;E minor;3vv ch orch
+0008;Liebster Gott, wenn werd ich sterben?;E major;4vv ch orch
+0009;Es ist das Heil uns kommen her;E major;4vv ch orch
+0010;Meine Seel erhebt den Herren;G minor;4vv ch orch
+0011;Lobet Gott in seinen Reichen;D major;4vv ch orch
+0012;Weinen, Klagen, Sorgen, Zagen;F major;3vv ch orch
+0013;Meine Seufzer, meine Tränen;D minor;4vv ch orch
+0014;Wär Gott nicht mit uns diese Zeit;G major;3vv ch orch
+0015;Denn du wirst meine Seele nicht in der Hölle lassen;C major;4vv ch orch
+0016;Herr Gott, dich loben wir;A minor;3vv ch orch
+0017;Wer Dank opfert, der preiset mich;A major;4vv ch orch
+0018;Gleichwie der Regen und Schnee vom Himmel fällt;G minor;3vv ch orch
+0019;Es erhub sich ein Streit;C major;3vv ch orch
+0020;O Ewigkeit, du Donnerwort;F major;3vv ch orch
+0021;Ich hatte viel Bekümmernis;C minor;3vv ch orch
+0022;Jesus nahm zu sich die Zwölfe;G minor;3vv ch orch
+0023;Du wahrer Gott und Davids Sohn;C minor;3vv ch orch
+0024;Ein ungefärbt Gemüte;F major;4vv ch orch
+0025;Es ist nichts Gesundes an meinem Leibe;E minor;3vv ch orch
+0026;Ach wie flüchtig, ach wie nichtig;A minor;4vv ch orch
+0027;Wer weiss, wie nahe mir mein Ende;C minor;4vv ch orch
+0028;Gottlob! nun geht das Jahr zu Ende;A minor;4vv ch orch
+0029;Wir danken dir, Gott, wir danken dir;D major;4vv ch orch
+0030;Freue dich, erlöste Schar;D major;4vv ch orch
+0030a;Angenehmes Wiederau;D major;4vv ch orch
+0031;Der Himmel lacht! die Erde jubiliert;C major;3vv ch orch
+0032;Liebster Jesu, mein Verlangen;E minor;2vv ch orch
+0033;Allein zu dir, Herr Jesu Christ;A minor;3vv ch orch
+0034;O ewiges Feuer, o Ursprung der Liebe;D major;3vv ch orch
+0034a;O ewiges Feuer, o Ursprung der Liebe;D major;4vv ch (orch?)
+0035;Geist und Seele wird verwirret;D minor;v orch
+0036;Schwingt freudig euch empor;D major;3vv ch orch
+0036a;Steigt freudig in die Luft;—;—
+0036b;Die Freude reget sich;D major;3vv ch orch
+0036c;Schwingt freudig euch empor;D major;3vv ch orch
+0037;Wer da glaubet und getauft wird;A major;4vv ch orch
+0038;Aus tiefer Not schrei ich zu dir;E minor;4vv ch orch
+0039;Brich dem Hungrigen dein Brot;G minor;3vv ch orch
+0040;Dazu ist erschienen der Sohn Gottes;F major;3vv ch orch
+0041;Jesu, nun sei gepreiset;C major;4vv ch orch
+0042;Am Abend aber desselbigen Sabbats;D major;4vv ch orch
+0043;Gott fähret auf mit Jauchzen;C major;4vv ch orch
+0044;Sie werden euch in den Bann tun;G minor;4vv ch orch
+0045;Es ist dir gesagt, Mensch, was gut ist;E major;4vv ch orch
+0046;Schauet doch und sehet;D minor;3vv ch orch
+0047;Wer sich selbst erhöhet;G minor;2vv ch orch
+0048;Ich elender Mensch, wer wird mich erlösen;G minor;2vv ch orch
+0049;Ich geh' und suche mit Verlangen;E major;2vv orch
+0050;Nun ist das Heil und die Kraft;D major;2ch orch
+0051;Jauchzet Gott in allen Landen;C major;v tpt str bc
+0052;Falsche Welt, dir trau ich nicht;F major;v ch orch
+0053;Schlage doch, gewünschte Stunde;E major;v perc org str
+0054;Widerstehe doch der Sünde;E♭ major;v str bc
+0055;Ich armer Mensch, ich Sündenknecht;G minor;v ch orch
+0056;Ich will den Kreuzstab gerne tragen;G minor;v ch orch
+0057;Selig ist der Mann;G minor;2vv ch orch
+0058;Ach Gott, wie manches Herzeleid;C major;2vv orch
+0059;Wer mich liebet, der wird mein Wort halten;C major;2vv ch orch
+0060;O Ewigkeit, du Donnerwort;D major;3vv ch orch
+0061;Nun komm, der Heiden Heiland;A minor;3vv ch orch
+0062;Nun komm, der Heiden Heiland;B minor;4vv ch orch
+0063;Christen, ätzet diesen Tag;C major;4vv ch orch
+0064;Sehet, welch eine Liebe;E minor;3vv ch orch
+0065;Sie werden aus Saba alle kommen;C major;2vv ch orch
+0066;Erfreut euch, ihr Herzen;D major;3vv ch orch
+0066a;Der Himmel dacht auf Anhalts Ruhm und Glück;—;2vv ch orch
+0067;Halt im Gedächtnis Jesum Christ;A major;3vv ch orch
+0068;Also hat Gott die Welt geliebt;D minor;2vv ch orch
+0069;Lobe den Herrn, meine Seele;D major;4vv ch orch
+0069a;Lobe den Herrn, meine Seele;D major;4vv ch orch
+0070;Wachet, betet, seid bereit allezeit!;C major;4vv ch orch
+0070a;Wachet, betet, seid bereit allezeit!;C major;—
+0071;Gott ist mein König;C major;4vv ch orch
+0072;Alles nur nach Gottes Willen;A minor;3vv ch orch
+0073;Herr, wie du willt, so schick's mit mir;G minor;3vv ch orch
+0074;Wer mich liebet, der wird mein Wort halten;C major;4vv ch orch
+0075;Die Elenden sollen essen;E minor;4vv ch orch
+0076/1;Die Himmel erzählen die Ehre Gottes;C major;4vv ch orch
+0076/2;Die Himmel erzählen die Ehre Gottes;C major;4vv ch orch
+0077;Du sollt Gott, deinen Herren, lieben;C major;4vv ch orch
+0078;Jesu, der du meine Seele;G minor;4vv ch orch
+0079;Gott der Herr ist Sonn und Schild;G major;3vv ch orch
+0080;Ein feste Burg ist unser Gott;D major;4vv ch orch
+0080a;Alles, was von Gott geboren;D major;4vv ch orch
+0080b;Ein feste Burg ist unser Gott;—;—
+0081;Jesus schläft, was soll ich hoffen?;E minor;3vv ch orch
+0082;Ich habe genug;C minor;v ob str bc
+0083;Erfreute Zeit im neuen Bunde;F major;3vv ch orch
+0084;Ich bin vergnügt mit meinem Glücke;E minor;v ch orch
+0085;Ich bin ein guter Hirt;C minor;4vv ch orch
+0086;Wahrlich, wahrlich, ich sage euch;E major;4vv ch orch
+0087;Bisher habt ihr nichts gebeten in meinem Namen;D minor;3vv ch orch
+0088;Siehe, ich will viel Fischer aussenden;D major;4vv ch orch
+0089;Was soll ich aus dir machen, Ephraim;C minor;3vv ch orch
+0090;Es reißet euch ein schrecklich Ende;D minor;3vv ch orch
+0091;Gelobet seist du, Jesu Christ;G major;4vv ch orch
+0092;Ich hab in Gottes Herz und Sinn;B minor;4vv ch orch
+0093;Wer nur den lieben Gott lässt walten;C minor;4vv ch 2ob str bc
+0094;Was frag ich nach der Welt;D major;4vv ch orch
+0095;Christus, der ist mein Leben;G major;3vv ch orch
+0096;Herr Christ, der einge Gottessohn;F major;4vv ch orch
+0097;In allen meinen Taten;B♭ major;4vv ch orch
+0098;Was Gott tut, das ist wohlgetan;B♭ major;4vv ch orch
+0099;Was Gott tut, das ist wohlgetan;G major;4vv ch orch
+0100;Was Gott tut, das ist wohlgetan;G major;4vv ch orch
+0101;Nimm von uns, Herr, du treuer Gott;D minor;4vv ch orch
+0102;Herr, deine Augen sehen nach dem Glauben;G minor;3vv ch orch
+0103;Ihr werdet weinen und heulen;B minor;2vv ch orch
+0104;Du Hirte Israel, höre;G major;2vv ch orch
+0105;Herr, gehe nicht ins Gericht mit deinem Knecht;G minor;4vv ch orch
+0106;Gottes Zeit ist die allerbeste Zeit;E♭ major;2vv ch orch
+0107;Was willst du dich betrüben;B minor;3vv ch orch
+0108;Es ist euch gut, daß ich hingehe;A major;3vv ch orch
+0109;Ich glaube, lieber Herr;D minor;2vv ch orch
+0110;Unser Mund sei voll Lachens;D major;4vv ch orch
+0111;Was mein Gott will, das g'scheh allzeit;A major;4vv ch orch
+0112;Der Herr ist mein getreuer Hirt;G major;4vv ch orch
+0113;Herr Jesu Christ, du höchstes Gut;B minor;4vv ch orch
+0114;Ach, lieben Christen, seid getrost;G minor;4vv ch orch
+0115;Mache dich, mein Geist, bereit;G major;4vv ch orch
+0116;Du Friedefürst, Herr Jesu Christ;A major;4vv ch orch
+0117;Sei Lob und Ehr dem höchsten Gut;G major;3vv ch orch
+0118;O Jesu Christ, mein's Lebens Licht;B♭ major;ch orch
+0119;Preise, Jerusalem, den Herren;C major;4vv ch orch
+0120;Gott, man lobet dich in der Stille;A major;4vv ch orch
+0120a;Herr Gott, Beherrscher aller Dinge;D major;4vv ch orch
+0120b;Gott, man lobet dich in der Stille;—;—
+0121;Christum wir sollen loben schon;E minor;4vv ch orch
+0122;Das neugeborne Kindelein;G minor;4vv ch orch
+0123;Liebster Immanuel, Herzog der Frommen;B minor;3vv ch orch
+0124;Meinen Jesum lass ich nicht;E major;4vv ch orch
+0125;Mit Fried und Freud ich fahr dahin;E minor;3vv ch orch
+0126;Erhalt uns, Herr, bei deinem Wort;A minor;3vv ch orch
+0127;Herr Jesu Christ, wahr' Mensch und Gott;F major;3vv ch orch
+0128;Auf Christi Himmelfahrt allein;G major;3vv ch orch
+0129;Gelobet sei der Herr, mein Gott;D major;3vv ch orch
+0130;Herr Gott, dich loben alle wir;C major;4vv ch orch
+0131;Aus der Tiefe rufe ich, Herr, zu dir;G minor;4vv ch orch
+0131a;Fugue in G minor;G minor;org
+0132;Bereitet die Wege, bereitet die Bahn;A major;4vv ch orch
+0133;Ich freue mich in dir;D major;4vv ch orch
+0134;Ein Herz, das seinen Jesum lebend weiß;B♭ major;2vv ch orch
+0134a;Die Zeit, die Tag und Jahre macht;B♭ major;2vv ch orch
+0135;Ach Herr, mich armen Sünder;E minor;3vv ch orch
+0136;Erforsche mich, Gott, und erfahre mein Herz;A major;3vv ch orch
+0137;Lobe den Herren, den mächtigen König der Ehren;C major;4vv ch orch
+0138;Warum betrübst du dich, mein Herz;B minor;4vv ch orch
+0139;Wohl dem, der sich auf seinen Gott;E major;4vv ch orch
+0140;Wachet auf, ruft uns die Stimme;E♭ major;3vv ch orch
+0141;Das ist je gewisslich wahr;G major;3vv ch orch
+0142;Uns ist ein Kind geboren;A minor;3vv ch orch
+0143;Lobe den Herrn, meine Seele;B♭ major;3vv ch orch
+0144;Nimm, was dein ist, und gehe hin;B minor;3vv ch orch
+0145;Ich lebe, mein Herze, zu deinem Ergötzen;D major;3vv ch orch
+0146;Wir müssen durch viel Trübsal in das Reich Gottes eingehen;D minor;4vv ch orch
+0147;Herz und Mund und Tat und Leben;C major;4vv ch orch
+0147a;Herz und Mund und Tat und Leben;—;—
+0148;Bringet dem Herrn Ehre seines Namens;D major;2vv ch orch
+0149;Man singet mit Freuden vom Sieg;D major;4vv ch orch
+0150;Nach dir, Herr, verlanget mich;B minor;4vv ch orch
+0151;Süsser Trost, mein Jesus kömmt;G major;4vv ch orch
+0152;Tritt auf die Glaubensbahn;—;2vv orch
+0153;Schau, lieber Gott, wie meine Feind;A minor;3vv ch orch
+0154;Mein liebster Jesus ist verloren;B minor;3vv ch orch
+0155;Mein Gott, wie lang, ach lange;D minor;4vv ch orch
+0156;Ich steh mit einem Fuß im Grabe;F major;3vv ch orch
+0157;Ich lasse dich nicht, du segnest mich denn!;B minor;2vv ch orch
+0157a;Ich lasse dich nicht, du segnest mich denn!;B minor;2vv ch orch
+0158;Der Friede sei mit dir;D major;v ch ob vn bc
+0158a;Der Friede sei mit dir;D major;v ch ob vn bc
+0159;Sehet, wir geh'n hinauf gen Jerusalem;C minor;3vv ch orch
+0160;Ich weiss, dass mein Erlöser lebt;C major;v bn vn bc
+0161;Komm, du süsse Todesstunde;C major;2vv ch orch
+0162;Ach! ich sehe, itzt, da ich zur Hochzeit gehe;A minor;4vv ch orch
+0163;Nur jedem das Seine;B minor;4vv ch orch
+0164;Ihr, die ihr euch von Christo nennet;G minor;4vv ch orch
+0165;O heilges Geist- und Wasserbad;G major;4vv ch orch
+0166;Wo gehest du hin;B♭ major;3vv ch orch
+0167;Ihr Menschen, rühmet Gottes Liebe;G major;4vv ch orch
+0168;Tue Rechnung! Donnerwort;B minor;4vv ch orch
+0169;Gott soll allein mein Herze haben;D major;v ch orch
+0170;Vergnügte Ruh, beliebte Seelenlust;D major;v orch
+0171;Gott, wie dein Name, so ist auch dein Ruhm;D major;4vv ch orch
+0172/1;Erschallet, ihr Lieder;D major;4vv ch orch
+0172/2;Erschallet, ihr Lieder;C major;4vv ch orch
+0173;Erhöhtes Fleisch und Blut;D major;4vv ch orch
+0173a;Durchlauchtster Leopold;D major;2vv orch
+0174;Ich liebe den Höchsten von ganzem Gemüte;G major;3vv ch orch
+0175;Er rufet seinen Schafen mit Namen;G major;3vv ch orch
+0176;Es ist ein trotzig und verzagt Ding;C minor;3vv ch orch
+0177;Ich ruf zu dir, Herr Jesu Christ;G minor;3vv ch orch
+0178;Wo Gott der Herr nicht bei uns hält;A minor;3vv ch orch
+0179;Siehe zu, dass deine Gottesfurcht;G major;3vv ch orch
+0180;Schmücke dich, o liebe Seele;F major;4vv ch orch
+0181/1;Leichtgesinnte Flattergeister;E minor;4vv ch orch
+0182/1;Himmelskönig, sei willkommen;G major;3vv ch orch
+0182/2;Himmelskönig, sei willkommen;G major;3vv ch orch
+0183;Sie werden euch in den Bann tun;A minor;4vv ch orch
+0184;Erwünschtes Freudenlicht;G major;3vv ch orch
+0184a;Cantata;G major;—
+0185;Barmherziges Herze der ewigen Liebe;F♯ minor;4vv ch orch
+0186;Ärgre dich, o Seele, nicht;G minor;4vv ch orch
+0186a;Ärgre dich, o Seele, nicht;—;—
+0187;Es wartet alles auf dich;G minor;3vv ch orch
+0188;Ich habe meine Zuversicht;D minor;4vv ch orch
+0189;Meine Seele rühmt und preist;B♭ major;v orch
+0190;Singet dem Herrn ein neues Lied;D major;3vv ch orch
+0190a;Singet dem Herrn ein neues Lied;D major;—
+0191;Gloria in excelsis Deo;D major;2vv ch orch
+0192;Nun danket alle Gott;G major;2vv ch orch
+0193;Ihr Tore zu Zion;D major;2vv ch orch
+0193a;Ihr Häuser des Himmels, ihr scheinenden Lichter;—;—
+0194;Höchsterwünschtes Freudenfest;B♭ major;3vv ch orch
+0194a;Cantata;—;—
+0195;Dem Gerechten muss das Licht;D major;—
+0196;Der Herr denket an uns;C major;3vv ch orch
+0197;Gott ist unsre Zuversicht;D major;3vv ch orch
+0197a;Ehre sei Gott in der Höhe;D major;2vv ch orch
+0198;Lass, Fürstin, lass noch einen Strahl;B minor;4vv ch orch
+0199;Mein Herze schwimmt im Blut;C minor;v orch
+0200;Bekennen will ich seinen Namen;E major;v 2vn bc
+0201;Geschwinde, ihr wirbelnden Winde;D major;6vv ch orch
+0202;Weichet nur, betrübte Schatten;G major;v ob str bc
+0203;Amore traditore;A minor;v hpd
+0204;Ich bin in mir vergnügt;B♭ major;v orch
+0205;Zerreißet, zersprenget, zertrümmert die Gruft;D major;4vv ch orch
+0205a;Blast Lärmen, ihr Feinde! verstärket die Macht;D major;—
+0206/1;Schleicht, spielende Wellen;D major;4vv ch orch
+0206/2;Schleicht, spielende Wellen;D major;4vv ch orch
+0207;Vereinigte Zwietracht der wechselnden Saiten;D major;4vv ch orch
+0207a;Auf, schmetternde Töne der muntern Trompeten;D major;4vv ch orch
+0208/1;Was mir behagt, ist nur die muntre Jagd;F major;4vv orch
+0208/2;Was mir behagt, ist nur die muntre Jagd;F major;4vv orch
+0208a;Was mir behagt, ist nur die muntre Jagd;F major;—
+0209;Non sa che sia dolore;B minor;v fl str bc
+0210;O holder Tag, erwünschte Zeit;A major;v orch
+0210a;O angenehme Melodei;A major;—
+0211;Schweigt stille, plaudert nicht;G major;3vv orch
+0212;Mer hahn en neue Oberkeet;A major;2vv orch
+0213;Laßt uns sorgen, laßt uns wachen;F major;5vv ch orch
+0214;Tönet, ihr Pauken! Erschallet, Trompeten!;D major;4vv orch
+0215;Preise dein Glücke, gesegnetes Sachsen;D major;3vv ch orch
+0216;Vergnügte Pleissenstadt;C major;2vv (orch?)
+0216a;Erwählte Pleissenstadt;—;—
+0217;Gedenke, Herr, wie es uns gehet;D minor;4vv ch orch
+0218;Gott der Hoffnung erfülle euch;D major;4vv ch orch
+0219;Siehe, es hat überwunden;D major;3vv ch orch
+0220;Lobt ihn mit Herz und Munde;B minor;3vv ch orch
+0221;Wer sucht die Pracht, wer wünscht den Glanz;B minor;2vv orch
+0222;Mein Odem ist schwach;D major;3vv ch org str
+0223;Meine Seele soll Gott loben;B♭ major;—
+0224;Reißt euch los, bekränkte Sinnen;D minor;—
+## Motets
+0225;Singet dem Herrn ein neues Lied;B♭ major;2ch
+0226;Der Geist hilft unser Schwachheit auf;B♭ major;2ch orch
+0227;Jesu, meine Freude;E minor;ch
+0228;Fürchte dich nicht, ich bin bei dir;A major;2ch
+0229;Komm, Jesu, komm;G minor;2ch
+0230;Lobet den Herrn, alle Heiden;C major;ch bc
+0231;Sei Lob und Preis mit Ehren;C major;2ch
+## Masses and Magnificats
+0232;Mass in B minor;B minor;5vv ch orch
+0233;Mass in F major;F major;3vv ch orch
+0233a;Kyrie in F major;F major;ch bc
+0234;Mass in A major;A major;3vv ch orch
+0235;Mass in G minor;G minor;3vv ch orch
+0236;Mass in G major;G major;4vv ch orch
+0237;Sanctus in C major;C major;ch orch
+0238;Sanctus in D major;D major;ch orch
+0239;Sanctus in D minor;D minor;ch str bc
+0240;Sanctus in G major;G major;ch orch
+0241;Sanctus in D major;D major;2ch orch
+0242;Christe eleison in G minor;G minor;2vv ch orch
+0243;Magnificat in D major;D major;5vv ch orch
+0243a;Magnificat in E-flat major;E♭ major;5vv ch orch
+## Passions and Oratorios
+0244;Matthäuspassion;—;vv 2ch 2orch
+0244a;Klagt, Kinder, klagt es aller Welt;—;—
+0244b;Matthäuspassion;—;v 2ch 2orch
+0245;Johannespassion;—;4vv ch orch
+0246;Lukaspassion;—;4vv ch orch
+0247;Markuspassion;—;4vv ch orch
+0248;Weihnachts-Oratorium;—;4vv ch orch
+0248/1;Jauchzet, frohlocket, auf, preiset die Tage;—;4vv ch orch
+0248/2;Und es waren Hirten in derselben Gegend;—;4vv ch orch
+0248/3;Herrscher des Himmels, erhöre das Lallen;—;4vv ch orch
+0248/4;Fallt mit Danken, fallt mit Loben;—;4vv ch orch
+0248/5;Ehre sei dir, Gott, gesungen;—;4vv ch orch
+0248/6;Herr, wenn die stolzen Feinde schnauben;—;4vv ch orch
+0248a;Cantata;—;—
+0249/1;Kommt, eilet und laufet;—;4vv ch orch
+0249/2;Oster-Oratorium;—;4vv ch orch
+0249a;Entfliehet, verschwindet, entweichet, ihr Sorgen;—;4vv orch
+0249b;Verjaget, zerstreuet, zerrütet, ihr Sterne;—;—
+## Four-Part Chorales
+0250;Was Gott tut, das ist wohlgetan;G major;ch orch
+0251;Sei Lob und Ehr dem höchsten Gut;G major;ch orch
+0252;Nun danket alle Gott;G major;ch orch
+0253;Ach bleib bei uns, Herr Jesu Christ;A major;ch
+0254;Ach Gott, erhör mein Seufzen;D Dorian;ch
+0255;Ach Gott und Herr;C major;ch
+0256;Ach, lieben Christen, seid getrost;A minor;ch
+0257;Wär Gott nicht mit uns diese Zeit;A minor;ch
+0258;Wo Gott der Herr nicht bei uns hält;B minor;ch
+0259;Ach, was soll ich Sünder machen;E minor;ch
+0260;Allein Gott in der Höh sei Ehr;G major;ch
+0261;Allein zu dir, Herr Jesu Christ;B minor;ch
+0262;Alle Menschen müssen sterben;D major;ch
+0263;Alles ist an Gottes Segen;G major;ch
+0264;Als der gütige Gott;G major;ch
+0265;Als Jesus Christus in der Nacht;D Dorian;ch
+0266;Als vierzig Tag nach Ostern war;E minor;ch
+0267;An Wasserflüssen Babylon;G/A♭ major;ch
+0268;Auf, auf, mein Herz, und du, mein ganzer Sinn;G major;ch
+0269;Aus meines Herzens Grunde;G major;ch
+0270;Befiehl du deine Wege (I);B minor;ch
+0271;Befiehl du deine Wege (II);B minor;ch
+0272;Befiehl du deine Wege (III);D minor;ch
+0273;Christ, der du bist der helle Tag;G minor;ch
+0274;Christe, der du bist Tag und Licht;G minor;ch
+0275;Christ, du Beistand deiner Kreuzgemeine;D Dorian;ch
+0276;Christ ist erstanden;D Dorian;ch
+0277;Christ lag in Todes Banden (I);D Dorian;ch
+0278;Christ lag in Todes Banden (II);E minor;ch
+0279;Christ lag in Todes Banden (III);E minor;ch
+0280;Christ, unser Herr, zum Jordan kam;D Dorian;ch
+0281;Christus, der ist mein Leben (I);F major;ch
+0282;Christus, der ist mein Leben (II);G major;ch
+0283;Christus, der uns selig macht;A minor;ch
+0284;Christus ist erstanden, hat überwunden;C major;ch
+0285;Da der Herr Christ zu Tische saß;C minor;ch
+0286;Danket dem Herren, denn er ist sehr freundlich;A minor;ch
+0287;Dank sei Gott in der Höhe;F major;ch
+0288;Das alte Jahr vergangen ist (I);D Dorian;ch
+0289;Das alte Jahr vergangen ist (II);E minor;ch
+0290;Das walt Gott Vater und Gott Sohn;F major;ch
+0291;Das walt mein Gott;D minor;ch
+0292;Den Vater dort oben;C major;ch
+0293;Der du bist drei in Einigkeit;D Dorian;ch
+0294;Der Tag, der ist so freudenreich;G major;ch
+0295;Des Heilgen Geistes reiche Gnad;D minor;ch
+0296;Die Nacht ist kommen;G Mixolydian;ch
+0297;Die Sonn hat sich mit ihrem Glanz gewendet;D Dorian;ch
+0298;Dies sind die heilgen zehn Gebot;C major;ch
+0299;Dir, dir, Jehova, will ich singen;B♭ major;ch
+0300;Du großer Schmerzensmann;E minor;ch
+0301;Du, o schönes Weltgebäude;D minor;ch
+0302;Ein feste Burg ist unser Gott (I);D major;ch
+0303;Ein feste Burg ist unser Gott (II);D major;ch
+0304;Eins ist not, ach Herr, dies eine;D major;ch
+0305;Erbarm dich mein, o Herre Gott;A minor;ch
+0306;Erstanden ist der heilge Christ;F major;ch
+0307;Es ist gewißlich an der Zeit;B♭ major;ch
+0308;Es spricht der Unweisen Mund wohl;B♭ major;ch
+0309;Es stehn vor Gottes Throne;G Dorian;ch
+0310;Es wird schier der letzte Tag herkommen;E minor;ch
+0311;Es woll uns Gott genädig sein (I);B minor;ch
+0312;Es woll uns Gott genädig sein (II);A minor;ch
+0313;Für Freuden laßt uns springen;G minor;ch
+0314;Gelobet seist du, Jesu Christ;D major;ch
+0315;Gib dich zufrieden und sei stille (I);E minor;ch
+0316;Gott, der du selber bist das Licht;G minor;ch
+0317;Gott der Vater wohn uns bei;D major;ch
+0318;Gottes Sohn ist kommen;G major;ch
+0319;Gott hat das Evangelium;E minor;ch
+0320;Gott lebet noch;F major;ch
+0321;Gottlob, es geht nunmehr zum Ende;B♭ major;ch
+0322;Gott sei gelobet und gebenedeiet;C major;ch
+0323;Gott sei uns gnädig und barmherzig;F♯ minor;ch
+0324;Meine Seele erhebt den Herren;E minor;ch
+0325;Heilig, heilig, heilig;F major;ch
+0326;Herr Gott, dich loben alle wir;B♭ major;ch
+0327;Für deinen Thron tret ich hiermit;D major;ch
+0328;Herr Gott, dich loben wir;A minor;ch
+0329;Herr, ich denk an jene Zeit;B♭ major;ch
+0330;Herr, ich habe mißgehandelt (I);A minor;ch
+0331;Herr, ich habe mißgehandelt (II);A minor;ch
+0332;Herr Jesu Christ, dich zu uns wend;G major;ch
+0333;Herr Jesu Christ, du hast bereit;G minor;ch
+0334;Herr Jesu Christ, du höchstes Gut;G minor;ch
+0335;Herr Jesu Christ, meins Lebens Licht;E minor;ch
+0336;Herr Jesu Christ, wahr' Mensch und Gott;A major;ch
+0337;Herr, nun laß in Friede;A minor;ch
+0338;Herr, straf mich nicht in deinem Zorn;A minor;ch
+0339;Herr, wie du willt, so schick's mit mir;A major;ch
+0340;Herzlich lieb hab ich dich, o Herr;C major;ch
+0341;Heut ist, o Mensch, ein großer Trauertag;G Dorian;ch
+0342;Heut triumphieret Gottes Sohn;A minor;ch
+0343;Hilf, Gott, daß mirs gelinge;G Dorian;ch
+0344;Hilf, Herr Jesu, laß gelingen;G Dorian;ch
+0345;Ich bin ja, Herr, in deiner Macht;G minor;ch
+0346;Ich dank dir, Gott, für deine Wohltat;C major;ch
+0347;Ich dank dir, lieber Herre (I);A major;ch
+0348;Ich dank dir, lieber Herre (II);B♭ major;ch
+0349;Ich dank dir schon durch deinen Sohn;F major;ch
+0350;Ich danke dir, o Gott, in deinem Throne;G minor;ch
+0351;Ich hab mein Sach Gott heimgestellt;G Dorian;ch
+0352;Jesu, der du meine Seele (I);A minor;ch
+0353;Jesu, der du meine Seele (II);G minor;ch
+0354;Jesu, der du meine Seele (III);B♭ Dorian;ch
+0355;Jesu, der du selbsten wohl;A major;ch
+0356;Jesu, du mein liebstes Leben;G minor;ch
+0357;Jesu, Jesu, du bist mein;C Dorian;ch
+0358;Jesu, meine Freude;D minor;ch
+0359;Jesu, meiner Seelen Wonne (I);A major;ch
+0360;Jesu, meiner Seelen Wonne (II);B♭ major;ch
+0361;Jesu, meines Herzens Freud;B♭ major;ch
+0362;Jesu, nun sei gepreiset;B♭ major;ch
+0363;Jesus Christus, unser Heiland (I);E minor;ch
+0364;Jesus Christus, unser Heiland (II);G Dorian;ch
+0365;Jesus, meine Zuversicht;C major;ch
+0366;Ihr Gestirn, ihr hohlen Lüfte;D minor;ch
+0367;In allen meinen Taten;C major;ch
+0368;In dulci jubilo;F major;ch
+0369;Keinen hat Gott verlassen;E minor;ch
+0370;Komm, Gott Schöpfer, heiliger Geist;C major;ch
+0371;Kyrie, Gott Vater in Ewigkeit;A minor;ch
+0372;Laß, o Herr, dein Ohr sich neigen;G Dorian;ch
+0373;Liebster Jesu, wir sind hier;G major;ch
+0374;Lobet den Herren, denn er ist sehr freundlich;G Dorian;ch
+0375;Lobt Gott, ihr Christen, allzugleich (I);G major;ch
+0376;Lobt Gott, ihr Christen, allzugleich (II);A major;ch
+0377;Machs mit mir, Gott, nach deiner Güt;D major;ch
+0378;Mein Augen schließ ich jetzt;G major;ch
+0379;Meinen Jesum laß ich nicht (I);G major;ch
+0380;Meinen Jesum laß ich nicht (II);E♭ major;ch
+0381;Meines Lebens letzte Zeit;E minor;ch
+0382;Mit Fried und Freud ich fahr dahin;G Dorian;ch
+0383;Mitten wir im Leben sind;A minor;ch
+0384;Nicht so traurig, nicht so sehr;C minor;ch
+0385;Nun bitten wir den Heiligen Geist;A major;ch
+0386;Nun danket alle Gott;A major;ch
+0387;Nun freut euch, Gottes Kinder all;D Dorian;ch
+0388;Nun freut euch, lieben Christen gmein;G major;ch
+0389;Nun lob, mein Seel, den Herren (I);C major;ch
+0390;Nun lob, mein Seel, den Herren (II);C major;ch
+0391;Nun preiset alle Gottes Barmherzigkeit;G major;ch
+0392;Nun ruhen alle Wälder;B♭ major;ch
+0393;O Welt, sieh hier dein Leben (I);A major;ch
+0394;O Welt, sieh hier dein Leben (II);A major;ch
+0395;O Welt, sieh hier dein Leben (III);A major;ch
+0396;Nun sich der Tag geendet hat;A minor;ch
+0397;O Ewigkeit, du Donnerwort;F major;ch
+0398;O Gott, du frommer Gott (II);D major;ch
+0399;O Gott, du frommer Gott (I);G major;ch
+0400;O Herzensangst, o Bangigkeit und Zagen;E♭ major;ch
+0401;O Lamm Gottes, unschuldig;F major;ch
+0402;O Mensch, bewein dein Sünde groß;E♭ major;ch
+0403;O Mensch, schau Jesum Christum an;G Dorian;ch
+0404;O Traurigkeit, o Herzeleid;A minor;ch
+0405;O wie selig seid ihr doch, ihr Frommen (I);D minor;ch
+0406;O wie selig seid ihr doch, ihr Frommen (II);D minor;ch
+0407;O wir armen Sünder;D;ch
+## Four-Part Chorales
+0408;Schaut, ihr Sünder!;G Dorian;ch
+0409;Seelen-Bräutigam;A major;ch
+0410;Sei gegrüsset, Jesu gütig;G minor;ch
+0411;Singet dem Herrn ein neues Lied;G major;ch
+0412;So giebst du nun, mein Jesu, gute Nacht;G Dorian;ch
+0413;Sollt ich meinem Gott nicht singen;D minor;ch
+0414;Uns ist ein Kindlein heut geborn;G major;ch
+0415;Valet will ich dir geben;D major;ch
+0416;Vater unser im Himmelreich;D minor;ch
+0417;Von Gott will ich nicht lassen (I);B minor;ch
+0418;Von Gott will ich nicht lassen (II);A minor;ch
+0419;Von Gott will ich nicht lassen (III);A minor;ch
+0420;Warum betrübst du dich, mein Herz (I);A minor;ch
+0421;Warum betrübst du dich, mein Herz (II);A minor;ch
+0422;Warum sollt ich mich denn grämen;G Mixolydian;ch
+0423;Was betrübst du dich, mein Herz;G Dorian;ch
+0424;Was bist du doch, o Seele, so betrübet;A minor;ch
+0425;Was willst du dich, o meine Seele;A minor;ch
+0426;Weltlich Ehr und zeitlich Gut;C major;ch
+0427;Wenn ich in Angst und Not;E♭ major;ch
+0428;Wenn mein Stündlein vorhanden ist (I);G major;ch
+0429;Wenn mein Stündlein vorhanden ist (II);A major;ch
+0430;Wenn mein Stündlein vorhanden ist (III);A major;ch
+0431;Wenn wir in höchsten Nöten sein (I);F major;ch
+0432;Wenn wir in höchsten Nöten sein (II);G major;ch
+0433;Wer Gott vertraut, hat wohlgebaut;G major;ch
+0434;Wer nur den lieben Gott lässt walten;A minor;ch
+0435;Wie bist du, Seele, in mir so gar betrübt;E minor;ch
+0436;Wie schön leuchtet der Morgenstern;E major;ch
+0437;Wir glauben all an einen Gott;D Dorian;ch
+0438;Wo Gott zum Haus nicht gibt sein Gunst;F major;ch
+## Songs and Arias
+0439;Ach, daß nicht die letzte Stunde;;v bc;1736;Schemelli
+0440;Auf, auf! die rechte Zeit ist hier;;v bc;1736;Schemelli
+0441;Auf, auf! mein Herz, mit Freuden;;v bc;1736;Schemelli
+0442;Beglückter Stand getreuer Seelen;;v bc;1736;Schemelli
+0443;Beschränkt, ihr Weisen dieser Welt;;v bc;1736;Schemelli
+0444;Brich entzwei, mein armes Herze;;v bc;1736;Schemelli
+0445;Brunnquell aller Güter;;v bc;1736;Schemelli
+0446;Der lieben Sonne Licht und Pracht;;v bc;1736;Schemelli
+0447;Der Tag ist hin, die Sonne gehet nieder;;v bc;1736;Schemelli
+0448;Der Tag mit seinem Lichte;;v bc;1736;Schemelli
+0449;Dich bet ich an, mein höchster Gott;;v bc;1736;Schemelli
+0450;Die bittre Leidenszeit beginnet abermal;;v bc;1736;Schemelli
+0451;Die güldne Sonne;;v bc;1736;Schemelli
+0452;Dir, dir, Jehova, will ich singen;;v bc;1736;Schemelli
+0453;Eins ist Not! ach Herr, dies Eine;;v bc;1736;Schemelli
+0454;Ermuntre dich, mein schwacher Geist;;v bc;1736;Schemelli
+0455;Erwürgtes Lamm! das die verwahrten Siegel;;v bc;1736;Schemelli
+0456;Es glänzet der Christen inwendiges Leben;;v bc;1736;Schemelli
+0457;Es ist nun aus mit meinem Leben;;v bc;1736;Schemelli
+0458;Es ist vollbracht! Vergiß ja nicht dies Wort;;v bc;1736;Schemelli
+0459;Es kostet viel, ein Christ zu sein;;v bc;1736;Schemelli
+0460;Gib dich zufrieden und sei stille;;v bc;1736;Schemelli
+0461;Gott lebet noch;;v bc;1736;Schemelli
+0462;Gott, wie groß ist deine Güte;;v bc;1736;Schemelli
+0463;Herr, nicht schicke deine Rache;;v bc;1736;Schemelli
+0464;Ich bin ja, Herr, in deiner Macht;;v bc;1736;Schemelli
+0465;Ich freue mich in dir;;v bc;1736;Schemelli
+0466;Ich halte treulich still;;v bc;1736;Schemelli
+0467;Ich laß dich nicht;;v bc;1736;Schemelli
+0468;Ich liebe Jesum alle Stund;;v bc;1736;Schemelli
+0469;Ich steh an deiner Krippen hier;;v bc;1736;Schemelli
+0470;Jesu, Jesu, du bist mein;;v bc;1736;Schemelli
+0471;Jesu, deine Liebeswunden;;v bc;1736;Schemelli
+0472;Jesu, meines Glaubens Zier;;v bc;1736;Schemelli
+0473;Jesu, meines Herzens Freud;;v bc;1736;Schemelli
+0474;Jesus ist das schönste Licht;;v bc;1736;Schemelli
+0475;Jesus, unser Trost und Leben;;v bc;1736;Schemelli
+0476;Ihr Gestirn, ihr hohen Lüfte;;v bc;1736;Schemelli
+0477;Kein Stündlein geht dahin;;v bc;1736;Schemelli
+0478;Komm, süsser Tod;;v bc;1736;Schemelli
+0479;Kommt, Seelen, dieser Tag;;v bc;1736;Schemelli
+0480;Kommt wieder aus der finstern Gruft;;v bc;1736;Schemelli
+0481;Lasset uns mit Jesu ziehen;;v bc;1736;Schemelli
+0482;Liebes Herz, bedenke doch;;v bc;1736;Schemelli
+0483;Liebster Gott, wann werd ich sterben?;;v bc;1736;Schemelli
+0484;Liebster Herr Jesu, wo bleibst du so lange?;;v bc;1736;Schemelli
+0485;Liebster Immanuel, Herzog der Frommen;;v bc;1736;Schemelli
+0486;Mein Jesu, dem die Seraphinen;;v bc;1736;Schemelli
+0487;Mein Jesu! was für Seelenweh;;v bc;1736;Schemelli
+0488;Meines Lebens letzte Zeit;;v bc;1736;Schemelli
+0489;Nicht so traurig, nicht so sehr;;v bc;1736;Schemelli
+0490;Nur mein Jesus ist mein Leben;;v bc;1736;Schemelli
+0491;O du Liebe meiner Liebe;;v bc;1736;Schemelli
+0492;O finstre Nacht, wann wirst du doch vergehen;;v bc;1736;Schemelli
+0493;O Jesulein süß, o Jesulein mild;;v bc;1736;Schemelli
+0494;O liebe Seele, zieh die Sinnen;;v bc;1736;Schemelli
+0495;O wie selig seid ihr doch, ihr Frommen;;v bc;1736;Schemelli
+0496;Seelenbräutigam, Jesu, Gottes Lamm;;v bc;1736;Schemelli
+0497;Seelenweide, meine Freude;;v bc;1736;Schemelli
+0498;Selig! wer an Jesum denkt;;v bc;1736;Schemelli
+0499;Sei gegrüsset, Jesu gütig;;v bc;1736;Schemelli
+0500;So gehst du nun, mein Jesu, hin;;v bc;1736;Schemelli
+0500a;So gehst du nun, mein Jesu, hin;;v bc;1736;versión alternativa de BWV 500
+0501;So gibst du nun, mein Jesu, gute Nacht;;v bc;1736;Schemelli
+0502;So wünsch ich mir zu guter Letzt;;v bc;1736;Schemelli
+0503;Steh ich bei meinem Gott;;v bc;1736;Schemelli
+0504;Vergiß mein nicht, daß ich dein nicht vergesse;;v bc;1736;Schemelli
+0505;Vergiß mein nicht;;v bc;1736;Schemelli
+0506;Was bist du doch, o Seele, so betrübet;;v bc;1736;Schemelli
+0507;Wo ist mein Schäflein, das ich liebe;;v bc;1736;Schemelli
+0508;Bist du bei mir;;v bc;;de Stölzel, quizá arreglada por Bach
+0509;Gedenke doch, mein Geist;;v bc;1725;autoría dudosa
+0510;Gib dich zufrieden und sei stille (II);;v bc;1725;autoría dudosa
+0511;Gib dich zufrieden und sei stille;G minor;v bc;1725;Cuaderno de Anna Magdalena
+0512;Gib dich zufrieden und sei stille (II);E minor;v bc;1725;Cuaderno de Anna Magdalena
+0513;O Ewigkeit, du Donnerwort;;v bc;1725;Cuaderno de Anna Magdalena
+0514;Schaffs mit mir, Gott, nach deinem Willen;;v bc;;Cuaderno de Anna Magdalena
+0515;So oft ich meine Tobackspfeife;;v bc;1725;Cuaderno de Anna Magdalena
+0515a;So oft ich meine Tobackspfeife;;v bc;1725;versión alternativa de BWV 515
+0516;Warum betrübst du dich;;v bc;1725;Cuaderno de Anna Magdalena
+0517;Wie wohl ist mir, o Freund der Seelen;;v bc;1725;autoría dudosa
+0518;Willst du dein Herz mir schenken (Aria di Giovannini);;v bc;1725;autoría dudosa
+## Sacred Songs
+0519;Hier lieg' ich nun;;v bc;;espuria
+0520;Das walt' mein Gott;;v bc;;espuria
+0521;Gott mein Herz dir Dank zusendet;;v bc;;espuria
+0522;Meine Seele, laß es gehen;;v bc;;espuria
+0523;Ich gnüge mich an meinem Stande;;v bc;;espuria
+## Quodlibet
+0524;Quodlibet (Was sind das für große Schlösser);;4vv bc;1708?;incompleto
+## Organ Sonatas
+0525;Sonata para órgano n.º 1;E♭ major;org;1730?
+0526;Sonata para órgano n.º 2;C minor;org;1730?
+0527;Sonata para órgano n.º 3;D minor;org;1730?
+0528;Sonata para órgano n.º 4;E minor;org;1730?
+0529;Sonata para órgano n.º 5;C major;org;1730?
+0530;Sonata para órgano n.º 6;G major;org;1730?
+## Organ Preludes
+0531;Preludio y fuga;C major;org;1705?
+0532;Preludio y fuga;D major;org;1708-12?
+0532a;Fuga;D major;org;1710?;versión alternativa de BWV 532
+0533;Preludio y fuga «Catedral»;E minor;org;1705?
+0533a;Preludio y fuga;E minor;org;1705?;versión alternativa de BWV 533
+0534;Preludio y fuga;F minor;org;1710?
+0535;Preludio y fuga;G minor;org;1708–17?
+0535a;Preludio y fuga;G minor;org;1705?;versión alternativa de BWV 535, incompleta
+0536;Preludio y fuga;A major;org;1708–17?
+0536a;Preludio y fuga;A major;org;;versión alternativa de BWV 536, autoría dudosa
+0537;Fantasía y fuga;C minor;org;1723?
+0538;Tocata y fuga «Dórica»;D minor;org;1712–17
+0539;Preludio y fuga;D minor;org;1720?;la fuga adapta parte de BWV 1001
+0540;Tocata y fuga;F major;org;1713–31
+0541;Preludio y fuga;G major;org;1712?, rev. 1724–25
+0542;Fantasía y fuga «Grande»;G minor;org;1720–25?
+0543;Preludio y fuga;A minor;org;1715?
+0543a;Preludio y fuga;A minor;org;1715?;versión temprana de BWV 543
+0544;Preludio y fuga;B minor;org;1727–31
+0545;Preludio y fuga;C major;org;1712–17?
+0545a;Preludio y fuga;C major;org;1708?;versión alternativa de BWV 545
+0545b;Preludio, trío y fuga;B♭ major;org;;autoría dudosa, quizá de J. T. Krebs
+0546;Preludio y fuga;C minor;org;1723–29?
+0547;Preludio y fuga;C major;org;1725?
+0548;Preludio y fuga «La cuña»;E minor;org;1727–31
+0549;Preludio y fuga;C minor;org;1723?
+0549a;Preludio y fuga «Arnstadt»;D Dorian;org;1703–07;versión alternativa de BWV 549
+0550;Preludio y fuga;G major;org;1710?
+0551;Preludio y fuga;A minor;org;1707?
+0552;Preludio y fuga «Santa Ana»;E♭ major;org;1739
+0553;Ocho pequeños preludios y fugas n.º 1;C major;org;;autoría dudosa
+0554;Ocho pequeños preludios y fugas n.º 2;D minor;org;;autoría dudosa
+0555;Ocho pequeños preludios y fugas n.º 3;E minor;org;;autoría dudosa
+0556;Ocho pequeños preludios y fugas n.º 4;F major;org;;autoría dudosa
+0557;Ocho pequeños preludios y fugas n.º 5;G major;org;;autoría dudosa
+0558;Ocho pequeños preludios y fugas n.º 6;G minor;org;;autoría dudosa
+0559;Ocho pequeños preludios y fugas n.º 7;A minor;org;;autoría dudosa
+0560;Ocho pequeños preludios y fugas n.º 8;B♭ major;org;;autoría dudosa
+0561;Fantasía y fuga;A minor;org;;espuria
+0562;Fantasía y fuga;C minor;org;1730–45;fuga incompleta
+0563;Fantasía con imitación;B minor;org;1707;autoría dudosa
+0564;Tocata, adagio y fuga;C major;org;1712?
+0565;Tocata y fuga;D minor;org;1708?;autoría discutida
+0566;Tocata y fuga;E major;org;1708?;autoría dudosa
+0566a;Tocata y fuga;C major;org;1708?;segunda versión de BWV 566
+0567;Preludio;C major;org;;espuria, de J. L. Krebs
+0568;Preludio;G major;org;1705?
+0569;Preludio;A minor;org;1705?
+0570;Fantasía;C major;org;1705–08?
+0571;Fantasía;G major;org;1720?
+0572;Fantasía «Pièce d'orgue»;G major;org;1712?
+0573;Fantasía;C major;org;1722?;incompleta
+0574;Fuga sobre un tema de Legrenzi;C minor;org;1708?
+0574a;Fuga sobre un tema de Legrenzi;C minor;org;1708?;versión alternativa
+0574b;Fuga sobre un tema de Legrenzi;C minor;org;1708?;versión alternativa
+0575;Fuga;C minor;org;1708–17
+0576;Fuga;G major;org;;espuria
+0577;Fuga «Giga»;G major;org
+0578;Fuga «Pequeña»;G minor;org;1707?
+0579;Fuga sobre un tema de Corelli;B minor;org;1710?
+0580;Fuga;D major;org;;autoría dudosa
+0581;Fuga;G major;org;;espuria, de Homilius
+0582;Pasacalle;C minor;org;1708–12?
+## Organ Trios
+0583;Trío;D minor;org;1723–29?
+0584;Trío;G minor;org;;autoría dudosa
+0585;Trío;C minor;org;;espuria, de J. F. Fasch
+0586;Trío;G major;org;;espuria, sobre música de Telemann
+## Organ Misc
+0587;Aria;F major;org;;espuria, sobre Les Nations de Couperin
+0588;Canzona;D minor;org;1705?
+0589;Alla breve;D major;org;1709?;autoría dudosa
+0590;Pastoral;F major;org;después de 1720;incompleta
+0591;Kleines harmonisches Labyrinth;C major;org;1714;autoría dudosa, quizá de Heinichen
+## Organ Concertos
+0592;Concierto para órgano;G major;org;1713–14;arreglo de un concierto del príncipe Johann Ernst
+0592a;Concierto para clave;G major;hpd;1713–14;arreglo de BWV 592
+0593;Concierto para órgano;A minor;org;1713–14;arreglo de Vivaldi, RV 522
+0594;Concierto para órgano;C major;org;1713–14;arreglo de Vivaldi, RV 208
+0595;Concierto para órgano;C major;org;1713–14;arreglo de Johann Ernst, op. 1 n.º 4
+0596;Concierto para órgano;D minor;org;1713–14;arreglo de Vivaldi, RV 565
+0597;Concierto para órgano;E♭ major;org;;autoría dudosa
+0598;Pedal-Exercitium;G minor;org;1735?;autoría dudosa, quizá de C. P. E. Bach
+## Orgelbüchlein
+0599;Nun komm, der Heiden Heiland (I);A major;org;1713–15
+0600;Gott, durch deine Güte;F major;org;1713–15
+0601;Herr Christ, der einge Gottessohn (I);A major;org;1713–15
+0602;Lob sei dem allmächtigen Gott (I);D minor;org;1713–15
+0603;Puer natus in Bethlehem;G minor;org;1713–15
+0604;Gelobet seist du, Jesu Christ (I);G major;org;1713–15
+0605;Der Tag, der ist so freudenreich (I);G major;org;1713–15
+0606;Vom Himmel hoch, da komm ich her (I);D major;org;1713–15
+0607;Vom Himmel kam der Engel Schar;G minor;org;1713–15
+0608;In dulci jubilo (I);A major;org;1713–15
+0609;Lobt Gott, ihr Christen, allzugleich (I);G major;org;1713–15
+0610;Jesu, meine Freude (I);C minor;org;1713–15
+0611;Christum wir sollen loben schon;E minor;org;1713–15
+0612;Wir Christenleut (I);G minor;org;1713–15
+0613;Helft mir Gottes Güte preisen (I);B minor;org;1713–15
+0614;Das alte Jahr vergangen ist (I);A minor;org;1713–15
+0615;In dir ist Freude;G major;org;1713–15
+0616;Mit Fried und Freud ich fahr dahin;D minor;org;1713–15
+0617;Herr Gott, nun schleuss den Himmel auf (I);A minor;org;1713–15
+0618;O Lamm Gottes, unschuldig (I);F major;org;1713–15
+0619;Christe, du Lamm Gottes;F major;org;1713–15
+0620;Christus, der uns selig macht (I);A minor;org;1726
+0620a;Christus, der uns selig macht (II);A minor;org;1714-16?
+0621;Da Jesus an dem Kreuze stund;A minor;org;1713–15
+0622;O Mensch, bewein dein Sünde groß;E♭ major;org;1713–15
+0623;Wir danken dir, Herr Jesu Christ;G major;org;1713–15
+0624;Hilf Gott, daß mir's gelinge;G minor;org;1713–15
+0625;Christ lag in Todesbanden (I);D minor;org;1713–15
+0626;Jesus Christus, unser Heiland (I);A minor;org;1713–15
+0627;Christ ist erstanden (I);D minor;org;1713–15
+0628;Erstanden ist der heil'ge Christ (I);D major;org;1713–15
+0629;Erschienen ist der herrliche Tag;D minor;org;1713–15
+0630;Heut triumphieret Gottes Sohn (I);D minor;org;1713–15
+0630a;Heut triumphieret Gottes Sohn (II);D minor;org;1718?
+0631;Komm, Gott Schöpfer, heiliger Geist (I);G major;org;1713–15
+0631a;Komm, Gott Schöpfer, heiliger Geist (II);G major;org;1727–30
+0632;Herr Jesu Christ, dich zu uns wend (I);F major;org;1713–15
+0633;Liebster Jesu, wir sind hier (I);A major;org;1713–15
+0634;Liebster Jesu, wir sind hier (II);A major;org;1713–15
+0635;Dies sind die heilgen zehn Gebot (I);C major;org;1713–15
+0636;Vater unser im Himmelreich (I);D minor;org;1713–15
+0637;Durch Adams Fall ist ganz verderbt;A minor;org;1713–15
+0638;Es ist das Heil uns kommen her (I);D major;org;1713–15
+0638a;Es ist das Heil uns kommen her (II);D major;org;1710–14
+0639;Ich ruf zu dir, Herr Jesu Christ (I);F minor;org;1713–15
+0640;In dich hab ich gehoffet, Herr;E minor;org;1713–15
+0641;Wenn wir in höchsten Nöten sein;G major;org;1713–15
+0642;Wer nur den lieben Gott läßt walten (I);A minor;org;1713–15
+0643;Alle Menschen müssen sterben (I);G major;org;1713–15
+0644;Ach wie nichtig, ach wie flüchtig;G minor;org;1713–15
+## Schübler
+0645;Wachet auf, ruft uns die Stimme;E♭ major;org;1748–49;sobre BWV 140
+0646;Wo soll ich fliehen hin;E minor;org;1748–49
+0647;Wer nur den lieben Gott lässt walten (II);C minor;org;1748–49;sobre BWV 93
+0648;Meine Seele erhebet den Herren;D minor;org;1748–49;sobre BWV 10
+0649;Ach bleib bei uns, Herr Jesu Christ;B♭ major;org;1748–49;sobre BWV 6
+0650;Kommst du nun, Jesu, vom Himmel herunter;G major;org;1748–49;sobre BWV 137
+## Leipzig 18
+0651;Fantasia super «Komm, Heiliger Geist»;F major;org;1723?
+0651a;Fantasia super «Komm, Heiliger Geist»;F major;org;1714?;versión temprana
+0652;Komm, heiliger Geist (I);G major;org;1723?
+0652a;Komm, heiliger Geist (II);G major;org;1718?;versión temprana
+0653;An Wasserflüssen Babylon (I);G major;org;1723?
+0653a;An Wasserflüssen Babylon (II);G major;org;1719?;versión temprana
+0653b;An Wasserflüssen Babylon (III);G major;org;1723?;versión temprana
+0654;Schmücke dich, o liebe Seele (I);E♭ major;org;1723?
+0654a;Schmücke dich, o liebe Seele (II);E♭ major;org;1715?;versión temprana
+0655;Trio super «Herr Jesu Christ, dich zu uns wend» (I);G major;org;1723?
+0655a;Trio super «Herr Jesu Christ, dich zu uns wend» (II);G major;org;1714?;versión temprana
+0655b;Trio super «Herr Jesu Christ, dich zu uns wend» (III);G major;org;1723?;versión temprana
+0655c;Trio super «Herr Jesu Christ, dich zu uns wend» (IV);G major;org;;versión temprana
+0656;O Lamm Gottes unschuldig (I);A major;org;1714?
+0656a;O Lamm Gottes unschuldig (II);A major;org;1740?;versión alternativa
+0657;Nun danket alle Gott;G major;org;1723?
+0658;Von Gott will ich nicht lassen (I);F minor;org;1723?
+0658a;Von Gott will ich nicht lassen (II);F minor;org;1718?;versión temprana
+0659;Nun komm, der Heiden Heiland (II);G minor;org;1723?
+0659a;Nun komm, der Heiden Heiland (III);G minor;org;1715?;versión temprana
+0660;Trio super «Nun komm, der Heiden Heiland» (I);G minor;org;1723?
+0660a;Trio super «Nun komm, der Heiden Heiland» (II);G minor;org;1718?;versión temprana
+0660b;Trio super «Nun komm, der Heiden Heiland» (III);G minor;org;;autoría dudosa, quizá de J. L. Krebs
+0661;Nun komm, der Heiden Heiland (IV);G minor;org;1723?
+0661a;Nun komm, der Heiden Heiland (V);G minor;org;1715?;versión temprana
+0662;Allein Gott in der Höh sei Ehr (I);A major;org;1723?
+0662a;Allein Gott in der Höh sei Ehr (II);A major;org;;versión temprana
+0663;Allein Gott in der Höh sei Ehr (III);G major;org;1723?
+0663a;Allein Gott in der Höh sei Ehr (IV);G major;org;;versión temprana
+0664;Trio super «Allein Gott in der Höh sei Ehr» (I);A major;org;1746/47?
+0664a;Trio super «Allein Gott in der Höh sei Ehr» (II);A major;org;;versión temprana
+0664b;Trio super «Allein Gott in der Höh sei Ehr»;A major;org;;versión temprana
+0665;Jesus Christus, unser Heiland (II);E minor;org;1723?
+0665a;Jesus Christus, unser Heiland (III);E minor;org;1740?;versión alternativa
+0666;Jesus Christus, unser Heiland (IV);E minor;org;1723?
+0666a;Jesus Christus, unser Heiland (V);E minor;org;1740?;versión alternativa
+0667;Komm, Gott Schöpfer, heiliger Geist (III);C major;org;1723?
+0667a;Komm, Gott Schöpfer, heiliger Geist (IV);C major;org;1749?;versión alternativa
+0667b;Komm, Gott Schöpfer, heiliger Geist (V);C major;org;1718?;versión temprana
+0668;Vor deinen Thron tret ich hiermit;G major;org;1750?;incompleto
+0668a;Wenn wir in höchsten Nöten sein (II);G major;org;1750
+## Clavier-Übung III
+0669;Kyrie, Gott Vater in Ewigkeit (I);;org;1739
+0670;Christe, aller Welt Trost (I);;org;1739
+0671;Kyrie, Gott heiliger Geist (I);;org;1739
+0672;Kyrie, Gott Vater in Ewigkeit (II);;org;1739
+0673;Christe, aller Welt Trost (II);;org;1739
+0674;Kyrie, Gott heiliger Geist (II);;org;1739
+0675;Allein Gott in der Höh sei Ehr (V);;org;1739
+0676;Allein Gott in der Höh sei Ehr (VI);;org;1739
+0676a;Allein Gott in der Höh sei Ehr;;org;;variante, autoría dudosa
+0677;Fughetta super «Allein Gott in der Höh sei Ehr»;;org;1739
+0678;Dies sind die heilgen zehn Gebot (II);;org;1739
+0679;Fughetta super «Dies sind die heilgen zehn Gebot»;;org;1739
+0680;Wir glauben all an einen Gott (I) «Fuga del gigante»;;org;1739
+0681;Fughetta super «Wir glauben all an einen Gott»;;org;1739
+0682;Vater unser im Himmelreich (II);;org;1739
+0683;Vater unser im Himmelreich (III);;org;1739
+0683a;Vater unser im Himmelreich;;org;;variante, autoría dudosa
+0684;Christ, unser Herr, zum Jordan kam (I);;org;1739
+0685;Christ, unser Herr, zum Jordan kam (II);;org;1739
+0686;Aus tiefer Not schrei ich zu dir (I);;org;1739
+0687;Aus tiefer Not schrei ich zu dir (II);;org;1739
+0688;Jesus Christus, unser Heiland;;org;1739
+0689;Fuga super «Jesus Christus, unser Heiland»;;org;1739
+## Kirnberger
+0690;Wer nur den lieben Gott lässt walten (III);;org;1705?
+0691;Wer nur den lieben Gott lässt walten (IV);;org;1720
+0691a;Wer nur den lieben Gott lässt walten (V);;org;1749?;versión alternativa, autoría dudosa
+0692;Ach Gott und Herr (I);;org;;espuria, de J. G. Walther
+0692a;Ach Gott und Herr (I);;org;;espuria, de J. G. Walther
+0693;Ach Gott und Herr (II);;org;;espuria, de J. G. Walther
+0694;Wo soll ich fliehen hin (II);;org;1708?
+0695;Fantasia super «Christ lag in Todes Banden»;;org;1708?
+0695a;Fantasia super «Christ lag in Todes Banden»;;org;1708;autoría dudosa
+0696;Christum wir sollen loben schon;;org;1739–42
+0697;Gelobet seist du, Jesu Christ (II);;org;1739–42
+0698;Herr Christ, der einge Gottessohn;;org;1739–42
+0699;Nun komm, der Heiden Heiland (VI);;org;1739–42
+0700;Vom Himmel hoch, da komm ich her (II);;org;1708?
+0701;Vom Himmel hoch, da komm ich her (III);;org;1739–42
+0702;Das Jesulein soll doch mein Trost;;org
+0703;Gottes Sohn ist kommen;;org;1739–42
+0704;Lob sei dem allmächtigen Gott (II);;org;1739–42
+0705;Durch Adams Fall ist ganz verderbt;D minor;org;1708
+0706;Liebster Jesu, wir sind hier (III);;org;1708–14
+0707;Ich hab mein Sach Gott heimgestellt (I);;org
+0708;Ich hab mein Sach Gott heimgestellt (II);;org;1731?
+0708a;Ich hab mein Sach Gott heimgestellt (III);;org;1731?
+0709;Herr Jesu Christ, dich zu uns wend (II);;org;1708–17
+0710;Wir Christenleut habn jetzund Freud;;org;1708;espuria
+0711;Allein Gott in der Höh sei Ehr;;org;1708–17;espuria, de Nicolaus Vetter
+0712;In dich hab ich gehoffet, Herr;;org
+0713;Fantasia super «Jesu, meine Freude»;;org
+0713a;Fantasia super «Jesu, meine Freude»;;org;;versión alternativa
+## Chorale Preludes Various
+0714;Ach Gott und Herr (per canonem);;org;1715?
+0715;Allein Gott in der Höh sei Ehr (VIII);;org;1727?
+0716;Fuga super «Allein Gott in der Höh sei Ehr»;;org
+0717;Allein Gott in der Höh sei Ehr (IX);;org;1710–14
+0718;Christ lag in Todesbanden (II);;org;1712–13
+0719;Der Tag, der ist so freudenreich (II);;org;1710?
+0720;Ein feste Burg ist unser Gott;;org;;atribución discutida
+0721;Erbarm dich mein, o Herre Gott;;org;1740?
+0722;Gelobet seist du, Jesu Christ (III);;org
+0722a;Gelobet seist du, Jesu Christ;;org;;versión alternativa
+0723;Gelobet seist du, Jesu Christ;;org;;espuria, de Johann Michael Bach
+0724;Gott, durch deine Güte;;org;1705?
+0725;Herr Gott, dich loben wir;;org
+0726;Herr Jesu Christ, dich zu uns wend (III);;org;1726
+0727;Herzlich tut mich verlangen;;org;1740
+0728;Jesus, meine Zuversicht;;org;1722
+0729;In dulci jubilo (II);;org
+0729a;In dulci jubilo (III);;org;1730?
+0730;Liebster Jesu, wir sind hier (IV);;org
+0731;Liebster Jesu, wir sind hier (V);;org
+0732;Lobt Gott, ihr Christen, allzugleich (II);;org;1718?
+0733;Meine Seele erhebet den Herren (Fuga sopra il Magnificat);;org;;espuria, de J. L. Krebs
+0734;Nun freut euch, lieben Christen gmein (I);;org
+0734a;Es ist gewisslich an der Zeit (II);;org;1715?;autoría dudosa
+0735;Fantasia super «Valet will ich dir geben»;;org;1708–17?
+0736;Valet will ich dir geben;;org;1715?
+0737;Vater unser im Himmelreich (IV);;org;1710?
+0738;Vom Himmel hoch, da komm ich her (IV);;org;1718?
+0738a;Vom Himmel hoch, da komm ich her (V);;org;1718?
+0739;Wie schön leuchtet der Morgenstern (I);;org;1705?
+0740;Wir glauben all an einen Gott (IV);;org;;espuria, de J. L. Krebs
+0741;Ach Gott, vom Himmel sieh darein;;org
+0742;Ach Herr, mich armen Sünder;;org;1733?
+0743;Ach, was ist doch unser Leben;;org;1740?
+0744;Auf meinen lieben Gott;;org;;autoría dudosa, quizá de J. L. Krebs
+0745;Aus der Tiefe rufe ich;;org;;espuria, quizá de C. P. E. Bach
+0746;Christ ist erstanden (II);;org;;espuria, de J. C. F. Fischer
+0747;Christus, der uns selig macht (III);;org;1731–40?
+0748;Gott der Vater wohn uns bei;;org;;espuria, de J. G. Walther
+0748a;Gott der Vater wohn uns bei;;org;;espuria, de J. G. Walther
+0749;Herr Jesu Christ, dich zu uns wend (IV);;org;1700?;autoría dudosa
+0750;Herr Jesu Christ, meins Lebens Licht;;org;1700?;autoría dudosa
+0751;In dulci jubilo (IV);;org;;espuria, de Johann Michael Bach
+0752;Jesu, der du meine Seele;;org;1740?;autoría dudosa
+0753;Jesu, meine Freude (II);;org;1723?;incompleto
+0754;Liebster Jesu, wir sind hier (VI);;org;1740?;autoría dudosa
+0755;Nun freut euch, lieben Christen gmein (III);;org;;autoría dudosa
+0756;Nun ruhen alle Wälder;;org;1700?;autoría dudosa
+0757;O Herre Gott, dein göttlich Wort;;org;;autoría dudosa
+0758;O Vater, allmächtiger Gott;;org;;autoría dudosa
+0759;Schmücke dich, o liebe Seele;;org;;espuria, de Homilius
+0760;Vater unser im Himmelreich (VI);;org;;espuria, de Georg Böhm
+0761;Vater unser im Himmelreich (VII);;org;;espuria, de Georg Böhm
+0762;Vater unser im Himmelreich (V);;org;1715?;autoría dudosa
+0763;Wie schön leuchtet der Morgenstern (II);;org;1737?;autoría dudosa
+0764;Wie schön leuchtet der Morgenstern (III);;org;1705?;incompleto
+0765;Wir glauben all an einen Gott (II);;org;1718;autoría dudosa
+## Organ Partitas
+0766;Partita «Christ, der du bist der helle Tag»;;org;1700?
+0767;Partita «O Gott, du frommer Gott»;;org
+0768;Partita «Sei gegrüsset, Jesu gütig»;;org;1710?
+0769;Variaciones canónicas «Vom Himmel hoch, da komm ich her»;;org;1747
+0769a;Variaciones canónicas «Vom Himmel hoch» (versión alternativa);;org;1747
+0770;Partita «Ach, was soll ich Sünder machen»;;org
+0771;Variaciones «Allein Gott in der Höh sei Ehr»;;org;;espuria, de Nicolaus Vetter
+## Inventions
+0772;Invención a dos voces n.º 1;C major;kbd;1720–23
+0772a;Invención n.º 1 (versión alternativa);C major;kbd;1720–23;autoría dudosa
+0773;Invención a dos voces n.º 2;C minor;kbd;1720–23
+0774;Invención a dos voces n.º 3;D major;kbd;1720–23
+0775;Invención a dos voces n.º 4;D minor;kbd;1720–23
+0776;Invención a dos voces n.º 5;E♭ major;kbd;1720–23
+0777;Invención a dos voces n.º 6;E major;kbd;1720–23
+0778;Invención a dos voces n.º 7;E minor;kbd;1720–23
+0779;Invención a dos voces n.º 8;F major;kbd;1720–23
+0780;Invención a dos voces n.º 9;F minor;kbd;1720–23
+0781;Invención a dos voces n.º 10;G major;kbd;1720–23
+0782;Invención a dos voces n.º 11;G minor;kbd;1720–23
+0783;Invención a dos voces n.º 12;A major;kbd;1720–23
+0784;Invención a dos voces n.º 13;A minor;kbd;1720–23
+0785;Invención a dos voces n.º 14;B♭ major;kbd;1720–23
+0786;Invención a dos voces n.º 15;B minor;kbd;1720–23
+## Sinfonias
+0787;Sinfonía a tres voces n.º 1;C major;kbd;1720–23
+0788;Sinfonía a tres voces n.º 2;C minor;kbd;1720–23
+0789;Sinfonía a tres voces n.º 3;D major;kbd;1720–23
+0790;Sinfonía a tres voces n.º 4;D minor;kbd;1720–23
+0791;Sinfonía a tres voces n.º 5;E♭ major;kbd;1720–23
+0792;Sinfonía a tres voces n.º 6;E major;kbd;1720–23
+0793;Sinfonía a tres voces n.º 7;E minor;kbd;1720–23
+0794;Sinfonía a tres voces n.º 8;F major;kbd;1720–23
+0795;Sinfonía a tres voces n.º 9;F minor;kbd;1720–23
+0796;Sinfonía a tres voces n.º 10;G major;kbd;1720–23
+0797;Sinfonía a tres voces n.º 11;G minor;kbd;1720–23
+0798;Sinfonía a tres voces n.º 12;A major;kbd;1720–23
+0799;Sinfonía a tres voces n.º 13;A minor;kbd;1720–23
+0800;Sinfonía a tres voces n.º 14;B♭ major;kbd;1720–23
+0801;Sinfonía a tres voces n.º 15;B minor;kbd;1720–23
+## Duettos
+0802;Dueto n.º 1 (Clavier-Übung III);E minor;kbd;1739
+0803;Dueto n.º 2 (Clavier-Übung III);F major;kbd;1739
+0804;Dueto n.º 3 (Clavier-Übung III);G major;kbd;1739
+0805;Dueto n.º 4 (Clavier-Übung III);A minor;kbd;1739
+## English Suites
+0806;Suite inglesa n.º 1;A major;kbd;1720–22?
+0806a;Suite inglesa n.º 1 (versión temprana);A major;kbd;1714–17?
+0807;Suite inglesa n.º 2;A minor;kbd;1720–22?
+0808;Suite inglesa n.º 3;G minor;kbd;1720–22?
+0809;Suite inglesa n.º 4;F major;kbd;1720–22?
+0810;Suite inglesa n.º 5;E minor;kbd;1720–22?
+0811;Suite inglesa n.º 6;D minor;kbd;1720–22?
+## French Suites
+0812;Suite francesa n.º 1;D minor;kbd;1722–25?
+0813;Suite francesa n.º 2;C minor;kbd;1722–25?
+0813a;Suite francesa n.º 2 (versión alternativa);C minor;kbd;1722–25?
+0814;Suite francesa n.º 3;B minor;kbd;1722–25?
+0814a;Suite francesa n.º 3 (versión alternativa);B minor;kbd;1722–25?
+0815;Suite francesa n.º 4;E♭ major;kbd;1722–25?
+0815a;Suite francesa n.º 4 (versión alternativa);E♭ major;kbd;1722–25?
+0816;Suite francesa n.º 5;G major;kbd;1722–25?
+0817;Suite francesa n.º 6;E major;kbd;1722–25?
+## Misc Suites
+0818;Suite;A minor;kbd;1720–22?
+0818a;Suite (versión alternativa);A minor;kbd;1720–22?
+0819;Suite;E♭ major;kbd;1725?
+0819a;Suite (versión alternativa);E♭ major;kbd;1725–28?
+0820;Obertura;F major;kbd;1705?
+0821;Suite;B♭ major;kbd;;autoría dudosa
+0822;Suite;G minor;kbd;1705?
+0823;Suite;F minor;kbd;1715?;incompleta
+0824;Suite;A major;kbd;;espuria, de Telemann
+## Partitas
+0825;Partita n.º 1 (Clavier-Übung I);B♭ major;kbd;1726
+0826;Partita n.º 2 (Clavier-Übung I);C minor;kbd;1727
+0827;Partita n.º 3 (Clavier-Übung I);A minor;kbd;1725–27
+0828;Partita n.º 4 (Clavier-Übung I);D major;kbd;1728
+0829;Partita n.º 5 (Clavier-Übung I);G major;kbd;1730
+0830;Partita n.º 6 (Clavier-Übung I);E minor;kbd;1725–30
+## Overtures and Suites
+0831;Obertura a la francesa (Clavier-Übung II);B minor;kbd;1735
+0831a;Obertura a la francesa (primera versión);C minor;kbd;1733
+0832;Suite;A major;kbd;1708?
+0833;Praeludium et Partita del tuono terzo;F major;kbd;1708–14?;autoría dudosa
+0834;Alemanda;C minor;kbd;;autoría dudosa
+0835;Alemanda;A minor;kbd;;espuria, de Kirnberger
+0836;Alemanda;G minor;kbd;1720–22;con Wilhelm Friedemann Bach
+0837;Alemanda;G minor;kbd;1720–22;con Wilhelm Friedemann Bach, incompleta
+0838;Alemanda y corrente;A major;kbd;;espuria, de Graupner
+0839;Zarabanda;G minor;kbd;1735?;autoría dudosa
+0840;Corrente;G major;kbd;;espuria, de Telemann
+0841;Minueto;G major;kbd;1720;Cuaderno de W. F. Bach
+0842;Minueto;G minor;kbd;1720;Cuaderno de W. F. Bach
+0843;Minueto;G major;kbd;1720;Cuaderno de W. F. Bach
+0844;Scherzo;D minor;kbd;;autoría dudosa, quizá de W. F. Bach
+0844a;Scherzo;E minor;kbd;;autoría dudosa
+0845;Giga;F minor;kbd;;autoría dudosa
+## WTC I
+0846;El clave bien temperado I: preludio y fuga n.º 1;C major;kbd;1722
+0846a;Preludio y fughetta n.º 1 (versión temprana de BWV 846);C major;kbd;1722
+0847;El clave bien temperado I: preludio y fuga n.º 2;C minor;kbd;1722
+0847a;Preludio y fughetta n.º 2 (versión temprana de BWV 847);C minor;kbd;1722
+0848;El clave bien temperado I: preludio y fuga n.º 3;C♯ major;kbd;1722
+0848a;Preludio y fughetta n.º 3 (versión temprana de BWV 848);C♯ major;kbd;1722
+0849;El clave bien temperado I: preludio y fuga n.º 4;C♯ minor;kbd;1722
+0849a;Preludio y fughetta n.º 4 (versión temprana de BWV 849);C♯ minor;kbd;1722
+0850;El clave bien temperado I: preludio y fuga n.º 5;D major;kbd;1722
+0850a;Preludio y fughetta n.º 5 (versión temprana de BWV 850);D major;kbd;1722
+0851;El clave bien temperado I: preludio y fuga n.º 6;D minor;kbd;1722
+0851a;Preludio y fughetta n.º 6 (versión temprana de BWV 851);D minor;kbd;1722
+0852;El clave bien temperado I: preludio y fuga n.º 7;E♭ major;kbd;1722
+0852a;Preludio y fughetta n.º 7 (versión temprana de BWV 852);E♭ major;kbd;1722
+0853;El clave bien temperado I: preludio y fuga n.º 8;E♭ minor;kbd;1722
+0853a;Preludio y fughetta n.º 8 (versión temprana de BWV 853);E♭ minor;kbd;1722
+0854;El clave bien temperado I: preludio y fuga n.º 9;E major;kbd;1722
+0854a;Preludio y fughetta n.º 9 (versión temprana de BWV 854);E major;kbd;1722
+0855;El clave bien temperado I: preludio y fuga n.º 10;E minor;kbd;1722
+0855a;Preludio y fughetta n.º 10 (versión temprana de BWV 855);E minor;kbd;1722
+0856;El clave bien temperado I: preludio y fuga n.º 11;F major;kbd;1722
+0856a;Preludio y fughetta n.º 11 (versión temprana de BWV 856);F major;kbd;1722
+0857;El clave bien temperado I: preludio y fuga n.º 12;F minor;kbd;1722
+0857a;Preludio y fughetta n.º 12 (versión temprana de BWV 857);F minor;kbd;1722
+0858;El clave bien temperado I: preludio y fuga n.º 13;F♯ major;kbd;1722
+0858a;Preludio y fughetta n.º 13 (versión temprana de BWV 858);F♯ major;kbd;1722
+0859;El clave bien temperado I: preludio y fuga n.º 14;F♯ minor;kbd;1722
+0859a;Preludio y fughetta n.º 14 (versión temprana de BWV 859);F♯ minor;kbd;1722
+0860;El clave bien temperado I: preludio y fuga n.º 15;G major;kbd;1722
+0860a;Preludio y fughetta n.º 15 (versión temprana de BWV 860);G major;kbd;1722
+0861;El clave bien temperado I: preludio y fuga n.º 16;G minor;kbd;1722
+0861a;Preludio y fughetta n.º 16 (versión temprana de BWV 861);G minor;kbd;1722
+0862;El clave bien temperado I: preludio y fuga n.º 17;A♭ major;kbd;1722
+0862a;Preludio y fughetta n.º 17 (versión temprana de BWV 862);A♭ major;kbd;1722
+0863;El clave bien temperado I: preludio y fuga n.º 18;G♯ minor;kbd;1722
+0863a;Preludio y fughetta n.º 18 (versión temprana de BWV 863);G♯ minor;kbd;1722
+0864;El clave bien temperado I: preludio y fuga n.º 19;A major;kbd;1722
+0864a;Preludio y fughetta n.º 19 (versión temprana de BWV 864);A major;kbd;1722
+0865;El clave bien temperado I: preludio y fuga n.º 20;A minor;kbd;1722
+0865a;Preludio y fughetta n.º 20 (versión temprana de BWV 865);A minor;kbd;1722
+0866;El clave bien temperado I: preludio y fuga n.º 21;B♭ major;kbd;1722
+0866a;Preludio y fughetta n.º 21 (versión temprana de BWV 866);B♭ major;kbd;1722
+0867;El clave bien temperado I: preludio y fuga n.º 22;B♭ minor;kbd;1722
+0867a;Preludio y fughetta n.º 22 (versión temprana de BWV 867);B♭ minor;kbd;1722
+0868;El clave bien temperado I: preludio y fuga n.º 23;B major;kbd;1722
+0868a;Preludio y fughetta n.º 23 (versión temprana de BWV 868);B major;kbd;1722
+0869;El clave bien temperado I: preludio y fuga n.º 24;B minor;kbd;1722
+0869a;Preludio y fughetta n.º 24 (versión temprana de BWV 869);B minor;kbd;1722
+## WTC II
+0870;El clave bien temperado II: preludio y fuga n.º 1;C major;kbd;1740
+0870a;Preludio y fuga (versión alternativa de BWV 870);C major;kbd
+0870b;Preludio y fuga (versión alternativa de BWV 870);C major;kbd
+0871;El clave bien temperado II: preludio y fuga n.º 2;C minor;kbd;1740
+0872;El clave bien temperado II: preludio y fuga n.º 3;C♯ major;kbd;1740
+0872a;Preludio y fuga (versión alternativa de BWV 872);C major;kbd
+0873;El clave bien temperado II: preludio y fuga n.º 4;C♯ minor;kbd;1740
+0874;El clave bien temperado II: preludio y fuga n.º 5;D major;kbd;1740
+0875;El clave bien temperado II: preludio y fuga n.º 6;D minor;kbd;1740
+0875a;Praeambulum (versión alternativa de BWV 875);D minor;kbd
+0876;El clave bien temperado II: preludio y fuga n.º 7;E♭ major;kbd;1740
+0877;El clave bien temperado II: preludio y fuga n.º 8;D♯ minor;kbd;1740
+0878;El clave bien temperado II: preludio y fuga n.º 9;E major;kbd;1740
+0879;El clave bien temperado II: preludio y fuga n.º 10;E minor;kbd;1740
+0880;El clave bien temperado II: preludio y fuga n.º 11;F major;kbd;1740
+0881;El clave bien temperado II: preludio y fuga n.º 12;F minor;kbd;1740
+0882;El clave bien temperado II: preludio y fuga n.º 13;F♯ major;kbd;1740
+0883;El clave bien temperado II: preludio y fuga n.º 14;F♯ minor;kbd;1740
+0884;El clave bien temperado II: preludio y fuga n.º 15;G major;kbd;1740
+0885;El clave bien temperado II: preludio y fuga n.º 16;G minor;kbd;1740
+0886;El clave bien temperado II: preludio y fuga n.º 17;A♭ major;kbd;1740
+0887;El clave bien temperado II: preludio y fuga n.º 18;G♯ minor;kbd;1740
+0888;El clave bien temperado II: preludio y fuga n.º 19;A major;kbd;1740
+0889;El clave bien temperado II: preludio y fuga n.º 20;A minor;kbd;1740
+0890;El clave bien temperado II: preludio y fuga n.º 21;B♭ major;kbd;1740
+0891;El clave bien temperado II: preludio y fuga n.º 22;B♭ minor;kbd;1740
+0892;El clave bien temperado II: preludio y fuga n.º 23;B major;kbd;1740
+0893;El clave bien temperado II: preludio y fuga n.º 24;B minor;kbd;1740
+## Keyboard Preludes
+0894;Preludio y fuga;A minor;kbd;1715–25;reelaborado en BWV 1044
+0895;Preludio y fuga;A minor;kbd;1709
+0896;Preludio y fuga;A minor;kbd;1710?
+0897;Preludio y fuga;A minor;kbd;;preludio de C. H. Dretzel, fuga de autor incierto
+0898;Preludio y fuga sobre B-A-C-H;B♭ major;kbd;;autoría dudosa, quizá de J. C. Kittel
+0899;Preludio y fughetta;D minor;kbd;1725–26?;autoría dudosa
+0900;Preludio y fughetta;E minor;kbd;1725–26?
+0901;Preludio y fughetta;F major;kbd;1730?
+0902;Preludio y fughetta;G major;kbd;1730?
+0902/1a;Preludio (versión alternativa de BWV 902);G major;kbd;1730?
+0903;Fantasía cromática y fuga;D minor;kbd;1723?
+0903a;Fantasía (versión alternativa de BWV 903);D minor;kbd;1723?
+0904;Fantasía y fuga;A minor;kbd;1725?
+0905;Fantasía y fuga;D minor;kbd;;autoría dudosa
+0906;Fantasía y fuga;C minor;kbd;1704?;fuga incompleta
+0907;Fantasía y fughetta;B♭ major;kbd;;espuria, de G. Kirchhoff
+0908;Fantasía y fughetta;D major;kbd;;espuria, de G. Kirchhoff
+0909;Concierto y fuga;C minor;kbd;1703;autoría dudosa
+0910;Tocata;F♯ minor;kbd;1712
+0911;Tocata;C minor;kbd;1714?
+0912;Tocata;D major;kbd;1710?
+0912a;Tocata (versión temprana);D major;kbd;1710?
+0913;Tocata;D minor;kbd;1708?
+0913a;Tocata (versión alternativa);D minor;kbd;1708?
+0914;Tocata;E minor;kbd;1710
+0915;Tocata;G minor;kbd;1710
+0916;Tocata;G major;kbd;1714?
+0917;Fantasía;G minor;kbd;1710?
+0918;Fantasía sobre un rondó;C minor;kbd;1740?
+0919;Fantasía;C minor;kbd;;espuria, de Johann Bernhard Bach
+0920;Fantasía;G minor;kbd;;autoría dudosa
+## Keyboard Preludes 2
+0921;Preludio (fantasía);C minor;kbd;1713
+0922;Preludio (fantasía);A minor;kbd;1710–14?
+0923;Preludio;B minor;kbd;;autoría dudosa
+0923a;Preludio;A minor;kbd;;versión alternativa, autoría dudosa
+0924;Pequeño preludio (Cuaderno de W. F. Bach);C major;kbd;1720
+0924a;Pequeño preludio (versión alternativa);C major;kbd;1720;autoría dudosa
+0925;Pequeño preludio;D major;kbd;1720;autoría dudosa, quizá de W. F. Bach
+0926;Pequeño preludio (Cuaderno de W. F. Bach);D minor;kbd;1720
+0927;Pequeño preludio (Cuaderno de W. F. Bach);F major;kbd;1720
+0928;Pequeño preludio (Cuaderno de W. F. Bach);F major;kbd;1720
+0929;Pequeño preludio (Cuaderno de W. F. Bach);G minor;kbd;1720
+0930;Pequeño preludio (Cuaderno de W. F. Bach);G minor;kbd;1720
+0931;Pequeño preludio;A minor;kbd;1720;autoría dudosa, quizá de W. F. Bach
+0932;Pequeño preludio;E minor;kbd;1720;incompleto, autoría dudosa
+0933;Seis pequeños preludios n.º 1;C major;kbd;1717
+0934;Seis pequeños preludios n.º 2;C minor;kbd;1717
+0935;Seis pequeños preludios n.º 3;D minor;kbd;1717
+0936;Seis pequeños preludios n.º 4;D major;kbd;1717
+0937;Seis pequeños preludios n.º 5;E major;kbd;1717
+0938;Seis pequeños preludios n.º 6;E minor;kbd;1717
+0939;Pequeño preludio;C major;kbd;1717
+0940;Pequeño preludio;D major;kbd;1717
+0941;Pequeño preludio;E minor;kbd;1717
+0942;Pequeño preludio;A minor;kbd;1717?
+0943;Pequeño preludio;C major;kbd;1703–07
+## Fugues
+0944;Fantasía y fuga;A minor;kbd;1714?;la fuga se reelaboró en BWV 543
+0945;Fuga;E minor;kbd;1695–1700?;autoría dudosa
+0946;Fuga sobre un tema de Albinoni;C major;kbd;1708?
+0947;Fuga;A minor;kbd
+0948;Fuga;D minor;kbd;1727?
+0949;Fuga;A major;kbd;1715?
+0950;Fuga sobre un tema de Albinoni;A major;kbd;1710
+0951;Fuga sobre un tema de Albinoni;B minor;kbd;1712
+0951a;Fuga (versión alternativa de BWV 951);B minor;kbd;1712
+0952;Fuga;C major;kbd
+0953;Fuga;C major;kbd;1723?
+0954;Fuga sobre un tema de Reincken;B♭ major;kbd;1730?
+0955;Fuga;B♭ major;kbd
+0955a;Fuga (variante temprana de BWV 955);B♭ major;kbd
+0956;Fuga;E minor;kbd
+0957;Machs mit mir, Gott, nach deiner Güt (preludio coral);G major;org;1705?
+0958;Fuga;A minor;kbd
+0959;Fuga;A minor;kbd
+0960;Fuga;E minor;kbd;;incompleta, autoría dudosa
+0961;Fughetta;C minor;kbd;1712?
+0962;Fuga;E minor;kbd;;espuria, de Albrechtsberger
+## Sonatas
+0963;Sonata;D major;kbd;1704?
+0964;Sonata (arreglo de BWV 1003);D minor;kbd
+0965;Sonata (sobre Hortus musicus de Reincken, n.º 1);A minor;kbd;1705?
+0966;Sonata (sobre Hortus musicus de Reincken, n.º 3);C major;kbd;1705?
+0967;Sonata;A minor;kbd;1705?;arreglo de una obra de autor desconocido
+0968;Adagio (arreglo de BWV 1005);G major;kbd;1720?
+0969;Andante;G minor;kbd;;autoría dudosa
+0970;Presto;D minor;kbd;;espuria, de W. F. Bach
+## Keyboard Concertos
+0971;Concierto italiano (Clavier-Übung II);F major;kbd;1735
+0972;Concierto n.º 1 (sobre Vivaldi, RV 230);D major;kbd;1713–14
+0972a;Concierto n.º 1 (versión temprana);D major;kbd;1711
+0973;Concierto n.º 2 (sobre Vivaldi, RV 299);G major;kbd;1713–14
+0974;Concierto n.º 3 (sobre el concierto para oboe de A. Marcello);D minor;kbd;1713–14
+0975;Concierto n.º 4 (sobre Vivaldi, RV 316);G minor;kbd;1713–14
+0976;Concierto n.º 5 (sobre Vivaldi, RV 265);C major;kbd;1713–14
+0977;Concierto n.º 6;C major;kbd;1713–14;fuente no identificada
+0978;Concierto n.º 7 (sobre Vivaldi, RV 310);F major;kbd;1713–14
+0979;Concierto n.º 8 (sobre Torelli);B minor;kbd;1713–14
+0980;Concierto n.º 9 (sobre Vivaldi, RV 381);G major;kbd;1713–14
+0981;Concierto n.º 10 (sobre B. Marcello, op. 1 n.º 2);C minor;kbd;1713–14
+0982;Concierto n.º 11 (sobre Johann Ernst, op. 1 n.º 1);B♭ major;kbd;1713–14
+0983;Concierto n.º 12;G minor;kbd;1713–14;fuente no identificada
+0984;Concierto n.º 13 (sobre Johann Ernst);C major;kbd;1713–14
+0985;Concierto n.º 14 (sobre Telemann, TWV 51:g21);G minor;kbd;1713–14
+0986;Concierto n.º 15;G major;kbd;1713–14;fuente no identificada
+0987;Concierto n.º 16 (sobre Johann Ernst, op. 1 n.º 4);D minor;kbd;1713–14
+## Variations
+0988;Variaciones Goldberg (Clavier-Übung IV);G major;kbd;1741–42
+0989;Aria variata alla maniera italiana;A minor;kbd;1714?
+0990;Sarabande con partite;C major;kbd
+0991;Aria con variaciones;C minor;kbd;1722;incompleta
+0992;Capriccio sopra la lontananza del fratello dilettissimo;B♭ major;kbd;1704?
+0993;Capriccio in honorem Johann Christoph Bachii;E major;kbd;1721?
+0994;Applicatio;C major;kbd;1720–21
+## Solo
+0995;Suite para laúd (arreglo de BWV 1011);G minor;lute;1727–31?
+0996;Suite para laúd o clave;E minor;lute/hpd;1712–17?
+0997;Suite para laúd o clave;C minor;lute/hpd;1740?
+0998;Preludio, fuga y allegro;E♭ major;lute/kbd;1740–45?
+0999;Preludio para laúd;C minor;lute;1725?
+1000;Fuga para laúd (arreglo de BWV 1001);G minor;lute;1720?
+1001;Sonata para violín solo n.º 1;G minor;vn;1720
+1002;Partita para violín solo n.º 1;B minor;vn;1720
+1003;Sonata para violín solo n.º 2;A minor;vn;1720
+1004;Partita para violín solo n.º 2 (con la Chacona);D minor;vn;1720
+1005;Sonata para violín solo n.º 3;C major;vn;1720
+1006;Partita para violín solo n.º 3;E major;vn;1720
+1006a;Suite para laúd (arreglo de BWV 1006);E major;lute;1736–37
+1007;Suite para violonchelo n.º 1;G major;vc;1720
+1008;Suite para violonchelo n.º 2;D minor;vc;1720
+1009;Suite para violonchelo n.º 3;C major;vc;1720
+1010;Suite para violonchelo n.º 4;E♭ major;vc;1720
+1011;Suite para violonchelo n.º 5;C minor;vc;1720
+1012;Suite para violonchelo n.º 6;D major;vc;1720
+1013;Partita para flauta sola;A minor;fl;1722–23
+## Duo
+1014;Sonata para violín y clave n.º 1;B minor;vn kbd;1720
+1015;Sonata para violín y clave n.º 2;A major;vn kbd;1720
+1016;Sonata para violín y clave n.º 3;E major;vn kbd;1720
+1017;Sonata para violín y clave n.º 4;C minor;vn kbd;1720
+1018;Sonata para violín y clave n.º 5;F minor;vn kbd;1720
+1018a;Sonata n.º 5 (versión alternativa del 3.er movimiento);F minor;vn kbd;1720
+1019;Sonata para violín y clave n.º 6;G major;vn kbd;1720
+1019a;Sonata n.º 6 (versión alternativa);G major;vn kbd;1720
+1020;Sonata;G minor;vn/fl kbd;;espuria, de C. P. E. Bach
+1021;Sonata para violín y continuo;G major;vn bc;1730–34?
+1022;Sonata para violín y clave;F major;vn kbd;;autoría dudosa, quizá de C. P. E. Bach
+1023;Sonata para violín y continuo;E minor;vn bc;1714–17?
+1024;Sonata para violín y continuo;C minor;vn bc;;autoría dudosa
+1025;Suite para violín y clave (sobre S. L. Weiss);A major;vn kbd;1740
+1026;Fuga para violín y continuo;G minor;vn bc;antes de 1712
+1027;Sonata para viola da gamba y clave n.º 1;G major;viol hpd
+1027a;Tres tríos para órgano (sobre BWV 1027);G major;org;;autoría dudosa
+1028;Sonata para viola da gamba y clave n.º 2;D major;viol hpd
+1029;Sonata para viola da gamba y clave n.º 3;G minor;viol hpd
+1030;Sonata para flauta y clave;B minor;fl hpd;1736–37
+1030b;Sonata para oboe y clave;G minor;ob hpd
+1031;Sonata para flauta y clave;E♭ major;fl hpd;1730–34?;autoría discutida
+1032;Sonata para flauta y clave;A major;fl hpd;1736?
+1033;Sonata para flauta y continuo;C major;fl bc;1736;autoría discutida
+1034;Sonata para flauta y continuo;E minor;fl bc;1724
+1035;Sonata para flauta y continuo;E major;fl bc;1741
+1036;Sonata en trío;D minor;2vn bc;;espuria, de C. P. E. Bach
+1037;Sonata en trío;C major;2vn bc;;espuria, de J. G. Goldberg
+1038;Sonata en trío;G major;fl vn bc;;autoría dudosa
+1039;Sonata en trío para dos flautas y continuo;G major;2fl bc;1736–41?
+1040;Sonata en trío;F major;ob vn bc;1713–16?
+## Concertos
+1041;Concierto para violín;A minor;vn str bc
+1042;Concierto para violín;E major;vn str bc;1720?
+1043;Concierto para dos violines «Doble»;D minor;2vn str bc;1718–20?
+1044;Triple concierto para flauta, violín y clave;A minor;fl vn hpd str bc;1738–40?
+1045;Sinfonía (de una cantata perdida);D major;vn orch;1743–46?;autoría dudosa
+1046;Concierto de Brandeburgo n.º 1;F major;orch;1721
+1046a;Sinfonía (primera versión de BWV 1046, antes BWV 1071);F major;orch;1718
+1047;Concierto de Brandeburgo n.º 2;F major;orch;1718
+1048;Concierto de Brandeburgo n.º 3;G major;str bc;1718
+1049;Concierto de Brandeburgo n.º 4;G major;orch;1719–20
+1050;Concierto de Brandeburgo n.º 5;D major;orch;1720–21
+1050a;Concierto de Brandeburgo n.º 5 (versión temprana);D major;orch;1719?
+1051;Concierto de Brandeburgo n.º 6;B♭ major;str bc;1718
+1052;Concierto para clave n.º 1;D minor;hpd str bc;1738
+1052a;Concierto para clave n.º 1 (versión anterior);D minor;hpd str bc;1734
+1052R;Concierto para violín (reconstrucción);D minor;vn str bc;1730–34?;perdido, reconstruido
+1053;Concierto para clave n.º 2;E major;hpd str bc;1738
+1053R;Concierto para oboe (reconstrucción);F major;ob str bc;1730–38?;perdido, reconstruido
+1054;Concierto para clave n.º 3 (sobre BWV 1042);D major;hpd str bc;1738
+1055;Concierto para clave n.º 4;A major;hpd str bc;1738
+1055R;Concierto para oboe d'amore (reconstrucción);A major;oda str bc;1730–38?;perdido, reconstruido
+1056;Concierto para clave n.º 5;F minor;hpd str bc;1738
+1056R;Concierto para violín (reconstrucción);G minor;vn str bc;1730–38?;perdido, reconstruido
+1057;Concierto para clave n.º 6 (sobre BWV 1049);F major;2rec hpd str bc;1738
+1058;Concierto para clave n.º 7 (sobre BWV 1041);G minor;hpd str bc;1738
+1059;Concierto para clave n.º 8;D minor;hpd ob str bc;;incompleto
+1059R;Concierto para oboe (reconstrucción);D minor;ob str bc;;perdido, reconstruido
+1060;Concierto para dos claves;C minor;2hpd str bc;1730–45?
+1060R;Concierto para oboe y violín (reconstrucción);C minor;ob vn str bc;1719?;perdido, reconstruido
+1061;Concierto para dos claves;C major;2hpd str bc;1733–34
+1061a;Concierto para dos claves (primera versión);C major;2hpd;1732–33
+1062;Concierto para dos claves (sobre BWV 1043);C minor;2hpd str bc;1736
+1063;Concierto para tres claves;D minor;3hpd str bc;1735–45?
+1064;Concierto para tres claves;C major;3hpd str bc;1735–45?
+1064R;Concierto para tres violines (reconstrucción);D major;3vn str bc;;perdido, reconstruido
+1065;Concierto para cuatro claves (sobre Vivaldi, RV 580);A minor;4hpd str bc;1730?
+## Suites
+1066;Suite orquestal n.º 1;C major;orch;1718?
+1067;Suite orquestal n.º 2;B minor;orch;1738–39
+1068;Suite orquestal n.º 3;D major;orch;1731
+1069;Suite orquestal n.º 4;D major;orch;1725
+1070;Obertura «Suite n.º 5»;G minor;orch;;autoría dudosa
+## Canons
+1072;Canon trias harmonica;D major;8vv
+1073;Canon a 4 perpetuus;A minor;4 voces;1713
+1074;Canon a 4;A minor;4 voces;1727
+1075;Canon a 2 perpetuus;D major;2 voces;1734
+1076;Canon triplex a 6;G major;6 voces;1746
+1077;Canone doppio sopr'il soggetto;G major;3 voces;1747
+1078;Canon super fa mi a 7 post tempus musicum;F major;7 voces;1749
+## Late
+1079;Ofrenda musical (Musikalisches Opfer);C minor;fl vn kbd;1747
+1080;El arte de la fuga (Die Kunst der Fuge);D minor;kbd;1748–49;incompleto
+## Additions
+1081;Credo in unum Deum (para una misa de Bassani);F major;ch bc
+1082;Suscepit Israel (sobre el Magnificat de Caldara);E minor;ch str bc;1740–42
+1083;Tilge, Höchster, meine Sünden (sobre el Stabat Mater de Pergolesi);;2vv str bc;1745–47
+1084;O hilf, Christe, Gottes Sohn;D minor;ch vn 2va bc;1726
+1085;O Lamm Gottes unschuldig (IV);F major;org;1715–18?
+1086;Canon «Concordia discors»;D major;2 voces;1750?
+1087;Catorce cánones sobre el bajo de las Variaciones Goldberg;G major;varias;1747–48
+1088;So heb ich denn mein Auge sehnlich auf;;v 2bn bc;;autoría dudosa
+1089;Da Jesus an dem Kreuze stund (coral);;ch
+## Neumeister
+1090;Wir Christenleut (II);G minor;org;1703–07?;Corales Neumeister
+1091;Das alte Jahr vergangen ist (II);D minor;org;1703–07?;Corales Neumeister
+1092;Herr Gott, nun schleuss den Himmel auf (II);A minor;org;1703–07?;Corales Neumeister
+1093;Herzliebster Jesu, was hast du verbrochen;G minor;org;1703–07?;Corales Neumeister
+1094;O Jesu, wie ist dein Gestalt;G minor;org;1703–07?;Corales Neumeister
+1095;O Lamm Gottes unschuldig (V);F major;org;1703–07?;Corales Neumeister
+1096;Christe, der du bist Tag und Licht;A minor;org;1703–07?;Corales Neumeister; también atribuido a Pachelbel
+1097;Ehre sei dir, Christe, der du leidest Not;D major;org;1703–07?;Corales Neumeister
+1098;Wir glauben all an einen Gott (III);D minor;org;1703–07?;Corales Neumeister
+1099;Aus tiefer Not schrei ich zu dir (III);G major;org;1703–07?;Corales Neumeister
+1100;Allein zu dir, Herr Jesu Christ;C major;org;1703–07?;Corales Neumeister
+1101;Durch Adams Fall ist ganz verderbt (III);D minor;org;1703–07?;Corales Neumeister
+1102;Du Friedefürst, Herr Jesu Christ;B♭ major;org;1703–07?;Corales Neumeister
+1103;Erhalt uns, Herr, bei deinem Wort;G minor;org;1703–07?;Corales Neumeister
+1104;Wenn dich Unglück tut greifen an;E minor;org;1703–07?;Corales Neumeister
+1105;Jesu, meine Freude (III);D minor;org;1703–07?;Corales Neumeister
+1106;Gott ist mein Heil, mein Hilf und Trost;G major;org;1703–07?;Corales Neumeister
+1107;Jesu, meines Lebens Leben;D major;org;1703–07?;Corales Neumeister
+1108;Als Jesus Christus in der Nacht;E minor;org;1703–07?;Corales Neumeister
+1109;Ach Gott, tu dich erbarmen;D minor;org;1703–07?;Corales Neumeister
+1110;O Herre Gott, dein göttlich Wort (II);B♭ major;org;1703–07?;Corales Neumeister
+1111;Nun lasst uns den Leib begraben;G major;org;1703–07?;Corales Neumeister
+1112;Christus, der ist mein Leben;F major;org;1703–07?;Corales Neumeister
+1113;Ich hab mein Sach Gott heimgestellt (IV);B minor;org;1703–07?;Corales Neumeister
+1114;Herr Jesu Christ, du höchstes Gut;F minor;org;1703–07?;Corales Neumeister
+1115;Herzlich lieb hab ich dich, o Herr;C major;org;1703–07?;Corales Neumeister
+1116;Was Gott tut, das ist wohlgetan;G major;org;1703–07?;Corales Neumeister
+1117;Alle Menschen müssen sterben (II);B♭ major;org;1703–07?;Corales Neumeister
+1118;Werde munter, mein Gemüte;G major;org;1703–07?;Corales Neumeister
+1119;Wie nach einer Wasserquelle;D minor;org;1703–07?;Corales Neumeister
+1120;Christ, der du bist der helle Tag;E minor;org;1703–07?;Corales Neumeister
+## Additions 2
+1121;Fantasía;C minor;org;1706–10;antes BWV Anh. 205
+1122;Denket doch, ihr Menschenkinder;;org;1703–07?
+1123;Wo Gott zum Haus nicht gibt sein Gunst (II);;org;1703–07?
+1124;Ich ruf zu dir, Herr Jesu Christ;;org;1703–07?
+1125;O Gott, du frommer Gott (III);;org;1703–07?
+1126;Lobet Gott, unseren Herren;;org;1703–07?
+1127;Alles mit Gott und nichts ohn ihn (aria);;v str bc;1713
+1128;Wo Gott der Herr nicht bei uns hält (fantasía coral);B♭ major;org;;antes BWV Anh. 71
+1129;Apuntes teóricos sobre el contrapunto a cinco voces;;texto;;texto teórico, no se escucha
+1130;Apuntes teóricos sobre el contrapunto (Zarlino);;texto;1742-43;texto teórico, no se escucha
+1131;Reglas sobre las síncopas en el contrapunto doble;;texto;1743-46;texto teórico, no se escucha
+1132;Estudios de contrapunto;;;1743-46;ejercicios
+1133;Reglas del bajo continuo I;;texto;1740-45;texto teórico, no se escucha
+1134;Reglas del bajo continuo II;;texto;1738?;texto teórico, no se escucha
+1135;Siehe, eine Jungfrau ist schwanger (cantata);;;1724;perdida
+1136;Liebster Gott, vergisst du mich (cantata);;;1714-17;antes BWV Anh. 209
+1137;Segunda cantata para el concejo de Mühlhausen;;;1709;perdida
+1138;Tercera cantata para el concejo de Mühlhausen;;;1710;perdida
+## Additions 3
+1139;Wünschet Jerusalem Glück (cantata para el concejo de Leipzig);;;1725;música perdida
+1139a;Wünschet Jerusalem Glück (segunda versión);;;1730;música perdida
+1140;Gott, gib dein Gerichte dem Könige;;;1730;música perdida
+1141;Herrscher des Himmels, König der Ehren;;;1740;perdida salvo el coro final, basado en BWV 208
+1142;Was ist, das wir Leben nennen (cantata fúnebre);;;1716;perdida
+1143;Klagt, Kinder, klagt es aller Welt (música fúnebre para Leopold de Anhalt-Köthen);;;1729;perdida, reconstrucciones a partir de BWV 198 y 244
+1144;Sein Segen fliesst daher wie ein Strom (cantata de boda);;;1725;música perdida
+1145;Der Herr ist freundlich dem, der auf ihn harret (cantata de boda);;;1729;música perdida
+1146;Vergnügende Flammen, verdoppelt die Macht (cantata de boda);;;1729;música perdida
+1147;Lobet den Herrn, alle seine Heerscharen;;;1718;música perdida
+1148;Siehe, der Hüter Israel;;4vv orch;1724?;fragmento
+1149;Der Gerechte kömmt um (arreglo de un motete de Kuhnau);;5vv orch
+1150;Ihr wallenden Wolken;;bajo orch;1721-22;perdida
+1151;Dich loben die lieblichen Strahlen;;;1719;música perdida
+1152;Cantata de Año Nuevo;;;1722;perdida
+1153;Heut ist gewiss ein guter Tag;;;1720;música perdida
+1154;O vergnügte Stunden;;;1722;perdida
+1155;Oda latina para Federico II de Sajonia-Gotha;;;1723;música perdida
+1156;Entfernet euch, ihr heitern Sterne;;;1727;música perdida
+1157;Es lebe der König, der Vater im Lande;;;1732;música perdida
+1158;Frohes Volk, vergnügte Sachsen;;;1733;música perdida
+1159;Serenata para el cumpleaños de Augusto III;;;1739;perdida
+1160;So kämpfet nur, ihr muntern Töne;;;1731;música perdida
+1161;Willkommen! Ihr herrschenden Götter;;;1738;música perdida
+1162;Froher Tag, verlangte Stunden;;;1732;música perdida
+1163;Auf, süß entzückende Gewalt;;;1725;música perdida
+1164;Aria;;;1731-32;música perdida
+1165;Ich lasse dich nicht, du segnest mich denn (motete);;2ch;1713?;antes atribuido a Johann Christoph Bach
+1166;Pasión según san Marcos (pasticcio);;4vv ch orch;1713?;arreglo de una pasión ajena
+1167;Wer ist der, so von Edom kömmt (pasticcio sobre Graun y Telemann);;5vv orch;1735-50;arreglo con movimientos de Bach
+1168;Concierto para órgano (sobre Telemann);F major;org
+1169;O Traurigkeit, o Herzeleid;;org;1713–15;incompleto, del Orgelbüchlein
+1170;Herr Christ, der einge Gottessohn (II);;org;1714–17;autoría dudosa
+1171;Auf meinen lieben Gott;;org;;autoría dudosa
+1172;Herr Christ, der einge Gottessohn;;org;;autoría dudosa
+1173;Ich ruf zu dir, Herr Jesu Christ;;org;;autoría dudosa
+1174;Komm, heiliger Geist, erfüll die Herzen;;org;;autoría dudosa
+1175;Es ist das Heil uns kommen her;;org;;autoría dudosa
+1176;Herr Christ, der einge Gottessohn;F major;org;1718?;autoría dudosa
+1177;Marcha;D major;orch;1726
+1178;Chacona y fuga;D minor;org;1700-19;identificada como de Bach en 2025
+1179;Chacona;G minor;org;1700-19;identificada como de Bach en 2025
+## Anh
+Anh. 1;Gesegnet ist die Zuversicht;;vv 2fl str bc;;espuria, de Telemann
+Anh. 2;Cantata para el 19.º domingo después de Trinidad;;4vv ch str bc;1729;fragmento
+Anh. 16;Schließt die Gruft! Ihr Trauerglocken;;;1735;música perdida
+Anh. 17;Mein Gott, nimm die gerechte Seele;;4vv orch;;fragmentos
+Anh. 19;Thomana saß annoch betrübt;;;1734;música perdida
+Anh. 21;Magnificat «pequeño»;A minor;v fl str bc;;espuria, de Melchior Hoffmann
+Anh. 22;Concierto para oboe y violín;;ob vn orch;;perdido, solo queda el tema
+Anh. 23;Concierto;E minor;str bc;;espurio, de Albinoni
+Anh. 24;Misa;A minor;ch str bc;;espuria, de J. C. Pez
+Anh. 25;Misa;C major;ch orch;;autoría dudosa
+Anh. 26;Misa;C minor;ch orch;1727–32;espuria, de Durante (el Christe es BWV 242)
+Anh. 27;Sanctus;F major;ch orch;;espurio, de J. L. Krebs
+Anh. 28;Sanctus;B♭ major;ch orch;;autoría dudosa
+Anh. 29;Misa;C minor;;;solo el bajo, autoría dudosa
+Anh. 30;Magnificat;C major;2ch orch;;autoría dudosa, quizá de Lotti
+Anh. 31;Herr Gott, dich loben alle wir;D major;ch 2tpt;;autoría dudosa
+Anh. 32;Getrost mein Geist (oda sacra);;v bc;1704?;autoría dudosa
+Anh. 33;Mein Jesus, spare nicht;;v bc;1704?;autoría dudosa
+Anh. 34;Kann ich mit einem Tone;;v bc;1704?;autoría dudosa
+Anh. 35;Meine Seele lass die Flügel;;v bc;1704?;autoría dudosa
+Anh. 36;Ich stimm itzund ein Straff-Lied an;;v bc;1704?;autoría dudosa
+Anh. 37;Der schwarze Flügel trüber Nacht;;v bc;1704?;autoría dudosa
+Anh. 38;Das Finsterniß tritt ein;;v bc;1704?;autoría dudosa
+Anh. 39;Ach was wollt ihr trüben Sinnen;;v bc;1704?;autoría dudosa
+Anh. 40;Ich bin nun wie ich bin;;v kbd;1734?;autoría dudosa
+Anh. 41;Dir zu Liebe, wertes Herze;;v kbd;1734?;autoría dudosa
+Anh. 42;Fuga;F major;org;;autoría dudosa
+Anh. 43;Fuga;B minor;org;;espuria, de C. P. E. Bach
+Anh. 44;Fuga;G major;org;;espuria, de Kellner
+Anh. 45;Fuga sobre B-A-C-H;B♭ major;org;;espuria, de J. H. Knecht
+Anh. 46;Trío;C minor;org;;espurio, de J. T. Krebs
+Anh. 47;Herzlich tut mich verlangen;A minor;org;;espurio, de J. P. Kellner
+Anh. 48;Allein Gott in der Höh sei Ehr;G major;org;;autoría dudosa
+Anh. 49;Ein feste Burg ist unser Gott;;org;;autoría dudosa, quizá de Walther
+Anh. 50;Erhalt uns, Herr, bei deinem Wort (II);;org;;autoría dudosa
+Anh. 51;Erstanden ist der heil'ge Christ (II);;org;;autoría dudosa
+Anh. 52;Freu dich sehr, o meine Seele;;org;;autoría dudosa
+Anh. 53;Schlage doch, gewünschte Stunde;;v campanas str bc;;autoría dudosa, quizá de Melchior Hoffmann
+Anh. 54;Helft mir Gott's Güte preisen (II);;org;;autoría dudosa
+Anh. 56;Herr Jesu Christ, dich zu uns wend;;org;;espurio, de Telemann
+Anh. 57;Jesu Leiden, Pein und Tod;;org;;espurio, de J. C. Vogler
+Anh. 58;Jesu, meine Freude (IV);;org;;autoría dudosa
+Anh. 59;Jesu, meine Freude (V);;org;;autoría dudosa
+Anh. 60;Nun lob, mein Seel;;org;;espurio, de Walther
+Anh. 61;O Mensch, bewein dein Sünde groß;;org;;espurio, de Pachelbel
+Anh. 62a;Sei Lob und Ehr mit hohem Preis (I);;org;;autoría dudosa
+Anh. 62b;Sei Lob und Ehr mit hohem Preis (II);;org;;autoría dudosa
+Anh. 63;Vom Himmel hoch, da komm ich her (VI);;org;;autoría dudosa
+Anh. 64;Vom Himmel hoch, da komm ich her (VII);;org;;autoría dudosa
+Anh. 65;Vom Himmel hoch, da komm ich her (VIII);;org;;autoría dudosa
+Anh. 66;Wachet auf, ruft uns die Stimme;;tpt org;;autoría dudosa
+Anh. 67;Was Gott tut, das ist wohlgetan (II);;org;;autoría dudosa
+Anh. 68;Wer nur den lieben Gott lässt walten (VI);;org;;autoría dudosa
+Anh. 69;Wir glauben all an einen Gott (V);;org;;autoría dudosa
+Anh. 70;Wir glauben all an einen Gott (VI);;org;;autoría dudosa
+Anh. 72;Canon;G minor;org;;autoría dudosa
+Anh. 73;Ich ruf zu dir, Herr Jesu Christ (III);;org;;autoría dudosa, quizá de C. P. E. Bach
+Anh. 74;Schmücke dich, o liebe Seele (III);;org;;espurio, de Homilius
+Anh. 75;Herr Christ, der einge Gottessohn (III);;org;;autoría dudosa
+Anh. 76;Jesu, meine Freude (VI);;org;;autoría dudosa
+Anh. 78;Wenn wir in höchsten Nöten sein;;org;;autoría dudosa
+Anh. 79;Befiehl du deine Wege;;org;;autoría dudosa
+Anh. 80;Suite;F major;kbd;;autoría dudosa
+Anh. 81;Giga;;kbd;;incompleta, autoría dudosa
+Anh. 82;Chacona;B♭ major;kbd;;espuria, de Johann Bernhard Bach
+Anh. 83;Chacona;A major;kbd;;espuria, de Johann Bernhard Bach
+Anh. 84;Chacona;G major;kbd;;espuria, de Johann Bernhard Bach
+Anh. 85;Tocata y fuga;F minor;kbd;;autoría dudosa
+Anh. 86;Fantasía;C minor;kbd;;autoría dudosa
+Anh. 87;Fantasía;C major;kbd;;autoría dudosa
+Anh. 88;Fuga;C major;kbd;;espuria, de J. C. Kellner
+Anh. 89;Fuga;C major;kbd;;autoría dudosa
+Anh. 90;Fuga;C major;kbd;;espuria, de Pachelbel
+Anh. 91;Fuga;G major;kbd;;autoría dudosa
+Anh. 92;Fuga;G major;kbd;;autoría dudosa
+Anh. 93;Fuga;E minor;kbd;;autoría dudosa
+Anh. 94;Fuga;E minor;kbd;;espuria, de Kirnberger
+Anh. 95;Fuga;E minor;kbd;;autoría dudosa
+Anh. 96;Fuga;D major;kbd;;autoría dudosa
+Anh. 97;Fuga;F♯ major;kbd;;espuria, de J. L. Krebs
+Anh. 98;Fuga;D minor;kbd;;espuria, de C. P. E. Bach
+Anh. 99;Fuga;D minor;kbd;;espuria, de C. P. E. Bach
+Anh. 100;Fuga;D minor;kbd;;espuria, de C. P. E. Bach
+Anh. 101;Fuga;G minor;kbd;;autoría dudosa
+Anh. 102;Fuga;G♭ major;kbd;;autoría dudosa
+Anh. 103;Fuga;A minor;kbd;;espuria, de Händel
+Anh. 104;Fuga;C minor;kbd;;espuria, de Händel
+Anh. 105;Fuga;B♭ major;kbd;;espuria, de Händel
+Anh. 106;Fuga;G minor;kbd;;espuria, de Händel
+Anh. 107;Fuga sobre B-A-C-H;C major;kbd;;espuria, de G. A. Sorge
+Anh. 108;Fuga sobre B-A-C-H;C major;kbd;;espuria, de Sorge o C. P. E. Bach
+Anh. 109;Fuga sobre B-A-C-H;G minor;kbd;;autoría dudosa
+Anh. 110;Fuga sobre B-A-C-H;C minor;kbd;;espuria, quizá de Sorge
+Anh. 111;Largo y allegro;G major;kbd;;autoría dudosa
+Anh. 112;Preludio (Grave);E minor;kbd;;espurio, de Kirnberger
+Anh. 113;Minueto (Cuaderno de Anna Magdalena);F major;kbd;1725;autoría dudosa
+Anh. 114;Minueto en sol mayor (Cuaderno de Anna Magdalena);G major;kbd;;de Christian Petzold
+Anh. 115;Minueto en sol menor (Cuaderno de Anna Magdalena);G minor;kbd;;de Christian Petzold
+Anh. 116;Minueto (Cuaderno de Anna Magdalena);G major;kbd;1725;autoría dudosa
+Anh. 117a;Polonesa (Cuaderno de Anna Magdalena);F major;kbd;1725;autoría dudosa
+Anh. 117b;Polonesa (versión alternativa);F major;kbd;1725;autoría dudosa
+Anh. 118;Minueto (Cuaderno de Anna Magdalena);B♭ major;kbd;1725;autoría dudosa
+Anh. 119;Polonesa (Cuaderno de Anna Magdalena);G minor;kbd;1725;autoría dudosa, quizá de C. P. E. Bach
+Anh. 120;Minueto (Cuaderno de Anna Magdalena);A minor;kbd;1725;autoría dudosa
+Anh. 121;Minueto (Cuaderno de Anna Magdalena);C minor;kbd;1725;autoría dudosa
+Anh. 122;Marcha (Cuaderno de Anna Magdalena);D major;kbd;;de C. P. E. Bach
+Anh. 123;Polonesa (Cuaderno de Anna Magdalena);G minor;kbd;;de C. P. E. Bach
+Anh. 124;Marcha (Cuaderno de Anna Magdalena);G major;kbd;;de C. P. E. Bach
+Anh. 125;Polonesa (Cuaderno de Anna Magdalena);G minor;kbd;;de C. P. E. Bach
+Anh. 126;Musette (Cuaderno de Anna Magdalena);D major;kbd;1725;autoría dudosa
+Anh. 127;Marcha (Cuaderno de Anna Magdalena);E♭ major;kbd;1725;espuria
+Anh. 128;Polonesa (Cuaderno de Anna Magdalena);D minor;kbd;1725;autoría dudosa
+Anh. 129;Sonata para clave;E♭ major;hpd;;espuria, de C. P. E. Bach
+Anh. 130;Polonesa (Cuaderno de Anna Magdalena);G major;kbd;;de Hasse
+Anh. 131;Marcha;F major;kbd;;espuria, de J. C. Bach
+Anh. 132;Minueto (Cuaderno de Anna Magdalena);D minor;kbd;1725;autoría dudosa
+Anh. 133–150;Dieciocho piezas para reloj musical;;órgano mecánico;;espurias, de W. F. Bach
+Anh. 151;Concierto;C major;kbd;;autoría dudosa
+Anh. 152;Concierto;G major;kbd;;autoría dudosa
+Anh. 153;Sonata para violín;A major;vn bc;;autoría dudosa
+Anh. 154;Sonata para violín;E♭ major;vn kbd;;autoría dudosa
+Anh. 155;Concierto;A major;str bc kbd;;autoría dudosa
+Anh. 156;Herr Christ, der einge Gottessohn;;ch str bc;;espuria, de Telemann
+Anh. 157;Ich habe Lust zu scheiden;;ch orch;;espuria, de Telemann
+Anh. 158;Andrò dal colle al prato;;v fl str bc;;espuria, de J. C. Bach
+Anh. 160;Jauchzet dem Herrn, alle Welt;;2ch;;espurio, de Telemann
+Anh. 161;Kündlich groß ist das gottselige Geheimnis;;2ch;;espurio, de Graun
+Anh. 162;Lob und Ehre und Weisheit und Dank;;2ch;;espurio, de G. G. Wagner
+Anh. 163;Merk auf, mein Herz und sieh dorthin;;2ch;;espurio, de Johann Christoph Bach
+Anh. 164;Nun danket alle Gott;;ch;;espurio, de Altnikol
+Anh. 165;Unser Wandel ist im Himmel;;ch;;espurio, de Johann Ernst Bach
+Anh. 166;Misa;E minor;ch str bc;;espuria, de Johann Ludwig Bach
+Anh. 167;Misa;G major;4vv ch orch;;espuria, de J. L. Bach o Lotti
+Anh. 168;Kyrie;G minor;4vv str;;espurio, de W. F. Bach
+Anh. 169;Erbauliche Gedanken auf den Grünen Donnerstag und Charfreitag;;;1725?;quizá nunca compuesta
+Anh. 170;Welt ade, ich bin dein müde;;ch;;espurio, de Rosenmüller
+Anh. 171;Christ lag in Todesbanden;;org;;espurio, de Pachelbel
+Anh. 172;Herr Jesu Christ, dich zu uns wend;;org;;espurio, de J. L. Krebs
+Anh. 173;Invención en si menor;B minor;vn bc;;espuria, de Bonporti, op. 10 n.º 2
+Anh. 174;Invención en si bemol mayor;B♭ major;vn bc;;espuria, de Bonporti, op. 10 n.º 5
+Anh. 175;Invención en do menor;C minor;vn bc;;espuria, de Bonporti, op. 10 n.º 6
+Anh. 176;Invención en re mayor;D major;vn bc;;espuria, de Bonporti, op. 10 n.º 7
+Anh. 177;Preludio y fuga;E♭ major;kbd;;espurio, de Johann Christoph Bach
+Anh. 178;Toccata quasi fantasia con fuga;A major;org;;espuria
+Anh. 179;Fantasía por todas las tonalidades;;kbd;;espuria, de Heinichen
+Anh. 180;Fuga;D minor;kbd;;espuria, de J. P. Kellner
+Anh. 181;Fuga;A minor;kbd;;espuria, de J. L. Krebs
+Anh. 182;Pasacalle;D minor;kbd;;espurio, de C. F. Witt
+Anh. 183;Rondó «Les bergeries» (Cuaderno de Anna Magdalena);B♭ major;kbd;;de François Couperin
+Anh. 184;Sonata para violín;A minor;vn bc;;espuria, de Zuccari
+Anh. 185;Sonata para dos violines;D major;2vn bc;;espuria, de C. P. E. Bach
+Anh. 186;Sonata para dos violines;F major;2vn bc;;espuria, de C. P. E. Bach
+Anh. 187;Trío;F major;fl bn vn;;espurio, de C. P. E. Bach
+Anh. 188;Sonata (concierto) para dos claves;F major;2hpd;;espuria, de W. F. Bach
+Anh. 189;Concierto para clave;A minor;hpd str bc;;espurio, de C. P. E. Bach
+Anh. 190;Ich bin ein Pilgrim auf der Welt;;;1729;fragmento
+Anh. 191;Leb ich oder leb ich nicht;;;1715?;perdida
+Anh. 195;Murmelt nur, ihr heitern Bäche;;;1723;perdida
+Anh. 198;Sinfonía para la fiesta de san Miguel;;ch orch;;fragmento
+Anh. 201;Du Friedefürst, Herr Jesu Christ (coral);G minor;ch;;autoría dudosa
+Anh. 202;Gott hat das Evangelium (coral);F major;ch;;autoría dudosa
+Anh. 203;Ich hebe meine Augen auf (coral);A minor;ch;;autoría dudosa
+Anh. 204;O Traurigkeit, o Herzeleid (coral);B minor;ch;;autoría dudosa
+Anh. 206;Ach bleib mit deiner Gnade;;org;;autoría dudosa
+Anh. 207;Fuga;E minor;kbd;;autoría dudosa, quizá de J. P. Kellner
+Anh. 208;Fuga;E♭ minor;kbd;;de J. E. Eberlin
+Anh. 210;Wo sind meine Wunderwerke;;;1734;quizá nunca compuesta

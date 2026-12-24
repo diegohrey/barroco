@@ -161,6 +161,13 @@ def school_file(c, part=None):
     return SCH[c["school"]][1]
 
 files_by_school = {}
+FULL = {"johann-sebastian-bach": ("bach-obra-completa/index.html", "Obra completa de Bach",
+         "Todo el catálogo BWV, 1.511 entradas por categorías, con buscador y enlaces para escuchar cada obra →")}
+def full_link(c):
+    if c["slug"] not in FULL: return ""
+    h, t, d = FULL[c["slug"]]
+    return f'<a class="own" href="{h}"><h3>{E(t)}</h3>{E(d)}</a>'
+
 
 # ---- páginas propias ----
 for c in comps:
@@ -168,7 +175,7 @@ for c in comps:
     s = SCH[c["school"]]
     body = (f'<p class="crumb"><a href="index.html">← Todos los compositores</a> · <a href="{s[1]}.html">{E(s[2])}</a></p>'
             f'<h1>{E(c["name"])}</h1><p class="meta">{E(comp_meta(c))} · {c["n"]} obras</p>'
-            f'<p class="intro">{E(c["intro"])}</p>'
+            f'<p class="intro">{E(c["intro"])}</p>{full_link(c)}'
             '<ul class="toc">' + "".join(f'<li><a href="#s{i}">{E(x["title"])}</a></li>' for i, x in enumerate(c["sections"])) + '</ul>'
             '<div class="bar"><input id="f" type="search" placeholder="Filtrar obras…" aria-label="Filtrar obras"></div>')
     for i, sec in enumerate(c["sections"]):
@@ -238,6 +245,7 @@ for key, base, title, sub in SCHOOLS:
 # ---- índice ----
 mains = [c for c in comps if c["main"]]
 cards = "".join(f'<a class="card" href="{c["slug"]}.html" data-s><b>{E(clean_name(c["name"]))}</b><span>{E(c["dates"])} · {c["n"]} obras</span></a>' for c in mains)
+cards += "".join(f'<a class="card" href="{FULL[k][0]}" data-s><b>{E(FULL[k][1])}</b><span>Catálogo BWV completo</span></a>' for k in FULL)
 groups = ""
 for key, base, title, sub in SCHOOLS:
     members = [c for p in school_pages[key] for c in p[1]]

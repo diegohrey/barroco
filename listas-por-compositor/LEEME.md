@@ -6,4 +6,6 @@ Abre `index.html` en el navegador. Hay una lista de escucha para cada uno de los
 - El resto está en páginas por escuela, partidas para que ninguna pase de 40 KB.
 - Al tocar una obra aparecen enlaces para buscarla en YouTube, Spotify o YouTube Music. Los enlaces se crean al tocar y no se carga ningún reproductor, así que las páginas siguen livianas.
 
-`_datos/` tiene los datos en JSON y el generador: `python3 -I _datos/gen_compositores.py _datos .` vuelve a crear las páginas.
+`bach-obra-completa/` tiene el catálogo BWV completo de Bach (1.511 entradas, de BWV 1 a 1179 y el apéndice) en 15 páginas por categoría, con un buscador que carga `catalogo.json` solo al escribir. La página de Bach enlaza a él.
+
+`_datos/` tiene los datos y los generadores: `python3 -I _datos/gen_compositores.py _datos .` y `python3 -I _datos/gen_bach.py _datos/bach-bwv.txt bach-obra-completa` vuelven a crear las páginas.
