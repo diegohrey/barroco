@@ -1,0 +1,538 @@
+{
+  "group": "D1",
+  "composers": [
+    {
+      "name": "John Dowland",
+      "dates": "1563–1626",
+      "where": "Londres, Copenhague (corte de Cristián IV)",
+      "school": "Escuela inglesa",
+      "sub": "Temprano (1600–1660): consort y masque",
+      "intro": "El gran laudista y cantor de la melancolía isabelina. Sus canciones con laúd y sus pavanas lacrimosas fueron éxitos en toda Europa y siguen siendo lo más bello de la canción inglesa.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Flow, my tears (Fluyan, mis lágrimas)", "cat": "", "y": "1600", "why": "Su canción más famosa: una melodía que desciende como un llanto, acompañada solo por el laúd. La puerta de entrada perfecta.", "q": "Dowland Flow my tears"},
+          {"t": "Come again, sweet love doth now invite", "cat": "", "y": "1597", "why": "Canción luminosa y ágil del primer libro, con frases que suben de emoción en emoción; muestra el lado alegre de Dowland.", "q": "Dowland Come again sweet love"},
+          {"t": "In darkness let me dwell", "cat": "", "y": "1610", "why": "Quizá la canción más sombría del repertorio inglés: disonancias, silencios y un final que vuelve, sin resolver, a la primera frase.", "q": "Dowland In darkness let me dwell"},
+          {"t": "Lachrimae, or Seaven Teares", "cat": "", "y": "1604", "why": "Siete pavanas sobre el mismo motivo de lágrima para cinco violas y laúd, más danzas: el gran ciclo instrumental de su época.", "q": "Dowland Lachrimae or Seaven Teares"},
+          {"t": "Forlorn Hope Fancy", "cat": "", "y": "", "why": "Fantasía para laúd solo construida sobre una escala cromática que baja una y otra vez: desolación en estado puro.", "q": "Dowland Forlorn Hope Fancy lute"}
+        ]}
+      ]
+    },
+    {
+      "name": "Thomas Tomkins",
+      "dates": "1572–1656",
+      "where": "Worcester, Londres (Capilla Real)",
+      "school": "Escuela inglesa",
+      "sub": "Temprano (1600–1660): consort y masque",
+      "intro": "Organista de la catedral de Worcester y último gran maestro de la tradición de Byrd. Escribió música sacra, madrigales y piezas para teclado hasta los años de la guerra civil.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "When David heard", "cat": "", "y": "1622", "why": "El lamento de David por su hijo Absalón: las voces repiten «oh, mi hijo» en un tejido de dolor creciente. Una de las piezas corales más conmovedoras de Inglaterra.", "q": "Tomkins When David heard"},
+          {"t": "A Sad Pavan for These Distracted Times", "cat": "", "y": "1649", "why": "Pavana para teclado escrita semanas después de la ejecución de Carlos I: música íntima y grave para tiempos de guerra.", "q": "Tomkins Sad Pavan for these distracted times"},
+          {"t": "Barafostus' Dream", "cat": "", "y": "", "why": "Variaciones para virginal sobre una melodía popular: el teclado se llena de adornos cada vez más brillantes.", "q": "Tomkins Barafostus Dream"},
+          {"t": "The Great Service (Third Service)", "cat": "", "y": "", "why": "Gran servicio anglicano a muchas voces, con coros que se responden de un lado a otro de la iglesia; publicado en Musica Deo sacra (1668).", "q": "Tomkins Great Service Third Service"},
+          {"t": "O sing unto the Lord a new song", "cat": "", "y": "", "why": "Anthem (himno coral inglés) festivo de Musica Deo sacra, con aleluyas jubilosos que cierran la obra.", "q": "Tomkins O sing unto the Lord a new song"}
+        ]}
+      ]
+    },
+    {
+      "name": "John Coprario",
+      "dates": "c. 1575–1626",
+      "where": "Londres (corte de Jacobo I y del príncipe Carlos)",
+      "school": "Escuela inglesa",
+      "sub": "Temprano (1600–1660): consort y masque",
+      "intro": "Inglés que italianizó su nombre (era John Cooper). Inventó la fantasía suite, un tipo de obra de cámara que luego desarrollaron William Lawes y Jenkins, y maestro de música del futuro Carlos I.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Fantasia-suites para violín, viola da gamba y órgano", "cat": "", "y": "", "why": "Fantasía seguida de dos danzas: el violín y la viola dialogan sobre el órgano de cámara. Un género nuevo que él inventó.", "q": "Coprario fantasia suites violin bass viol organ"},
+          {"t": "Funeral Teares", "cat": "", "y": "1606", "why": "Ciclo de canciones fúnebres por la muerte del conde de Devonshire: dolor contenido, para voz, laúd y viola.", "q": "Coprario Funeral Teares"},
+          {"t": "Songs of Mourning", "cat": "", "y": "1613", "why": "Canciones por la muerte del príncipe Enrique, el heredero que toda Inglaterra lloró; textos del poeta Thomas Campion.", "q": "Coprario Songs of Mourning Prince Henry"},
+          {"t": "Fantasías para consort de violas", "cat": "", "y": "", "why": "Fantasías a cuatro, cinco y seis violas con un gusto por el madrigal italiano: voces que se imitan y se entrelazan.", "q": "Coprario fantasias viols consort"}
+        ]}
+      ]
+    },
+    {
+      "name": "Orlando Gibbons",
+      "dates": "1583–1625",
+      "where": "Londres (Capilla Real, Abadía de Westminster)",
+      "school": "Escuela inglesa",
+      "sub": "Temprano (1600–1660): consort y masque",
+      "intro": "Organista de la Capilla Real y de Westminster, considerado el mejor teclista de su tiempo en Inglaterra. Su música sacra, sus madrigales y sus fantasías para violas tienen una claridad y una nobleza únicas.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "The silver swan (El cisne de plata)", "cat": "", "y": "1612", "why": "Madrigal breve y perfecto: el cisne canta por primera y última vez antes de morir. Cinco voces, poco más de un minuto, inolvidable.", "q": "Gibbons The silver swan"},
+          {"t": "This is the record of John", "cat": "", "y": "", "why": "Anthem para tenor solista que alterna con el coro y las violas; el texto se canta con una naturalidad casi hablada.", "q": "Gibbons This is the record of John"},
+          {"t": "Drop, drop, slow tears", "cat": "", "y": "", "why": "Himno sencillo y profundo de pocos compases, cantado hoy en todo el mundo anglicano.", "q": "Gibbons Drop drop slow tears"},
+          {"t": "The Cries of London", "cat": "", "y": "", "why": "Fantasía para voces y violas que recoge los pregones de los vendedores callejeros de Londres: un retrato sonoro de la ciudad.", "q": "Gibbons Cries of London"},
+          {"t": "The Lord of Salisbury his Pavin and Galliard", "cat": "", "y": "c. 1612", "why": "Pavana y gallarda para virginal publicadas en Parthenia, el primer libro de teclado impreso en Inglaterra. Sereno y majestuoso.", "q": "Gibbons Lord of Salisbury Pavan Galliard"},
+          {"t": "Fantasías para violas", "cat": "", "y": "", "why": "Fantasías a tres y a seis violas: líneas que se imitan unas a otras con una lógica perfecta y una calma luminosa.", "q": "Gibbons fantasias for viols"}
+        ]}
+      ]
+    },
+    {
+      "name": "John Jenkins",
+      "dates": "1592–1678",
+      "where": "Norfolk y casas nobles de Inglaterra, Londres",
+      "school": "Escuela inglesa",
+      "sub": "Temprano (1600–1660): consort y masque",
+      "intro": "Vivió casi noventa años y escribió cientos de piezas para consort de violas (pequeño conjunto de violas da gamba). Su música es cálida, melódica y fue la favorita de las casas de campo inglesas.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Fantasías y pavanas para cuatro violas", "cat": "", "y": "", "why": "Lo más íntimo de Jenkins: melodías largas y cantables que pasan de una viola a otra. Ideal para empezar.", "q": "Jenkins four-part consort music fantasias"},
+          {"t": "Consort music en seis partes", "cat": "", "y": "", "why": "Fantasías e In nomine para seis violas, con un sonido grave, rico y envolvente.", "q": "Jenkins consort music six parts"},
+          {"t": "Newark Siege", "cat": "", "y": "", "why": "Pieza descriptiva sobre el asedio de Newark en la guerra civil inglesa: se oyen marchas y escaramuzas imitadas por las violas.", "q": "Jenkins Newark Siege"},
+          {"t": "Fantasía suites para violín, viola y órgano", "cat": "", "y": "", "why": "Siguiendo el modelo de Coprario, suites en que el violín brilla con más libertad sobre el bajo y el órgano.", "q": "Jenkins fantasia suites violin bass viol organ"}
+        ]}
+      ]
+    },
+    {
+      "name": "Henry Lawes",
+      "dates": "1596–1662",
+      "where": "Londres (Capilla Real, corte de Carlos I)",
+      "school": "Escuela inglesa",
+      "sub": "Temprano (1600–1660): consort y masque",
+      "intro": "El compositor de canciones más admirado de su generación, elogiado por Milton porque respetaba el ritmo de la poesía. Escribió la música de la masque Comus (1634), espectáculo cortesano de música, danza y verso.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Sweet Echo (de Comus)", "cat": "", "y": "1634", "why": "La canción que se conserva de Comus, con versos de Milton: una dama perdida en el bosque llama al eco.", "q": "Henry Lawes Sweet Echo Comus"},
+          {"t": "Theseus, O Theseus (Ariadne)", "cat": "", "y": "1653", "why": "Lamento de Ariadna abandonada, casi una pequeña escena de ópera: la voz pasa del reproche a la desesperación.", "q": "Henry Lawes Ariadne Theseus O Theseus"},
+          {"t": "Sitting by the streams (Junto a los ríos)", "cat": "", "y": "", "why": "Versión del salmo 137 sobre el exilio en Babilonia, cantada con la expresividad de una canción profana.", "q": "Henry Lawes Sitting by the streams"}
+        ]}
+      ]
+    },
+    {
+      "name": "William Lawes",
+      "dates": "1602–1645",
+      "where": "Londres (corte de Carlos I), Oxford",
+      "school": "Escuela inglesa",
+      "sub": "Temprano (1600–1660): consort y masque",
+      "intro": "Hermano de Henry y músico favorito de Carlos I; murió en combate en la guerra civil. Su música de cámara es audaz, con armonías extrañas y cambios bruscos de carácter.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "The Royall Consort", "cat": "", "y": "", "why": "Suites de danzas para violines, violas y tiorbas: elegantes, rítmicas y con sorpresas armónicas típicas de Lawes.", "q": "William Lawes Royall Consort"},
+          {"t": "Gather ye rosebuds while ye may", "cat": "", "y": "", "why": "Canción sobre el famoso poema de Herrick: «coged las rosas mientras podáis». Breve y muy popular en su tiempo.", "q": "William Lawes Gather ye rosebuds"},
+          {"t": "Consort Setts a 5 y a 6 para violas y órgano", "cat": "", "y": "", "why": "Su obra maestra: fantasías de una intensidad casi violenta, con disonancias y giros inesperados.", "q": "William Lawes consort setts viols organ"},
+          {"t": "Harp Consorts", "cat": "", "y": "", "why": "Piezas para violín, viola, tiorba y arpa, un color sonoro raro y encantador.", "q": "William Lawes harp consorts"},
+          {"t": "Fantasia-suites para violín, viola y órgano", "cat": "", "y": "", "why": "Continúan la línea de Coprario con más virtuosismo y más riesgo armónico.", "q": "William Lawes fantasia suites violin bass viol organ"}
+        ]}
+      ]
+    },
+    {
+      "name": "Christopher Simpson",
+      "dates": "c. 1605–1669",
+      "where": "Inglaterra (casas nobles de Yorkshire y Hertfordshire), Londres",
+      "school": "Escuela inglesa",
+      "sub": "Temprano (1600–1660): consort y masque",
+      "intro": "Violagambista y teórico. The Division-Violist (1659) es un método para improvisar variaciones sobre un bajo repetido; incluye piezas de ejemplo que hoy se graban, además de sus suites para consort.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Divisions on a Ground (de The Division-Violist)", "cat": "", "y": "1659", "why": "Variaciones virtuosas para viola da gamba sobre un bajo que se repite (ground): los ejemplos musicales de su célebre método.", "q": "Christopher Simpson divisions on a ground viol"},
+          {"t": "The Seasons (Las estaciones)", "cat": "", "y": "", "why": "Suites para consort que retratan las cuatro estaciones, anteriores en casi un siglo a las de Vivaldi.", "q": "Christopher Simpson The Seasons consort"},
+          {"t": "The Monthes (Los meses)", "cat": "", "y": "", "why": "Doce pequeñas suites para violín, viola y bajo, una por mes del año: música doméstica, amable y variada.", "q": "Christopher Simpson The Monthes"}
+        ]}
+      ]
+    },
+    {
+      "name": "Matthew Locke",
+      "dates": "c. 1622–1677",
+      "where": "Londres (corte de Carlos II)",
+      "school": "Escuela inglesa",
+      "sub": "Medio (1660–1700): la Restauración y Purcell",
+      "intro": "Compositor de la corte tras la Restauración de la monarquía y figura clave entre Lawes y Purcell. Escribió música de ceremonia, de teatro y de cámara con un estilo enérgico y a veces muy disonante.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Music for His Majesty's Sagbutts and Cornetts", "cat": "", "y": "1661", "why": "Música para metales antiguos (sacabuches, antecesores del trombón, y cornetas de madera) escrita para la coronación de Carlos II. Solemne y brillante.", "q": "Locke Music for His Majesty's Sackbuts and Cornetts"},
+          {"t": "The Tempest: música incidental", "cat": "", "y": "1674", "why": "Para La tempestad de Shakespeare; la «Curtain Tune» imita una tormenta que crece y se apaga, con indicaciones de dinámica muy raras para la época.", "q": "Locke The Tempest Curtain Tune"},
+          {"t": "The Broken Consort", "cat": "", "y": "", "why": "Suites para violines y bajo con continuo (acompañamiento de bajo y acordes): danzas vivas y llenas de carácter.", "q": "Locke Broken Consort"},
+          {"t": "Consort of Fower Parts", "cat": "", "y": "", "why": "Suites para cuatro violas, el último gran ejemplo de la vieja música de consort inglesa, con armonías atrevidas.", "q": "Locke Consort of Four Parts"},
+          {"t": "Psyche", "cat": "", "y": "1675", "why": "Música vocal para una de las primeras semióperas inglesas (teatro hablado con grandes escenas cantadas).", "q": "Locke Psyche 1675"}
+        ]}
+      ]
+    },
+    {
+      "name": "Pelham Humfrey",
+      "dates": "1647–1674",
+      "where": "Londres (Capilla Real); viaje a Francia",
+      "school": "Escuela inglesa",
+      "sub": "Medio (1660–1700): la Restauración y Purcell",
+      "intro": "Niño cantor de la Capilla Real que fue a estudiar el estilo francés e italiano y volvió a renovar el anthem inglés. Fue maestro del joven Purcell y murió con solo 27 años.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "A Hymne to God the Father", "cat": "", "y": "", "why": "Canción sacra sobre el poema de John Donne «Wilt thou forgive»: íntima, con armonías dolientes.", "q": "Pelham Humfrey Hymne to God the Father"},
+          {"t": "By the waters of Babylon", "cat": "", "y": "", "why": "Anthem con solistas, coro y cuerdas sobre el salmo del exilio, con un tono expresivo aprendido en Francia.", "q": "Pelham Humfrey By the waters of Babylon"},
+          {"t": "Hear, O heavens", "cat": "", "y": "", "why": "Verse anthem (anthem con pasajes para solistas) de gran dramatismo, que anuncia el estilo de Purcell.", "q": "Pelham Humfrey Hear O heavens"},
+          {"t": "O Lord my God", "cat": "", "y": "", "why": "Anthem de lamento con disonancias expresivas, uno de los más grabados de Humfrey.", "q": "Pelham Humfrey O Lord my God"}
+        ]}
+      ]
+    },
+    {
+      "name": "John Blow",
+      "dates": "1649–1708",
+      "where": "Londres (Abadía de Westminster, Capilla Real)",
+      "school": "Escuela inglesa",
+      "sub": "Medio (1660–1700): la Restauración y Purcell",
+      "intro": "Organista de Westminster, maestro y amigo de Purcell. Su Venus and Adonis es la primera ópera inglesa cantada de principio a fin que se conserva.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Venus and Adonis", "cat": "", "y": "c. 1683", "why": "Pequeña ópera en la que Venus llora a Adonis; su escena final anticipa a Dido y Eneas de Purcell.", "q": "Blow Venus and Adonis"},
+          {"t": "Ode on the Death of Mr. Henry Purcell (Mark how the lark and linnet sing)", "cat": "", "y": "1696", "why": "Dos contratenores y dos flautas dulces lloran al alumno muerto: música tierna con un final desgarrador.", "q": "Blow Ode on the death of Mr Henry Purcell"},
+          {"t": "God spake sometime in visions", "cat": "", "y": "1685", "why": "Gran anthem para la coronación de Jacobo II, a ocho voces con cuerdas: pompa real.", "q": "Blow God spake sometime in visions"},
+          {"t": "Salvator mundi", "cat": "", "y": "", "why": "Motete latino breve a cinco voces, con disonancias intensas que muestran su lado más audaz.", "q": "Blow Salvator mundi"}
+        ]}
+      ]
+    },
+    {
+      "name": "John Eccles",
+      "dates": "1668–1735",
+      "where": "Londres (teatros, Maestro de la Música Real)",
+      "school": "Escuela inglesa",
+      "sub": "Medio (1660–1700): la Restauración y Purcell",
+      "intro": "El compositor de teatro más solicitado de Londres tras la muerte de Purcell. Su ópera Semele, sobre texto de Congreve, no se estrenó en su tiempo y hoy se considera una joya.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "I burn, my brain consumes to ashes", "cat": "", "y": "1694", "why": "Escena de locura de una muchacha despechada en The Comical History of Don Quixote: furia y delirio cantados.", "q": "Eccles I burn my brain consumes to ashes"},
+          {"t": "Semele", "cat": "", "y": "1707", "why": "Ópera sobre el mismo libreto que luego puso Händel: Sémele quiere ver a Júpiter en su gloria y acaba consumida. Estrenada en tiempos modernos.", "q": "Eccles Semele opera"},
+          {"t": "The Judgment of Paris", "cat": "", "y": "1701", "why": "Masque escrita para un concurso público de compositores: las tres diosas compiten ante Paris.", "q": "Eccles The Judgment of Paris"},
+          {"t": "Rinaldo and Armida", "cat": "", "y": "1698", "why": "Música para la obra de John Dennis sobre la hechicera Armida, con escenas de magia y canciones teatrales.", "q": "Eccles Rinaldo and Armida"}
+        ]}
+      ]
+    },
+    {
+      "name": "Jeremiah Clarke",
+      "dates": "c. 1674–1707",
+      "where": "Londres (Capilla Real, Catedral de San Pablo)",
+      "school": "Escuela inglesa",
+      "sub": "Medio (1660–1700): la Restauración y Purcell",
+      "intro": "Organista de San Pablo, alumno de Blow. Es autor de la famosa marcha que durante mucho tiempo se atribuyó a Purcell como «Trumpet Voluntary». Su obra conservada y grabada es breve.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Prince of Denmark's March (Trumpet Voluntary)", "cat": "", "y": "c. 1700", "why": "La marcha de trompeta que suena en tantas bodas: festiva, solemne y fácil de reconocer.", "q": "Jeremiah Clarke Prince of Denmark's March"},
+          {"t": "Choice Lessons for the Harpsichord or Spinet", "cat": "", "y": "1711", "why": "Piezas para clave publicadas tras su muerte: danzas y aires breves, sencillos y encantadores.", "q": "Jeremiah Clarke harpsichord suites Choice Lessons"},
+          {"t": "Come, come along for a dance and a song", "cat": "", "y": "1696", "why": "Oda a la muerte de Purcell: empieza como una fiesta pastoral y se convierte en lamento.", "q": "Jeremiah Clarke Come come along for a dance and a song"}
+        ]}
+      ]
+    },
+    {
+      "name": "William Croft",
+      "dates": "1678–1727",
+      "where": "Londres (Capilla Real, Abadía de Westminster)",
+      "school": "Escuela inglesa",
+      "sub": "Medio (1660–1700): la Restauración y Purcell",
+      "intro": "Sucesor de Blow en Westminster. Sus Burial Sentences se cantan todavía en los funerales de Estado británicos, y su himno «St Anne» es uno de los más conocidos del mundo anglicano.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Burial Sentences (Funeral Sentences)", "cat": "", "y": "1724", "why": "Música fúnebre sobria y bellísima; Croft integró la frase de Purcell «Thou knowest, Lord». Se canta en los funerales reales.", "q": "Croft Burial Sentences"},
+          {"t": "St Anne (O God, our help in ages past)", "cat": "", "y": "1708", "why": "Melodía de himno solemne y firme, de las más cantadas en inglés; en el mundo anglosajón, la fuga BWV 552 de Bach se apoda «St Anne» por su parecido.", "q": "Croft St Anne O God our help in ages past"},
+          {"t": "Ground in C minor (Ground en do menor)", "cat": "", "y": "", "why": "Pieza para clave sobre un bajo que se repite, durante años atribuida a Purcell: melancólica y muy tocada.", "q": "Croft Ground in C minor harpsichord"}
+        ]}
+      ]
+    },
+    {
+      "name": "Johann Christoph Pepusch",
+      "dates": "1667–1752",
+      "where": "Berlín, Londres (teatro de Drury Lane, duque de Chandos)",
+      "school": "Escuela inglesa",
+      "sub": "Tardío (1700–1760): el Londres de Händel",
+      "intro": "Músico alemán instalado en Londres, estudioso de la música antigua. Es recordado por arreglar las canciones populares de The Beggar's Opera, la sátira que se burló de la ópera italiana y fue un éxito enorme.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "The Beggar's Opera (La ópera del mendigo)", "cat": "", "y": "1728", "why": "Canciones populares y baladas con letras nuevas de John Gay, ensambladas por Pepusch: ladrones y prostitutas en vez de dioses y héroes.", "q": "Beggar's Opera Gay Pepusch"},
+          {"t": "Six Concertos", "cat": "op. 8", "y": "", "why": "Conciertos para flautas dulces, oboes y cuerdas, coloridos y alegres, al estilo de los conciertos italianos.", "q": "Pepusch concertos op. 8"},
+          {"t": "Venus and Adonis", "cat": "", "y": "1715", "why": "Masque para el teatro de Drury Lane, un intento de ópera en inglés al estilo italiano.", "q": "Pepusch Venus and Adonis"},
+          {"t": "Alexis (See, from the silent groves)", "cat": "", "y": "", "why": "Cantata inglesa de cámara y tema pastoral, de las que se cantaban en los salones londinenses.", "q": "Pepusch Alexis cantata"}
+        ]}
+      ]
+    },
+    {
+      "name": "Maurice Greene",
+      "dates": "1696–1755",
+      "where": "Londres (Catedral de San Pablo, Capilla Real)",
+      "school": "Escuela inglesa",
+      "sub": "Tardío (1700–1760): el Londres de Händel",
+      "intro": "Organista de San Pablo y Maestro de la Música Real, el músico inglés más importante de la generación de Händel. Sus anthems tienen una expresividad sincera y muy inglesa.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Lord, let me know mine end", "cat": "", "y": "", "why": "Su anthem más famoso: dos voces se entrelazan sobre un bajo que avanza como pasos lentos. Recogido en Forty Select Anthems (1743).", "q": "Greene Lord let me know mine end"},
+          {"t": "Thou visitest the earth", "cat": "", "y": "", "why": "Anthem breve y luminoso de acción de gracias por la cosecha.", "q": "Greene Thou visitest the earth"},
+          {"t": "Spenser's Amoretti", "cat": "", "y": "1739", "why": "Canciones de amor sobre sonetos de Edmund Spenser: delicadas, de salón, muy melódicas.", "q": "Greene Spenser's Amoretti"},
+          {"t": "Overtures (Oberturas)", "cat": "", "y": "", "why": "Oberturas orquestales breves y vigorosas, publicadas como piezas de concierto.", "q": "Maurice Greene overtures"}
+        ]}
+      ]
+    },
+    {
+      "name": "Charles Avison",
+      "dates": "1709–1770",
+      "where": "Newcastle upon Tyne",
+      "school": "Escuela inglesa",
+      "sub": "Tardío (1700–1760): el Londres de Händel",
+      "intro": "Organista de Newcastle y escritor sobre música. Convirtió sonatas para clave de Domenico Scarlatti en conciertos para orquesta de cuerdas, y escribió sus propios concerti grossi.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Concerto grosso n.º 5 en re menor (sobre Scarlatti)", "cat": "", "y": "1744", "why": "El más tocado de la serie: el brillo del clave de Scarlatti traducido a la orquesta de cuerdas.", "q": "Avison Concerto grosso no. 5 D minor Scarlatti"},
+          {"t": "12 Concerti grossi sobre sonatas de Domenico Scarlatti", "cat": "", "y": "1744", "why": "La serie completa: un concierto grosso alterna un pequeño grupo de solistas con la orquesta, aquí con materiales de Scarlatti.", "q": "Avison 12 concerti grossi after Scarlatti"},
+          {"t": "Twelve Concertos", "cat": "op. 9", "y": "1766", "why": "Concerti grossi propios, de su madurez, ya con aire galante y melodías amables.", "q": "Avison concertos op. 9"}
+        ]}
+      ]
+    },
+    {
+      "name": "Thomas Arne",
+      "dates": "1710–1778",
+      "where": "Londres (Drury Lane, Covent Garden, jardines de Vauxhall)",
+      "school": "Escuela inglesa",
+      "sub": "Tardío (1700–1760): el Londres de Händel",
+      "intro": "El gran compositor teatral inglés del siglo XVIII. Escribió «Rule, Britannia!», canciones de Shakespeare que siguen cantándose y Artaxerxes, ópera seria en inglés de gran éxito.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Rule, Britannia! (de Alfred)", "cat": "", "y": "1740", "why": "Nació en una masque sobre el rey Alfredo y se volvió himno patriótico. Escúchala en su contexto original, con coro y orquesta.", "q": "Arne Rule Britannia Alfred"},
+          {"t": "Where the bee sucks", "cat": "", "y": "1746", "why": "Canción de Ariel para La tempestad de Shakespeare: ligera, alegre, una de sus melodías más queridas.", "q": "Arne Where the bee sucks"},
+          {"t": "Comus", "cat": "", "y": "1738", "why": "Nueva música para la masque de Milton, con canciones pastorales frescas que lo hicieron famoso.", "q": "Arne Comus"},
+          {"t": "Artaxerxes", "cat": "", "y": "1762", "why": "Ópera seria en inglés, con el aria virtuosa «The soldier tir'd of war's alarms», escaparate de sopranos.", "q": "Arne Artaxerxes"},
+          {"t": "Eight Overtures", "cat": "", "y": "1751", "why": "Oberturas orquestales breves y animadas, con aire ya preclásico.", "q": "Arne Eight Overtures"}
+        ]}
+      ]
+    },
+    {
+      "name": "William Boyce",
+      "dates": "1711–1779",
+      "where": "Londres (Capilla Real, Maestro de la Música Real)",
+      "school": "Escuela inglesa",
+      "sub": "Tardío (1700–1760): el Londres de Händel",
+      "intro": "Sucesor de Greene como Maestro de la Música Real; a pesar de su sordera, escribió sinfonías, anthems y música de teatro de gran vitalidad, y reunió una famosa antología de música sacra inglesa.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Eight Symphonies", "cat": "op. 2", "y": "1760", "why": "Ocho sinfonías breves (en realidad oberturas) llenas de energía y trompetas: la puerta de entrada ideal.", "q": "Boyce Eight Symphonies op. 2"},
+          {"t": "Heart of Oak", "cat": "", "y": "1759", "why": "Canción marinera para una pantomima teatral que se convirtió en marcha oficial de la Marina británica.", "q": "Boyce Heart of Oak"},
+          {"t": "Twelve Sonatas for Two Violins", "cat": "", "y": "1747", "why": "Sonatas en trío (dos violines y bajo) que fueron muy populares en su tiempo; melódicas y bien construidas.", "q": "Boyce twelve sonatas two violins"},
+          {"t": "Solomon", "cat": "", "y": "1742", "why": "Serenata sobre el Cantar de los Cantares: dos amantes, pastoral y sensual, con hermosos solos de instrumentos.", "q": "Boyce Solomon serenata"},
+          {"t": "O where shall wisdom be found?", "cat": "", "y": "", "why": "Anthem sobre el libro de Job, de los más cantados en las catedrales inglesas.", "q": "Boyce O where shall wisdom be found"}
+        ]}
+      ]
+    },
+    {
+      "name": "John Stanley",
+      "dates": "1712–1786",
+      "where": "Londres (iglesias del Temple, Maestro de la Música Real)",
+      "school": "Escuela inglesa",
+      "sub": "Tardío (1700–1760): el Londres de Händel",
+      "intro": "Organista ciego desde niño, admirado por Händel; la gente iba a las iglesias del Temple solo para oírlo improvisar. Sus voluntaries para órgano son lo más tocado de su obra.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Trumpet Voluntary", "cat": "op. 6 no. 5", "y": "1752", "why": "Un adagio sereno y luego una melodía de trompeta en el órgano, muy usada en celebraciones.", "q": "Stanley Trumpet Voluntary op. 6 no. 5"},
+          {"t": "Ten Voluntaries for the Organ or Harpsichord", "cat": "op. 5", "y": "1748", "why": "Primera colección: piezas breves que alternan un movimiento lento y otro vivo, con registros solistas (flauta, corneta, trompeta).", "q": "Stanley voluntaries op. 5"},
+          {"t": "Ten Voluntaries", "cat": "op. 7", "y": "1754", "why": "Última serie de voluntaries, la más variada y madura.", "q": "Stanley voluntaries op. 7"},
+          {"t": "Six Concertos in Seven Parts", "cat": "op. 2", "y": "1742", "why": "Concerti grossi para cuerdas, vigorosos y elegantes, a la manera de Händel.", "q": "Stanley six concertos op. 2"}
+        ]}
+      ]
+    },
+    {
+      "name": "Sulpitia Cesis",
+      "dates": "1577–después de 1619",
+      "where": "Módena (convento)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Monja agustina de Módena. Su único libro conservado, Motetti spirituali (1619), incluye motetes para muchas voces con indicaciones de instrumentos graves como trombones, algo muy inusual en un convento.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Angelus ad pastores ait", "cat": "", "y": "1619", "why": "El anuncio del ángel a los pastores, para varias voces e instrumentos: festivo y lleno de color.", "q": "Sulpitia Cesis Angelus ad pastores"},
+          {"t": "Maria Magdalena et altera Maria", "cat": "", "y": "1619", "why": "Las mujeres llegan al sepulcro vacío en Pascua: un relato cantado con voces que se responden.", "q": "Sulpitia Cesis Maria Magdalena et altera Maria"},
+          {"t": "Motetti spirituali (selección)", "cat": "", "y": "1619", "why": "Escúchalos en la grabación completa de Cappella Artemisia, conjunto especializado en música de convento.", "q": "Sulpitia Cesis Motetti spirituali Cappella Artemisia"}
+        ]}
+      ]
+    },
+    {
+      "name": "Francesca Caccini",
+      "dates": "1587–después de 1641",
+      "where": "Florencia (corte Medici)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Hija de Giulio Caccini y cantante estrella de la corte Medici. Escribió la primera ópera conocida de una mujer y un libro de canciones de gran refinamiento.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Lasciatemi qui solo", "cat": "", "y": "1618", "why": "Lamento para voz y continuo: «dejadme aquí solo». Melodía desnuda, cada palabra cargada de dolor.", "q": "Francesca Caccini Lasciatemi qui solo"},
+          {"t": "Maria, dolce Maria", "cat": "", "y": "1618", "why": "Canción sacra serena y dulce, que juega con el sonido del nombre de María.", "q": "Francesca Caccini Maria dolce Maria"},
+          {"t": "Dov'io credea le mie speranze", "cat": "", "y": "1618", "why": "Aria de Il primo libro delle musiche, con adornos vocales escritos que muestran su arte de cantante.", "q": "Francesca Caccini Dov'io credea"},
+          {"t": "La liberazione di Ruggiero dall'isola d'Alcina", "cat": "", "y": "1625", "why": "La primera ópera conocida de una mujer: el caballero Ruggiero escapa del hechizo de Alcina. Hay grabaciones completas.", "q": "Francesca Caccini La liberazione di Ruggiero"}
+        ]}
+      ]
+    },
+    {
+      "name": "Caterina Assandra",
+      "dates": "c. 1590–después de 1618",
+      "where": "Pavía, Lomello (convento)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Monja benedictina y organista. Sus Motetti op. 2 (1609) se cuentan entre los primeros motetes a la nueva manera concertada (voces con bajo continuo) e incluyen una de las primeras sonatas en trío.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Duo seraphim", "cat": "op. 2", "y": "1609", "why": "Dos serafines se llaman uno a otro «santo, santo, santo»: las voces se imitan como un eco celestial. Su motete más grabado.", "q": "Assandra Duo seraphim"},
+          {"t": "O quam suavis est Domino spiritus tuus", "cat": "op. 2", "y": "1609", "why": "Motete dulce y recogido, en el nuevo estilo de voces solistas con órgano.", "q": "Assandra O quam suavis"},
+          {"t": "O dulcis amor Jesu", "cat": "op. 2", "y": "1609", "why": "Motete devocional para pocas voces, íntimo y expresivo.", "q": "Assandra O dulcis amor Jesu"}
+        ]}
+      ]
+    },
+    {
+      "name": "Lucrezia Orsina Vizzana",
+      "dates": "1590–1662",
+      "where": "Bolonia (convento de Santa Cristina)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Monja camaldulense de Bolonia. Su libro Componimenti musicali (1623) es la única música impresa de una monja boloñesa: motetes breves, intensos, con disonancias atrevidas.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "O magnum mysterium", "cat": "", "y": "1623", "why": "El misterio de la Navidad cantado con asombro, en pocas voces y con armonías sorprendentes.", "q": "Vizzana O magnum mysterium"},
+          {"t": "Componimenti musicali de motetti (selección)", "cat": "", "y": "1623", "why": "La grabación de Musica Secreta «Songs of Ecstasy and Devotion» recoge el libro: música de éxtasis místico y queja dolorosa.", "q": "Vizzana Songs of Ecstasy and Devotion Musica Secreta"}
+        ]}
+      ]
+    },
+    {
+      "name": "Chiara Margarita Cozzolani",
+      "dates": "1602–c. 1677",
+      "where": "Milán (convento de Santa Radegonda)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Monja benedictina y abadesa de Santa Radegonda, convento famoso por su música. Es una de las compositoras más grabadas del siglo XVII: motetes y vísperas de gran esplendor.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "O quam bonus es", "cat": "", "y": "1648", "why": "Motete a dos voces de Scherzi di sacra melodia: dulce, ágil y muy expresivo. Buena primera escucha.", "q": "Cozzolani O quam bonus es"},
+          {"t": "Ave mater dilectissima", "cat": "", "y": "", "why": "Motete mariano tierno y luminoso, con voces que se entrelazan sobre el continuo.", "q": "Cozzolani Ave mater dilectissima"},
+          {"t": "Magnificat (de los Salmi a otto voci)", "cat": "", "y": "1650", "why": "Magnificat a dos coros de cuatro voces que se responden: grandioso y resplandeciente.", "q": "Cozzolani Magnificat"},
+          {"t": "Vespro della Beata Vergine (Vísperas)", "cat": "", "y": "1650", "why": "Reconstrucción de unas vísperas completas con sus salmos para ocho voces; varias grabaciones, como la del conjunto Magnificat.", "q": "Cozzolani Vespers Vespro"}
+        ]}
+      ]
+    },
+    {
+      "name": "Isabella Leonarda",
+      "dates": "1620–1704",
+      "where": "Novara (convento de Sant'Orsola)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Ursulina de Novara que publicó unas veinte colecciones a lo largo de seis décadas. Sus Sonate op. 16 (1693) se cuentan entre las primeras sonatas instrumentales publicadas por una mujer.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Sonata duodecima (Sonata para violín solo)", "cat": "op. 16 no. 12", "y": "1693", "why": "La única sonata para violín solo y continuo de la colección: variada, cantable y virtuosa.", "q": "Isabella Leonarda sonata duodecima op. 16"},
+          {"t": "Sonate a 1, 2, 3 e 4 istromenti", "cat": "op. 16", "y": "1693", "why": "Sonatas en trío con muchos cambios de carácter y tempo, en el estilo de su tiempo.", "q": "Isabella Leonarda sonatas op. 16"},
+          {"t": "Messa prima (de Messe a quattro voci)", "cat": "op. 18", "y": "1696", "why": "Misa para cuatro voces e instrumentos, festiva y bien construida.", "q": "Isabella Leonarda Messa op. 18"},
+          {"t": "Motetti a voce sola (selección)", "cat": "op. 6", "y": "", "why": "Motetes para voz solista y continuo, de gran expresividad.", "q": "Isabella Leonarda motetti a voce sola"}
+        ]}
+      ]
+    },
+    {
+      "name": "Antonia Bembo",
+      "dates": "c. 1640–c. 1720",
+      "where": "Venecia, París (corte de Luis XIV)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Veneciana que se instaló en París y obtuvo la protección de Luis XIV. Sus obras manuscritas mezclan el estilo italiano y el francés, y escribió una ópera sobre Ercole amante.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Produzioni armoniche", "cat": "", "y": "c. 1697–1701", "why": "Colección de arias, cantatas y piezas sacras dedicada al rey: canto italiano apasionado con toques franceses. Hay grabaciones de selecciones.", "q": "Antonia Bembo Produzioni armoniche"},
+          {"t": "Ercole amante", "cat": "", "y": "1707", "why": "Ópera sobre Hércules enamorado. Se conserva el manuscrito; las grabaciones son escasas y suelen ser de fragmentos.", "q": "Antonia Bembo Ercole amante"}
+        ]}
+      ]
+    },
+    {
+      "name": "Maria Xaveria Peruchona",
+      "dates": "c. 1652–después de 1709",
+      "where": "Galliate (convento ursulino)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Ursulina del Piamonte. Su único libro, Sacri concerti de motetti (1675), combina voces con violines en motetes llenos de contrastes.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "O superbi mundi machina", "cat": "op. 1", "y": "1675", "why": "Motete a tres voces que denuncia la vanidad del mundo, con cambios bruscos de ritmo y carácter.", "q": "Peruchona O superbi mundi machina"},
+          {"t": "Sacri concerti de motetti (selección)", "cat": "op. 1", "y": "1675", "why": "Motetes para una a cuatro voces, algunos con violines; grabaciones escasas, sobre todo en discos de música de convento.", "q": "Peruchona Sacri concerti de motetti"}
+        ]}
+      ]
+    },
+    {
+      "name": "Rosa Giacinta Badalla",
+      "dates": "c. 1660–c. 1710",
+      "where": "Milán (convento de Santa Radegonda)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Monja de Santa Radegonda, el mismo convento de Cozzolani. Publicó Motetti a voce sola (1684), motetes para voz solista con continuo, casi cantatas sacras llenas de virtuosismo.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "O fronde care", "cat": "", "y": "1684", "why": "Motete para soprano con arias y recitativos (canto casi hablado): una pequeña escena dramática.", "q": "Badalla O fronde care"},
+          {"t": "Motetti a voce sola (selección)", "cat": "", "y": "1684", "why": "Motetes de bravura para una voz, con pasajes virtuosos; grabaciones escasas, en antologías de compositoras.", "q": "Badalla Motetti a voce sola"}
+        ]}
+      ]
+    },
+    {
+      "name": "Élisabeth Jacquet de La Guerre",
+      "dates": "1665–1729",
+      "where": "París (corte de Luis XIV)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Niña prodigio del clave en Versalles y una de las compositoras más importantes de la historia. Fue la primera mujer en estrenar una ópera en la Ópera de París y cultivó casi todos los géneros.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Pièces de clavecin: Suite en re menor", "cat": "", "y": "1687", "why": "Comienza con un preludio sin compases (non mesuré, libre como una improvisación) y sigue con danzas elegantes. Puerta de entrada ideal.", "q": "Jacquet de La Guerre Pieces de clavecin 1687 suite D minor"},
+          {"t": "Pièces de clavecin qui peuvent se joüer sur le viollon", "cat": "", "y": "1707", "why": "Suites para clave que también pueden tocarse con violín: más madura y expresiva.", "q": "Jacquet de La Guerre Pieces de clavecin 1707"},
+          {"t": "Sonatas para violín y bajo continuo", "cat": "", "y": "1707", "why": "Sonatas a la italiana, entre las primeras escritas en Francia, con un papel destacado para la viola da gamba.", "q": "Jacquet de La Guerre violin sonatas 1707"},
+          {"t": "Le Passage de la mer Rouge", "cat": "", "y": "1708", "why": "Cantata bíblica sobre el cruce del mar Rojo, con escenas descriptivas de las aguas y la persecución.", "q": "Jacquet de La Guerre Le Passage de la mer Rouge"},
+          {"t": "Jonas", "cat": "", "y": "1708", "why": "Cantata sobre Jonás y la tempestad: la orquesta pinta el mar embravecido.", "q": "Jacquet de La Guerre Jonas cantate"},
+          {"t": "Céphale et Procris", "cat": "", "y": "1694", "why": "Su tragedia lírica para la Ópera de París, la primera de una mujer allí; grabada en tiempos recientes.", "q": "Jacquet de La Guerre Cephale et Procris"}
+        ]}
+      ]
+    },
+    {
+      "name": "Camilla de Rossi",
+      "dates": "fl. 1707–1710",
+      "where": "Viena (corte imperial de José I)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Romana activa en Viena, de la que se sabe muy poco. Escribió cuatro oratorios para la corte imperial con una orquestación muy colorida.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Il sacrifizio di Abramo", "cat": "", "y": "1708", "why": "Oratorio sobre el sacrificio de Isaac, con arias de gran tensión dramática; existe grabación completa.", "q": "Camilla de Rossi Il sacrifizio di Abramo"},
+          {"t": "Sant'Alessio", "cat": "", "y": "1710", "why": "Oratorio sobre el santo que vivió como mendigo en casa de su padre; grabado por el conjunto Musica Fiorita.", "q": "Camilla de Rossi Sant'Alessio"},
+          {"t": "Santa Beatrice d'Este", "cat": "", "y": "1707", "why": "Su primer oratorio, sobre una noble que renuncia al mundo; grabaciones escasas.", "q": "Camilla de Rossi Santa Beatrice d'Este"}
+        ]}
+      ]
+    },
+    {
+      "name": "Maria Margherita Grimani",
+      "dates": "fl. 1713–1718",
+      "where": "Viena (corte imperial de Carlos VI)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Probablemente veneciana, escribió para la corte de Viena. Sus obras conservadas son pocas y sus grabaciones, escasas.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Pallade e Marte: Sinfonia", "cat": "", "y": "1713", "why": "Obertura de una serenata para el onomástico del emperador: lo más grabado de Grimani, aparece en antologías de compositoras.", "q": "Grimani Pallade e Marte sinfonia"},
+          {"t": "La visitazione di Elisabetta", "cat": "", "y": "1713", "why": "Oratorio sobre la visita de María a su prima Isabel; grabaciones escasas, en ocasiones solo de fragmentos.", "q": "Grimani La visitazione di Elisabetta"}
+        ]}
+      ]
+    },
+    {
+      "name": "Guillermina de Prusia, margravina de Bayreuth",
+      "dates": "1709–1758",
+      "where": "Bayreuth",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Hermana de Federico el Grande y laudista. Convirtió Bayreuth en un centro musical y mandó construir su teatro de ópera, hoy patrimonio mundial. Compuso y dirigió la vida musical de la corte.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Concierto para clave en sol menor", "cat": "", "y": "", "why": "Concierto vivo y dramático para clave y cuerdas, su obra más grabada (la autoría se discute).", "q": "Wilhelmine Bayreuth harpsichord concerto G minor"},
+          {"t": "Argenore", "cat": "", "y": "1740", "why": "Ópera seria escrita para su propia corte; se graba sobre todo en selecciones de arias.", "q": "Wilhelmine Bayreuth Argenore"}
+        ]}
+      ]
+    },
+    {
+      "name": "Ana Amalia de Prusia",
+      "dates": "1723–1787",
+      "where": "Berlín, Quedlinburg (abadía)",
+      "school": "Compositoras del barroco",
+      "sub": "",
+      "intro": "Hermana menor de Federico el Grande, alumna de Kirnberger y abadesa de Quedlinburg. Reunió una gran biblioteca musical que salvó mucha música de Bach; compuso poco, pero con gusto.",
+      "sections": [
+        {"title": "Lista de escucha", "works": [
+          {"t": "Sonata para flauta en fa mayor", "cat": "", "y": "", "why": "Sonata galante para flauta y continuo, escrita en el ambiente flautista de la corte de su hermano. Su obra más grabada.", "q": "Anna Amalia Prussia flute sonata F major"},
+          {"t": "Marchas militares (Regimentsmärsche)", "cat": "", "y": "", "why": "Marchas breves para regimientos prusianos, música funcional y enérgica de corte.", "q": "Anna Amalia Prussia marches Regimentsmarsch"},
+          {"t": "Der Tod Jesu", "cat": "", "y": "", "why": "Música sobre la cantata de la Pasión de Ramler, el mismo texto que puso Graun; grabaciones escasas.", "q": "Anna Amalia Prussia Der Tod Jesu"}
+        ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,993 @@
+{
+ "group": "T3",
+ "composers": [
+  {
+   "name": "Jean-Baptiste Lully",
+   "dates": "1632–1687",
+   "where": "París, Versalles",
+   "school": "Escuela francesa",
+   "sub": "Medio (1660–1700): Lully y Versalles",
+   "intro": "Florentino llegado a París de adolescente, se volvió el músico todopoderoso de Luis XIV. Con Molière inventó la comedia-ballet y con el libretista Quinault creó la tragédie en musique, la ópera francesa: recitativo pegado al ritmo del idioma, coros, danzas y la obertura francesa (lenta y solemne, luego rápida). Murió en 1687 por una herida que se hizo con su bastón de director durante un Te Deum.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Le bourgeois gentilhomme (El burgués gentilhombre)",
+       "cat": "LWV 43",
+       "y": "1670",
+       "why": "Comedia-ballet con Molière; la «Marche pour la cérémonie des Turcs» es pura pompa de tambores y trompetas y se queda en la cabeza.",
+       "q": ""
+      },
+      {
+       "t": "Atys",
+       "cat": "LWV 53",
+       "y": "1676",
+       "why": "La llamaban «la ópera del rey». Escucha la escena del Sueño (acto III): flautas y cuerdas suaves que adormecen al héroe.",
+       "q": ""
+      },
+      {
+       "t": "Armide",
+       "cat": "LWV 71",
+       "y": "1686",
+       "why": "Su obra maestra: el monólogo «Enfin il est en ma puissance», donde Armida duda si matar a quien ama, y una gran passacaille de baile.",
+       "q": ""
+      },
+      {
+       "t": "Te Deum",
+       "cat": "LWV 55",
+       "y": "1677",
+       "why": "Grand motet de fiesta con trompetas y timbales: es la obra que dirigía cuando se hirió el pie con el bastón.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Comedia-ballet con Molière",
+     "works": [
+      {
+       "t": "Le mariage forcé (El casamiento forzoso)",
+       "cat": "LWV 20",
+       "y": "1664",
+       "why": "Una de sus primeras colaboraciones con Molière: teatro hablado con entradas de danza y canciones cómicas intercaladas.",
+       "q": ""
+      },
+      {
+       "t": "Monsieur de Pourceaugnac",
+       "cat": "LWV 41",
+       "y": "1669",
+       "why": "Farsa con médicos ridículos y abogados cantantes; la música se ríe con el texto.",
+       "q": ""
+      },
+      {
+       "t": "Les amants magnifiques (Los amantes magníficos)",
+       "cat": "LWV 42",
+       "y": "1670",
+       "why": "Fiesta de corte (el «Divertissement royal») con pastores, dioses y danzas.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Tragédie en musique (ópera francesa)",
+     "works": [
+      {
+       "t": "Cadmus et Hermione",
+       "cat": "LWV 49",
+       "y": "1673",
+       "why": "La primera tragédie en musique: aquí nace el modelo de ópera francesa que dominará cien años.",
+       "q": ""
+      },
+      {
+       "t": "Alceste",
+       "cat": "LWV 50",
+       "y": "1674",
+       "why": "Heroísmo, monstruos y una bajada a los infiernos; mezcla escenas cómicas con lamentos muy sentidos.",
+       "q": ""
+      },
+      {
+       "t": "Isis",
+       "cat": "LWV 54",
+       "y": "1677",
+       "why": "Famosa por el coro de los «trembleurs» (acto IV): un pueblo helado que tirita con notas repetidas.",
+       "q": ""
+      },
+      {
+       "t": "Persée",
+       "cat": "LWV 60",
+       "y": "1682",
+       "why": "Perseo contra Medusa y el monstruo marino, con una gran celebración final.",
+       "q": ""
+      },
+      {
+       "t": "Phaéton",
+       "cat": "LWV 61",
+       "y": "1683",
+       "why": "El hijo del Sol que pierde el control del carro: obertura brillante y una catástrofe final muy teatral.",
+       "q": ""
+      },
+      {
+       "t": "Roland",
+       "cat": "LWV 65",
+       "y": "1685",
+       "why": "Basada en Ariosto; la escena de la locura de Roland (acto IV) es de lo más dramático que escribió.",
+       "q": ""
+      },
+      {
+       "t": "Acis et Galatée",
+       "cat": "LWV 73",
+       "y": "1686",
+       "why": "Pastoral heroica, más íntima: amor de pastores amenazado por el gigante Polifemo.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Música sacra",
+     "works": [
+      {
+       "t": "Miserere mei Deus",
+       "cat": "LWV 25",
+       "y": "1664",
+       "why": "Salmo penitencial para la capilla real: un pequeño grupo de solistas dialoga con el gran coro.",
+       "q": ""
+      },
+      {
+       "t": "Plaude laetare Gallia",
+       "cat": "LWV 37",
+       "y": "1668",
+       "why": "Motete alegre para el bautizo del Delfín, hijo de Luis XIV.",
+       "q": ""
+      },
+      {
+       "t": "Dies irae",
+       "cat": "LWV 64/1",
+       "y": "1683",
+       "why": "Grand motet del año del funeral de la reina María Teresa: solemne y sombrío.",
+       "q": ""
+      },
+      {
+       "t": "De profundis",
+       "cat": "LWV 62",
+       "y": "1683",
+       "why": "El salmo de difuntos «Desde lo hondo», con coros graves y lentos.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Para ir más lejos",
+     "works": [
+      {
+       "t": "Trios pour le coucher du roi (Tríos para la hora de acostarse del rey)",
+       "cat": "LWV 35",
+       "y": "1665",
+       "why": "Música de cámara íntima, para dos instrumentos agudos y bajo, que acompañaba el ritual nocturno del rey.",
+       "q": ""
+      },
+      {
+       "t": "Marches et batteries de tambour",
+       "cat": "LWV 44",
+       "y": "1670",
+       "why": "Marchas militares para tambores y vientos: el sonido de los regimientos del Rey Sol.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marc-Antoine Charpentier",
+   "dates": "1643–1704",
+   "where": "Roma, París",
+   "school": "Escuela francesa",
+   "sub": "Medio (1660–1700): Lully y Versalles",
+   "intro": "Se formó en Roma, probablemente con Carissimi, y trajo a Francia el gusto italiano, algo arriesgado bajo el dominio de Lully. Trabajó para Mademoiselle de Guise, para Molière, para los jesuitas y al final en la Sainte-Chapelle. Dejó una obra sacra inmensa y muy expresiva, oratorios latinos únicos en Francia y una ópera, Médée.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Te Deum en re mayor",
+       "cat": "H 146",
+       "y": "",
+       "why": "El preludio con trompetas es el himno de Eurovisión; detrás viene un canto de alabanza lleno de fanfarrias y solos.",
+       "q": ""
+      },
+      {
+       "t": "Messe de minuit pour Noël (Misa de medianoche de Navidad)",
+       "cat": "H 9",
+       "y": "c. 1690",
+       "why": "Misa tejida con villancicos populares franceses (noëls): alegre, campestre y fácil de querer.",
+       "q": ""
+      },
+      {
+       "t": "Noëls sur les instruments (Villancicos para instrumentos)",
+       "cat": "H 534",
+       "y": "",
+       "why": "Esos mismos villancicos tocados por cuerdas y flautas, con variaciones; ideal para Navidad.",
+       "q": ""
+      },
+      {
+       "t": "Magnificat à 8 voix et 8 instruments",
+       "cat": "H 74",
+       "y": "",
+       "why": "Cántico de María para doble coro y orquesta: brillante, con voces que se responden de lado a lado.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Música sacra",
+     "works": [
+      {
+       "t": "Litanies de la Vierge",
+       "cat": "H 83",
+       "y": "",
+       "why": "Letanías a la Virgen para seis voces y dos violas: música recogida, de armonías muy dulces.",
+       "q": ""
+      },
+      {
+       "t": "Leçons de ténèbres (Lecciones de tinieblas)",
+       "cat": "",
+       "y": "",
+       "why": "Lamentaciones de Jeremías para la Semana Santa, con largos melismas (muchas notas en una sílaba) muy dolientes.",
+       "q": "Charpentier Leçons de ténèbres"
+      },
+      {
+       "t": "Messe des morts à 4 voix (Misa de difuntos)",
+       "cat": "H 7",
+       "y": "",
+       "why": "Réquiem sobrio y luminoso, sin dramatismo excesivo.",
+       "q": ""
+      },
+      {
+       "t": "Messe Assumpta est Maria",
+       "cat": "H 11",
+       "y": "1702",
+       "why": "Una de sus últimas obras, para la Sainte-Chapelle: madurez, color orquestal y gran serenidad.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Historias sagradas (oratorios en latín)",
+     "works": [
+      {
+       "t": "Le reniement de saint Pierre (La negación de san Pedro)",
+       "cat": "H 424",
+       "y": "",
+       "why": "Breve drama sacro: el coro final sobre el llanto de Pedro tiene disonancias que duelen.",
+       "q": ""
+      },
+      {
+       "t": "Mors Saülis et Jonathae (La muerte de Saúl y Jonatán)",
+       "cat": "H 403",
+       "y": "",
+       "why": "Historia bíblica contada con narrador, personajes y coros; la escena con la bruja de Endor da escalofríos.",
+       "q": ""
+      },
+      {
+       "t": "Caecilia virgo et martyr (Cecilia, virgen y mártir)",
+       "cat": "H 397",
+       "y": "",
+       "why": "Uno de sus oratorios dedicados a santa Cecilia, patrona de la música.",
+       "q": ""
+      },
+      {
+       "t": "Judicium Salomonis (El juicio de Salomón)",
+       "cat": "H 422",
+       "y": "1702",
+       "why": "El famoso juicio del niño disputado por dos madres, con orquesta rica y coros.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Ópera y teatro",
+     "works": [
+      {
+       "t": "Médée",
+       "cat": "H 491",
+       "y": "1693",
+       "why": "Su única tragédie en musique para la Ópera de París: Medea vengativa, orquesta muy expresiva y armonías audaces.",
+       "q": ""
+      },
+      {
+       "t": "David et Jonathas",
+       "cat": "H 490",
+       "y": "1688",
+       "why": "Ópera sacra para el colegio jesuita Louis-le-Grand: la amistad de David y Jonatán, con grandes coros.",
+       "q": ""
+      },
+      {
+       "t": "Actéon",
+       "cat": "H 481",
+       "y": "",
+       "why": "Pequeña ópera pastoral: el cazador que ve a Diana bañándose y es convertido en ciervo.",
+       "q": ""
+      },
+      {
+       "t": "Les arts florissants (Las artes florecientes)",
+       "cat": "H 487",
+       "y": "",
+       "why": "Ópera de cámara alegórica; de ella tomó su nombre el conjunto de William Christie.",
+       "q": ""
+      },
+      {
+       "t": "Le malade imaginaire (El enfermo imaginario)",
+       "cat": "H 495",
+       "y": "1673",
+       "why": "Música para la última comedia de Molière, que murió tras actuar en la cuarta función.",
+       "q": ""
+      },
+      {
+       "t": "Pastorale sur la naissance de Notre Seigneur Jésus-Christ",
+       "cat": "H 483",
+       "y": "",
+       "why": "Pastoral navideña en francés: pastores, ángeles y danzas sencillas.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Para ir más lejos",
+     "works": [
+      {
+       "t": "Concert pour quatre parties de violes",
+       "cat": "H 545",
+       "y": "",
+       "why": "Suite para consort de violas da gamba: sonido aterciopelado y danzas nobles.",
+       "q": ""
+      },
+      {
+       "t": "Sonate à huit",
+       "cat": "H 548",
+       "y": "",
+       "why": "Sonata al estilo italiano para ocho instrumentos, algo raro en la Francia de su tiempo.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marin Marais",
+   "dates": "1656–1728",
+   "where": "París, Versalles",
+   "school": "Escuela francesa",
+   "sub": "Medio (1660–1700): Lully y Versalles",
+   "intro": "El gran violagambista de Versalles, alumno de Sainte-Colombe y músico de la orquesta de Lully. Publicó cinco libros de Pièces de viole con cerca de 600 piezas: retratos, danzas, tombeaux (homenajes fúnebres) y hasta la descripción de una operación quirúrgica. La película «Todas las mañanas del mundo» (1991) lo hizo famoso.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Les voix humaines (libro II)",
+       "cat": "",
+       "y": "1701",
+       "why": "Pieza lenta y cantabile: la viola da gamba imitando la voz humana, a media luz.",
+       "q": "Marais Les voix humaines"
+      },
+      {
+       "t": "Couplets de folies (libro II)",
+       "cat": "",
+       "y": "1701",
+       "why": "Más de treinta variaciones sobre la Folía, el bajo de danza más famoso del barroco: virtuosismo y fantasía.",
+       "q": "Marais Couplets de folies"
+      },
+      {
+       "t": "La rêveuse (libro IV)",
+       "cat": "",
+       "y": "1717",
+       "why": "«La soñadora»: melancolía suave, una de las piezas que más se oyen en la película.",
+       "q": "Marais La rêveuse"
+      },
+      {
+       "t": "Sonnerie de Sainte-Geneviève du Mont-de-Paris",
+       "cat": "",
+       "y": "1723",
+       "why": "Violín, viola y clave sobre tres notas que imitan las campanas de una iglesia de París; hipnótica.",
+       "q": "Marais Sonnerie de Sainte-Geneviève du Mont"
+      }
+     ]
+    },
+    {
+     "title": "Viola da gamba: retratos y escenas",
+     "works": [
+      {
+       "t": "Tombeau pour Monsieur de Sainte-Colombe (libro II)",
+       "cat": "",
+       "y": "1701",
+       "why": "Homenaje fúnebre a su maestro: lamento profundo, con suspiros y silencios.",
+       "q": "Marais Tombeau pour Monsieur de Sainte-Colombe"
+      },
+      {
+       "t": "Le labyrinthe (libro IV, Suite d'un goût étranger)",
+       "cat": "",
+       "y": "1717",
+       "why": "Recorre muchas tonalidades como quien se pierde en un laberinto, hasta encontrar la salida.",
+       "q": "Marais Le labyrinthe"
+      },
+      {
+       "t": "L'arabesque (libro IV, Suite d'un goût étranger)",
+       "cat": "",
+       "y": "1717",
+       "why": "Línea ornamental y elegante, como su nombre indica.",
+       "q": "Marais L'arabesque"
+      },
+      {
+       "t": "Marche tartare (libro IV, Suite d'un goût étranger)",
+       "cat": "",
+       "y": "1717",
+       "why": "Marcha «exótica» de ritmo marcado: la viola se vuelve tambor y trompeta.",
+       "q": "Marais Marche tartare"
+      },
+      {
+       "t": "Le badinage (libro IV, Suite d'un goût étranger)",
+       "cat": "",
+       "y": "1717",
+       "why": "«El juego»: pieza tranquila y juguetona a la vez, de las más grabadas.",
+       "q": "Marais Le badinage"
+      },
+      {
+       "t": "Le Basque (libro IV, Suite n.º 5)",
+       "cat": "",
+       "y": "1717",
+       "why": "Danza breve y rústica, muy alegre, popular también en arreglos para flauta.",
+       "q": "Marais Le Basque"
+      },
+      {
+       "t": "Tableau de l'opération de la taille (libro V)",
+       "cat": "",
+       "y": "1725",
+       "why": "Narra una operación de cálculos sin anestesia; el texto dice paso a paso lo que la música describe.",
+       "q": "Marais Tableau de l'opération de la taille"
+      },
+      {
+       "t": "Tombeau de M. Meliton (libro I)",
+       "cat": "",
+       "y": "1686",
+       "why": "Del primer libro, para dos violas y continuo: gravedad y armonías muy ricas.",
+       "q": "Marais Tombeau de Meliton"
+      }
+     ]
+    },
+    {
+     "title": "Cámara y ópera",
+     "works": [
+      {
+       "t": "Pièces en trio pour les flûtes, violon et dessus de viole",
+       "cat": "",
+       "y": "1692",
+       "why": "Suites a trío de sonido francés muy cuidado, para flautas, violín o viola aguda y bajo continuo (acompañamiento de bajo y acordes).",
+       "q": "Marais Pièces en trio"
+      },
+      {
+       "t": "Alcyone",
+       "cat": "",
+       "y": "1706",
+       "why": "Su ópera más célebre; la tempestad del acto IV, con contrabajos y tambores, fue una sensación en su época.",
+       "q": "Marais Alcyone tempête"
+      },
+      {
+       "t": "Sémélé",
+       "cat": "",
+       "y": "1709",
+       "why": "Su última ópera: el mito de la amante de Júpiter, con danzas y escenas de gran efecto.",
+       "q": "Marais Sémélé"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "François Couperin “el Grande”",
+   "dates": "1668–1733",
+   "where": "París, Versalles",
+   "school": "Escuela francesa",
+   "sub": "Tardío (1700–1760): Couperin, Rameau y el “gusto reunido”",
+   "intro": "Organista de Saint-Gervais en París y músico de la corte de Luis XIV, es el gran poeta del clave francés. Sus 27 «órdenes» (suites) están llenos de pequeños retratos con títulos enigmáticos. Quiso reunir el gusto francés y el italiano de Corelli, y su tratado L'art de toucher le clavecin aún enseña a tocar con delicadeza.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Les barricades mystérieuses (6.º orden, libro II)",
+       "cat": "",
+       "y": "1717",
+       "why": "Notas que se superponen como un velo continuo; nadie sabe qué son las «barricadas», y por eso fascina.",
+       "q": "Couperin Les barricades mystérieuses"
+      },
+      {
+       "t": "Le tic-toc-choc ou Les maillotins (18.º orden, libro III)",
+       "cat": "",
+       "y": "1722",
+       "why": "Manos cruzadas a toda velocidad que imitan un mecanismo o unos martillos; divertidísimo.",
+       "q": "Couperin Le tic-toc-choc"
+      },
+      {
+       "t": "Le rossignol en amour (14.º orden, libro III)",
+       "cat": "",
+       "y": "1722",
+       "why": "«El ruiseñor enamorado»: trinos tiernos; el propio Couperin dijo que suena muy bien con flauta.",
+       "q": "Couperin Le rossignol en amour"
+      },
+      {
+       "t": "Les moissonneurs (6.º orden, libro II)",
+       "cat": "",
+       "y": "1717",
+       "why": "«Los segadores»: ritmo campesino y alegre, como una danza de cosecha.",
+       "q": "Couperin Les moissonneurs"
+      },
+      {
+       "t": "Les ombres errantes (25.º orden, libro IV)",
+       "cat": "",
+       "y": "1730",
+       "why": "«Las sombras errantes»: sus últimos años, armonías que se deslizan con una tristeza muy contenida.",
+       "q": "Couperin Les ombres errantes"
+      }
+     ]
+    },
+    {
+     "title": "Clave: retratos y escenas",
+     "works": [
+      {
+       "t": "Le dodo ou L'amour au berceau (15.º orden, libro III)",
+       "cat": "",
+       "y": "1722",
+       "why": "Canción de cuna: «dodo» es como los niños franceses dicen dormir.",
+       "q": "Couperin Le dodo ou L'amour au berceau"
+      },
+      {
+       "t": "Sœur Monique (18.º orden, libro III)",
+       "cat": "",
+       "y": "1722",
+       "why": "Rondó (estribillo que vuelve entre coplas) dulce y cantable, de los más tocados.",
+       "q": "Couperin Soeur Monique"
+      },
+      {
+       "t": "Les petits moulins à vent (17.º orden, libro III)",
+       "cat": "",
+       "y": "1722",
+       "why": "«Los molinillos de viento»: semicorcheas que giran sin parar.",
+       "q": "Couperin Les petits moulins à vent"
+      },
+      {
+       "t": "Le carillon de Cythère (14.º orden, libro III)",
+       "cat": "",
+       "y": "1722",
+       "why": "Campanitas en la isla del amor: un repique delicado y algo nostálgico.",
+       "q": "Couperin Le carillon de Cythère"
+      },
+      {
+       "t": "Les folies françoises ou Les dominos (13.º orden, libro III)",
+       "cat": "",
+       "y": "1722",
+       "why": "Desfile de máscaras: cada variación es un sentimiento disfrazado con un dominó de color distinto.",
+       "q": "Couperin Les folies françoises ou Les dominos"
+      },
+      {
+       "t": "La Passacaille (8.º orden, libro II)",
+       "cat": "",
+       "y": "1717",
+       "why": "Gran rondó sobre un bajo que se repite: su pieza más grave y monumental para clave.",
+       "q": "Couperin La Passacaille 8e ordre"
+      },
+      {
+       "t": "Les fastes de la grande et ancienne Mxnxstrxndxsx (11.º orden, libro II)",
+       "cat": "",
+       "y": "1717",
+       "why": "Sátira en cinco actos del gremio de músicos callejeros, con zanfoñas, saltimbanquis, osos y monos.",
+       "q": "Couperin Les fastes de la grande et ancienne Mxnxstrxndxsx"
+      },
+      {
+       "t": "La Couperin (21.º orden, libro IV)",
+       "cat": "",
+       "y": "1730",
+       "why": "Retrato con su propio apellido: noble, serio y muy elaborado.",
+       "q": "Couperin La Couperin 21e ordre"
+      },
+      {
+       "t": "L'art de toucher le clavecin: préludes (El arte de tocar el clave)",
+       "cat": "",
+       "y": "1716",
+       "why": "Ocho preludios de su tratado, libres y meditativos, pensados para enseñar y preparar cada suite.",
+       "q": "Couperin L'art de toucher le clavecin prélude"
+      }
+     ]
+    },
+    {
+     "title": "Música de cámara",
+     "works": [
+      {
+       "t": "Concerts royaux (Conciertos reales)",
+       "cat": "",
+       "y": "1722",
+       "why": "Cuatro suites que se tocaban para el viejo Luis XIV los domingos; instrumentación libre y mucha elegancia.",
+       "q": "Couperin Concerts royaux"
+      },
+      {
+       "t": "Le Parnasse ou L'apothéose de Corelli",
+       "cat": "",
+       "y": "1724",
+       "why": "Corelli sube al Parnaso, el monte de las Musas: sonata a trío que homenajea el estilo italiano.",
+       "q": "Couperin Apothéose de Corelli"
+      },
+      {
+       "t": "L'apothéose de Lully",
+       "cat": "",
+       "y": "1725",
+       "why": "Lully llega a los Campos Elíseos y se reconcilia con Corelli: unión de los dos gustos con humor.",
+       "q": "Couperin Apothéose de Lully"
+      },
+      {
+       "t": "Les Nations",
+       "cat": "",
+       "y": "1726",
+       "why": "Cuatro grandes «ordres» de sonata y suite: La Françoise, L'Espagnole, L'Impériale y La Piémontoise.",
+       "q": "Couperin Les Nations"
+      },
+      {
+       "t": "La Sultane (sonata a cuatro)",
+       "cat": "",
+       "y": "",
+       "why": "Sonata para dos violines, dos violas da gamba y continuo, de sonido oscuro y suntuoso.",
+       "q": "Couperin La Sultane sonade"
+      },
+      {
+       "t": "Pièces de violes, suite n.º 2: Pompe funèbre",
+       "cat": "",
+       "y": "1728",
+       "why": "Marcha fúnebre para viola da gamba: de lo más hondo que escribió.",
+       "q": "Couperin Pièces de violes Pompe funèbre"
+      }
+     ]
+    },
+    {
+     "title": "Música sacra y órgano",
+     "works": [
+      {
+       "t": "Leçons de ténèbres pour le Mercredi saint",
+       "cat": "",
+       "y": "1714",
+       "why": "Tres lamentaciones para una y dos voces; la tercera, a dúo, es uno de los tesoros del barroco francés.",
+       "q": "Couperin Leçons de ténèbres"
+      },
+      {
+       "t": "Messe pour les paroisses (Misa para las parroquias)",
+       "cat": "",
+       "y": "1690",
+       "why": "Misa para órgano escrita con poco más de 20 años: grandes registros, solemnidad y colores del órgano francés.",
+       "q": "Couperin Messe pour les paroisses"
+      },
+      {
+       "t": "Messe pour les couvents (Misa para los conventos)",
+       "cat": "",
+       "y": "1690",
+       "why": "La misa hermana, más íntima, pensada para órganos de convento.",
+       "q": "Couperin Messe pour les couvents"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jean-Philippe Rameau",
+   "dates": "1683–1764",
+   "where": "Dijon, Clermont, París",
+   "school": "Escuela francesa",
+   "sub": "Tardío (1700–1760): Couperin, Rameau y el “gusto reunido”",
+   "intro": "Organista y teórico (su Traité de l'harmonie, 1722, fundó la armonía moderna), estrenó su primera ópera a los 50 años y revolucionó el teatro francés con una orquesta llena de color y armonías atrevidas. Sus piezas de clave son pequeñas escenas: pájaros, gallinas, cíclopes, salvajes.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Le rappel des oiseaux (Suite en mi, Pièces de clavessin)",
+       "cat": "",
+       "y": "1724",
+       "why": "«El llamado de los pájaros»: cantos que se responden entre las dos manos.",
+       "q": "Rameau Le rappel des oiseaux"
+      },
+      {
+       "t": "La poule (Suite en sol, Nouvelles suites de pièces de clavecin)",
+       "cat": "",
+       "y": "c. 1727",
+       "why": "Una gallina en el clave: el cacareo «co-co-co-co-dai» escrito en notas repetidas.",
+       "q": "Rameau La poule"
+      },
+      {
+       "t": "Les sauvages (Suite en sol, Nouvelles suites)",
+       "cat": "",
+       "y": "c. 1727",
+       "why": "Ritmo enérgico inspirado en dos nativos de Luisiana que bailaron en París; luego lo llevó a Les Indes galantes.",
+       "q": "Rameau Les sauvages clavecin"
+      },
+      {
+       "t": "Les tendres plaintes (Suite en mi, Pièces de clavessin)",
+       "cat": "",
+       "y": "1724",
+       "why": "«Las tiernas quejas»: rondó lento y triste, de una sencillez que conmueve.",
+       "q": "Rameau Les tendres plaintes"
+      },
+      {
+       "t": "Tambourin (Suite en mi, Pièces de clavessin)",
+       "cat": "",
+       "y": "1724",
+       "why": "Danza provenzal que imita flauta y tamboril: dos minutos de alegría.",
+       "q": "Rameau Tambourin clavecin"
+      }
+     ]
+    },
+    {
+     "title": "Clave",
+     "works": [
+      {
+       "t": "Les cyclopes (Suite en re, Pièces de clavessin)",
+       "cat": "",
+       "y": "1724",
+       "why": "Los gigantes forjando en la fragua: manos cruzadas y golpes rápidos, puro virtuosismo.",
+       "q": "Rameau Les cyclopes"
+      },
+      {
+       "t": "Gavotte et six doubles (Suite en la, Nouvelles suites)",
+       "cat": "",
+       "y": "c. 1727",
+       "why": "Una gavota sencilla y seis variaciones (doubles) cada vez más brillantes.",
+       "q": "Rameau Gavotte et six doubles"
+      },
+      {
+       "t": "L'Égyptienne (Suite en sol, Nouvelles suites)",
+       "cat": "",
+       "y": "c. 1727",
+       "why": "«La egipcia» (la gitana): danza fogosa y llena de saltos.",
+       "q": "Rameau L'Égyptienne"
+      },
+      {
+       "t": "L'enharmonique (Suite en sol, Nouvelles suites)",
+       "cat": "",
+       "y": "c. 1727",
+       "why": "Juega con el cambio enarmónico, una nota que se reinterpreta y cambia de golpe la armonía; muy moderno.",
+       "q": "Rameau L'enharmonique"
+      },
+      {
+       "t": "Prélude (Premier livre de pièces de clavecin)",
+       "cat": "",
+       "y": "1706",
+       "why": "Su primera obra publicada: empieza sin compás fijo, libre como una improvisación.",
+       "q": "Rameau Premier livre de pièces de clavecin prélude"
+      },
+      {
+       "t": "La Dauphine",
+       "cat": "",
+       "y": "1747",
+       "why": "Su última pieza de clave, para la boda del Delfín; gran despliegue de energía y fantasía.",
+       "q": "Rameau La Dauphine"
+      }
+     ]
+    },
+    {
+     "title": "Música de cámara",
+     "works": [
+      {
+       "t": "Pièces de clavecin en concerts",
+       "cat": "",
+       "y": "1741",
+       "why": "Cinco conciertos para clave con violín (o flauta) y viola da gamba; el clave deja de acompañar y es protagonista.",
+       "q": "Rameau Pièces de clavecin en concerts"
+      },
+      {
+       "t": "La Livri (1.er concierto, Pièces de clavecin en concerts)",
+       "cat": "",
+       "y": "1741",
+       "why": "Homenaje al conde de Livry, recién fallecido: lento, noble y lleno de ternura.",
+       "q": "Rameau La Livri"
+      }
+     ]
+    },
+    {
+     "title": "Ópera y teatro",
+     "works": [
+      {
+       "t": "Les Indes galantes",
+       "cat": "",
+       "y": "1735",
+       "why": "Amores en tierras lejanas (Turquía, Perú, Persia, América); la «Danse du grand calumet de la paix» es irresistible.",
+       "q": "Rameau Les Indes galantes"
+      },
+      {
+       "t": "Hippolyte et Aricie",
+       "cat": "",
+       "y": "1733",
+       "why": "Su primera ópera, a los 50 años: escandalizó por su riqueza armónica; el trío de las Parcas sigue impresionando.",
+       "q": "Rameau Hippolyte et Aricie"
+      },
+      {
+       "t": "Castor et Pollux",
+       "cat": "",
+       "y": "1737",
+       "why": "Amor fraterno más allá de la muerte; el lamento de Télaïre «Tristes apprêts» es de lo más bello que escribió.",
+       "q": "Rameau Castor et Pollux Tristes apprêts"
+      },
+      {
+       "t": "Platée",
+       "cat": "",
+       "y": "1745",
+       "why": "Comedia: una ninfa de pantano fea y vanidosa que cree que Júpiter la ama; ranas y cucos en la orquesta.",
+       "q": "Rameau Platée"
+      },
+      {
+       "t": "Dardanus",
+       "cat": "",
+       "y": "1739",
+       "why": "Tragedia con escenas de sueño y monstruos; tiene algunos de sus coros y danzas más intensos.",
+       "q": "Rameau Dardanus"
+      },
+      {
+       "t": "Pygmalion",
+       "cat": "",
+       "y": "1748",
+       "why": "Acto de ballet: la estatua que cobra vida, con una obertura que imita los golpes del cincel.",
+       "q": "Rameau Pygmalion"
+      },
+      {
+       "t": "Zaïs",
+       "cat": "",
+       "y": "1748",
+       "why": "Su obertura describe el caos antes de la creación: timbales y silencios que suenan sorprendentemente actuales.",
+       "q": "Rameau Zaïs ouverture"
+      },
+      {
+       "t": "Les Boréades",
+       "cat": "",
+       "y": "1763",
+       "why": "Su última tragedia, ensayada pero no estrenada en vida; la «Entrée de Polymnie» es pura emoción.",
+       "q": "Rameau Les Boréades"
+      }
+     ]
+    },
+    {
+     "title": "Para ir más lejos",
+     "works": [
+      {
+       "t": "In convertendo (grand motet)",
+       "cat": "",
+       "y": "",
+       "why": "Salmo para solistas, coro y orquesta, de juventud y revisado en 1751: el teatro de Rameau en la iglesia.",
+       "q": "Rameau In convertendo"
+      },
+      {
+       "t": "Deus noster refugium (grand motet)",
+       "cat": "",
+       "y": "",
+       "why": "Otro gran motete de juventud, con pasajes que pintan las aguas agitadas del salmo y anuncian sus óperas.",
+       "q": "Rameau Deus noster refugium"
+      },
+      {
+       "t": "Le berger fidèle (El pastor fiel)",
+       "cat": "",
+       "y": "1728",
+       "why": "Cantata de cámara para voz e instrumentos: amor pastoril con arias muy expresivas.",
+       "q": "Rameau Le berger fidèle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Barbara Strozzi",
+   "dates": "1619–1677",
+   "where": "Venecia",
+   "school": "Compositoras del barroco",
+   "sub": "",
+   "intro": "Cantante veneciana, hija adoptiva del poeta Giulio Strozzi, que la formó con Cavalli y le creó una academia donde lucirse. Publicó ocho libros de música con su nombre, algo excepcional para una mujer de su época, y fue de quienes más cantatas de cámara impresas publicaron en el siglo XVII: música vocal apasionada, con lamentos y mucho humor.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Che si può fare (¿Qué se puede hacer?)",
+       "cat": "op. 8 n.º 6",
+       "y": "1664",
+       "why": "Lamento sobre un bajo que desciende una y otra vez: la voz se queja contra un destino que no cambia.",
+       "q": "Strozzi Che si può fare"
+      },
+      {
+       "t": "Lagrime mie (Lágrimas mías), lamento",
+       "cat": "op. 7",
+       "y": "1659",
+       "why": "Su lamento más famoso: disonancias, silencios y una voz que se quiebra de dolor.",
+       "q": "Strozzi Lagrime mie"
+      },
+      {
+       "t": "L'Eraclito amoroso (El Heráclito enamorado)",
+       "cat": "op. 2 n.º 14",
+       "y": "1651",
+       "why": "«Udite amanti»: el amante abandonado que solo quiere llorar, sobre un bajo repetido.",
+       "q": "Strozzi L'Eraclito amoroso"
+      },
+      {
+       "t": "L'amante segreto (El amante secreto)",
+       "cat": "op. 2 n.º 16",
+       "y": "1651",
+       "why": "«Voglio morire»: quien ama en silencio y prefiere morir a confesarlo; tierna y obsesiva.",
+       "q": "Strozzi L'amante segreto Voglio morire"
+      }
+     ]
+    },
+    {
+     "title": "Cantatas y arias para una voz",
+     "works": [
+      {
+       "t": "Tradimento! (¡Traición!)",
+       "cat": "op. 7 n.º 9",
+       "y": "1659",
+       "why": "Un grito de traición y cambios bruscos de ánimo: teatro en miniatura.",
+       "q": "Strozzi Tradimento"
+      },
+      {
+       "t": "Sino alla morte (Hasta la muerte)",
+       "cat": "op. 7",
+       "y": "1659",
+       "why": "Cantata de fidelidad amorosa que alterna recitado (canto casi hablado) y aria.",
+       "q": "Strozzi Sino alla morte"
+      },
+      {
+       "t": "Lamento: Appresso ai molli argenti",
+       "cat": "op. 7",
+       "y": "1659",
+       "why": "Un lamento junto a las aguas de un río, de largo aliento y gran intensidad.",
+       "q": "Strozzi Appresso ai molli argenti"
+      }
+     ]
+    },
+    {
+     "title": "Arietas y juegos vocales",
+     "works": [
+      {
+       "t": "Begl'occhi, bel seno",
+       "cat": "op. 2 n.º 2",
+       "y": "1651",
+       "why": "Arieta de elogio a la amada, ligera y llena de chispa.",
+       "q": "Strozzi Begl'occhi bel seno"
+      },
+      {
+       "t": "I baci (Los besos)",
+       "cat": "op. 2 n.º 23",
+       "y": "1651",
+       "why": "Pieza breve y juguetona dedicada a los besos.",
+       "q": "Strozzi I baci"
+      },
+      {
+       "t": "La sol, fà, mi, rè, dò",
+       "cat": "op. 2 n.º 25",
+       "y": "1651",
+       "why": "Broma musical que juega con los nombres de las notas.",
+       "q": "Strozzi La sol fa mi re do"
+      }
+     ]
+    },
+    {
+     "title": "Para ir más lejos",
+     "works": [
+      {
+       "t": "Sonetto proemio dell'opera (Il primo libro de madrigali)",
+       "cat": "op. 1 n.º 1",
+       "y": "1644",
+       "why": "Abre su primer libro, de madrigales a varias voces: la presentación de una compositora de 25 años.",
+       "q": "Strozzi Primo libro de madrigali sonetto proemio"
+      },
+      {
+       "t": "Sacri musicali affetti: Nascente Maria",
+       "cat": "op. 5",
+       "y": "1655",
+       "why": "Su colección de música sacra: motetes en latín para voz sola, tan intensos como sus cantatas profanas.",
+       "q": "Strozzi Sacri musicali affetti Nascente Maria"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

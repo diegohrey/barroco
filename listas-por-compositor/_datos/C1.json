@@ -1,0 +1,1501 @@
+{
+ "group": "C1",
+ "composers": [
+  {
+   "name": "Michael Praetorius",
+   "dates": "1571–1621",
+   "where": "Wolfenbüttel, Dresde",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Organista y compositor luterano de enorme producción: más de mil arreglos de corales y una colección de danzas que es el retrato sonoro de una corte alemana hacia 1600. También escribió el Syntagma musicum, un tratado (no se escucha, se lee).",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Terpsichore",
+       "cat": "",
+       "y": "1612",
+       "why": "Más de 300 danzas francesas (branles, courantes, voltas) para conjuntos de cuerdas, vientos y percusión: la música de baile de una corte, alegre y colorida.",
+       "q": "Praetorius Terpsichore dances"
+      },
+      {
+       "t": "Es ist ein Ros entsprungen",
+       "cat": "",
+       "y": "1609",
+       "why": "El villancico alemán más famoso en su armonización clásica: cuatro voces sencillas y tiernas, de la colección Musae Sioniae.",
+       "q": ""
+      },
+      {
+       "t": "In dulci jubilo",
+       "cat": "",
+       "y": "1619",
+       "why": "Versión festiva y policoral (varios coros que se responden) del villancico, de la Polyhymnia caduceatrix: trompetas, voces y órgano en pleno.",
+       "q": "Praetorius In dulci jubilo Polyhymnia"
+      },
+      {
+       "t": "Polyhymnia caduceatrix et panegyrica",
+       "cat": "",
+       "y": "1619",
+       "why": "Colección de grandes conciertos sacros al estilo veneciano, con coros enfrentados e instrumentos; escúchala en la reconstrucción de una misa luterana de Navidad.",
+       "q": "Praetorius Polyhymnia caduceatrix"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Hermann Schein",
+   "dates": "1586–1630",
+   "where": "Weimar, Leipzig (cantor de Santo Tomás)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Uno de los tres grandes \"S\" del primer barroco alemán (con Schütz y Scheidt) y predecesor de Bach como cantor en Leipzig. Llevó el madrigal italiano, expresivo y lleno de disonancias, a la música sacra en alemán.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Banchetto musicale (Banquete musical)",
+       "cat": "",
+       "y": "1617",
+       "why": "Suites de danzas (pavana, gallarda, courante, allemande) enlazadas por un mismo tema: una de las primeras suites alemanas, elegante y cantable.",
+       "q": ""
+      },
+      {
+       "t": "Israelsbrünnlein (Fuentecillas de Israel)",
+       "cat": "",
+       "y": "1623",
+       "why": "Madrigales espirituales sobre textos bíblicos: cinco voces que pintan cada palabra con armonías audaces. La obra maestra de Schein.",
+       "q": ""
+      },
+      {
+       "t": "Musica boscareccia (Waldliederlein)",
+       "cat": "",
+       "y": "1621",
+       "why": "Canciones pastoriles ligeras para tres voces y bajo continuo (el acompañamiento de clave u órgano con un instrumento grave), frescas y bailables.",
+       "q": ""
+      },
+      {
+       "t": "Opella nova",
+       "cat": "",
+       "y": "1618",
+       "why": "Conciertos sacros sobre corales luteranos para pocas voces e instrumentos, en el nuevo estilo italiano de solistas con continuo.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Samuel Scheidt",
+   "dates": "1587–1654",
+   "where": "Halle",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Alumno de Sweelinck en Ámsterdam y organista en Halle, fue el gran fundador de la escuela de órgano del norte y centro de Alemania. Su música instrumental para conjunto es igual de vistosa.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Galliard Battaglia",
+       "cat": "",
+       "y": "1621",
+       "why": "Una gallarda que imita una batalla, con llamadas y ecos: favorita de los conjuntos de metales modernos. Viene de los Ludi musici.",
+       "q": "Scheidt Galliard Battaglia"
+      },
+      {
+       "t": "Ludi musici",
+       "cat": "",
+       "y": "1621",
+       "why": "Colección de pavanas, gallardas, canzonas y danzas para cuatro o cinco instrumentos: música de conjunto vigorosa y rítmica.",
+       "q": "Scheidt Ludi musici"
+      },
+      {
+       "t": "Tabulatura nova: Cantilena anglica de Fortuna",
+       "cat": "",
+       "y": "1624",
+       "why": "Variaciones para teclado sobre la canción inglesa \"Fortune my foe\": cada vuelta del tema trae una nueva figura y más virtuosismo.",
+       "q": "Scheidt Cantilena Anglica Fortunae"
+      },
+      {
+       "t": "Tabulatura nova",
+       "cat": "",
+       "y": "1624",
+       "why": "La gran colección de órgano de Scheidt: fantasías, variaciones sobre corales y salmos. Aquí nace el arte alemán de variar un coral.",
+       "q": "Scheidt Tabulatura nova organ"
+      },
+      {
+       "t": "Görlitzer Tabulaturbuch",
+       "cat": "",
+       "y": "1650",
+       "why": "Cien armonizaciones sencillas de corales para órgano, pensadas para acompañar el canto de la congregación: música íntima y serena.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Rosenmüller",
+   "dates": "c. 1617–1684",
+   "where": "Leipzig, Venecia, Wolfenbüttel",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Prometedor músico de Leipzig que tuvo que huir a Venecia tras un escándalo y allí absorbió el estilo italiano. Volvió al final de su vida a Wolfenbüttel; su síntesis de Italia y Alemania influyó en toda la generación de Bach.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Sonate a 2, 3, 4 e 5 stromenti da arco et altri",
+       "cat": "",
+       "y": "1682",
+       "why": "Sonatas para cuerdas publicadas en Núremberg: introducciones solemnes, pasajes rápidos y una melancolía muy veneciana.",
+       "q": "Rosenmüller sonate 1682"
+      },
+      {
+       "t": "Studenten-Music",
+       "cat": "",
+       "y": "1654",
+       "why": "Suites de danzas escritas en Leipzig para los estudiantes: paduanas, alemandas y courantes de cinco partes, sobrias y bellas.",
+       "q": ""
+      },
+      {
+       "t": "Lamentationes Jeremiae prophetae",
+       "cat": "",
+       "y": "",
+       "why": "Lamentaciones para voz solista y continuo: canto doliente y muy expresivo, en la línea de la música sacra italiana.",
+       "q": "Rosenmüller Lamentationes"
+      },
+      {
+       "t": "Salmos de vísperas (Dixit Dominus, Laudate pueri, Magnificat)",
+       "cat": "",
+       "y": "",
+       "why": "Salmos latinos para voces e instrumentos de su época veneciana, brillantes y luminosos; hay reconstrucciones de vísperas completas grabadas.",
+       "q": "Rosenmüller Vesper psalms"
+      },
+      {
+       "t": "Welt ade, ich bin dein müde",
+       "cat": "",
+       "y": "1649",
+       "why": "Coral fúnebre de Rosenmüller cuya melodía usó Bach para cerrar su cantata BWV 27: breve, sencillo y conmovedor.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Christoph Bach",
+   "dates": "1642–1703",
+   "where": "Eisenach",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Primo del padre de Johann Sebastian y organista en Eisenach, fue el miembro más admirado de la familia Bach antes de él: Sebastian lo llamaba \"un compositor profundo\". Sus lamentos y motetes figuran en el Archivo de la familia Bach.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Lamento \"Ach, dass ich Wassers gnug hätte\"",
+       "cat": "",
+       "y": "",
+       "why": "Lamento para contralto, violín, violas y continuo sobre el llanto de Jeremías: una de las piezas más hondas del siglo XVII alemán.",
+       "q": ""
+      },
+      {
+       "t": "Meine Freundin, du bist schön",
+       "cat": "",
+       "y": "",
+       "why": "Cantata de bodas sobre el Cantar de los Cantares, con una larga chacona (variaciones sobre un bajo que se repite) para violín y soprano.",
+       "q": ""
+      },
+      {
+       "t": "Es erhub sich ein Streit",
+       "cat": "",
+       "y": "",
+       "why": "La batalla del arcángel Miguel contra el dragón para dos coros, cuatro trompetas y timbales: espectacular y estruendosa.",
+       "q": ""
+      },
+      {
+       "t": "Fürchte dich nicht",
+       "cat": "",
+       "y": "",
+       "why": "Motete para doble coro en el que un coral sostenido se entrelaza con el texto bíblico: un modelo directo de los motetes de Sebastian.",
+       "q": "Johann Christoph Bach Fürchte dich nicht motet"
+      },
+      {
+       "t": "Der Gerechte, ob er gleich zu zeitlich stirbt",
+       "cat": "",
+       "y": "",
+       "why": "Motete fúnebre de cinco voces, sereno y consolador, de los que la familia cantaba en entierros.",
+       "q": "Johann Christoph Bach Der Gerechte"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Pachelbel",
+   "dates": "1653–1706",
+   "where": "Viena, Eisenach, Erfurt, Stuttgart, Gotha, Núremberg",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Organista de Núremberg y maestro de Johann Christoph Bach, hermano mayor de Sebastian. Es mundialmente famoso por un canon, pero su obra de órgano y su música sacra son mucho más amplias.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Canon y giga en re mayor",
+       "cat": "P 37",
+       "y": "",
+       "why": "Tres violines se persiguen sobre un bajo de ocho notas que se repite sin fin: la pieza barroca más conocida del mundo, con su giga final.",
+       "q": ""
+      },
+      {
+       "t": "Hexachordum Apollinis",
+       "cat": "",
+       "y": "1699",
+       "why": "Seis arias con variaciones para clave u órgano, dedicadas a Buxtehude: cada variación transforma el tema con gracia.",
+       "q": ""
+      },
+      {
+       "t": "Chacona en fa menor",
+       "cat": "P 43",
+       "y": "",
+       "why": "Variaciones de órgano sobre un bajo obstinado, grave y meditativas: quizá su obra de teclado más bella.",
+       "q": ""
+      },
+      {
+       "t": "Musicalische Ergötzung",
+       "cat": "",
+       "y": "",
+       "why": "Seis partitas para dos violines con afinación alterada (scordatura) y continuo: sonoridades extrañas y luminosas.",
+       "q": ""
+      },
+      {
+       "t": "Magnificat en re mayor",
+       "cat": "",
+       "y": "",
+       "why": "Pachelbel dejó muchos Magnificats para las vísperas; los de coro e instrumentos son festivos y radiantes.",
+       "q": "Pachelbel Magnificat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Kuhnau",
+   "dates": "1660–1722",
+   "where": "Leipzig (cantor de Santo Tomás)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Abogado, novelista y cantor de Santo Tomás en Leipzig justo antes de Bach. Fue pionero de la sonata para clave y de la música que cuenta una historia sin palabras.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Biblische Historien: Der Streit zwischen David und Goliath",
+       "cat": "",
+       "y": "1700",
+       "why": "Sonata para clave que narra el combate: la burla del gigante, la honda, la caída y la fiesta. Música programática hecha con humor.",
+       "q": "Kuhnau David Goliath sonata"
+      },
+      {
+       "t": "Biblische Historien: Der von David vermittelst der Music curirte Saul",
+       "cat": "",
+       "y": "1700",
+       "why": "Sonata sobre el rey Saúl, enloquecido y calmado por la música de David: de la agitación al sosiego.",
+       "q": "Kuhnau Saul sonata biblische"
+      },
+      {
+       "t": "Frische Clavier Früchte",
+       "cat": "",
+       "y": "1696",
+       "why": "Siete sonatas para clave, entre las primeras de su tipo en Alemania: varios movimientos de carácter contrastante.",
+       "q": ""
+      },
+      {
+       "t": "Magnificat en do mayor",
+       "cat": "",
+       "y": "",
+       "why": "Magnificat festivo para coro, trompetas y timbales, como el que Bach escribiría después para la misma iglesia.",
+       "q": "Kuhnau Magnificat"
+      },
+      {
+       "t": "Tristis est anima mea",
+       "cat": "",
+       "y": "",
+       "why": "Motete de Pasión a cinco voces, intenso y cromático (con semitonos que suenan a dolor); se le atribuye a Kuhnau.",
+       "q": "Kuhnau Tristis est anima mea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann David Heinichen",
+   "dates": "1683–1729",
+   "where": "Leipzig, Venecia, Dresde",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Maestro de capilla en Dresde, donde dirigió una de las mejores orquestas de Europa. Sus conciertos aprovechan el lujo de esos músicos; su tratado sobre el bajo continuo (Der Generalbass in der Composition, 1728) es para leer, no para escuchar.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Conciertos de Dresde (Dresden Concerti)",
+       "cat": "",
+       "y": "",
+       "why": "Conciertos para la orquesta de la corte con flautas, oboes, trompas y violines solistas: color y brillo de primer nivel.",
+       "q": "Heinichen Dresden Concerti"
+      },
+      {
+       "t": "Serenata di Moritzburg en fa mayor",
+       "cat": "",
+       "y": "",
+       "why": "Música al aire libre para el palacio de caza de Moritzburg, con trompas que evocan la cacería: ligera y radiante.",
+       "q": ""
+      },
+      {
+       "t": "Lamentationes Jeremiae prophetae",
+       "cat": "",
+       "y": "",
+       "why": "Lamentaciones de Semana Santa para solistas y orquesta, sombrías y teatrales, en una grabación de Reinhard Goebel.",
+       "q": "Heinichen Lamentationes"
+      },
+      {
+       "t": "Conciertos para vientos (Dresdner Bläserkonzerte)",
+       "cat": "",
+       "y": "",
+       "why": "Conciertos donde lucen oboes, flautas, fagot y trompas de la orquesta de Dresde: una fiesta de timbres.",
+       "q": "Heinichen Bläserkonzerte"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Christoph Graupner",
+   "dates": "1683–1760",
+   "where": "Leipzig, Hamburgo, Darmstadt",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Maestro de capilla en Darmstadt durante más de cincuenta años; Leipzig lo eligió antes que a Bach como cantor, pero su señor no lo dejó ir. Escribió más de 1.400 cantatas, que en buena parte apenas se empiezan a grabar.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Partien auf das Clavier",
+       "cat": "",
+       "y": "1718",
+       "why": "Partitas para clave de danzas francesas, refinadas e imaginativas: la mejor puerta para conocerlo.",
+       "q": "Graupner Partien auf das Clavier"
+      },
+      {
+       "t": "Monatliche Clavir Früchte",
+       "cat": "",
+       "y": "1722",
+       "why": "Una partita para cada mes del año, publicada por él mismo: música doméstica de gran calidad.",
+       "q": ""
+      },
+      {
+       "t": "Das Leiden Jesu (cantatas de Pasión)",
+       "cat": "",
+       "y": "",
+       "why": "Cantatas de Pasión para Darmstadt en primera grabación mundial: recitativos intensos y arias de gran belleza.",
+       "q": "Graupner Das Leiden Jesu"
+      },
+      {
+       "t": "Cantatas para Darmstadt",
+       "cat": "",
+       "y": "",
+       "why": "Selecciones de su enorme producción: corales, arias con instrumentos obligados (que dialogan con la voz) y un lenguaje cercano al de Bach.",
+       "q": "Graupner cantatas"
+      },
+      {
+       "t": "Oberturas y conciertos con chalumeau",
+       "cat": "",
+       "y": "",
+       "why": "Graupner amaba el chalumeau, antepasado del clarinete, de sonido oscuro y dulce: lo usa en suites y conciertos únicos.",
+       "q": "Graupner chalumeau"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Georg Pisendel",
+   "dates": "1687–1755",
+   "where": "Ansbach, Dresde, Venecia",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Violinista estrella de Dresde, amigo y alumno de Vivaldi, que le dedicó varias obras. Compuso poco, pero muy bien: su escritura influyó en el modo de tocar el violín en Alemania.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Sonata para violín solo en la menor",
+       "cat": "",
+       "y": "",
+       "why": "Sonata para violín sin acompañamiento, de gran exigencia: un antecedente de las sonatas y partitas para violín solo de Bach.",
+       "q": "Pisendel sonata violin solo a minor"
+      },
+      {
+       "t": "Conciertos para violín para la orquesta de Dresde",
+       "cat": "",
+       "y": "",
+       "why": "Conciertos virtuosos con orquesta rica en vientos, mezcla de estilo vivaldiano y gusto alemán.",
+       "q": "Pisendel violin concerto"
+      },
+      {
+       "t": "Sonata para violín y continuo en do menor",
+       "cat": "",
+       "y": "",
+       "why": "Sonata transmitida bajo el nombre de Bach (BWV 1024) y hoy atribuida a Pisendel: lírica y muy cantable.",
+       "q": "Pisendel sonata c minor BWV 1024"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Friedrich Fasch",
+   "dates": "1688–1758",
+   "where": "Leipzig, Zerbst",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Alumno de Kuhnau y maestro de capilla en Zerbst durante treinta y seis años. Bach copió sus oberturas para tocarlas en Leipzig; su orquesta mezcla vientos y cuerdas con un gusto ya casi clásico.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Concierto para trompeta en re mayor",
+       "cat": "FaWV L:D1",
+       "y": "",
+       "why": "Trompeta, dos oboes y cuerdas en un concierto breve y festivo: su obra más grabada.",
+       "q": ""
+      },
+      {
+       "t": "Oberturas (suites orquestales) para Zerbst",
+       "cat": "",
+       "y": "",
+       "why": "Suites a la francesa con obertura solemne y danzas, llenas de vientos: oboes, fagotes y trompas en primer plano.",
+       "q": "Fasch Ouverture suite"
+      },
+      {
+       "t": "Conciertos para varios instrumentos",
+       "cat": "",
+       "y": "",
+       "why": "Conciertos para oboe, fagot, flauta o laúd con cuerdas: cada uno un juego de timbres distinto.",
+       "q": "Fasch concertos"
+      },
+      {
+       "t": "Brockes-Passion",
+       "cat": "",
+       "y": "",
+       "why": "Su versión del popular libreto de la Pasión de Brockes, que también pusieron en música Keiser, Telemann, Händel y Stölzel.",
+       "q": "Fasch Brockes-Passion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gottfried Heinrich Stölzel",
+   "dates": "1690–1749",
+   "where": "Gotha (maestro de capilla)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Muy estimado en vida, dirigió la música de la corte de Gotha durante tres décadas; Bach interpretó cantatas suyas en Leipzig. Gran parte de su obra se perdió, pero lo que queda es de primera.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "\"Bist du bei mir\"",
+       "cat": "",
+       "y": "1718",
+       "why": "El aria que aparece en el cuaderno de Anna Magdalena Bach (BWV 508): procede de una ópera de Stölzel y es una de las melodías más queridas del barroco.",
+       "q": "Stölzel Bist du bei mir"
+      },
+      {
+       "t": "Concerto grosso a quattro chori en re mayor",
+       "cat": "",
+       "y": "",
+       "why": "Cuatro grupos de instrumentos con trompetas y timbales que se responden en el espacio: música de gran ceremonia.",
+       "q": ""
+      },
+      {
+       "t": "Brockes-Passion",
+       "cat": "",
+       "y": "1725",
+       "why": "Pasión sobre el libreto de Brockes, dramática y cantable, recuperada en grabación moderna.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para trompeta en re mayor",
+       "cat": "",
+       "y": "",
+       "why": "Concierto brillante y breve, del repertorio habitual de trompetistas barrocos.",
+       "q": "Stölzel trumpet concerto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Joachim Quantz",
+   "dates": "1697–1773",
+   "where": "Dresde, Berlín y Potsdam",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Flautista y maestro de Federico II de Prusia, para quien escribió unos trescientos conciertos de flauta. Su método de flauta de 1752 (Versuch...) es un tratado que se lee, no se escucha.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Concierto para flauta en sol mayor",
+       "cat": "QV 5:174",
+       "y": "",
+       "why": "El concierto más tocado de Quantz: melodías elegantes y pasajes ágiles, en el estilo galante (claro y cantable) de la corte prusiana.",
+       "q": ""
+      },
+      {
+       "t": "Sonata en trío en do mayor para flauta dulce, flauta travesera y continuo",
+       "cat": "QV 2:Anh.3",
+       "y": "",
+       "why": "Diálogo entre los dos tipos de flauta, la antigua y la moderna: encantadora y muy grabada.",
+       "q": ""
+      },
+      {
+       "t": "Conciertos para flauta para Federico II",
+       "cat": "",
+       "y": "",
+       "why": "Selecciones de los conciertos que el rey tocaba en sus veladas de Potsdam: virtuosismo amable y movimientos lentos muy expresivos.",
+       "q": "Quantz flute concertos"
+      },
+      {
+       "t": "Sonatas para flauta y continuo",
+       "cat": "",
+       "y": "",
+       "why": "Sonatas íntimas, pensadas para el mismo rey flautista, con mucha ornamentación expresiva.",
+       "q": "Quantz flute sonatas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Adolph Hasse",
+   "dates": "1699–1783",
+   "where": "Dresde, Venecia, Nápoles, Viena",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "El compositor de ópera más famoso de Europa a mediados del siglo XVIII, casado con la diva Faustina Bordoni. Dirigió la ópera de Dresde y puso música a casi todos los libretos de Metastasio.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Cleofide",
+       "cat": "",
+       "y": "1731",
+       "why": "Ópera sobre Alejandro Magno en la India, estrenada en Dresde con Faustina Bordoni: arias espléndidas para lucir la voz.",
+       "q": ""
+      },
+      {
+       "t": "Siroe, re di Persia",
+       "cat": "",
+       "y": "",
+       "why": "Ópera de intriga cortesana con arias de enorme virtuosismo; tiene una grabación moderna muy celebrada.",
+       "q": "Hasse Siroe re di Persia"
+      },
+      {
+       "t": "Artaserse",
+       "cat": "",
+       "y": "1730",
+       "why": "Su primer gran éxito en Venecia, con Farinelli en el reparto; incluye \"Per questo dolce amplesso\". Hay grabación de la versión veneciana.",
+       "q": ""
+      },
+      {
+       "t": "Miserere en do menor",
+       "cat": "",
+       "y": "",
+       "why": "Salmo penitencial para voces y orquesta, de melodías tiernas y dolientes, muy al estilo napolitano.",
+       "q": "Hasse Miserere c minor"
+      },
+      {
+       "t": "Salve Regina",
+       "cat": "",
+       "y": "",
+       "why": "Antífona mariana para voz solista y cuerdas, íntima y cantable; escribió varias.",
+       "q": "Hasse Salve Regina"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Carl Heinrich Graun",
+   "dates": "c. 1703–1759",
+   "where": "Dresde, Brunswick, Rheinsberg, Berlín",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Centro: Sajonia y Turingia (temprano a tardío)",
+   "intro": "Tenor y compositor, maestro de capilla de Federico II, que le encargó dirigir la nueva ópera de Berlín. Su cantata de Pasión fue durante un siglo la música sacra más interpretada de Alemania.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Der Tod Jesu (La muerte de Jesús)",
+       "cat": "",
+       "y": "1755",
+       "why": "Cantata de Pasión que se cantó cada Semana Santa en Berlín durante más de cien años: corales sencillos y arias muy sentidas.",
+       "q": ""
+      },
+      {
+       "t": "Cesare e Cleopatra",
+       "cat": "",
+       "y": "1742",
+       "why": "La ópera que inauguró la Ópera Real de Berlín: arias de bravura y lamentos, en grabación de René Jacobs.",
+       "q": ""
+      },
+      {
+       "t": "Montezuma",
+       "cat": "",
+       "y": "1755",
+       "why": "Ópera sobre la conquista de México con libreto del propio Federico II, en el que los aztecas son los héroes ilustrados.",
+       "q": ""
+      },
+      {
+       "t": "Te Deum",
+       "cat": "",
+       "y": "",
+       "why": "Himno de acción de gracias para coro y orquesta, solemne y festivo.",
+       "q": "Graun Te Deum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Heinrich Scheidemann",
+   "dates": "c. 1595–1663",
+   "where": "Hamburgo (iglesia de Santa Catalina)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Norte: Hamburgo, Lübeck y Lüneburg (medio y tardío)",
+   "intro": "Alumno de Sweelinck y organista de Santa Catalina de Hamburgo durante cuatro décadas. Creó la gran fantasía coral del norte de Alemania, la forma que llevaron a la cumbre Reincken y Buxtehude.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Praeambulum en re menor",
+       "cat": "",
+       "y": "",
+       "why": "Un preludio breve de órgano: la mejor forma de oír el sonido de los grandes órganos del norte de Alemania.",
+       "q": "Scheidemann Praeambulum organ"
+      },
+      {
+       "t": "Jesus Christus, unser Heiland (fantasía coral)",
+       "cat": "",
+       "y": "",
+       "why": "Fantasía sobre un coral luterano: la melodía aparece adornada, fragmentada y con ecos entre los teclados del órgano.",
+       "q": "Scheidemann Jesus Christus unser Heiland"
+      },
+      {
+       "t": "Magnificat (versos de órgano)",
+       "cat": "",
+       "y": "",
+       "why": "Escribió Magnificats para órgano en los ocho modos (escalas antiguas): versos que alternaban con el canto en la iglesia.",
+       "q": "Scheidemann Magnificat organ"
+      },
+      {
+       "t": "Toccata en sol",
+       "cat": "",
+       "y": "",
+       "why": "Toccata (pieza libre de lucimiento) con pasajes rápidos y acordes plenos, al estilo de su maestro Sweelinck.",
+       "q": "Scheidemann Toccata G"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Franz Tunder",
+   "dates": "1614–1667",
+   "where": "Lübeck (iglesia de Santa María)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Norte: Hamburgo, Lübeck y Lüneburg (medio y tardío)",
+   "intro": "Organista de Santa María de Lübeck y antecesor (y suegro) de Buxtehude en ese puesto. Sus conciertos en la iglesia prepararon las célebres Abendmusiken (conciertos vespertinos) y escribió cantatas sacras de gran belleza.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Ach Herr, lass deine lieben Engelein",
+       "cat": "",
+       "y": "",
+       "why": "Breve cantata para soprano y cuerdas, de gran dulzura: una oración por una muerte en paz.",
+       "q": "Tunder Ach Herr lass deine lieben Engelein"
+      },
+      {
+       "t": "Wachet auf, ruft uns die Stimme",
+       "cat": "",
+       "y": "",
+       "why": "Concierto sacro sobre el coral del Adviento, con voces e instrumentos que se van sumando.",
+       "q": "Tunder Wachet auf"
+      },
+      {
+       "t": "Praeludium en sol menor",
+       "cat": "",
+       "y": "",
+       "why": "Preludio de órgano en el estilo libre del norte, con contrastes de improvisación y fuga.",
+       "q": "Tunder Praeludium g"
+      },
+      {
+       "t": "Komm, Heiliger Geist, Herre Gott (fantasía coral)",
+       "cat": "",
+       "y": "",
+       "why": "Larga fantasía coral para órgano que explora cada frase del himno con ecos y adornos.",
+       "q": "Tunder Komm Heiliger Geist organ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Matthias Weckmann",
+   "dates": "c. 1616–1674",
+   "where": "Dresde, Copenhague, Hamburgo",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Norte: Hamburgo, Lübeck y Lüneburg (medio y tardío)",
+   "intro": "Alumno de Schütz en Dresde y organista de Santiago de Hamburgo, donde fundó un Collegium musicum. Su música vocal es de las más intensas del siglo XVII alemán.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Wie liegt die Stadt so wüste",
+       "cat": "",
+       "y": "",
+       "why": "Lamento sobre la peste que asoló Hamburgo en 1663, con textos de las Lamentaciones de Jeremías: desgarrador.",
+       "q": ""
+      },
+      {
+       "t": "Zion spricht, der Herr hat mich verlassen",
+       "cat": "",
+       "y": "",
+       "why": "Concierto sacro para voces e instrumentos sobre el abandono y el consuelo de Dios, muy expresivo.",
+       "q": ""
+      },
+      {
+       "t": "Es ist das Heil uns kommen her (variaciones corales)",
+       "cat": "",
+       "y": "",
+       "why": "Variaciones de órgano sobre un coral luterano: muestra lo que aprendió de la escuela de Sweelinck.",
+       "q": "Weckmann Es ist das Heil organ"
+      },
+      {
+       "t": "Toccatas y fantasías para teclado",
+       "cat": "",
+       "y": "",
+       "why": "Piezas libres para clave u órgano, a ratos muy italianas, a ratos de contrapunto severo (varias voces independientes).",
+       "q": "Weckmann toccata"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Adam Reincken",
+   "dates": "c. 1643–1722",
+   "where": "Hamburgo (iglesia de Santa Catalina)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Norte: Hamburgo, Lübeck y Lüneburg (medio y tardío)",
+   "intro": "Sucesor de Scheidemann en Santa Catalina de Hamburgo y figura legendaria: el joven Bach hizo largos viajes a pie para escucharlo improvisar. Bach arregló para teclado varias de sus sonatas.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "An Wasserflüssen Babylon (fantasía coral)",
+       "cat": "",
+       "y": "",
+       "why": "Gigantesca fantasía de órgano sobre el salmo del exilio en Babilonia: unos veinte minutos de variación imaginativa.",
+       "q": ""
+      },
+      {
+       "t": "Hortus musicus (El jardín musical)",
+       "cat": "",
+       "y": "1687",
+       "why": "Seis sonatas y suites para dos violines, viola de gamba y continuo: Bach transformó varias en piezas para clave (BWV 954, 965, 966).",
+       "q": ""
+      },
+      {
+       "t": "Toccata en sol mayor",
+       "cat": "",
+       "y": "",
+       "why": "Toccata brillante para teclado, llena de pasajes rápidos y fugas breves.",
+       "q": "Reincken Toccata G major"
+      },
+      {
+       "t": "Partite diverse sopra l'aria \"Schweiget mir vom Weiber nehmen\"",
+       "cat": "",
+       "y": "",
+       "why": "Variaciones para clave sobre una canción popular burlesca, conocida también como \"La Meyerin\": ingeniosas y divertidas.",
+       "q": "Reincken Schweiget mir vom Weibernehmen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vincent Lübeck",
+   "dates": "1654–1740",
+   "where": "Stade, Hamburgo (iglesia de San Nicolás)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Norte: Hamburgo, Lübeck y Lüneburg (medio y tardío)",
+   "intro": "Organista en Stade y luego en San Nicolás de Hamburgo, donde tocaba uno de los mayores órganos de su tiempo. Su obra conservada es escasa, pero sus preludios están entre los más brillantes del norte.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Praeludium en mi mayor",
+       "cat": "",
+       "y": "",
+       "why": "Preludio de órgano con pedal virtuoso y fugas enlazadas, el estilo fantástico del norte de Alemania en su mejor forma.",
+       "q": "Lübeck Praeludium E major organ"
+      },
+      {
+       "t": "Praeludium en do mayor",
+       "cat": "",
+       "y": "",
+       "why": "Arranca con un solo de pedal y avanza entre secciones libres y fugadas: grandioso y luminoso.",
+       "q": "Lübeck Praeludium C major organ"
+      },
+      {
+       "t": "Willkommen, süßer Bräutigam",
+       "cat": "",
+       "y": "",
+       "why": "Cantata de Navidad para dos sopranos, cuerdas y continuo, tierna y festiva a la vez.",
+       "q": ""
+      },
+      {
+       "t": "Clavier-Übung",
+       "cat": "",
+       "y": "1728",
+       "why": "Su única obra publicada: suite para clave y una chacona sobre el coral \"Lobt Gott, ihr Christen\".",
+       "q": "Lübeck Clavier Übung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Georg Böhm",
+   "dates": "1661–1733",
+   "where": "Hamburgo, Lüneburg (iglesia de San Juan)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Norte: Hamburgo, Lübeck y Lüneburg (medio y tardío)",
+   "intro": "Organista de San Juan de Lüneburg cuando el joven Bach estudiaba en esa ciudad; casi seguro fue su maestro informal. Mezcló el órgano del norte con la gracia del clave francés.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Vater unser im Himmelreich",
+       "cat": "",
+       "y": "",
+       "why": "Preludio coral con la melodía muy ornamentada sobre un acompañamiento tranquilo: un estilo que Bach imitó.",
+       "q": "Böhm Vater unser im Himmelreich"
+      },
+      {
+       "t": "Partita sobre \"Ach wie nichtig, ach wie flüchtig\"",
+       "cat": "",
+       "y": "",
+       "why": "Variaciones sobre un coral acerca de lo efímero de la vida, que sirven igual en clave que en órgano.",
+       "q": "Böhm Ach wie nichtig"
+      },
+      {
+       "t": "Partita sobre \"Wer nur den lieben Gott lässt walten\"",
+       "cat": "",
+       "y": "",
+       "why": "Siete variaciones sobre un coral muy amado, cada una con un carácter distinto.",
+       "q": "Böhm Wer nur den lieben Gott partita"
+      },
+      {
+       "t": "Suite en fa menor para clave",
+       "cat": "",
+       "y": "",
+       "why": "Suite de danzas a la francesa, de color oscuro y expresivo: Böhm en su faceta más íntima.",
+       "q": "Böhm suite f minor harpsichord"
+      },
+      {
+       "t": "Praeludium en do mayor",
+       "cat": "",
+       "y": "",
+       "why": "Preludio y fuga de órgano con pedal brillante, de los que el joven Bach copió y estudió.",
+       "q": "Böhm Praeludium C major"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nicolaus Bruhns",
+   "dates": "1665–1697",
+   "where": "Copenhague, Husum",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Norte: Hamburgo, Lübeck y Lüneburg (medio y tardío)",
+   "intro": "El alumno favorito de Buxtehude, organista y violinista prodigioso que murió con 31 años. Dejó solo cinco obras de órgano y unas doce cantatas, todas de altísimo nivel.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Praeludium en mi menor (\"grande\")",
+       "cat": "",
+       "y": "",
+       "why": "Su gran obra de órgano: secciones libres y dos fugas, con un pedal dramático. Una cumbre del estilo del norte.",
+       "q": "Bruhns Praeludium e minor grosse"
+      },
+      {
+       "t": "Nun komm, der Heiden Heiland (fantasía coral)",
+       "cat": "",
+       "y": "",
+       "why": "Fantasía coral de Adviento con ecos y pasajes a dos voces en el pedal, de gran imaginación.",
+       "q": "Bruhns Nun komm der Heiden Heiland"
+      },
+      {
+       "t": "Mein Herz ist bereit",
+       "cat": "",
+       "y": "",
+       "why": "Cantata para bajo y violín solista con pasajes de virtuosismo extremo; según Mattheson, Bruhns tocaba el violín y el pedal a la vez.",
+       "q": "Bruhns Mein Herz ist bereit"
+      },
+      {
+       "t": "De profundis clamavi",
+       "cat": "",
+       "y": "",
+       "why": "Salmo penitencial para bajo y cuerdas, sombrío y muy expresivo.",
+       "q": "Bruhns De profundis"
+      },
+      {
+       "t": "Praeludium en sol mayor",
+       "cat": "",
+       "y": "",
+       "why": "Preludio de órgano luminoso y rítmico, el contrapeso alegre del gran preludio en mi menor.",
+       "q": "Bruhns Praeludium G major"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reinhard Keiser",
+   "dates": "1674–1739",
+   "where": "Hamburgo (ópera del Gänsemarkt), Copenhague",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Norte: Hamburgo, Lübeck y Lüneburg (medio y tardío)",
+   "intro": "El gran compositor de la ópera de Hamburgo, la primera ópera pública de Alemania, donde escribió más de sesenta óperas. Händel y Mattheson se formaron en su orquesta.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Croesus",
+       "cat": "",
+       "y": "1711",
+       "why": "Ópera sobre el rey Creso de Lidia, con escenas cómicas y heroicas; grabada por René Jacobs en su versión revisada de 1730.",
+       "q": ""
+      },
+      {
+       "t": "Masagniello furioso",
+       "cat": "",
+       "y": "1706",
+       "why": "Ópera sobre la revuelta napolitana de Masaniello: política, humor popular y arias muy variadas.",
+       "q": ""
+      },
+      {
+       "t": "Brockes-Passion",
+       "cat": "",
+       "y": "1712",
+       "why": "La primera música para el célebre libreto de la Pasión de Brockes: arias meditativas y escenas dramáticas.",
+       "q": "Keiser Brockes-Passion"
+      },
+      {
+       "t": "Markus-Passion (Pasión según san Marcos)",
+       "cat": "",
+       "y": "",
+       "why": "Pasión atribuida a Keiser que Bach copió e interpretó en Weimar y Leipzig: sobria y conmovedora.",
+       "q": "Keiser Markus-Passion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Mattheson",
+   "dates": "1681–1764",
+   "where": "Hamburgo",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Norte: Hamburgo, Lübeck y Lüneburg (medio y tardío)",
+   "intro": "Cantante, compositor, diplomático y el gran teórico de la música alemana de su tiempo; amigo (y en un duelo, rival) de Händel. Sus obras más famosas, Der vollkommene Capellmeister y Das neu-eröffnete Orchestre, son tratados que se leen: aquí, lo que se escucha.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Harmonisches Denckmahl",
+       "cat": "",
+       "y": "1714",
+       "why": "Doce suites para clave de gran variedad, elegantes y bien construidas: la mejor puerta a su música.",
+       "q": "Mattheson Harmonisches Denckmahl"
+      },
+      {
+       "t": "Der brauchbare Virtuoso",
+       "cat": "",
+       "y": "1720",
+       "why": "Doce sonatas para flauta o violín y clave, ingeniosas y prácticas, como dice el título (\"El virtuoso útil\").",
+       "q": "Mattheson Der brauchbare Virtuoso"
+      },
+      {
+       "t": "Boris Goudenow",
+       "cat": "",
+       "y": "1710",
+       "why": "Ópera sobre el zar Boris Godunov, nunca estrenada en vida del autor; se presentó por fin en Boston en 2005 y hay grabación.",
+       "q": ""
+      },
+      {
+       "t": "Die wol-klingende Fingersprache",
+       "cat": "",
+       "y": "",
+       "why": "Fugas para clave, a veces con temas de Händel: contrapunto amable y muy teclado.",
+       "q": "Mattheson Fingersprache fugues"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Jakob Froberger",
+   "dates": "1616–1667",
+   "where": "Viena, Roma, París, Londres, Héricourt",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Sur y Viena (temprano a tardío)",
+   "intro": "Organista de la corte imperial de Viena y alumno de Frescobaldi en Roma, viajó por toda Europa y unió los estilos italiano, francés y alemán. Fijó el orden de danzas de la suite para teclado.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Lamentation faite sur la mort très douloureuse de Sa Majesté Impériale Ferdinand le troisième",
+       "cat": "",
+       "y": "1657",
+       "why": "Lamento para clave por la muerte del emperador, que termina con una escala ascendente: el alma subiendo al cielo.",
+       "q": "Froberger Lamentation Ferdinand III"
+      },
+      {
+       "t": "Tombeau fait à Paris sur la mort de Monsieur Blancheroche",
+       "cat": "FbWV 632",
+       "y": "1652",
+       "why": "Homenaje a un laudista muerto al caer por una escalera; la música evoca esa caída. Intensa y libre.",
+       "q": ""
+      },
+      {
+       "t": "Méditation sur ma mort future (Partita)",
+       "cat": "FbWV 620",
+       "y": "1660",
+       "why": "Meditación sobre su propia muerte, para tocar \"lentamente y con discreción\": íntima y conmovedora.",
+       "q": ""
+      },
+      {
+       "t": "Toccatas para clave",
+       "cat": "",
+       "y": "",
+       "why": "Toccatas al estilo de Frescobaldi: pasajes libres que suenan a improvisación, alternados con secciones fugadas.",
+       "q": "Froberger Toccata"
+      },
+      {
+       "t": "Suites (partitas) para clave",
+       "cat": "",
+       "y": "",
+       "why": "Suites de allemande, courante, sarabande y giga, el orden que luego seguirían Bach y Händel.",
+       "q": "Froberger suites partitas harpsichord"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Heinrich Schmelzer",
+   "dates": "c. 1620–1680",
+   "where": "Viena (corte imperial)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Sur y Viena (temprano a tardío)",
+   "intro": "Primer maestro de capilla imperial nacido en tierras austriacas y gran violinista. Fue clave en el desarrollo de la sonata para violín y en la música de ballet de la corte de Leopoldo I.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Sonatae unarum fidium",
+       "cat": "",
+       "y": "1664",
+       "why": "Seis sonatas para violín y continuo, de las primeras publicadas en tierras de habla alemana: variaciones virtuosas y fantasía.",
+       "q": ""
+      },
+      {
+       "t": "Fechtschule (La escuela de esgrima)",
+       "cat": "",
+       "y": "",
+       "why": "Suite de ballet en la que se oye un combate de esgrima, con estocadas en los violines: teatral y divertida.",
+       "q": "Schmelzer Fechtschule"
+      },
+      {
+       "t": "Lamento sopra la morte Ferdinandi III",
+       "cat": "",
+       "y": "1657",
+       "why": "Lamento instrumental por la muerte del emperador, solemne y doliente, uno de los grandes lamentos vieneses del siglo XVII.",
+       "q": "Schmelzer Lamento Ferdinandi III"
+      },
+      {
+       "t": "Sacro-profanus concentus musicus",
+       "cat": "",
+       "y": "1662",
+       "why": "Sonatas para conjuntos de cuerdas y vientos, entre lo sacro y lo profano: música de gran color.",
+       "q": ""
+      },
+      {
+       "t": "Sonata \"La Carioletta\"",
+       "cat": "",
+       "y": "",
+       "why": "Sonata en varias secciones de carácter contrastante, llena de vida.",
+       "q": "Schmelzer La Carioletta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Caspar Kerll",
+   "dates": "1627–1693",
+   "where": "Múnich, Viena",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Sur y Viena (temprano a tardío)",
+   "intro": "Alumno de Carissimi en Roma, fue maestro de capilla en Múnich y organista en Viena. Su obra de teclado circuló por toda Europa y Händel tomó prestados temas suyos.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Capriccio sopra il cucu",
+       "cat": "",
+       "y": "",
+       "why": "Pieza de teclado en la que el canto del cuco aparece una y otra vez: humor musical del barroco.",
+       "q": "Kerll Capriccio cucu"
+      },
+      {
+       "t": "Passacaglia en re menor",
+       "cat": "",
+       "y": "",
+       "why": "Variaciones sobre un bajo que se repite, para clave: construcción grandiosa y muy expresiva.",
+       "q": "Kerll Passacaglia d minor"
+      },
+      {
+       "t": "Modulatio organica super Magnificat",
+       "cat": "",
+       "y": "1686",
+       "why": "Versos de órgano para alternar con el canto del Magnificat en los ocho tonos de la Iglesia.",
+       "q": ""
+      },
+      {
+       "t": "Missa pro defunctis (Réquiem)",
+       "cat": "",
+       "y": "",
+       "why": "Réquiem para voces e instrumentos, sobrio y emotivo; hay grabación junto al de Fux.",
+       "q": "Kerll Requiem"
+      },
+      {
+       "t": "Toccatas para teclado",
+       "cat": "",
+       "y": "",
+       "why": "Toccatas al estilo italiano, con pasajes de disonancias tensas y otras de pura agilidad.",
+       "q": "Kerll Toccata"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Antonio Draghi",
+   "dates": "c. 1634–1700",
+   "where": "Viena (corte de Leopoldo I)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Sur y Viena (temprano a tardío)",
+   "intro": "Italiano de Rímini que fue el compositor más prolífico de la corte de Leopoldo I: más de 170 óperas, fiestas teatrales y oratorios. Casi toda su obra sigue sin grabar.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "El Prometeo",
+       "cat": "",
+       "y": "",
+       "why": "Ópera en español para la emperatriz Margarita Teresa, española; la música del final se perdió y Leonardo García Alarcón la completó para su grabación.",
+       "q": "Draghi El Prometeo"
+      },
+      {
+       "t": "La vita nella morte",
+       "cat": "",
+       "y": "",
+       "why": "Oratorio de sepulcro (para el Viernes Santo vienés), recogido en grabación moderna: recitativos íntimos y lamentos.",
+       "q": "Draghi La vita nella morte"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Georg Muffat",
+   "dates": "1653–1704",
+   "where": "París, Salzburgo, Roma, Passau",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Sur y Viena (temprano a tardío)",
+   "intro": "Alsaciano formado con Lully en París y con Corelli en Roma, fue el gran puente entre el estilo francés y el italiano en Alemania. Sus prefacios explican cómo tocar en cada estilo.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Florilegium primum",
+       "cat": "",
+       "y": "1695",
+       "why": "Suites orquestales a la manera de Lully, con títulos poéticos: la elegancia de Versalles en Salzburgo.",
+       "q": ""
+      },
+      {
+       "t": "Florilegium secundum",
+       "cat": "",
+       "y": "1698",
+       "why": "Segunda colección de suites, más madura; su prefacio describe con detalle cómo tocaban los violinistas franceses.",
+       "q": ""
+      },
+      {
+       "t": "Armonico tributo",
+       "cat": "",
+       "y": "1682",
+       "why": "Cinco sonatas para cuerdas en el estilo de Corelli, que contraponen grupos de solistas y orquesta, como el concerto grosso.",
+       "q": ""
+      },
+      {
+       "t": "Passacaglia en sol menor (Apparatus musico-organisticus)",
+       "cat": "",
+       "y": "1690",
+       "why": "Gran passacaglia de órgano de su colección de toccatas: variaciones majestuosas sobre un bajo repetido.",
+       "q": "Muffat Passacaglia Apparatus musico-organisticus"
+      },
+      {
+       "t": "Missa in labore requies",
+       "cat": "",
+       "y": "",
+       "why": "Misa a 24 voces para varios coros e instrumentos, de efecto espacial impresionante.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Caspar Ferdinand Fischer",
+   "dates": "c. 1656–1746",
+   "where": "Schlackenwerth (Bohemia), Rastatt (corte de Baden)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Sur y Viena (temprano a tardío)",
+   "intro": "Maestro de capilla de los margraves de Baden. Llevó el estilo de Lully al sur de Alemania y su Ariadne musica, con preludios y fugas en muchas tonalidades, anticipó El clave bien temperado de Bach.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Le Journal du Printemps",
+       "cat": "",
+       "y": "1695",
+       "why": "Suites orquestales al estilo francés con trompetas opcionales: frescas, primaverales y bien ordenadas.",
+       "q": ""
+      },
+      {
+       "t": "Ariadne musica",
+       "cat": "",
+       "y": "1702",
+       "why": "Veinte preludios y fugas breves para órgano en casi todas las tonalidades: el hilo de Ariadna para recorrerlas, modelo de Bach.",
+       "q": ""
+      },
+      {
+       "t": "Musicalischer Parnassus",
+       "cat": "",
+       "y": "",
+       "why": "Nueve suites para clave, cada una con el nombre de una musa; la de Urania incluye una passacaglia célebre.",
+       "q": "Fischer Musicalischer Parnassus"
+      },
+      {
+       "t": "Les pièces de clavessin (Musicalisches Blumen-Büschlein)",
+       "cat": "",
+       "y": "1696",
+       "why": "Suites para clave con preludio y danzas breves, de gusto francés y gran encanto.",
+       "q": "Fischer pièces de clavessin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Joseph Fux",
+   "dates": "1660–1741",
+   "where": "Viena (maestro de capilla imperial)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Sur y Viena (temprano a tardío)",
+   "intro": "Maestro de capilla del emperador Carlos VI y autor del Gradus ad Parnassum (1725), el tratado de contrapunto con el que estudiaron Haydn, Mozart y Beethoven (es para leer). Su música, majestuosa y llena de ingenio, se redescubre hoy.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Concentus musico-instrumentalis",
+       "cat": "",
+       "y": "1701",
+       "why": "Siete partitas para orquesta en estilo francés e italiano, de gran variedad, con oberturas, danzas y piezas de carácter.",
+       "q": "Fux Concentus musico-instrumentalis"
+      },
+      {
+       "t": "Turcaria",
+       "cat": "",
+       "y": "",
+       "why": "Suite que representa el asedio otomano de Viena: marchas turcas, el sitio y la huida. Música programática y pintoresca.",
+       "q": "Fux Turcaria"
+      },
+      {
+       "t": "Kaiserrequiem",
+       "cat": "K 51-53",
+       "y": "1720",
+       "why": "Réquiem para el funeral imperial, solemne y luminoso, con trombones antiguos (sacabuches) que dan una sonoridad de catedral.",
+       "q": ""
+      },
+      {
+       "t": "Missa canonica",
+       "cat": "",
+       "y": "1718",
+       "why": "Misa escrita entera en canon, con voces que se imitan exactamente: un prodigio de contrapunto que suena sereno.",
+       "q": ""
+      },
+      {
+       "t": "Costanza e fortezza",
+       "cat": "K 315",
+       "y": "1723",
+       "why": "Ópera para la coronación de Carlos VI en Praga, representada al aire libre con un despliegue enorme. Grabaciones escasas, sobre todo de arias.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Antonio Caldara",
+   "dates": "c. 1670–1736",
+   "where": "Venecia, Mantua, Roma, Viena",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Sur y Viena (temprano a tardío)",
+   "intro": "Veneciano que trabajó en Roma y fue vicemaestro de capilla en Viena durante veinte años, con una producción inmensa de óperas, oratorios y misas. Su melodía es cálida y su contrapunto, magistral.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Maddalena ai piedi di Cristo",
+       "cat": "",
+       "y": "c. 1700",
+       "why": "Oratorio sobre la conversión de María Magdalena, debatida entre el amor terrenal y el celestial: arias de belleza sensual.",
+       "q": ""
+      },
+      {
+       "t": "Crucifixus a 16",
+       "cat": "",
+       "y": "",
+       "why": "Breve pieza para dieciséis voces en la que las disonancias se acumulan como un lamento: impresionante.",
+       "q": "Caldara Crucifixus 16"
+      },
+      {
+       "t": "La concordia de' pianeti",
+       "cat": "",
+       "y": "1723",
+       "why": "Serenata para el cumpleaños de la emperatriz en la que los planetas la celebran: arias festivas, grabada por Andrea Marcon.",
+       "q": ""
+      },
+      {
+       "t": "Sonate a tre",
+       "cat": "",
+       "y": "1693",
+       "why": "Sonatas en trío para dos violines y continuo, en la línea de Corelli: su opus 1.",
+       "q": "Caldara trio sonatas op 1"
+      },
+      {
+       "t": "Cantatas para voz y continuo",
+       "cat": "",
+       "y": "",
+       "why": "Cantatas de cámara sobre amores pastoriles, íntimas y llenas de melodía.",
+       "q": "Caldara cantatas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gottlieb Muffat",
+   "dates": "1690–1770",
+   "where": "Viena (corte imperial)",
+   "school": "Escuela alemana y austriaca",
+   "sub": "Sur y Viena (temprano a tardío)",
+   "intro": "Hijo de Georg Muffat, alumno de Fux y organista de la corte de Viena, donde enseñó a los hijos de la familia imperial. Händel tomó prestados temas de sus suites para clave.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Componimenti musicali per il cembalo",
+       "cat": "",
+       "y": "c. 1739",
+       "why": "Seis suites para clave y una chacona final, muy ornamentadas y elegantes: refinamiento galante vienés.",
+       "q": ""
+      },
+      {
+       "t": "72 Versetl sammt 12 Toccaten",
+       "cat": "",
+       "y": "1726",
+       "why": "Pequeños versos para órgano, destinados a alternar con el canto en la liturgia, junto con doce toccatas: breves y llenos de gracia.",
+       "q": "Gottlieb Muffat 72 Versetl"
+      },
+      {
+       "t": "Partitas y toccatas para clave",
+       "cat": "",
+       "y": "",
+       "why": "Otras piezas de teclado de su producción, que muestran la transición del barroco al estilo galante.",
+       "q": "Gottlieb Muffat partita harpsichord"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
