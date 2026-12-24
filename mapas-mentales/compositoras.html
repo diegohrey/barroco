@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compositoras del barroco · Mapas mentales del barroco</title>
+<meta name="claude:search" content="Mapas mentales interactivos de la música barroca (1600–1750) por escuela: italiana, francesa, alemana, inglesa, ibérica, hispanoamericana, neerlandesa, centroeuropea, compositoras e ideas de listas de reproducción. Cada mapa abre de la escuela a sus ramas, compositores con fechas y obras clave con número de catálogo. Nodos plegables, búsqueda y vista de árbol en el teléfono.">
+<meta name="description" content="Las compositoras del barroco trabajaron sobre todo en tres lugares: los conventos del norte de Italia, las cortes (Florencia, Viena, Versalles, Bayreuth, Berlín) y los salones de l">
+<style>
+:root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#c9b79c;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b;--teal:#245e63;--sage:#4f6b3a;--note:#f3ead9;--hl:#ffe08a}
+:root[data-theme=dark]{color-scheme:dark;--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}
+:root[data-theme=light]{color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--wine)}
+header.top{padding:18px 20px 8px;max-width:1100px}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(24px,4vw,34px);margin:0 0 6px;color:var(--wine)}
+.intro{max-width:780px;color:var(--ink);margin:6px 0 10px}
+.stats{color:var(--muted);font-size:13px;margin:0 0 6px}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar button,.bar input{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px}
+.bar button{cursor:pointer}
+.bar button:hover{border-color:var(--gold)}
+.bar input{flex:1 1 200px;min-width:160px;max-width:340px}
+.bar .lvl{display:flex;gap:4px}
+.wrap{overflow:auto;padding:20px 20px 40px}
+.mm{min-width:max-content}
+.mm ul{list-style:none;margin:0;padding:0 0 0 26px;position:relative;display:flex;flex-direction:column;justify-content:center}
+.mm>ul{padding-left:0}
+.mm li{position:relative;display:flex;align-items:center;padding:3px 0 3px 18px}
+.mm>ul>li{padding-left:0}
+.mm li::before{content:"";position:absolute;left:0;top:50%;width:18px;border-top:2px solid var(--line)}
+.mm li::after{content:"";position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--line)}
+.mm li:first-child::after{top:50%}
+.mm li:last-child::after{bottom:50%}
+.mm li:only-child::after{display:none}
+.mm>ul>li::before,.mm>ul>li::after{display:none}
+.mm ul ul::before{content:"";position:absolute;left:0;top:50%;width:26px;border-top:2px solid var(--line)}
+.n{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:6px 12px;max-width:340px;display:flex;flex-direction:column;gap:2px}
+.has>.n{cursor:pointer;padding-right:30px}
+.has>.n:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lb{font-weight:600}
+.sb{font-size:12.5px;color:var(--muted)}
+.ds{font-size:12.5px;color:var(--muted);font-style:italic;line-height:1.35}
+.tg{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:16px;height:16px;border-radius:50%;background:var(--line);color:var(--card);font-size:12px;line-height:16px;text-align:center;font-weight:700}
+.tg::before{content:"−"}
+li.closed>.n .tg::before{content:"+"}
+li.closed>ul{display:none}
+.k-root{background:#7a1f2b;border-color:#7a1f2b;color:#fff;font-family:Georgia,serif;font-size:20px;padding:12px 36px 12px 18px;border-radius:16px}
+.k-root .sb{color:#f5dfe2;font-family:system-ui,sans-serif}
+.k-root .tg{background:#f5dfe2;color:#7a1f2b}
+.k-sub{border-color:var(--gold);border-width:2px}
+.k-sub .lb{color:var(--gold)}
+.k-comp{border-color:var(--teal)}
+.k-comp .lb{color:var(--teal)}
+.k-obra{font-size:13.5px;border-radius:8px;padding:4px 10px;max-width:360px}
+.k-obra .lb{font-weight:500}
+.k-nota{background:var(--note);border-style:dashed;font-size:13px;max-width:360px}
+.k-nota .lb{font-weight:400}
+.k-lista{border-color:var(--sage)}
+.k-lista .lb{color:var(--sage)}
+.cat{font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:4px;padding:0 3px;white-space:nowrap}
+.hit>.n{background:var(--hl)!important;color:var(--ink)!important}
+.dim>.n{opacity:.35}
+footer{color:var(--muted);font-size:12.5px;padding:0 20px 30px;max-width:900px}
+@media (max-width:720px){
+ .wrap{padding:12px}
+ .mm{min-width:0}
+ .mm ul{padding-left:14px;display:block}
+ .mm>ul{padding-left:0}
+ .mm li{display:block;padding:4px 0 4px 14px}
+ .mm li::before{top:20px;width:12px}
+ .mm li::after{top:0;bottom:0}
+ .mm li:first-child::after{top:0}
+ .mm li:last-child::after{bottom:auto;height:20px}
+ .mm li:only-child::after{display:block;bottom:auto;height:20px}
+ .mm ul ul::before{display:none}
+ .mm ul ul{margin-top:2px}
+ .n,.k-obra,.k-nota{max-width:none}
+ .k-root{font-size:18px}
+}
+</style></head>
+<body><header class="top"><p class="crumb"><a href="index.html">← Todos los mapas</a></p>
+<h1>Compositoras del barroco</h1><p class="stats">15 compositoras · 29 obras y colecciones</p><p class="intro">Las compositoras del barroco trabajaron sobre todo en tres lugares: los conventos del norte de Italia, las cortes (Florencia, Viena, Versalles, Bayreuth, Berlín) y los salones de las ciudades. Varias aparecen también en su escuela; aquí están juntas para armar una lista propia.</p></header>
+<div class="bar"><span class='lvl'><button data-level='1'>Solo ramas</button><button data-level='2'>Nivel 2</button><button data-level='3'>Nivel 3</button></span><button id='all'>Expandir todo</button><input id="q" type="search" placeholder="Buscar compositor u obra…" aria-label="Buscar"></div>
+<div class="wrap"><div class="mm" data-start="1"><ul><li class="has"><div class="n k-root d0" role="button" tabindex="0" aria-expanded="true"><span class="lb">Compositoras del barroco</span><span class="sb">De Florencia a Berlín</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Sulpitia Cesis</span><span class="sb">1577–después de 1619 · Módena (convento)</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Motetti spirituali (1619)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Francesca Caccini</span><span class="sb">1587–después de 1641 · Florencia (corte Medici)</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">La liberazione di Ruggiero dall’isola d’Alcina (1625), primera ópera conocida de una mujer</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">Il primo libro delle musiche (1618)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Caterina Assandra</span><span class="sb">c. 1590–después de 1618 · Pavía, Lomello (convento)</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Motetti <span class="cat">op. 2</span> (1609), con una de las primeras sonatas en trío</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Lucrezia Orsina Vizzana</span><span class="sb">1590–1662 · Bolonia (convento)</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Componimenti musicali de motetti (1623)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Chiara Margarita Cozzolani</span><span class="sb">1602–c. 1677 · Milán (convento)</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Concerti sacri (1642)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">Scherzi di sacra melodia (1648)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">Salmi a otto voci (1650)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Barbara Strozzi</span><span class="sb">1619–1677 · Venecia</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">“L’Eraclito amoroso” (<span class="cat">op. 2</span>, 1651)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">“Lagrime mie” (<span class="cat">op. 7</span>, 1659)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">“Che si può fare” (<span class="cat">op. 8</span>, 1664)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Isabella Leonarda</span><span class="sb">1620–1704 · Novara (convento)</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Sonate a 1, 2, 3 e 4 istromenti <span class="cat">op. 16</span> (1693)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">Messe <span class="cat">op. 18</span> (1696)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Antonia Bembo</span><span class="sb">c. 1640–c. 1720 · Venecia, París</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Produzioni armoniche (c. 1697–1701)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">Ercole amante (1707)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Maria Xaveria Peruchona</span><span class="sb">c. 1652–después de 1709 · Galliate (convento)</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Sacri concerti de motetti (1675)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Rosa Giacinta Badalla</span><span class="sb">c. 1660–c. 1710 · Milán (convento)</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Motetti a voce sola (1684)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Élisabeth Jacquet de La Guerre</span><span class="sb">1665–1729 · París</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Pièces de clavecin (1687)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">Céphale et Procris (1694)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">Sonatas para violín y bajo continuo (1707)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">Cantates françoises sur des sujets tirez de l’Écriture (1708)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Camilla de Rossi</span><span class="sb">fl. 1707–1710 · Viena</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Il sacrifizio di Abramo (1708)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">Santa Beatrice d’Este (1707)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Maria Margherita Grimani</span><span class="sb">fl. 1713–1718 · Viena</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Pallade e Marte (1713)</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">La visitazione di Elisabetta (1713)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Guillermina de Prusia, margravina de Bayreuth</span><span class="sb">1709–1758 · Bayreuth</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Concierto para clave en sol menor</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">Argenore (1740)</span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Ana Amalia de Prusia</span><span class="sb">1723–1787 · Berlín, Quedlinburg</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d2"><span class="lb">Sonata para flauta en fa mayor</span></div></li><li class="leaf"><div class="n k-obra d2"><span class="lb">marchas militares</span></div></li></ul></li><li class="leaf"><div class="n k-nota d1"><span class="lb">Sor Juana Inés de la Cruz (1648–1695) no dejó música conservada, pero sus textos de villancicos los pusieron en música Antonio de Salazar y otros maestros de capilla novohispanos.</span></div></li></ul></li></ul></div></div>
+<footer>Basado en el “Mapa del barroco por escuelas” (24 de diciembre de 2026). Toca un nodo para abrirlo o cerrarlo; los números de catálogo van resaltados.</footer><script>
+(function(){
+ var mm=document.querySelector('.mm');
+ function toggle(li,open){ if(open===undefined) open=li.classList.contains('closed'); li.classList.toggle('closed',!open); var n=li.firstElementChild; if(n) n.setAttribute('aria-expanded',open?'true':'false'); }
+ mm.addEventListener('click',function(e){ if(e.target.closest('a')) return; var n=e.target.closest('.n'); if(!n) return; var li=n.parentElement; if(li.classList.contains('has')) toggle(li); });
+ mm.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('n')){e.preventDefault(); toggle(e.target.parentElement);} });
+ function depthOf(li){var d=0,p=li.parentElement;while(p&&p!==mm){if(p.tagName==='LI')d++;p=p.parentElement;}return d;}
+ function level(k){ mm.querySelectorAll('li.has').forEach(function(li){ toggle(li, depthOf(li)<k); }); }
+ document.querySelectorAll('[data-level]').forEach(function(b){ b.addEventListener('click',function(){ level(+b.dataset.level); }); });
+ var all=document.getElementById('all'); if(all) all.addEventListener('click',function(){level(99);});
+ var start=+(mm.dataset.start||2); level(start);
+ var q=document.getElementById('q');
+ function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+ if(q) q.addEventListener('input',function(){
+   var t=norm(q.value.trim()); var lis=mm.querySelectorAll('li');
+   lis.forEach(function(li){li.classList.remove('hit','dim');});
+   if(!t){ level(start); return; }
+   level(0); var any=false;
+   lis.forEach(function(li){ var n=li.firstElementChild; if(norm(n.textContent).indexOf(t)>=0){ any=true; li.classList.add('hit'); var p=li.parentElement; while(p&&p!==mm){ if(p.tagName==='LI') toggle(p,true); p=p.parentElement; } } });
+   lis.forEach(function(li){ if(!li.classList.contains('hit') && !li.querySelector('.hit')) li.classList.add('dim'); });
+ });
+})();
+</script></body></html>
