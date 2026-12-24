@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barroco · Mapas y listas de reproducción</title>
+<meta name="description" content="Mapas mentales y listas de reproducción de música barroca (1600–1750), en español: por escuela, por compositor y por forma o instrumento.">
+<style>
+:root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#c9b79c;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b}
+@media (prefers-color-scheme:dark){:root{--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:40px 20px 60px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(30px,5vw,46px);margin:0 0 8px;color:var(--wine)}
+.lead{max-width:680px;color:var(--muted);margin:0 0 32px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{display:block;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:20px;color:inherit;text-decoration:none}
+a.card:hover,a.card:focus-visible{border-color:var(--gold);outline:none}
+.card h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:22px;margin:0 0 6px;color:var(--wine)}
+.card p{margin:0;color:var(--muted)}
+.tag{display:inline-block;margin-top:12px;font-size:13px;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.soon{opacity:.75}
+footer{margin-top:40px;color:var(--muted);font-size:14px}
+</style></head>
+<body><main>
+<h1>Barroco</h1>
+<p class="lead">Música barroca (1600–1750) para escuchar y explorar, en español. Mapas mentales por escuela y listas de reproducción por compositor y por forma o instrumento, con enlaces para buscar cada obra en YouTube, Spotify o YouTube Music.</p>
+<div class="grid">
+  <a class="card" href="mapas-mentales/index.html">
+    <h2>Mapas mentales por escuela</h2>
+    <p>Italiana, francesa, alemana y austriaca, inglesa, ibérica, hispanoamericana, Países Bajos y Flandes, Europa central y del este, compositoras e ideas de listas.</p>
+    <span class="tag">Abrir</span>
+  </a>
+  <div class="card soon" id="por-compositor">
+    <h2>Listas por compositor</h2>
+    <p>Una lista de reproducción por cada compositor del barroco, con sus obras clave.</p>
+    <span class="tag">En preparación</span>
+  </div>
+  <div class="card soon" id="por-forma">
+    <h2>Listas por forma e instrumento</h2>
+    <p>Óperas, oratorios, cantatas, conciertos, suites, sonatas, y música para clave, laúd, violín y más.</p>
+    <span class="tag">En preparación</span>
+  </div>
+</div>
+</main></body></html>
