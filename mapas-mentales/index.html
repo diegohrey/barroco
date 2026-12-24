@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mapas mentales del barroco</title>
-<meta name="claude:search" content="Mapas mentales interactivos de la música barroca (1600–1750) por escuela: italiana, francesa, alemana, inglesa, ibérica, hispanoamericana, neerlandesa, centroeuropea, compositoras e ideas de listas de reproducción. Cada mapa abre de la escuela a sus ramas, compositores con fechas y obras clave con número de catálogo. Nodos plegables, búsqueda y vista de árbol en el teléfono.">
+<meta name="claude:search" content="Mapas mentales interactivos de la música barroca (1600–1750) por escuela: italiana, francesa, alemana, inglesa, ibérica, hispanoamericana, neerlandesa, centroeuropea, compositoras e ideas de listas de reproducción. Cada mapa abre de la escuela a sus ramas, compositores con fechas y obras clave con número de catálogo, con enlaces para escuchar cada obra. Nodos plegables, búsqueda y vista de árbol en el teléfono.">
 <meta name="description" content="Mapas mentales de la música barroca por escuela">
 <style>
 :root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#c9b79c;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b;--teal:#245e63;--sage:#4f6b3a;--note:#f3ead9;--hl:#ffe08a}
@@ -62,6 +62,13 @@ li.closed>ul{display:none}
 .cat{font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:4px;padding:0 3px;white-space:nowrap}
 .hit>.n{background:var(--hl)!important;color:var(--ink)!important}
 .dim>.n{opacity:.35}
+.play{cursor:pointer;padding-right:30px}
+.play::after{content:"▶";position:absolute;right:9px;top:50%;transform:translateY(-50%);font-size:10px;color:var(--teal);opacity:.75}
+.play.open::after{content:"✕"}
+.play:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ls{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.ls a{font-size:12.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink);background:var(--bg)}
+.ls a:hover{border-color:var(--wine)}
 footer{color:var(--muted);font-size:12.5px;padding:0 20px 30px;max-width:900px}
 @media (max-width:720px){
  .wrap{padding:12px}
@@ -107,8 +114,26 @@ th{color:var(--wine)}
 (function(){
  var mm=document.querySelector('.mm');
  function toggle(li,open){ if(open===undefined) open=li.classList.contains('closed'); li.classList.toggle('closed',!open); var n=li.firstElementChild; if(n) n.setAttribute('aria-expanded',open?'true':'false'); }
- mm.addEventListener('click',function(e){ if(e.target.closest('a')) return; var n=e.target.closest('.n'); if(!n) return; var li=n.parentElement; if(li.classList.contains('has')) toggle(li); });
- mm.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('n')){e.preventDefault(); toggle(e.target.parentElement);} });
+ function query(n){
+   var w=n.querySelector('.lb').textContent;
+   w=w.replace(/\((?:c\. )?\d{4}[^)]*\)/g,' ').replace(/[“”"«»]/g,'').replace(/\s+/g,' ').trim();
+   if(n.classList.contains('k-lista')) return w+' barroco';
+   var p=n.parentElement.parentElement.closest('li'); var c=p&&p.firstElementChild;
+   var who=(c&&c.classList.contains('k-comp'))?c.querySelector('.lb').textContent:'';
+   return (who+' '+w).trim();
+ }
+ function play(n){
+   var box=n.querySelector('.ls');
+   if(box){ box.hidden=!box.hidden; n.classList.toggle('open',!box.hidden); return; }
+   var q=encodeURIComponent(query(n));
+   box=document.createElement('span'); box.className='ls';
+   [['YouTube','https://www.youtube.com/results?search_query='+q],['Spotify','https://open.spotify.com/search/'+q],['YouTube Music','https://music.youtube.com/search?q='+q]].forEach(function(x){
+     var a=document.createElement('a'); a.href=x[1]; a.target='_blank'; a.rel='noopener'; a.textContent='▶ '+x[0]; box.appendChild(a);
+   });
+   n.appendChild(box); n.classList.add('open');
+ }
+ mm.addEventListener('click',function(e){ if(e.target.closest('a')) return; var n=e.target.closest('.n'); if(!n) return; if(n.classList.contains('play')){play(n);return;} var li=n.parentElement; if(li.classList.contains('has')) toggle(li); });
+ mm.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('n')){e.preventDefault(); if(e.target.classList.contains('play')) play(e.target); else toggle(e.target.parentElement);} });
  function depthOf(li){var d=0,p=li.parentElement;while(p&&p!==mm){if(p.tagName==='LI')d++;p=p.parentElement;}return d;}
  function level(k){ mm.querySelectorAll('li.has').forEach(function(li){ toggle(li, depthOf(li)<k); }); }
  document.querySelectorAll('[data-level]').forEach(function(b){ b.addEventListener('click',function(){ level(+b.dataset.level); }); });
