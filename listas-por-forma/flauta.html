@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flauta de pico y travesera · Listas del barroco</title>
+<meta name="claude:search" content="Listas de reproducción de música barroca (1600–1750) por forma musical e instrumento, en español: concerto grosso, concierto solista, suite, sonata, fuga, chacona y folía, ópera y zarzuela, oratorio y pasión, cantata, música sacra, canto solista, clave, órgano, violín, violonchelo, viola da gamba, laúd y guitarra, flauta, oboe y trompeta. Cada obra con compositor, catálogo y por qué escucharla, con enlaces a YouTube, Spotify y YouTube Music.">
+<meta name="description" content="La flauta de pico fue la flauta del siglo XVII; hacia 1700 la travesera de madera, con su llave, la desplazó en Francia y Alemania. Federico el Grande la tocaba cada noche.">
+<style>
+:root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#c9b79c;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b;--teal:#245e63;--sage:#4f6b3a;--note:#f3ead9;--hl:#ffe08a}
+:root[data-theme=dark]{color-scheme:dark;--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--wine)}
+header.top{padding:18px 20px 8px;max-width:900px;margin:0 auto}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(24px,4vw,34px);margin:0 0 4px;color:var(--wine)}
+.sub1{font-family:Georgia,serif;color:var(--gold);margin:0 0 8px;font-size:17px}
+.intro{margin:6px 0 10px}
+.stats{color:var(--muted);font-size:13px;margin:0 0 6px}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar>*{max-width:900px}
+.bar button,.bar input{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px}
+.bar button{cursor:pointer}
+.bar button:hover{border-color:var(--gold)}
+.bar input{flex:1 1 200px;min-width:160px;max-width:380px}
+main{max-width:900px;margin:0 auto;padding:6px 20px 30px}
+h2{font-family:Georgia,serif;color:var(--gold);font-weight:600;margin:24px 0 8px;font-size:20px;display:flex;gap:10px;align-items:baseline}
+h2 small{font-family:system-ui,sans-serif;font-size:12.5px;color:var(--muted);font-weight:400}
+ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.t{display:grid;grid-template-columns:2.2em 1fr auto;gap:4px 10px;align-items:start;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;cursor:pointer}
+.t:hover{border-color:var(--teal)}
+.t:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.no{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;padding-top:2px;text-align:right}
+.w{font-weight:600}
+.c{display:block;font-size:13px;color:var(--teal)}
+.y{display:block;font-size:13px;color:var(--muted);font-style:italic;line-height:1.35}
+.cat{font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:4px;padding:0 4px;white-space:nowrap;font-size:13px;font-weight:500}
+.pl{font:inherit;border:1px solid var(--line);background:var(--bg);color:var(--teal);border-radius:999px;width:32px;height:32px;cursor:pointer;font-size:12px}
+.t.open .pl{color:var(--wine)}
+.ls{grid-column:2/4;display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ls a{font-size:12.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink);background:var(--bg)}
+.ls a:hover{border-color:var(--wine)}
+.hide{display:none!important}
+.see{margin-top:28px;font-size:14px}
+.see a{display:inline-block;margin:3px 6px 3px 0;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--card)}
+footer{color:var(--muted);font-size:12.5px;padding:0 20px 30px;max-width:900px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.card:hover{border-color:var(--wine)}
+.ct{font-family:Georgia,serif;font-weight:600;font-size:17px;color:var(--wine)}
+.cs{font-size:13px;color:var(--muted)}
+.cm{font-size:12.5px;color:var(--teal)}
+#ok{font-size:13px;color:var(--sage)}
+@media (max-width:600px){main{padding:4px 12px 24px}.t{grid-template-columns:1.8em 1fr auto;padding:8px 10px}}
+</style></head>
+<body><header class="top"><p class="crumb"><a href="index.html">← Todas las listas</a></p>
+<h1>Flauta de pico y travesera</h1><p class="sub1">Del pájaro al rey</p>
+<p class="stats">19 obras · 10 compositores · 2 secciones</p>
+<p class="intro">La flauta de pico fue la flauta del siglo XVII; hacia 1700 la travesera de madera, con su llave, la desplazó en Francia y Alemania. Federico el Grande la tocaba cada noche.</p></header>
+<div class="bar"><input id="q" type="search" placeholder="Buscar compositor, obra o catálogo…" aria-label="Buscar"><button id="cp">Copiar lista</button><span id="ok" role="status"></span></div>
+<main><section><h2>Flauta de pico<small>8 obras</small></h2><ol><li class="t" tabindex="0" data-q="Jacob van Eyck Der Fluyten Lust-hof: Engels Nachtegaeltje"><span class="no">1</span><div><span class="w">Der Fluyten Lust-hof: «Engels Nachtegaeltje»</span><span class="c">Jacob van Eyck (c. 1590–1657) · 1644–1649</span><span class="y">El carillonero ciego de Utrecht variaba canciones.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Friedrich Händel HWV 360"><span class="no">2</span><div><span class="w">Sonata para flauta de pico en sol menor</span> <span class="cat">HWV 360</span><span class="c">Georg Friedrich Händel (1685–1759)</span><span class="y">De las sonatas llamadas op. 1.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Friedrich Händel HWV 362"><span class="no">3</span><div><span class="w">Sonata para flauta de pico en la menor</span> <span class="cat">HWV 362</span><span class="c">Georg Friedrich Händel (1685–1759)</span><span class="y">Lírica y concisa.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Friedrich Händel HWV 365"><span class="no">4</span><div><span class="w">Sonata para flauta de pico en do mayor</span> <span class="cat">HWV 365</span><span class="c">Georg Friedrich Händel (1685–1759)</span><span class="y">Luminosa, con gavota final.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Friedrich Händel HWV 369"><span class="no">5</span><div><span class="w">Sonata para flauta de pico en fa mayor</span> <span class="cat">HWV 369</span><span class="c">Georg Friedrich Händel (1685–1759)</span><span class="y">Muy tocada por estudiantes.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Antonio Vivaldi RV 443"><span class="no">6</span><div><span class="w">Concierto para flautín en do mayor</span> <span class="cat">RV 443</span><span class="c">Antonio Vivaldi (1678–1741) · c. 1730</span><span class="y">Para flautín o flauta sopranino.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Philipp Telemann TWV 55:a2"><span class="no">7</span><div><span class="w">Suite en la menor para flauta de pico y cuerdas</span> <span class="cat">TWV 55:a2</span><span class="c">Georg Philipp Telemann (1681–1767)</span><span class="y">Una suite-concierto de gran variedad.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Philipp Telemann TWV 52:a1"><span class="no">8</span><div><span class="w">Concierto para flauta de pico y viola da gamba</span> <span class="cat">TWV 52:a1</span><span class="c">Georg Philipp Telemann (1681–1767)</span><span class="y">Dos timbres suaves en diálogo.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li></ol></section><section><h2>Flauta travesera<small>11 obras</small></h2><ol><li class="t" tabindex="0" data-q="Jacques-Martin Hotteterre Premier livre de pièces"><span class="no">9</span><div><span class="w">Premier livre de pièces</span><span class="c">Jacques-Martin Hotteterre (1674–1763) · 1708</span><span class="y">Autor del primer método de flauta (1707).</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Joseph Bodin de Boismortier Conciertos para cinco flautas op. 15"><span class="no">10</span><div><span class="w">Conciertos para cinco flautas op. 15</span> <span class="cat">op. 15</span><span class="c">Joseph Bodin de Boismortier (1689–1755) · 1727</span><span class="y">Sin bajo: solo flautas.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Antonio Vivaldi La notte RV 439"><span class="no">11</span><div><span class="w">Concierto «La notte» op. 10 n.º 2</span> <span class="cat">RV 439</span><span class="c">Antonio Vivaldi (1678–1741) · c. 1728</span><span class="y">Fantasmas y sueño nocturno.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Antonio Vivaldi Il gardellino RV 428"><span class="no">12</span><div><span class="w">Concierto «Il gardellino» op. 10 n.º 3</span> <span class="cat">RV 428</span><span class="c">Antonio Vivaldi (1678–1741) · c. 1728</span><span class="y">Trinos de jilguero.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Philipp Telemann 12 fantasías para flauta sola"><span class="no">13</span><div><span class="w">12 fantasías para flauta sola</span> <span class="cat">TWV 40:2–13</span><span class="c">Georg Philipp Telemann (1681–1767) · 1732–33</span><span class="y">Polifonía sugerida con una sola línea.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Sebastian Bach BWV 1013"><span class="no">14</span><div><span class="w">Partita para flauta sola en la menor</span> <span class="cat">BWV 1013</span><span class="c">Johann Sebastian Bach (1685–1750)</span><span class="y">Única obra suya para flauta sola.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Sebastian Bach Sonatas para flauta"><span class="no">15</span><div><span class="w">Sonatas para flauta</span> <span class="cat">BWV 1030–1035</span><span class="c">Johann Sebastian Bach (1685–1750)</span><span class="y">La de si menor BWV 1030 es la más ambiciosa.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Sebastian Bach BWV 1067"><span class="no">16</span><div><span class="w">Suite orquestal n.º 2: Badinerie</span> <span class="cat">BWV 1067</span><span class="c">Johann Sebastian Bach (1685–1750)</span><span class="y">El solo de flauta más famoso de Bach.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Michel Blavet Sonatas para flauta"><span class="no">17</span><div><span class="w">Sonatas para flauta</span><span class="c">Michel Blavet (1700–1768) · 1732</span><span class="y">El gran flautista de París.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Joachim Quantz QV 5"><span class="no">18</span><div><span class="w">Conciertos para flauta</span> <span class="cat">QV 5</span><span class="c">Johann Joachim Quantz (1697–1773)</span><span class="y">Maestro de flauta de Federico el Grande.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Carl Philipp Emanuel Bach Wq 132"><span class="no">19</span><div><span class="w">Sonata para flauta sola en la menor</span> <span class="cat">Wq 132</span><span class="c">Carl Philipp Emanuel Bach (1714–1788) · 1747</span><span class="y">Ya en el estilo sensible.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li></ol></section><p class="see">Ver también: <a href="vientos.html">Oboe, fagot, trompeta y trompa</a><a href="concierto-solista.html">Concierto solista</a><a href="sonata.html">Sonata</a></p></main>
+<footer>Toca una obra o su ▶ para buscarla en YouTube, Spotify o YouTube Music: los enlaces abren la plataforma con el compositor y la obra ya escritos. «Copiar lista» copia la lista en texto para pegarla donde quieras. Fuente: el «Mapa del barroco por escuelas» y comprobaciones de catálogo (24 de diciembre de 2026).</footer><script>
+(function(){
+ var m=document.querySelector('main');
+ function links(t){
+   var box=t.querySelector('.ls');
+   if(box){box.hidden=!box.hidden;t.classList.toggle('open',!box.hidden);return;}
+   var q=encodeURIComponent(t.dataset.q);
+   box=document.createElement('span');box.className='ls';
+   [['YouTube','https://www.youtube.com/results?search_query='+q],['Spotify','https://open.spotify.com/search/'+q],['YouTube Music','https://music.youtube.com/search?q='+q]].forEach(function(x){
+     var a=document.createElement('a');a.href=x[1];a.target='_blank';a.rel='noopener';a.textContent='▶ '+x[0];box.appendChild(a);});
+   t.appendChild(box);t.classList.add('open');
+ }
+ m.addEventListener('click',function(e){if(e.target.closest('a'))return;var t=e.target.closest('.t');if(t)links(t);});
+ m.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('t')){e.preventDefault();links(e.target);}});
+ var q=document.getElementById('q');
+ function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+ if(q)q.addEventListener('input',function(){
+   var v=norm(q.value.trim());
+   m.querySelectorAll('.t').forEach(function(t){t.classList.toggle('hide',!!v&&norm(t.textContent).indexOf(v)<0);});
+   m.querySelectorAll('section').forEach(function(s){s.classList.toggle('hide',!!v&&!s.querySelector('.t:not(.hide)'));});
+ });
+ var cp=document.getElementById('cp');
+ if(cp)cp.addEventListener('click',function(){
+   var out=[document.querySelector('h1').textContent,''];
+   m.querySelectorAll('section').forEach(function(s){out.push('— '+s.querySelector('h2').firstChild.textContent);
+     s.querySelectorAll('.t').forEach(function(t){out.push(t.querySelector('.no').textContent+'. '+t.dataset.q);});out.push('');});
+   var txt=out.join('\n');
+   function done(){var o=document.getElementById('ok');o.textContent='Lista copiada';setTimeout(function(){o.textContent='';},2500);}
+   function show(){var ta=document.getElementById('tx');if(!ta){ta=document.createElement('textarea');ta.id='tx';ta.rows=8;ta.style.cssText='width:100%;margin-top:8px;font:13px/1.4 system-ui;border-radius:10px;padding:8px';ta.setAttribute('aria-label','Lista en texto');m.insertBefore(ta,m.firstChild);}ta.value=txt;ta.focus();ta.select();}
+   try{navigator.clipboard.writeText(txt).then(done,show);}catch(e){show();}
+ });
+})();
+</script></body></html>

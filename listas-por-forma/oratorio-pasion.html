@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oratorio y pasión · Listas del barroco</title>
+<meta name="claude:search" content="Listas de reproducción de música barroca (1600–1750) por forma musical e instrumento, en español: concerto grosso, concierto solista, suite, sonata, fuga, chacona y folía, ópera y zarzuela, oratorio y pasión, cantata, música sacra, canto solista, clave, órgano, violín, violonchelo, viola da gamba, laúd y guitarra, flauta, oboe y trompeta. Cada obra con compositor, catálogo y por qué escucharla, con enlaces a YouTube, Spotify y YouTube Music.">
+<meta name="description" content="El oratorio cuenta una historia, casi siempre bíblica, con solistas, coro y orquesta, pero sin decorados. La pasión narra la muerte de Cristo según un evangelista. Ambas formas lle">
+<style>
+:root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#c9b79c;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b;--teal:#245e63;--sage:#4f6b3a;--note:#f3ead9;--hl:#ffe08a}
+:root[data-theme=dark]{color-scheme:dark;--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--wine)}
+header.top{padding:18px 20px 8px;max-width:900px;margin:0 auto}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(24px,4vw,34px);margin:0 0 4px;color:var(--wine)}
+.sub1{font-family:Georgia,serif;color:var(--gold);margin:0 0 8px;font-size:17px}
+.intro{margin:6px 0 10px}
+.stats{color:var(--muted);font-size:13px;margin:0 0 6px}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar>*{max-width:900px}
+.bar button,.bar input{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px}
+.bar button{cursor:pointer}
+.bar button:hover{border-color:var(--gold)}
+.bar input{flex:1 1 200px;min-width:160px;max-width:380px}
+main{max-width:900px;margin:0 auto;padding:6px 20px 30px}
+h2{font-family:Georgia,serif;color:var(--gold);font-weight:600;margin:24px 0 8px;font-size:20px;display:flex;gap:10px;align-items:baseline}
+h2 small{font-family:system-ui,sans-serif;font-size:12.5px;color:var(--muted);font-weight:400}
+ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.t{display:grid;grid-template-columns:2.2em 1fr auto;gap:4px 10px;align-items:start;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;cursor:pointer}
+.t:hover{border-color:var(--teal)}
+.t:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.no{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;padding-top:2px;text-align:right}
+.w{font-weight:600}
+.c{display:block;font-size:13px;color:var(--teal)}
+.y{display:block;font-size:13px;color:var(--muted);font-style:italic;line-height:1.35}
+.cat{font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:4px;padding:0 4px;white-space:nowrap;font-size:13px;font-weight:500}
+.pl{font:inherit;border:1px solid var(--line);background:var(--bg);color:var(--teal);border-radius:999px;width:32px;height:32px;cursor:pointer;font-size:12px}
+.t.open .pl{color:var(--wine)}
+.ls{grid-column:2/4;display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ls a{font-size:12.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink);background:var(--bg)}
+.ls a:hover{border-color:var(--wine)}
+.hide{display:none!important}
+.see{margin-top:28px;font-size:14px}
+.see a{display:inline-block;margin:3px 6px 3px 0;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--card)}
+footer{color:var(--muted);font-size:12.5px;padding:0 20px 30px;max-width:900px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.card:hover{border-color:var(--wine)}
+.ct{font-family:Georgia,serif;font-weight:600;font-size:17px;color:var(--wine)}
+.cs{font-size:13px;color:var(--muted)}
+.cm{font-size:12.5px;color:var(--teal)}
+#ok{font-size:13px;color:var(--sage)}
+@media (max-width:600px){main{padding:4px 12px 24px}.t{grid-template-columns:1.8em 1fr auto;padding:8px 10px}}
+</style></head>
+<body><header class="top"><p class="crumb"><a href="index.html">← Todas las listas</a></p>
+<h1>Oratorio y pasión</h1><p class="sub1">Drama sagrado sin escena</p>
+<p class="stats">23 obras · 11 compositores · 4 secciones</p>
+<p class="intro">El oratorio cuenta una historia, casi siempre bíblica, con solistas, coro y orquesta, pero sin decorados. La pasión narra la muerte de Cristo según un evangelista. Ambas formas llenaron las iglesias y, con Händel, los teatros.</p></header>
+<div class="bar"><input id="q" type="search" placeholder="Buscar compositor, obra o catálogo…" aria-label="Buscar"><button id="cp">Copiar lista</button><span id="ok" role="status"></span></div>
+<main><section><h2>Italia, donde nació<small>5 obras</small></h2><ol><li class="t" tabindex="0" data-q="Emilio de&#x27; Cavalieri Rappresentatione di Anima, et di Corpo"><span class="no">1</span><div><span class="w">Rappresentatione di Anima, et di Corpo</span><span class="c">Emilio de&#x27; Cavalieri (c. 1550–1602) · 1600</span><span class="y">Alegoría que anuncia el oratorio.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Giacomo Carissimi Jephte"><span class="no">2</span><div><span class="w">Jephte</span><span class="c">Giacomo Carissimi (1605–1674) · c. 1648</span><span class="y">El lamento de la hija de Jefté marcó a generaciones.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Alessandro Stradella San Giovanni Battista"><span class="no">3</span><div><span class="w">San Giovanni Battista</span><span class="c">Alessandro Stradella (1639–1682) · 1675</span><span class="y">Salomé y Herodes en oratorio.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Alessandro Scarlatti Il primo omicidio"><span class="no">4</span><div><span class="w">Il primo omicidio</span><span class="c">Alessandro Scarlatti (1660–1725) · 1707</span><span class="y">Caín y Abel, con un Dios que canta.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Antonio Vivaldi Juditha triumphans RV 644"><span class="no">5</span><div><span class="w">Juditha triumphans</span> <span class="cat">RV 644</span><span class="c">Antonio Vivaldi (1678–1741) · 1716</span><span class="y">Oratorio militar para las niñas del Ospedale della Pietà.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li></ol></section><section><h2>Alemania<small>9 obras</small></h2><ol><li class="t" tabindex="0" data-q="Heinrich Schütz Historia del nacimiento de Jesucristo SWV 435"><span class="no">6</span><div><span class="w">Historia del nacimiento de Jesucristo</span> <span class="cat">SWV 435</span><span class="c">Heinrich Schütz (1585–1672) · 1664</span><span class="y">Oratorio de Navidad con un Evangelista narrador.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Heinrich Schütz Las siete palabras de Cristo en la cruz SWV 478"><span class="no">7</span><div><span class="w">Las siete palabras de Cristo en la cruz</span> <span class="cat">SWV 478</span><span class="c">Heinrich Schütz (1585–1672)</span><span class="y">Meditación breve e intensa.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Heinrich Schütz Pasión según san Mateo SWV 479"><span class="no">8</span><div><span class="w">Pasión según san Mateo</span> <span class="cat">SWV 479</span><span class="c">Heinrich Schütz (1585–1672) · 1666</span><span class="y">Pasión austera, sin instrumentos.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Philipp Telemann Brockes-Passion TWV 5:1"><span class="no">9</span><div><span class="w">Brockes-Passion</span> <span class="cat">TWV 5:1</span><span class="c">Georg Philipp Telemann (1681–1767) · 1716</span><span class="y">Sobre el libreto poético de Brockes, como Händel y Keiser.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Sebastian Bach Pasión según san Juan BWV 245"><span class="no">10</span><div><span class="w">Pasión según san Juan</span> <span class="cat">BWV 245</span><span class="c">Johann Sebastian Bach (1685–1750) · 1724</span><span class="y">Dramática y directa.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Sebastian Bach Pasión según san Mateo BWV 244"><span class="no">11</span><div><span class="w">Pasión según san Mateo</span> <span class="cat">BWV 244</span><span class="c">Johann Sebastian Bach (1685–1750) · 1727</span><span class="y">Doble coro y doble orquesta; obra monumental.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Sebastian Bach Oratorio de Navidad BWV 248"><span class="no">12</span><div><span class="w">Oratorio de Navidad</span> <span class="cat">BWV 248</span><span class="c">Johann Sebastian Bach (1685–1750) · 1734</span><span class="y">Seis cantatas para las fiestas de Navidad.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Johann Sebastian Bach Oratorio de Pascua BWV 249"><span class="no">13</span><div><span class="w">Oratorio de Pascua</span> <span class="cat">BWV 249</span><span class="c">Johann Sebastian Bach (1685–1750) · 1725</span><span class="y">Fiesta con trompetas.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Jan Dismas Zelenka Il serpente di bronzo ZWV 61"><span class="no">14</span><div><span class="w">Il serpente di bronzo</span> <span class="cat">ZWV 61</span><span class="c">Jan Dismas Zelenka (1679–1745) · 1730</span><span class="y">Oratorio de Dresde, de armonía audaz.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li></ol></section><section><h2>Francia<small>1 obras</small></h2><ol><li class="t" tabindex="0" data-q="Marc-Antoine Charpentier Le reniement de Saint Pierre H 424"><span class="no">15</span><div><span class="w">Le reniement de Saint Pierre</span> <span class="cat">H 424</span><span class="c">Marc-Antoine Charpentier (1643–1704)</span><span class="y">La negación de Pedro, de gran intimidad.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li></ol></section><section><h2>Händel en Londres<small>8 obras</small></h2><ol><li class="t" tabindex="0" data-q="Georg Friedrich Händel Il trionfo del Tempo e del Disinganno HWV 46a"><span class="no">16</span><div><span class="w">Il trionfo del Tempo e del Disinganno</span> <span class="cat">HWV 46a</span><span class="c">Georg Friedrich Händel (1685–1759) · 1707</span><span class="y">Alegoría escrita en Roma.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Friedrich Händel La resurrezione HWV 47"><span class="no">17</span><div><span class="w">La resurrezione</span> <span class="cat">HWV 47</span><span class="c">Georg Friedrich Händel (1685–1759) · 1708</span><span class="y">Estreno romano con Corelli de concertino.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Friedrich Händel Saul HWV 53"><span class="no">18</span><div><span class="w">Saul</span> <span class="cat">HWV 53</span><span class="c">Georg Friedrich Händel (1685–1759) · 1739</span><span class="y">Celos del rey y la Marcha fúnebre.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Friedrich Händel Israel in Egypt HWV 54"><span class="no">19</span><div><span class="w">Israel in Egypt</span> <span class="cat">HWV 54</span><span class="c">Georg Friedrich Händel (1685–1759) · 1739</span><span class="y">Las plagas de Egipto en coros.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Handel Messiah"><span class="no">20</span><div><span class="w">El Mesías</span> <span class="cat">HWV 56</span><span class="c">Georg Friedrich Händel (1685–1759) · 1742</span><span class="y">Estrenado en Dublín; el «Aleluya» es universal.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Friedrich Händel Judas Maccabaeus HWV 63"><span class="no">21</span><div><span class="w">Judas Maccabaeus</span> <span class="cat">HWV 63</span><span class="c">Georg Friedrich Händel (1685–1759) · 1747</span><span class="y">Incluye «See, the conqu&#x27;ring hero comes».</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Friedrich Händel Solomon HWV 67"><span class="no">22</span><div><span class="w">Solomon: Llegada de la reina de Saba</span> <span class="cat">HWV 67</span><span class="c">Georg Friedrich Händel (1685–1759) · 1749</span><span class="y">Una sinfonía breve muy famosa.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li><li class="t" tabindex="0" data-q="Georg Friedrich Händel Jephtha HWV 70"><span class="no">23</span><div><span class="w">Jephtha</span> <span class="cat">HWV 70</span><span class="c">Georg Friedrich Händel (1685–1759) · 1752</span><span class="y">Su último oratorio.</span></div><button class="pl" aria-label="Escuchar" tabindex="-1">▶</button></li></ol></section><p class="see">Ver también: <a href="musica-sacra.html">Música sacra</a><a href="cantata.html">Cantata</a><a href="opera.html">Ópera</a></p></main>
+<footer>Toca una obra o su ▶ para buscarla en YouTube, Spotify o YouTube Music: los enlaces abren la plataforma con el compositor y la obra ya escritos. «Copiar lista» copia la lista en texto para pegarla donde quieras. Fuente: el «Mapa del barroco por escuelas» y comprobaciones de catálogo (24 de diciembre de 2026).</footer><script>
+(function(){
+ var m=document.querySelector('main');
+ function links(t){
+   var box=t.querySelector('.ls');
+   if(box){box.hidden=!box.hidden;t.classList.toggle('open',!box.hidden);return;}
+   var q=encodeURIComponent(t.dataset.q);
+   box=document.createElement('span');box.className='ls';
+   [['YouTube','https://www.youtube.com/results?search_query='+q],['Spotify','https://open.spotify.com/search/'+q],['YouTube Music','https://music.youtube.com/search?q='+q]].forEach(function(x){
+     var a=document.createElement('a');a.href=x[1];a.target='_blank';a.rel='noopener';a.textContent='▶ '+x[0];box.appendChild(a);});
+   t.appendChild(box);t.classList.add('open');
+ }
+ m.addEventListener('click',function(e){if(e.target.closest('a'))return;var t=e.target.closest('.t');if(t)links(t);});
+ m.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('t')){e.preventDefault();links(e.target);}});
+ var q=document.getElementById('q');
+ function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+ if(q)q.addEventListener('input',function(){
+   var v=norm(q.value.trim());
+   m.querySelectorAll('.t').forEach(function(t){t.classList.toggle('hide',!!v&&norm(t.textContent).indexOf(v)<0);});
+   m.querySelectorAll('section').forEach(function(s){s.classList.toggle('hide',!!v&&!s.querySelector('.t:not(.hide)'));});
+ });
+ var cp=document.getElementById('cp');
+ if(cp)cp.addEventListener('click',function(){
+   var out=[document.querySelector('h1').textContent,''];
+   m.querySelectorAll('section').forEach(function(s){out.push('— '+s.querySelector('h2').firstChild.textContent);
+     s.querySelectorAll('.t').forEach(function(t){out.push(t.querySelector('.no').textContent+'. '+t.dataset.q);});out.push('');});
+   var txt=out.join('\n');
+   function done(){var o=document.getElementById('ok');o.textContent='Lista copiada';setTimeout(function(){o.textContent='';},2500);}
+   function show(){var ta=document.getElementById('tx');if(!ta){ta=document.createElement('textarea');ta.id='tx';ta.rows=8;ta.style.cssText='width:100%;margin-top:8px;font:13px/1.4 system-ui;border-radius:10px;padding:8px';ta.setAttribute('aria-label','Lista en texto');m.insertBefore(ta,m.firstChild);}ta.value=txt;ta.focus();ta.select();}
+   try{navigator.clipboard.writeText(txt).then(done,show);}catch(e){show();}
+ });
+})();
+</script></body></html>
