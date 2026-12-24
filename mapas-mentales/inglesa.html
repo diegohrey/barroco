@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escuela inglesa · Mapas mentales del barroco</title>
+<meta name="claude:search" content="Mapas mentales interactivos de la música barroca (1600–1750) por escuela: italiana, francesa, alemana, inglesa, ibérica, hispanoamericana, neerlandesa, centroeuropea, compositoras e ideas de listas de reproducción. Cada mapa abre de la escuela a sus ramas, compositores con fechas y obras clave con número de catálogo, con enlaces para escuchar cada obra. Nodos plegables, búsqueda y vista de árbol en el teléfono.">
+<meta name="description" content="Inglaterra tiene un barroco en tres actos: el consort de violas y la masque de la corte Estuardo (antes de 1642), la Restauración de 1660 con Purcell y la semi-ópera, y el Londres ">
+<style>
+:root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#c9b79c;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b;--teal:#245e63;--sage:#4f6b3a;--note:#f3ead9;--hl:#ffe08a}
+:root[data-theme=dark]{color-scheme:dark;--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}
+:root[data-theme=light]{color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--wine)}
+header.top{padding:18px 20px 8px;max-width:1100px}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(24px,4vw,34px);margin:0 0 6px;color:var(--wine)}
+.intro{max-width:780px;color:var(--ink);margin:6px 0 10px}
+.stats{color:var(--muted);font-size:13px;margin:0 0 6px}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar button,.bar input{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px}
+.bar button{cursor:pointer}
+.bar button:hover{border-color:var(--gold)}
+.bar input{flex:1 1 200px;min-width:160px;max-width:340px}
+.bar .lvl{display:flex;gap:4px}
+.wrap{overflow:auto;padding:20px 20px 40px}
+.mm{min-width:max-content}
+.mm ul{list-style:none;margin:0;padding:0 0 0 26px;position:relative;display:flex;flex-direction:column;justify-content:center}
+.mm>ul{padding-left:0}
+.mm li{position:relative;display:flex;align-items:center;padding:3px 0 3px 18px}
+.mm>ul>li{padding-left:0}
+.mm li::before{content:"";position:absolute;left:0;top:50%;width:18px;border-top:2px solid var(--line)}
+.mm li::after{content:"";position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--line)}
+.mm li:first-child::after{top:50%}
+.mm li:last-child::after{bottom:50%}
+.mm li:only-child::after{display:none}
+.mm>ul>li::before,.mm>ul>li::after{display:none}
+.mm ul ul::before{content:"";position:absolute;left:0;top:50%;width:26px;border-top:2px solid var(--line)}
+.n{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:6px 12px;max-width:340px;display:flex;flex-direction:column;gap:2px}
+.has>.n{cursor:pointer;padding-right:30px}
+.has>.n:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lb{font-weight:600}
+.sb{font-size:12.5px;color:var(--muted)}
+.ds{font-size:12.5px;color:var(--muted);font-style:italic;line-height:1.35}
+.tg{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:16px;height:16px;border-radius:50%;background:var(--line);color:var(--card);font-size:12px;line-height:16px;text-align:center;font-weight:700}
+.tg::before{content:"−"}
+li.closed>.n .tg::before{content:"+"}
+li.closed>ul{display:none}
+.k-root{background:#7a1f2b;border-color:#7a1f2b;color:#fff;font-family:Georgia,serif;font-size:20px;padding:12px 36px 12px 18px;border-radius:16px}
+.k-root .sb{color:#f5dfe2;font-family:system-ui,sans-serif}
+.k-root .tg{background:#f5dfe2;color:#7a1f2b}
+.k-sub{border-color:var(--gold);border-width:2px}
+.k-sub .lb{color:var(--gold)}
+.k-comp{border-color:var(--teal)}
+.k-comp .lb{color:var(--teal)}
+.k-obra{font-size:13.5px;border-radius:8px;padding:4px 10px;max-width:360px}
+.k-obra .lb{font-weight:500}
+.k-nota{background:var(--note);border-style:dashed;font-size:13px;max-width:360px}
+.k-nota .lb{font-weight:400}
+.k-lista{border-color:var(--sage)}
+.k-lista .lb{color:var(--sage)}
+.cat{font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:4px;padding:0 3px;white-space:nowrap}
+.hit>.n{background:var(--hl)!important;color:var(--ink)!important}
+.dim>.n{opacity:.35}
+.play{cursor:pointer;padding-right:30px}
+.play::after{content:"▶";position:absolute;right:9px;top:50%;transform:translateY(-50%);font-size:10px;color:var(--teal);opacity:.75}
+.play.open::after{content:"✕"}
+.play:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ls{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.ls a{font-size:12.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink);background:var(--bg)}
+.ls a:hover{border-color:var(--wine)}
+footer{color:var(--muted);font-size:12.5px;padding:0 20px 30px;max-width:900px}
+@media (max-width:720px){
+ .wrap{padding:12px}
+ .mm{min-width:0}
+ .mm ul{padding-left:14px;display:block}
+ .mm>ul{padding-left:0}
+ .mm li{display:block;padding:4px 0 4px 14px}
+ .mm li::before{top:20px;width:12px}
+ .mm li::after{top:0;bottom:0}
+ .mm li:first-child::after{top:0}
+ .mm li:last-child::after{bottom:auto;height:20px}
+ .mm li:only-child::after{display:block;bottom:auto;height:20px}
+ .mm ul ul::before{display:none}
+ .mm ul ul{margin-top:2px}
+ .n,.k-obra,.k-nota{max-width:none}
+ .k-root{font-size:18px}
+}
+</style></head>
+<body><header class="top"><p class="crumb"><a href="index.html">← Todos los mapas</a></p>
+<h1>Escuela inglesa</h1><p class="stats">22 compositores · 42 obras y colecciones</p><p class="intro">Inglaterra tiene un barroco en tres actos: el consort de violas y la masque de la corte Estuardo (antes de 1642), la Restauración de 1660 con Purcell y la semi-ópera, y el Londres de Händel, con la ópera italiana y después el oratorio en inglés. Rasgos propios: el bajo obstinado (ground), el anthem para coro y la música de teatro.</p></header>
+<div class="bar"><span class='lvl'><button data-level='1'>Solo ramas</button><button data-level='2'>Nivel 2</button><button data-level='3'>Nivel 3</button></span><button id='all'>Expandir todo</button><input id="q" type="search" placeholder="Buscar compositor u obra…" aria-label="Buscar"></div>
+<div class="wrap"><div class="mm" data-start="2"><ul><li class="has"><div class="n k-root d0" role="button" tabindex="0" aria-expanded="true"><span class="lb">Escuela inglesa</span><span class="sb">Inglaterra</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-sub d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Temprano (1600–1660): consort y masque</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">John Dowland</span><span class="sb">1563–1626</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Lachrimae, or Seaven Teares (1604)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">“Flow, my tears”</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">libros de canciones con laúd (1597–1612)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Thomas Tomkins</span><span class="sb">1572–1656</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Musica Deo sacra (1668)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">“When David heard”</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">John Coprario</span><span class="sb">c. 1575–1626</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Fantasías suite para violín, viola da gamba y órgano</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Orlando Gibbons</span><span class="sb">1583–1625</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">“This is the record of John”</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">“The silver swan”</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">fantasías para violas</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">John Jenkins</span><span class="sb">1592–1678</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Fantasías para consort de violas</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Henry Lawes</span><span class="sb">1596–1662</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Canciones para la masque Comus (1634)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">William Lawes</span><span class="sb">1602–1645</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">The Royall Consort</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Consort setts para violas y órgano</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Christopher Simpson</span><span class="sb">c. 1605–1669</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">The Division-Violist (1659)</span></div></li></ul></li></ul></li><li class="has"><div class="n k-sub d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Medio (1660–1700): la Restauración y Purcell</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Matthew Locke</span><span class="sb">c. 1622–1677</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Music for His Majesty’s Sagbutts and Cornetts (1661)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">música para The Tempest (1674)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Psyche (1675)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Pelham Humfrey</span><span class="sb">1647–1674</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Anthems para la Capilla Real</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">John Blow</span><span class="sb">1649–1708</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Venus and Adonis (c. 1683)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Ode on the Death of Mr. Henry Purcell (1696)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Henry Purcell</span><span class="sb">1659–1695</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Dido and Aeneas <span class="cat">Z 626</span> (c. 1689)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">King Arthur <span class="cat">Z 628</span> (1691)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">The Fairy Queen <span class="cat">Z 629</span> (1692)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Come, ye sons of art <span class="cat">Z 323</span> (1694)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Music for the Funeral of Queen Mary <span class="cat">Z 860</span> (1695)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">John Eccles</span><span class="sb">1668–1735</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Semele (1707)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">música de teatro</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Jeremiah Clarke</span><span class="sb">c. 1674–1707</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Prince of Denmark’s March, conocida como “Trumpet Voluntary”</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">William Croft</span><span class="sb">1678–1727</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Burial Sentences (1724)</span></div></li></ul></li></ul></li><li class="has"><div class="n k-sub d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Tardío (1700–1760): el Londres de Händel</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Johann Christoph Pepusch</span><span class="sb">1667–1752</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Arreglos de The Beggar’s Opera (1728)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Georg Friedrich Händel</span><span class="sb">1685–1759</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">El Mesías <span class="cat">HWV 56</span> (1742)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Música acuática <span class="cat">HWV 348–350</span> (1717)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Música para los reales fuegos de artificio <span class="cat">HWV 351</span> (1749)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Giulio Cesare in Egitto <span class="cat">HWV 17</span> (1724)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Zadok the Priest <span class="cat">HWV 258</span> (1727)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Maurice Greene</span><span class="sb">1696–1755</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Forty Select Anthems (1743)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Charles Avison</span><span class="sb">1709–1770</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">12 Concerti grossi sobre sonatas de Domenico Scarlatti (1744)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Thomas Arne</span><span class="sb">1710–1778</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">“Rule, Britannia!” en Alfred (1740)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Artaxerxes (1762)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">William Boyce</span><span class="sb">1711–1779</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Eight Symphonies (1760)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Solomon (1742)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">John Stanley</span><span class="sb">1712–1786</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Voluntaries para órgano (1748–1754)</span></div></li></ul></li><li class="leaf"><div class="n k-nota d2"><span class="lb">De Händel también merecen lista propia: Rinaldo <span class="cat">HWV 7</span> (1711), Alcina <span class="cat">HWV 34</span> (1735), Israel in Egypt <span class="cat">HWV 54</span> (1739), Concerti grossi <span class="cat">op. 6</span> <span class="cat">HWV 319–330</span> y Conciertos para órgano <span class="cat">op. 4</span>. Francesco Geminiani hizo en Londres buena parte de su carrera (ver escuela italiana).</span></div></li></ul></li></ul></li></ul></div></div>
+<footer>Basado en el “Mapa del barroco por escuelas” (24 de diciembre de 2026). Toca un nodo para abrirlo o cerrarlo, y toca una obra (▶) para buscarla en YouTube, Spotify o YouTube Music. Los enlaces son búsquedas: abren la plataforma con el compositor y la obra ya escritos. Los números de catálogo van resaltados.</footer><script>
+(function(){
+ var mm=document.querySelector('.mm');
+ function toggle(li,open){ if(open===undefined) open=li.classList.contains('closed'); li.classList.toggle('closed',!open); var n=li.firstElementChild; if(n) n.setAttribute('aria-expanded',open?'true':'false'); }
+ function query(n){
+   var w=n.querySelector('.lb').textContent;
+   w=w.replace(/\((?:c\. )?\d{4}[^)]*\)/g,' ').replace(/[“”"«»]/g,'').replace(/\s+/g,' ').trim();
+   if(n.classList.contains('k-lista')) return w+' barroco';
+   var p=n.parentElement.parentElement.closest('li'); var c=p&&p.firstElementChild;
+   var who=(c&&c.classList.contains('k-comp'))?c.querySelector('.lb').textContent:'';
+   return (who+' '+w).trim();
+ }
+ function play(n){
+   var box=n.querySelector('.ls');
+   if(box){ box.hidden=!box.hidden; n.classList.toggle('open',!box.hidden); return; }
+   var q=encodeURIComponent(query(n));
+   box=document.createElement('span'); box.className='ls';
+   [['YouTube','https://www.youtube.com/results?search_query='+q],['Spotify','https://open.spotify.com/search/'+q],['YouTube Music','https://music.youtube.com/search?q='+q]].forEach(function(x){
+     var a=document.createElement('a'); a.href=x[1]; a.target='_blank'; a.rel='noopener'; a.textContent='▶ '+x[0]; box.appendChild(a);
+   });
+   n.appendChild(box); n.classList.add('open');
+ }
+ mm.addEventListener('click',function(e){ if(e.target.closest('a')) return; var n=e.target.closest('.n'); if(!n) return; if(n.classList.contains('play')){play(n);return;} var li=n.parentElement; if(li.classList.contains('has')) toggle(li); });
+ mm.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('n')){e.preventDefault(); if(e.target.classList.contains('play')) play(e.target); else toggle(e.target.parentElement);} });
+ function depthOf(li){var d=0,p=li.parentElement;while(p&&p!==mm){if(p.tagName==='LI')d++;p=p.parentElement;}return d;}
+ function level(k){ mm.querySelectorAll('li.has').forEach(function(li){ toggle(li, depthOf(li)<k); }); }
+ document.querySelectorAll('[data-level]').forEach(function(b){ b.addEventListener('click',function(){ level(+b.dataset.level); }); });
+ var all=document.getElementById('all'); if(all) all.addEventListener('click',function(){level(99);});
+ var start=+(mm.dataset.start||2); level(start);
+ var q=document.getElementById('q');
+ function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+ if(q) q.addEventListener('input',function(){
+   var t=norm(q.value.trim()); var lis=mm.querySelectorAll('li');
+   lis.forEach(function(li){li.classList.remove('hit','dim');});
+   if(!t){ level(start); return; }
+   level(0); var any=false;
+   lis.forEach(function(li){ var n=li.firstElementChild; if(norm(n.textContent).indexOf(t)>=0){ any=true; li.classList.add('hit'); var p=li.parentElement; while(p&&p!==mm){ if(p.tagName==='LI') toggle(p,true); p=p.parentElement; } } });
+   lis.forEach(function(li){ if(!li.classList.contains('hit') && !li.querySelector('.hit')) li.classList.add('dim'); });
+ });
+})();
+</script></body></html>

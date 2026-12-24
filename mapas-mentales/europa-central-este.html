@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Europa central y del este · Mapas mentales del barroco</title>
+<meta name="claude:search" content="Mapas mentales interactivos de la música barroca (1600–1750) por escuela: italiana, francesa, alemana, inglesa, ibérica, hispanoamericana, neerlandesa, centroeuropea, compositoras e ideas de listas de reproducción. Cada mapa abre de la escuela a sus ramas, compositores con fechas y obras clave con número de catálogo, con enlaces para escuchar cada obra. Nodos plegables, búsqueda y vista de árbol en el teléfono.">
+<meta name="description" content="Bohemia, Moravia, Polonia, Hungría y el mundo eslavo oriental recibieron el estilo italiano por las cortes (Viena, Cracovia, Varsovia, Dresde) y por los obispos y nobles, y lo mezc">
+<style>
+:root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#c9b79c;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b;--teal:#245e63;--sage:#4f6b3a;--note:#f3ead9;--hl:#ffe08a}
+:root[data-theme=dark]{color-scheme:dark;--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}
+:root[data-theme=light]{color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--wine)}
+header.top{padding:18px 20px 8px;max-width:1100px}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(24px,4vw,34px);margin:0 0 6px;color:var(--wine)}
+.intro{max-width:780px;color:var(--ink);margin:6px 0 10px}
+.stats{color:var(--muted);font-size:13px;margin:0 0 6px}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar button,.bar input{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px}
+.bar button{cursor:pointer}
+.bar button:hover{border-color:var(--gold)}
+.bar input{flex:1 1 200px;min-width:160px;max-width:340px}
+.bar .lvl{display:flex;gap:4px}
+.wrap{overflow:auto;padding:20px 20px 40px}
+.mm{min-width:max-content}
+.mm ul{list-style:none;margin:0;padding:0 0 0 26px;position:relative;display:flex;flex-direction:column;justify-content:center}
+.mm>ul{padding-left:0}
+.mm li{position:relative;display:flex;align-items:center;padding:3px 0 3px 18px}
+.mm>ul>li{padding-left:0}
+.mm li::before{content:"";position:absolute;left:0;top:50%;width:18px;border-top:2px solid var(--line)}
+.mm li::after{content:"";position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--line)}
+.mm li:first-child::after{top:50%}
+.mm li:last-child::after{bottom:50%}
+.mm li:only-child::after{display:none}
+.mm>ul>li::before,.mm>ul>li::after{display:none}
+.mm ul ul::before{content:"";position:absolute;left:0;top:50%;width:26px;border-top:2px solid var(--line)}
+.n{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:6px 12px;max-width:340px;display:flex;flex-direction:column;gap:2px}
+.has>.n{cursor:pointer;padding-right:30px}
+.has>.n:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lb{font-weight:600}
+.sb{font-size:12.5px;color:var(--muted)}
+.ds{font-size:12.5px;color:var(--muted);font-style:italic;line-height:1.35}
+.tg{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:16px;height:16px;border-radius:50%;background:var(--line);color:var(--card);font-size:12px;line-height:16px;text-align:center;font-weight:700}
+.tg::before{content:"−"}
+li.closed>.n .tg::before{content:"+"}
+li.closed>ul{display:none}
+.k-root{background:#7a1f2b;border-color:#7a1f2b;color:#fff;font-family:Georgia,serif;font-size:20px;padding:12px 36px 12px 18px;border-radius:16px}
+.k-root .sb{color:#f5dfe2;font-family:system-ui,sans-serif}
+.k-root .tg{background:#f5dfe2;color:#7a1f2b}
+.k-sub{border-color:var(--gold);border-width:2px}
+.k-sub .lb{color:var(--gold)}
+.k-comp{border-color:var(--teal)}
+.k-comp .lb{color:var(--teal)}
+.k-obra{font-size:13.5px;border-radius:8px;padding:4px 10px;max-width:360px}
+.k-obra .lb{font-weight:500}
+.k-nota{background:var(--note);border-style:dashed;font-size:13px;max-width:360px}
+.k-nota .lb{font-weight:400}
+.k-lista{border-color:var(--sage)}
+.k-lista .lb{color:var(--sage)}
+.cat{font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:4px;padding:0 3px;white-space:nowrap}
+.hit>.n{background:var(--hl)!important;color:var(--ink)!important}
+.dim>.n{opacity:.35}
+.play{cursor:pointer;padding-right:30px}
+.play::after{content:"▶";position:absolute;right:9px;top:50%;transform:translateY(-50%);font-size:10px;color:var(--teal);opacity:.75}
+.play.open::after{content:"✕"}
+.play:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ls{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.ls a{font-size:12.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink);background:var(--bg)}
+.ls a:hover{border-color:var(--wine)}
+footer{color:var(--muted);font-size:12.5px;padding:0 20px 30px;max-width:900px}
+@media (max-width:720px){
+ .wrap{padding:12px}
+ .mm{min-width:0}
+ .mm ul{padding-left:14px;display:block}
+ .mm>ul{padding-left:0}
+ .mm li{display:block;padding:4px 0 4px 14px}
+ .mm li::before{top:20px;width:12px}
+ .mm li::after{top:0;bottom:0}
+ .mm li:first-child::after{top:0}
+ .mm li:last-child::after{bottom:auto;height:20px}
+ .mm li:only-child::after{display:block;bottom:auto;height:20px}
+ .mm ul ul::before{display:none}
+ .mm ul ul{margin-top:2px}
+ .n,.k-obra,.k-nota{max-width:none}
+ .k-root{font-size:18px}
+}
+</style></head>
+<body><header class="top"><p class="crumb"><a href="index.html">← Todos los mapas</a></p>
+<h1>Europa central y del este</h1><p class="stats">16 compositores · 35 obras y colecciones</p><p class="intro">Bohemia, Moravia, Polonia, Hungría y el mundo eslavo oriental recibieron el estilo italiano por las cortes (Viena, Cracovia, Varsovia, Dresde) y por los obispos y nobles, y lo mezclaron con canto popular y tradición litúrgica propia. En Moscú y Kiev el barroco llega como canto coral a varias voces (partesnoe penie), sin instrumentos.</p></header>
+<div class="bar"><span class='lvl'><button data-level='1'>Solo ramas</button><button data-level='2'>Nivel 2</button><button data-level='3'>Nivel 3</button></span><button id='all'>Expandir todo</button><input id="q" type="search" placeholder="Buscar compositor u obra…" aria-label="Buscar"></div>
+<div class="wrap"><div class="mm" data-start="2"><ul><li class="has"><div class="n k-root d0" role="button" tabindex="0" aria-expanded="true"><span class="lb">Europa central y del este</span><span class="sb">Bohemia, Polonia, Hungría, Rusia</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-sub d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Bohemia y Moravia</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Adam Václav Michna z Otradovic</span><span class="sb">c. 1600–1676</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Česká mariánská muzika (1647)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Loutna česká (1653)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Svatoroční muzika (1661)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Pavel Josef Vejvanovský</span><span class="sb">c. 1635–1693</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Serenada</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Sonata vespertina</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">música con trompetas para Kroměříž</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Jan Dismas Zelenka</span><span class="sb">1679–1745</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Missa Dei Patris <span class="cat">ZWV 19</span></span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Missa votiva <span class="cat">ZWV 18</span></span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Lamentationes Jeremiae Prophetae <span class="cat">ZWV 53</span></span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Sonatas en trío <span class="cat">ZWV 181</span></span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Hipocondrie à 7 <span class="cat">ZWV 187</span></span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Bohuslav Matěj Černohorský</span><span class="sb">1684–1742</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Tocata en do mayor</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Fuga en la menor para órgano</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Jan Josef Ignác Brentner</span><span class="sb">1689–1742</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Horae pomeridianae (1720)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">František Tůma</span><span class="sb">1704–1774</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Stabat Mater</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Partitas para cuerdas</span></div></li></ul></li><li class="leaf"><div class="n k-nota d2"><span class="lb">Biber nació en Bohemia (Wartenberg) y Zelenka hizo su carrera en Dresde; los dos aparecen también en la escuela alemana y austriaca.</span></div></li></ul></li><li class="has"><div class="n k-sub d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Polonia</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Mikołaj Zieleński</span><span class="sb">fl. 1611</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Offertoria et Communiones totius anni (1611)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Adam Jarzębski</span><span class="sb">c. 1590–c. 1648</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Canzoni e concerti (1627), con “Tamburetta” y “Nova casa”</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Marcin Mielczewski</span><span class="sb">c. 1600–1651</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Canzona prima a 2</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Deus in nomine tuo</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Vesperae dominicales</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Bartłomiej Pękiel</span><span class="sb">?–c. 1670</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Missa pulcherrima</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Audite mortales (diálogo)</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Grzegorz Gerwazy Gorczycki</span><span class="sb">c. 1666–1734</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Completorium (1732)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Missa paschalis</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Illuxit sol</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Stanisław Sylwester Szarzyński</span><span class="sb">fl. 1692–1713</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Sonata a 2 violini con basso</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Jesu spes mea</span></div></li></ul></li></ul></li><li class="has"><div class="n k-sub d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Hungría y Eslovaquia</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Pál Esterházy</span><span class="sb">1635–1713</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Harmonia caelestis (1711), 55 cantatas sacras</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Johann Sigismund Kusser</span><span class="sb">1660–1727</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Composition de musique suivant la méthode française (1682), nacido en Pozsony (Bratislava)</span></div></li></ul></li></ul></li><li class="has"><div class="n k-sub d1" role="button" tabindex="0" aria-expanded="true"><span class="lb">Rusia y Ucrania</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Nikolai Diletsky</span><span class="sb">c. 1630–después de 1680</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Gramática musical (1677, revisada 1679)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Canon de la Resurrección a 8</span></div></li></ul></li><li class="has"><div class="n k-comp d2" role="button" tabindex="0" aria-expanded="true"><span class="lb">Vasily Titov</span><span class="sb">c. 1650–c. 1715</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">Salterio rimado (sobre textos de Simeón de Pólatsk)</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">conciertos corales a 8, 12 y 24 voces</span></div></li><li class="leaf"><div class="n k-obra d3 play" tabindex="0" title="Toca para escuchar"><span class="lb">“Mnogaya leta”</span></div></li></ul></li></ul></li></ul></li></ul></div></div>
+<footer>Basado en el “Mapa del barroco por escuelas” (24 de diciembre de 2026). Toca un nodo para abrirlo o cerrarlo, y toca una obra (▶) para buscarla en YouTube, Spotify o YouTube Music. Los enlaces son búsquedas: abren la plataforma con el compositor y la obra ya escritos. Los números de catálogo van resaltados.</footer><script>
+(function(){
+ var mm=document.querySelector('.mm');
+ function toggle(li,open){ if(open===undefined) open=li.classList.contains('closed'); li.classList.toggle('closed',!open); var n=li.firstElementChild; if(n) n.setAttribute('aria-expanded',open?'true':'false'); }
+ function query(n){
+   var w=n.querySelector('.lb').textContent;
+   w=w.replace(/\((?:c\. )?\d{4}[^)]*\)/g,' ').replace(/[“”"«»]/g,'').replace(/\s+/g,' ').trim();
+   if(n.classList.contains('k-lista')) return w+' barroco';
+   var p=n.parentElement.parentElement.closest('li'); var c=p&&p.firstElementChild;
+   var who=(c&&c.classList.contains('k-comp'))?c.querySelector('.lb').textContent:'';
+   return (who+' '+w).trim();
+ }
+ function play(n){
+   var box=n.querySelector('.ls');
+   if(box){ box.hidden=!box.hidden; n.classList.toggle('open',!box.hidden); return; }
+   var q=encodeURIComponent(query(n));
+   box=document.createElement('span'); box.className='ls';
+   [['YouTube','https://www.youtube.com/results?search_query='+q],['Spotify','https://open.spotify.com/search/'+q],['YouTube Music','https://music.youtube.com/search?q='+q]].forEach(function(x){
+     var a=document.createElement('a'); a.href=x[1]; a.target='_blank'; a.rel='noopener'; a.textContent='▶ '+x[0]; box.appendChild(a);
+   });
+   n.appendChild(box); n.classList.add('open');
+ }
+ mm.addEventListener('click',function(e){ if(e.target.closest('a')) return; var n=e.target.closest('.n'); if(!n) return; if(n.classList.contains('play')){play(n);return;} var li=n.parentElement; if(li.classList.contains('has')) toggle(li); });
+ mm.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('n')){e.preventDefault(); if(e.target.classList.contains('play')) play(e.target); else toggle(e.target.parentElement);} });
+ function depthOf(li){var d=0,p=li.parentElement;while(p&&p!==mm){if(p.tagName==='LI')d++;p=p.parentElement;}return d;}
+ function level(k){ mm.querySelectorAll('li.has').forEach(function(li){ toggle(li, depthOf(li)<k); }); }
+ document.querySelectorAll('[data-level]').forEach(function(b){ b.addEventListener('click',function(){ level(+b.dataset.level); }); });
+ var all=document.getElementById('all'); if(all) all.addEventListener('click',function(){level(99);});
+ var start=+(mm.dataset.start||2); level(start);
+ var q=document.getElementById('q');
+ function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+ if(q) q.addEventListener('input',function(){
+   var t=norm(q.value.trim()); var lis=mm.querySelectorAll('li');
+   lis.forEach(function(li){li.classList.remove('hit','dim');});
+   if(!t){ level(start); return; }
+   level(0); var any=false;
+   lis.forEach(function(li){ var n=li.firstElementChild; if(norm(n.textContent).indexOf(t)>=0){ any=true; li.classList.add('hit'); var p=li.parentElement; while(p&&p!==mm){ if(p.tagName==='LI') toggle(p,true); p=p.parentElement; } } });
+   lis.forEach(function(li){ if(!li.classList.contains('hit') && !li.querySelector('.hit')) li.classList.add('dim'); });
+ });
+})();
+</script></body></html>

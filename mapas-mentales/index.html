@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapas mentales del barroco</title>
+<meta name="claude:search" content="Mapas mentales interactivos de la música barroca (1600–1750) por escuela: italiana, francesa, alemana, inglesa, ibérica, hispanoamericana, neerlandesa, centroeuropea, compositoras e ideas de listas de reproducción. Cada mapa abre de la escuela a sus ramas, compositores con fechas y obras clave con número de catálogo, con enlaces para escuchar cada obra. Nodos plegables, búsqueda y vista de árbol en el teléfono.">
+<meta name="description" content="Mapas mentales de la música barroca por escuela">
+<style>
+:root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#c9b79c;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b;--teal:#245e63;--sage:#4f6b3a;--note:#f3ead9;--hl:#ffe08a}
+:root[data-theme=dark]{color-scheme:dark;--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}
+:root[data-theme=light]{color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#5d5146;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--sage:#a9c78f;--note:#2e2723;--hl:#7a5c00}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--wine)}
+header.top{padding:18px 20px 8px;max-width:1100px}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(24px,4vw,34px);margin:0 0 6px;color:var(--wine)}
+.intro{max-width:780px;color:var(--ink);margin:6px 0 10px}
+.stats{color:var(--muted);font-size:13px;margin:0 0 6px}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar button,.bar input{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px}
+.bar button{cursor:pointer}
+.bar button:hover{border-color:var(--gold)}
+.bar input{flex:1 1 200px;min-width:160px;max-width:340px}
+.bar .lvl{display:flex;gap:4px}
+.wrap{overflow:auto;padding:20px 20px 40px}
+.mm{min-width:max-content}
+.mm ul{list-style:none;margin:0;padding:0 0 0 26px;position:relative;display:flex;flex-direction:column;justify-content:center}
+.mm>ul{padding-left:0}
+.mm li{position:relative;display:flex;align-items:center;padding:3px 0 3px 18px}
+.mm>ul>li{padding-left:0}
+.mm li::before{content:"";position:absolute;left:0;top:50%;width:18px;border-top:2px solid var(--line)}
+.mm li::after{content:"";position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--line)}
+.mm li:first-child::after{top:50%}
+.mm li:last-child::after{bottom:50%}
+.mm li:only-child::after{display:none}
+.mm>ul>li::before,.mm>ul>li::after{display:none}
+.mm ul ul::before{content:"";position:absolute;left:0;top:50%;width:26px;border-top:2px solid var(--line)}
+.n{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:6px 12px;max-width:340px;display:flex;flex-direction:column;gap:2px}
+.has>.n{cursor:pointer;padding-right:30px}
+.has>.n:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lb{font-weight:600}
+.sb{font-size:12.5px;color:var(--muted)}
+.ds{font-size:12.5px;color:var(--muted);font-style:italic;line-height:1.35}
+.tg{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:16px;height:16px;border-radius:50%;background:var(--line);color:var(--card);font-size:12px;line-height:16px;text-align:center;font-weight:700}
+.tg::before{content:"−"}
+li.closed>.n .tg::before{content:"+"}
+li.closed>ul{display:none}
+.k-root{background:#7a1f2b;border-color:#7a1f2b;color:#fff;font-family:Georgia,serif;font-size:20px;padding:12px 36px 12px 18px;border-radius:16px}
+.k-root .sb{color:#f5dfe2;font-family:system-ui,sans-serif}
+.k-root .tg{background:#f5dfe2;color:#7a1f2b}
+.k-sub{border-color:var(--gold);border-width:2px}
+.k-sub .lb{color:var(--gold)}
+.k-comp{border-color:var(--teal)}
+.k-comp .lb{color:var(--teal)}
+.k-obra{font-size:13.5px;border-radius:8px;padding:4px 10px;max-width:360px}
+.k-obra .lb{font-weight:500}
+.k-nota{background:var(--note);border-style:dashed;font-size:13px;max-width:360px}
+.k-nota .lb{font-weight:400}
+.k-lista{border-color:var(--sage)}
+.k-lista .lb{color:var(--sage)}
+.cat{font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:4px;padding:0 3px;white-space:nowrap}
+.hit>.n{background:var(--hl)!important;color:var(--ink)!important}
+.dim>.n{opacity:.35}
+.play{cursor:pointer;padding-right:30px}
+.play::after{content:"▶";position:absolute;right:9px;top:50%;transform:translateY(-50%);font-size:10px;color:var(--teal);opacity:.75}
+.play.open::after{content:"✕"}
+.play:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ls{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.ls a{font-size:12.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink);background:var(--bg)}
+.ls a:hover{border-color:var(--wine)}
+footer{color:var(--muted);font-size:12.5px;padding:0 20px 30px;max-width:900px}
+@media (max-width:720px){
+ .wrap{padding:12px}
+ .mm{min-width:0}
+ .mm ul{padding-left:14px;display:block}
+ .mm>ul{padding-left:0}
+ .mm li{display:block;padding:4px 0 4px 14px}
+ .mm li::before{top:20px;width:12px}
+ .mm li::after{top:0;bottom:0}
+ .mm li:first-child::after{top:0}
+ .mm li:last-child::after{bottom:auto;height:20px}
+ .mm li:only-child::after{display:block;bottom:auto;height:20px}
+ .mm ul ul::before{display:none}
+ .mm ul ul{margin-top:2px}
+ .n,.k-obra,.k-nota{max-width:none}
+ .k-root{font-size:18px}
+}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;padding:6px 20px 10px;max-width:1100px}
+.card{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.card:hover{border-color:var(--wine)}
+.ct{font-family:Georgia,serif;font-weight:600;font-size:17px;color:var(--wine)}
+.cs{font-size:13px;color:var(--muted)}
+.cm{font-size:12.5px;color:var(--teal)}
+h2{font-family:Georgia,serif;color:var(--gold);font-weight:600;margin:22px 20px 8px;font-size:21px}
+.box{padding:0 20px;max-width:900px}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{color:var(--wine)}
+.box li{margin:3px 0}
+</style></head>
+<body><header class="top"><h1>Mapas mentales del barroco</h1>
+<p class="intro">El barroco musical va, en números redondos, de 1600 (primeras óperas y el bajo continuo) a 1750 (muerte de Bach), y aquí se ordena por escuelas nacionales y regionales para armar listas de reproducción. Cada escuela trae sus rasgos de estilo, sus compositores con fechas de nacimiento y muerte, y de 3 a 5 obras clave de los compositores principales, con su número de catálogo cuando existe.</p></header>
+<h2>Mapas</h2><div class="grid"><a class="card" href="italiana.html"><span class="ct">Escuela italiana</span><span class="cs">Italia</span><span class="cm">50 compositores · 104 obras</span></a><a class="card" href="francesa.html"><span class="ct">Escuela francesa</span><span class="cs">Francia</span><span class="cm">27 compositores · 63 obras</span></a><a class="card" href="alemana-austriaca.html"><span class="ct">Escuela alemana y austriaca</span><span class="cs">Alemania y Austria</span><span class="cm">38 compositores · 95 obras</span></a><a class="card" href="inglesa.html"><span class="ct">Escuela inglesa</span><span class="cs">Inglaterra</span><span class="cm">22 compositores · 42 obras</span></a><a class="card" href="iberica.html"><span class="ct">Escuela ibérica (España y Portugal)</span><span class="cs">España y Portugal</span><span class="cm">24 compositores · 46 obras</span></a><a class="card" href="hispanoamericana.html"><span class="ct">Escuela hispanoamericana (virreinatos)</span><span class="cs">Virreinatos de América</span><span class="cm">18 compositores · 42 obras</span></a><a class="card" href="paises-bajos-flandes.html"><span class="ct">Países Bajos y Flandes</span><span class="cs">Países Bajos y Flandes</span><span class="cm">12 compositores · 17 obras</span></a><a class="card" href="europa-central-este.html"><span class="ct">Europa central y del este</span><span class="cs">Bohemia, Polonia, Hungría, Rusia</span><span class="cm">16 compositores · 35 obras</span></a><a class="card" href="otras-escuelas.html"><span class="ct">Otras escuelas y cruces</span><span class="cs">Escandinavia, Dalmacia, Oriente</span><span class="cm">12 compositores · 14 obras</span></a><a class="card" href="compositoras.html"><span class="ct">Compositoras del barroco</span><span class="cs">De Florencia a Berlín</span><span class="cm">15 compositoras · 29 obras</span></a><a class="card" href="ideas-listas.html"><span class="ct">Ideas de listas de reproducción</span><span class="cs">36 listas en español</span><span class="cm">36 ideas</span></a></div>
+<h2>Panorama general</h2>
+<p class="box" style="color:var(--muted);font-size:13.5px">Escuelas y sus ramas. Toca un nombre para abrir su mapa.</p>
+<div class="wrap"><div class="mm" data-start="1"><ul><li class="has"><div class="n k-root d0" role="button" tabindex="0" aria-expanded="true"><span class="lb">El barroco musical</span><span class="sb">1600–1750</span><span class="tg" aria-hidden="true"></span></div><ul><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb"><a href="italiana.html">Escuela italiana</a></span><span class="sb">Italia</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="italiana.html">Florencia y Mantua (temprano, 1590–1640)</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="italiana.html">Venecia (temprano a tardío, 1590–1750)</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="italiana.html">Roma (temprano a tardío, 1600–1720)</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="italiana.html">Nápoles (medio y tardío, 1650–1750)</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="italiana.html">Bolonia y Módena (medio, 1650–1710)</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="italiana.html">Norte de Italia e italianos en el extranjero (medio y tardío)</a></span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb"><a href="francesa.html">Escuela francesa</a></span><span class="sb">Francia</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="francesa.html">Temprano (1600–1660): air de cour y la escuela de la clave</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="francesa.html">Medio (1660–1700): Lully y Versalles</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="francesa.html">Tardío (1700–1760): Couperin, Rameau y el “gusto reunido”</a></span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb"><a href="alemana-austriaca.html">Escuela alemana y austriaca</a></span><span class="sb">Alemania y Austria</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="alemana-austriaca.html">Centro: Sajonia y Turingia (temprano a tardío)</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="alemana-austriaca.html">Norte: Hamburgo, Lübeck y Lüneburg (medio y tardío)</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="alemana-austriaca.html">Sur y Viena (temprano a tardío)</a></span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb"><a href="inglesa.html">Escuela inglesa</a></span><span class="sb">Inglaterra</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="inglesa.html">Temprano (1600–1660): consort y masque</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="inglesa.html">Medio (1660–1700): la Restauración y Purcell</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="inglesa.html">Tardío (1700–1760): el Londres de Händel</a></span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb"><a href="iberica.html">Escuela ibérica (España y Portugal)</a></span><span class="sb">España y Portugal</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="iberica.html">España: temprano y medio (1600–1700)</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="iberica.html">España: tardío (1700–1760)</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="iberica.html">Portugal</a></span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb"><a href="hispanoamericana.html">Escuela hispanoamericana (virreinatos)</a></span><span class="sb">Virreinatos de América</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="hispanoamericana.html">Nueva España y Guatemala</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="hispanoamericana.html">Virreinato del Perú y Nuevo Reino de Granada</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="hispanoamericana.html">Misiones jesuitas y Caribe</a></span></div></li></ul></li><li class="leaf"><div class="n k-comp d1"><span class="lb"><a href="paises-bajos-flandes.html">Países Bajos y Flandes</a></span><span class="sb">Países Bajos y Flandes</span></div></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb"><a href="europa-central-este.html">Europa central y del este</a></span><span class="sb">Bohemia, Polonia, Hungría, Rusia</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="europa-central-este.html">Bohemia y Moravia</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="europa-central-este.html">Polonia</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="europa-central-este.html">Hungría y Eslovaquia</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="europa-central-este.html">Rusia y Ucrania</a></span></div></li></ul></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb"><a href="otras-escuelas.html">Otras escuelas y cruces</a></span><span class="sb">Escandinavia, Dalmacia, Oriente</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="otras-escuelas.html">Escandinavia</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="otras-escuelas.html">Dalmacia (actual Croacia)</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="otras-escuelas.html">Cruces con Oriente</a></span></div></li></ul></li><li class="leaf"><div class="n k-comp d1"><span class="lb"><a href="compositoras.html">Compositoras del barroco</a></span><span class="sb">De Florencia a Berlín</span></div></li><li class="has"><div class="n k-comp d1" role="button" tabindex="0" aria-expanded="true"><span class="lb"><a href="ideas-listas.html">Ideas de listas de reproducción</a></span><span class="sb">36 listas en español</span><span class="tg" aria-hidden="true"></span></div><ul><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="ideas-listas.html">Por escuela</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="ideas-listas.html">Por compositor</a></span></div></li><li class="leaf"><div class="n k-sub d2"><span class="lb"><a href="ideas-listas.html">Por forma y por tema</a></span></div></li></ul></li></ul></li></ul></div></div>
+<h2>Periodos</h2><div class="box"><table><tr><th>Periodo</th><th>Años aproximados</th><th>Rasgos generales</th></tr><tr><td>Temprano</td><td>1600–1650</td><td>Monodia acompañada, bajo continuo, primeras óperas, stile concitato, contraste entre voces e instrumentos</td></tr><tr><td>Medio</td><td>1650–1700</td><td>Tonalidad mayor-menor afianzada, cantata y oratorio, sonata da chiesa y da camera, suite francesa</td></tr><tr><td>Tardío</td><td>1700–1750</td><td>Concierto en tres movimientos, fuga madura, ópera seria, estilos nacionales mezclados (“gusto reunido”)</td></tr></table></div>
+<h2>Catálogos</h2><p class="box">Abreviaturas de catálogos que aparecen: <b>BWV</b> (Bach), <b>HWV</b> (Händel), <b>RV</b> (Vivaldi), <b>TWV</b> (Telemann), <b>SWV</b> (Schütz), <b>BuxWV</b> (Buxtehude), <b>Z</b> (Purcell, catálogo Zimmerman), <b>LWV</b> (Lully), <b>H</b> (Charpentier, catálogo Hitchcock), <b>K/Kk</b> (Domenico Scarlatti, Kirkpatrick), <b>SV</b> (Monteverdi, Stattkus), <b>ZWV</b> (Zelenka), <b>GWV</b> (Graupner), <b>Wq/H</b> (C. P. E. Bach, al final del periodo). Las fechas con “c.” son aproximadas; donde las fuentes discrepan se da la más aceptada.</p>
+<h2>Fuentes</h2><div class="box"><p>Las fechas de las escuelas italiana, francesa, alemana e inglesa siguen las obras de referencia habituales. Las de las escuelas ibérica, hispanoamericana, neerlandesa, de Europa central y de las compositoras se cotejaron con estas páginas:</p><ul><li><a href="https://en.wikipedia.org/wiki/Baroque_composers" rel="noopener">List of Baroque composers</a> (Wikipedia)</li><li><a href="https://www.memoriachilena.gob.cl/602/w3-article-96281.html" rel="noopener">Compositores coloniales</a> (Memoria Chilena, Biblioteca Nacional de Chile)</li><li><a href="https://bachtrack.com/baroque-month-top-six-women-composers-march-2017" rel="noopener">Barbara Strozzi y otras compositoras del barroco</a> (Bachtrack)</li><li><a href="https://en.wikipedia.org/wiki/Manuel_de_Sumaya" rel="noopener">Manuel de Sumaya</a>, <a href="https://en.wikipedia.org/wiki/Juan_de_Araujo" rel="noopener">Juan de Araujo</a>, <a href="https://en.wikipedia.org/wiki/Juan_Guti%C3%A9rrez_de_Padilla" rel="noopener">Juan Gutiérrez de Padilla</a>, <a href="https://en.wikipedia.org/wiki/Tom%C3%A1s_de_Torrej%C3%B3n_y_Velasco" rel="noopener">Tomás de Torrejón y Velasco</a>, <a href="https://en.wikipedia.org/wiki/Gaspar_Fernandes" rel="noopener">Gaspar Fernandes</a>, <a href="https://en.wikipedia.org/wiki/Ignazio_Gerusalemme" rel="noopener">Ignacio de Jerusalem</a>, <a href="https://en.wikipedia.org/wiki/Jos%C3%A9_de_Orej%C3%B3n_y_Aparicio" rel="noopener">José de Orejón y Aparicio</a>, <a href="https://en.wikipedia.org/wiki/Jos%C3%A9_de_Cascante" rel="noopener">José de Cascante</a>, <a href="https://en.wikipedia.org/wiki/Esteban_Salas_y_Castro" rel="noopener">Esteban Salas</a>, <a href="https://en.wikipedia.org/wiki/Domenico_Zipoli" rel="noopener">Domenico Zipoli</a> (Wikipedia)</li><li><a href="https://open.bu.edu/items/67a109f1-f88d-4c23-a13e-9c688968556c" rel="noopener">The Requiem masses of Juan de Herrera</a> (Universidad de Boston)</li></ul></div>
+<footer>Basado en el “Mapa del barroco por escuelas” (24 de diciembre de 2026).</footer>
+<script>
+(function(){
+ var mm=document.querySelector('.mm');
+ function toggle(li,open){ if(open===undefined) open=li.classList.contains('closed'); li.classList.toggle('closed',!open); var n=li.firstElementChild; if(n) n.setAttribute('aria-expanded',open?'true':'false'); }
+ function query(n){
+   var w=n.querySelector('.lb').textContent;
+   w=w.replace(/\((?:c\. )?\d{4}[^)]*\)/g,' ').replace(/[“”"«»]/g,'').replace(/\s+/g,' ').trim();
+   if(n.classList.contains('k-lista')) return w+' barroco';
+   var p=n.parentElement.parentElement.closest('li'); var c=p&&p.firstElementChild;
+   var who=(c&&c.classList.contains('k-comp'))?c.querySelector('.lb').textContent:'';
+   return (who+' '+w).trim();
+ }
+ function play(n){
+   var box=n.querySelector('.ls');
+   if(box){ box.hidden=!box.hidden; n.classList.toggle('open',!box.hidden); return; }
+   var q=encodeURIComponent(query(n));
+   box=document.createElement('span'); box.className='ls';
+   [['YouTube','https://www.youtube.com/results?search_query='+q],['Spotify','https://open.spotify.com/search/'+q],['YouTube Music','https://music.youtube.com/search?q='+q]].forEach(function(x){
+     var a=document.createElement('a'); a.href=x[1]; a.target='_blank'; a.rel='noopener'; a.textContent='▶ '+x[0]; box.appendChild(a);
+   });
+   n.appendChild(box); n.classList.add('open');
+ }
+ mm.addEventListener('click',function(e){ if(e.target.closest('a')) return; var n=e.target.closest('.n'); if(!n) return; if(n.classList.contains('play')){play(n);return;} var li=n.parentElement; if(li.classList.contains('has')) toggle(li); });
+ mm.addEventListener('keydown',function(e){ if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('n')){e.preventDefault(); if(e.target.classList.contains('play')) play(e.target); else toggle(e.target.parentElement);} });
+ function depthOf(li){var d=0,p=li.parentElement;while(p&&p!==mm){if(p.tagName==='LI')d++;p=p.parentElement;}return d;}
+ function level(k){ mm.querySelectorAll('li.has').forEach(function(li){ toggle(li, depthOf(li)<k); }); }
+ document.querySelectorAll('[data-level]').forEach(function(b){ b.addEventListener('click',function(){ level(+b.dataset.level); }); });
+ var all=document.getElementById('all'); if(all) all.addEventListener('click',function(){level(99);});
+ var start=+(mm.dataset.start||2); level(start);
+ var q=null;
+ function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+ if(q) q.addEventListener('input',function(){
+   var t=norm(q.value.trim()); var lis=mm.querySelectorAll('li');
+   lis.forEach(function(li){li.classList.remove('hit','dim');});
+   if(!t){ level(start); return; }
+   level(0); var any=false;
+   lis.forEach(function(li){ var n=li.firstElementChild; if(norm(n.textContent).indexOf(t)>=0){ any=true; li.classList.add('hit'); var p=li.parentElement; while(p&&p!==mm){ if(p.tagName==='LI') toggle(p,true); p=p.parentElement; } } });
+   lis.forEach(function(li){ if(!li.classList.contains('hit') && !li.querySelector('.hit')) li.classList.add('dim'); });
+ });
+})();
+</script></body></html>
