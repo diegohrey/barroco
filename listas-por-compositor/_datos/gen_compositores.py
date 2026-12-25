@@ -166,7 +166,9 @@ FULL = {"johann-sebastian-bach": ("bach-obra-completa/index.html", "Obra complet
         "antonio-vivaldi": ("vivaldi-obra-completa/index.html", "Obra completa de Vivaldi",
          "Todo el catálogo RV, 860 entradas por géneros, con buscador y enlaces para escuchar cada obra →"),
         "georg-friedrich-handel": ("handel-obra-completa/index.html", "Obra completa de Händel",
-         "Todo el catálogo HWV, 662 entradas por géneros, con buscador y enlaces para escuchar cada obra →")}
+         "Todo el catálogo HWV, 662 entradas por géneros, con buscador y enlaces para escuchar cada obra →"),
+        "domenico-scarlatti": ("scarlatti-obra-completa/index.html", "Obra completa de Scarlatti",
+         "Las 555 sonatas del catálogo K, con tonalidad, tempo y números de Longo y Pestelli, buscador y enlaces para escuchar cada una →")}
 def full_link(c):
     if c["slug"] not in FULL: return ""
     h, t, d = FULL[c["slug"]]

@@ -400,8 +400,48 @@ def load_handel():
             out.append(r)
     return out
 
+# ---------------------------------------------------------------- SCARLATTI
+def knum(s):
+    m = re.match(r"(\d+)", s)
+    return int(m.group(1))
+
+S_CATS = [
+    ("k001-030", "Sonatas K 1 a 30: los Essercizi per gravicembalo", "K 1–30", "Las treinta sonatas que Scarlatti publicó en Londres en 1738 con el título Essercizi per gravicembalo, las únicas que imprimió él mismo. La K 30 es la llamada Fuga del gato."),
+    ("k031-150", "Sonatas K 31 a 150", "K 31–150", "Sonatas que circularon en copias y ediciones tempranas, varias en varios movimientos, con minuetos y piezas lentas."),
+    ("k151-300", "Sonatas K 151 a 300", "K 151–300", "Muchas sonatas forman parejas en la misma tonalidad, y Kirkpatrick propuso tocarlas así, de dos en dos."),
+    ("k301-450", "Sonatas K 301 a 450", "K 301–450", "Más parejas de sonatas, con los cruces de manos, las notas repetidas y los ecos de guitarra española de todo su estilo."),
+    ("k451-555", "Sonatas K 451 a 555", "K 451–555", "Las últimas sonatas del catálogo, copiadas en sus años finales en Madrid."),
+]
+def load_scarlatti():
+    out = []
+    for line in open(os.path.join(SRC, "scarlatti-k.txt"), encoding="utf-8"):
+        p = line.rstrip("\n").split("|")
+        if len(p) != 5: continue
+        k, l, pp, key, tempo = p
+        K = "re menor / re mayor" if k == "459" else key_es(key)
+        t = "Sonata en " + K
+        if k == "30": t += " «Fuga del gato»"
+        y = " · ".join(x for x in ((f"L {l}" if l else ""), (f"P {pp}" if pp else "")) if x)
+        n = knum(k)
+        cat = "k001-030" if n <= 30 else "k031-150" if n <= 150 else "k151-300" if n <= 300 else "k301-450" if n <= 450 else "k451-555"
+        lo = 1 if n <= 30 else ((n - 1) // 50) * 50 + 1
+        sub = "" if n <= 30 else f"K {max(lo, {'k031-150': 31, 'k151-300': 151, 'k301-450': 301, 'k451-555': 451}[cat])} a {min(lo + 49, {'k031-150': 150, 'k151-300': 300, 'k301-450': 450, 'k451-555': 555}[cat])}"
+        out.append({"id": k, "c": "S", "T": t, "K": K, "F": tempo, "y": y, "N": "", "cat": cat, "sub": sub})
+    return out
+
 # ---------------------------------------------------------------- común
-if WHO == "vivaldi":
+if WHO == "scarlatti":
+    rows = load_scarlatti()
+    CATS, PFX, NAME, FULLNAME, QWHO, OWN = S_CATS, "K", "Scarlatti", "Domenico Scarlatti", "Scarlatti", "domenico-scarlatti"
+    SRC_NOTE = ("Catálogo de Ralph Kirkpatrick (K, 1953), con las concordancias de Alessandro Longo (L, 1906; S indica su suplemento) y de Giorgio Pestelli (P, 1967), "
+                "tomado de la lista de sonatas para teclado de Domenico Scarlatti de la Wikipedia en inglés (diciembre de 2026). El tempo es la indicación de la fuente; un guion significa que no la trae.")
+    SEARCH = ("Catálogo completo de las 555 sonatas para teclado de Domenico Scarlatti (K) en español, con su tonalidad, su tempo, los números de Longo y Pestelli "
+              "y enlaces para escuchar cada sonata en YouTube, Spotify y YouTube Music.")
+    INTRO = ("Las 555 sonatas para teclado de Scarlatti, número por número según el catálogo de Ralph Kirkpatrick (K). Cada sonata trae su tonalidad, su tempo "
+             "y sus números en los catálogos antiguos de Longo (L) y Pestelli (P), por si una grabación usa esos números. Toca cualquier sonata para buscarla en "
+             "YouTube, Spotify o YouTube Music. Si buscas por dónde empezar, la <a href=\"../domenico-scarlatti.html\">lista de escucha de Scarlatti</a> trae sus sonatas esenciales en orden.")
+    numkey = lambda r: (knum(r["id"]), r["id"])
+elif WHO == "vivaldi":
     rows = load_vivaldi()
     for r in rows: r["cat"] = viv_cat(r); r["sub"] = viv_sub(r, r["cat"])
     CATS, PFX, NAME, FULLNAME, QWHO, OWN = V_CATS, "RV", "Vivaldi", "Antonio Vivaldi", "Vivaldi", "antonio-vivaldi"
@@ -438,6 +478,7 @@ def label(r):
     if i.startswith("s/n"): return "sin HWV"
     return f"{PFX} {i}"
 
+
 CSS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "estilo.css"), encoding="utf-8").read()
 JS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "obra.js"), encoding="utf-8").read().replace("__WHO__", QWHO)
 FOOT = (f"<footer>{E(SRC_NOTE)} Las obras dudosas o de otros autores van en gris y pueden ocultarse. "
@@ -454,7 +495,7 @@ def page(title, body):
 
 def li(r):
     cls = ' class="d"' if r["dub"] or r["lost"] else ""
-    k = f'<span class="k">{E(r["K"])}</span>' if r["K"] else ""
+    k = f'<span class="k">{E(r["K"])}</span>' if r["K"] and r["K"] not in r["T"] else ""
     note = f'<span class="n">{E(r["N"])}</span>' if r["N"] else ""
     fy = " · ".join(x for x in (r["F"], r["y"]) if x)
     f = f'<span class="f">{E(fy)}</span>' if fy else ""
