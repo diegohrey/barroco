@@ -1,0 +1,38 @@
+43|IN|The Alchemist||1710, London|Incidental music for Ben Jonson's play; arrangement from Rodrigo by an anonymous composer
+44|IN|Comus||1745, Ludlow Castle|Three songs and a trio for Milton's masque
+45|IN|Alceste||1750|Masque for an unproduced play by Tobias Smollett
+218|IN|Love's but the frailty of the mind||1740, London|Song for Congreve's The Way of the World
+46a|ORA|Il trionfo del Tempo e del Disinganno||1707, Rome|
+46b|ORA|Il trionfo del Tempo e della Verità||1737, London|
+47|ORA|La resurrezione||1708, Rome|
+48|ORA|Brockes-Passion||1719, Hamburg|
+50a|ORA|Esther (first version)||c. 1718, Cannons|Originally a masque
+50b|ORA|Esther||1732, London|
+51|ORA|Deborah||1733, London|
+52|ORA|Athalia||1733, Oxford|
+53|ORA|Saul||1739, London|
+54|ORA|Israel in Egypt||1739, London|
+55|ORA|L'Allegro, il Penseroso ed il Moderato||1740, London|
+56|ORA|Messiah||1742, Dublin|
+57|ORA|Samson||1743, London|
+58|ORA|Semele||1744, London|Opera catalogued as an oratorio
+59|ORA|Joseph and his Brethren||1744, London|
+60|ORA|Hercules||1745, London|
+61|ORA|Belshazzar||1745, London|
+62|ORA|Occasional Oratorio||1746, London|
+63|ORA|Judas Maccabaeus||1747, London|
+64|ORA|Joshua||1748, London|
+65|ORA|Alexander Balus||1748, London|
+66|ORA|Susanna||1749, London|
+67|ORA|Solomon||1749, London|
+68|ORA|Theodora||1750, London|
+69|ORA|The Choice of Hercules||1751, London|
+70|ORA|Jephtha||1752, London|
+71|ORA|The Triumph of Time and Truth||1757, London|
+49a|ODE|Acis and Galatea (masque)||c. 1718, Cannons|
+49b|ODE|Acis and Galatea (serenata)||1732, London|
+72|ODE|Aci, Galatea e Polifemo||1708, Naples|
+73|ODE|Parnasso in festa||1734, London|
+74|ODE|Ode for the Birthday of Queen Anne||1713, London|
+75|ODE|Alexander's Feast||1736, London|
+76|ODE|Ode for St. Cecilia's Day||1739, London|

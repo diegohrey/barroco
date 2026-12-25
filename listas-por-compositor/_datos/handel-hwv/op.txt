@@ -1,0 +1,48 @@
+1|OP|Almira||1705, Hamburg|Singspiel
+2|OP|Nero||1705, Hamburg|Music lost
+3|OP|Florindo||1708, Hamburg|Only libretto, suite and 1 aria preserved
+4|OP|Daphne||1708, Hamburg|Suite, 1 chorus and 1 aria preserved
+5|OP|Rodrigo||1707, Florence|
+6|OP|Agrippina||1709, Venice|
+7|OP|Rinaldo||1711, London|
+8|OP|Il pastor fido||1712, London|Revised 1734 with the prologue Terpsicore
+9|OP|Teseo||1713, London|5 acts
+10|OP|Silla||1713, London|Music reused in Amadigi
+11|OP|Amadigi di Gaula||1715, London|
+12|OP|Radamisto||1720, London|
+13|OP|Muzio Scevola||1721, London|Only act 3 by Handel
+14|OP|Floridante||1721, London|
+15|OP|Ottone||1723, London|
+16|OP|Flavio||1723, London|
+17|OP|Giulio Cesare||1724, London|
+18|OP|Tamerlano||1724, London|
+19|OP|Rodelinda||1725, London|
+20|OP|Scipione||1726, London|
+21|OP|Alessandro||1726, London|
+22|OP|Admeto||1727, London|
+23|OP|Riccardo Primo||1727, London|
+A2|OP|Genserico (Olibrio)||1728|Unfinished draft; only part of act 1
+24|OP|Siroe||1728, London|
+25|OP|Tolomeo||1728, London|
+26|OP|Lotario||1729, London|
+27|OP|Partenope||1730, London|
+28|OP|Poro||1731, London|
+A5|OP|Titus l'Empereur||1731|Unfinished; only the first scenes
+29|OP|Ezio||1732, London|
+30a|OP|Fernando, re di Castiglia||1732|Reconstruction of the first draft of Sosarme
+30b|OP|Sosarme||1732, London|
+31|OP|Orlando||1733, London|
+32|OP|Arianna in Creta||1734, London|
+A11|OP|Oreste||1734, London|Pasticcio, music entirely by Handel
+33|OP|Ariodante||1735, London|
+34|OP|Alcina||1735, London|
+35|OP|Atalanta||1736, London|
+36|OP|Arminio||1737, London|
+37|OP|Giustino||1737, London|
+38|OP|Berenice||1737, London|
+39|OP|Faramondo||1738, London|
+A13|OP|Alessandro Severo||1738, London|Pasticcio, music entirely by Handel
+40|OP|Serse||1738, London|
+A14|OP|Giove in Argo||1739, London|Pasticcio, music entirely by Handel
+41|OP|Imeneo||1740, London|
+42|OP|Deidamia||1741, London|

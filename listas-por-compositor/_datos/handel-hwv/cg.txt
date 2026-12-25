@@ -1,0 +1,48 @@
+312|CG|Concerto grosso, Op. 3 no. 1|B♭ major|c. 1710|No autograph
+313|CG|Concerto grosso, Op. 3 no. 2|B♭ major|c. 1715-18|
+314|CG|Concerto grosso, Op. 3 no. 3|G major|c. 1717-18|Arranged, perhaps by Walsh
+315|CG|Concerto grosso, Op. 3 no. 4|F major|1716, London|
+316|CG|Concerto grosso, Op. 3 no. 5|D minor|1717-18|
+317|CG|Concerto grosso, Op. 3 no. 6|D major|1733-34|
+318|CG|Concerto grosso (Alexander's Feast)|C major|1736, London|
+319|CG|Concerto grosso, Op. 6 no. 1|G major|1739|
+320|CG|Concerto grosso, Op. 6 no. 2|F major|1739|
+321|CG|Concerto grosso, Op. 6 no. 3|E minor|1739|
+322|CG|Concerto grosso, Op. 6 no. 4|A minor|1739|
+323|CG|Concerto grosso, Op. 6 no. 5|D major|1739|
+324|CG|Concerto grosso, Op. 6 no. 6|G minor|1739|
+325|CG|Concerto grosso, Op. 6 no. 7|B♭ major|1739|
+326|CG|Concerto grosso, Op. 6 no. 8|C minor|1739|
+327|CG|Concerto grosso, Op. 6 no. 9|F major|1739|
+328|CG|Concerto grosso, Op. 6 no. 10|D minor|1739|
+329|CG|Concerto grosso, Op. 6 no. 11|A major|1739|
+330|CG|Concerto grosso, Op. 6 no. 12|B minor|1739|
+331|CG|Concerto|F major|1723, London|Related to the Water Music
+331-1|CG|Water Music, suite variant 1|F major||
+331-2|CG|Water Music, suite variant 2|F major||
+332|CG|Concerto a due cori no. 1|B♭ major|1748, London|
+333|CG|Concerto a due cori no. 2|F major|1748, London|
+334|CG|Concerto a due cori no. 3|F major|1748, London|
+335a|CG|Concerto (version of the Fireworks overture)|D major|c. 1746|
+335b|CG|Concerto (version of the Fireworks overture)|F major|c. 1746|
+302b|OR|Largo|F major|c. 1738|
+336|OR|Overture|B♭ major|c. 1707-08|
+337|OR|Overture|D major|c. 1722-25|
+338|OR|Adagio and Allegro|B minor|1722|
+339|OR|Sinfonia|B♭ major|c. 1706-07|
+340|OR|Allegro|G major|c. 1710-15|
+341|OR|Suite|D major|1733|Almost certainly spurious
+342|OR|Overture|F major|c. 1736|
+344|OR|Chorus and Minuet|B♭ major|1708|
+345|OR|March|D major|before 1738|
+347|OR|Sinfonia|B♭ major|c. 1747|
+348|OR|Water Music, suite no. 1|F major|1717, London|
+349|OR|Water Music, suite no. 2|D major|1717, London|
+350|OR|Water Music, suite no. 3|G major|1717, London|
+351|OR|Music for the Royal Fireworks|D major|1749, London|
+352|OR|Suite|B♭ major|1706|
+353|OR|Suite|G major|1706|
+354|OR|Suite|B♭ major|1708|
+355|OR|Hornpipe aria|C minor|c. 1710-15|
+356|OR|Hornpipe|D major|1740|Composed for Vauxhall Gardens
+413|OR|Gigue|B♭ major|1736|

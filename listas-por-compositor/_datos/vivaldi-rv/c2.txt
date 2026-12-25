@@ -1,0 +1,334 @@
+296|C|Violin, strings|F major|
+794|C|Violin, strings|F major|Incomplete
+297|C|Violin, strings|F minor|L'inverno, Op. 8 No. 4, Le quattro stagioni
+298|C|Violin, strings|G major|La stravaganza, Op. 4 No. 12
+299|C|Violin, strings|G major|Op. 7 No. 8 (Bach BWV 973)
+300|C|Violin, strings|G major|La cetra, Op. 9 No. 10
+301|C|Violin, strings|G major|La stravaganza, Op. 4 No. 3
+302|C|Violin, strings|G major|
+303|C|Violin, strings|G major|
+304|C|Violin, strings|G major|Lost
+305|C|Violin, strings|G major|Lost
+306|C|Violin, strings|G major|
+307|C|Violin, strings|G major|
+308|C|Violin, strings|G major|Op. 11 No. 4
+309|C|Violin, strings|G major|Il mare tempestoso; lost
+310|C|Violin, strings|G major|L'estro armonico, Op. 3 No. 3 (Bach BWV 978)
+311|C|Violin in tromba marina, strings|G major|
+312|C|Violin, strings|G major|Also for recorder
+313|C|Violin in tromba marina, strings|G major|
+314|C|Violin, strings|G major|Dedicated to Pisendel. Related to RV 17a
+314a|C|Violin, strings|G major|Dresden concerto
+315|C|Violin, strings|G minor|L'estate, Op. 8 No. 2, Le quattro stagioni
+316|C|Violin, strings|G minor|Lost (Bach BWV 975)
+316a|C|Violin, strings|G minor|La stravaganza, Op. 4 No. 6
+317|C|Violin, strings|G minor|Op. 12 No. 1
+318|C|Violin, strings|G minor|Op. 6 No. 3
+319|C|Violin, strings|G minor|Dresden concerto
+320|C|Violin, strings|G minor|Incomplete
+321|C|Violin, strings|G minor|
+322|C|Violin, strings|G minor|Incomplete
+323|C|Violin, strings|G minor|Dresden concerto
+324|C|Violin, strings|G minor|Op. 6 No. 1
+325|C|Violin, strings|G minor|
+326|C|Violin, strings|G minor|Op. 7 No. 3
+327|C|Violin, strings|G minor|
+328|C|Violin, strings|G minor|Dedicated to Pisendel
+329|C|Violin, strings|G minor|Dresden concerto
+330|C|Violin, strings|G minor|
+331|C|Violin, strings|G minor|
+332|C|Violin, strings|G minor|Il cimento dell'armonia e dell'inventione, Op. 8 No. 8
+333|C|Violin, strings|G minor|
+334|C|Violin, strings|G minor|La cetra, Op. 9 No. 3. Closely related to RV 460
+335|C|Violin, strings|A major|The Cuckow, Il cucù. Related to RV 518
+335a|C|Violin, strings|A major|Il rosignuolo; also for recorder
+336|C|Violin, strings|A major|Op. 11 No. 3
+337|C|Violin, strings|A major|Lost
+338|C|Violin, strings|A major|Attributed to Joseph Meck; withdrawn and moved to Anh. 65
+339|C|Violin, strings|A major|
+340|C|Violin, strings|A major|Dedicated to Pisendel
+341|C|Violin, strings|A major|Dresden concerto
+342|C|Violin, strings|A major|
+343|C|Violin, strings|A major|Scordatura violin
+344|C|Violin, strings|A major|Dresden concerto
+345|C|Violin, strings|A major|La cetra, Op. 9 No. 2
+346|C|Violin, strings|A major|
+347|C|Violin, strings|A major|La stravaganza, Op. 4 No. 5
+348|C|Violin, strings|A major|La cetra, Op. 9 No. 6. Scordatura violin
+349|C|Violin, strings|A major|Per Anna Maria
+350|C|Violin, strings|A major|
+351|C|Violin, strings|A major|Lost
+352|C|Violin, strings|A major|
+353|C|Violin, strings|A major|
+792|C|Violin, strings|A major|Incomplete
+354|C|Violin, strings|A minor|Op. 7 No. 4
+355|C|Violin, strings|A minor|
+356|C|Violin, strings|A minor|L'estro armonico, Op. 3 No. 6
+357|C|Violin, strings|A minor|La stravaganza, Op. 4 No. 4
+358|C|Violin, strings|A minor|La cetra, Op. 9 No. 5
+359|C|Violin, strings|B♭ major|La cetra, Op. 9 No. 7
+360|C|Violin, strings|B♭ major|Incomplete
+361|C|Violin, strings|B♭ major|Op. 12 No. 6
+362|C|Violin, strings|B♭ major|La caccia, Op. 8 No. 10
+363|C|Violin, strings|B♭ major|Il cornetto da posta, Dresden concerto
+364|C|Violin, strings|B♭ major|
+364a|C|Violin, strings|B♭ major|Different 2nd movement from RV 364
+365|C|Violin, strings|B♭ major|
+366|C|Violin, strings|B♭ major|Il Carbonelli, Dresden concerto
+367|C|Violin, strings|B♭ major|Brno concerto
+368|C|Violin, strings|B♭ major|
+369|C|Violin, strings|B♭ major|
+370|C|Violin, strings|B♭ major|Dedicated to Pisendel
+371|C|Violin, strings|B♭ major|
+372|C|Violin, strings|B♭ major|Per Signora Chiara
+372a|C|Violin, strings|B♭ major|Formerly RV 790; incomplete
+373|C|Violin, strings|B♭ major|Inauthentic. Withdrawn and moved to Anh. 153
+374|C|Violin, strings|B♭ major|Op. 7 No. 6
+375|C|Violin, strings|B♭ major|
+376|C|Violin, strings|B♭ major|
+377|C|Violin, strings|B♭ major|
+378|C|Violin, strings|B♭ major|Incomplete
+379|C|Violin, strings|B♭ major|Op. 12 No. 5
+380|C|Violin, strings|B♭ major|
+381|C|Violin, strings|B♭ major|Closely related to RV 528 and RV 383a (Bach BWV 980)
+382|C|Violin, strings|B♭ major|
+383|C|Violin, strings|B♭ major|Dresden concerto
+383a|C|Violin, strings|B♭ major|La stravaganza, Op. 4 No. 1
+384|C|Violin, strings|B minor|Dresden concerto
+385|C|Violin, strings|B minor|Withdrawn and moved to Anh. 108
+386|C|Violin, strings|B minor|
+387|C|Violin, strings|B minor|Per Signora Anna Maria
+388|C|Violin, strings|B minor|Dresden concerto
+389|C|Violin, strings|B minor|
+390|C|Violin, strings|B minor|
+391|C|Violin, strings|B minor|La cetra, Op. 9 No. 12. Scordatura violin
+742|C|Violin, strings|D major|Fragment
+743|C|Violin, strings|F minor|Lost; mentioned in Vivaldi's autograph thematic catalog
+744|C|Violin, strings|A major|Fragment
+745|C|Violin, strings|B♭ major|Fragment; third movement only
+752|C|Violin, strings|D major|Lost
+761|C|Violin, strings|C minor|Related to RV 201
+762|C|Violin, strings|E major|Related to RV 223
+763|C|Violin, strings|A major|L'ottavina
+768|C|Violin, strings|A major|Related to RV 396
+769|C|Violin, strings|D minor|Related to RV 393
+770|C|Violin, strings|D minor|Related to RV 395a
+771|C|Violin, strings|C minor|Incomplete
+772|C|Violin, strings|D major|Incomplete
+773|C|Violin, strings|F major|Incomplete
+813|C|Violin, strings|D minor|Formerly Anh. 10, now authenticated (Bach BWV 979)
+817|C|Violin, strings|A major|Formerly Anh. 86, now authenticated
+818|C|Violin, strings|D major|Formerly Anh. 72, now authenticated; incomplete
+581|C|Violin, double string orchestra|C major|Per la Santissima Assunzione di Maria Vergine
+582|C|Violin, double string orchestra|D major|Per la Santissima Assunzione di Maria Vergine
+583|C|Violin, double string orchestra|B♭ major|Scordatura violin
+793|C|Violin, double string orchestra|C major|Incomplete
+546|C|Violin, cello all'inglese, strings|A major|Related to RV 780
+544|C|Violin, cello, strings|F major|Il Proteo o sia il mondo al rovescio. Related to RV 572
+547|C|Violin, cello, strings|B♭ major|
+814|C|Violin, cello, strings|G major|Formerly Anh. 87, now authenticated; incomplete
+561|C|Violin, 2 cellos, strings|C major|
+543|C|Violin, oboe, strings|F major|Related to RV 139
+548|C|Violin, oboe, strings|B♭ major|
+576|C|Violin, 2 recorders, 3 oboes, bassoon, strings|G minor|Dedicated to the Prince Elector of Saxony
+579|C|Violin, oboe, chalumeau, 3 viole all'inglese, strings|B♭ major|Concerto funebre
+563|C|Violin, 2 oboes, strings|D major|
+569|C|Violin, 2 oboes, 2 horns, bassoon, cello, strings|F major|
+568|C|Violin, 2 oboes, 2 horns, bassoon, strings|F major|
+571|C|Violin, 2 oboes, 2 horns, cello, bassoon, strings|F major|Related to RV 99
+562|C|Violin, 2 oboes, 2 horns, strings|D major|
+562a|C|Violin, 2 oboes, 2 horns, timpani, strings|D major|Amsterdam concerto
+577|C|Violin, 2 oboes, 2 recorders, bassoon, strings|G minor|Per l'orchestra di Dresda
+541|C|Violin, organ, strings|D minor|
+542|C|Violin, organ, strings|F major|Doubtful
+766|C|Violin, organ, strings|C minor|Related to RV 510
+767|C|Violin, organ, strings|F major|Related to RV 765
+774|C|Violin, organ, strings|C major|Incomplete
+775|C|Violin, organ, strings|F major|Incomplete
+808|C|Violin, organ, strings|C major|Per Signora Anna Maria
+554|C|Violin, organ, oboe, strings|C major|
+574|C|Violin, 2 horns, 2 oboes, bassoon, strings|F major|Dedicated to Pisendel
+505|C|2 violins, strings|C major|
+506|C|2 violins, strings|C major|
+507|C|2 violins, strings|C major|
+508|C|2 violins, strings|C major|
+509|C|2 violins, strings|C minor|
+510|C|2 violins, strings|C minor|Related to RV 766
+511|C|2 violins, strings|D major|
+512|C|2 violins, strings|D major|
+513|C|2 violins, strings|D major|
+514|C|2 violins, strings|D minor|
+515|C|2 violins, strings|E♭ major|
+516|C|2 violins, strings|G major|
+517|C|2 violins, strings|G minor|
+518|C|2 violins, strings|A major|Arrangement of RV 335 by Johan Helmich Roman
+519|C|2 violins, strings|A major|L'estro armonico, Op. 3 No. 5
+520|C|2 violins, strings|A major|Incomplete
+521|C|2 violins, strings|A major|
+522|C|2 violins, strings|A minor|L'estro armonico, Op. 3 No. 8 (Bach BWV 593)
+523|C|2 violins, strings|A minor|
+524|C|2 violins, strings|B♭ major|
+525|C|2 violins, strings|B♭ major|
+526|C|2 violins, strings|B♭ major|Incomplete
+527|C|2 violins, strings|B♭ major|
+528|C|2 violins, strings|B♭ major|Related to RV 381 and RV 383a
+529|C|2 violins, strings|B♭ major|
+530|C|2 violins, strings|B♭ major|La cetra, Op. 9 No. 9
+764|C|2 violins, strings|B♭ major|Related to RV 548
+765|C|2 violins, strings|F major|Related to RV 767
+565|C|2 violins, cello, strings|D minor|L'estro armonico, Op. 3 No. 11 (Bach BWV 596)
+578|C|2 violins, cello, strings|G minor|L'estro armonico, Op. 3 No. 2
+578a|C|2 violins, cello, strings|G minor|Original version of RV 578
+564|C|2 violins, 2 cellos, strings|D major|
+564a|C|2 violins, 2 oboes, bassoon, strings|D major|Anonymous version of RV 564
+575|C|2 violins, 2 cellos, strings|G major|
+557|C|2 violins, 2 oboes, bassoon, strings|C major|
+584|C|2 violins, 2 organs, double string orchestra|F major|Incomplete
+566|C|2 violins, 2 recorders, 2 oboes, bassoon, strings|D minor|
+556|C|2 violins, 2 recorders, 2 oboes, 2 clarinets, bassoon, strings|C major|Per la solennità di San Lorenzo
+558|C|2 violins in tromba marina, 2 recorders, 2 trumpets, 2 mandolins, 2 chalumeaux, 2 theorbos, cello, strings|C major|Con molti istromenti
+551|C|3 violins, strings|F major|
+90|C|Flute, oboe, violin, bassoon|D major|Il gardellino. Closely related to RV 428
+555|C|3 violins, oboe, 2 recorders, 2 viole all'inglese, chalumeau, 2 cellos, 2 harpsichords, 2 trumpets, strings|C major|
+549|C|4 violins, strings|D major|L'estro armonico, Op. 3 No. 1
+550|C|4 violins, strings|E minor|L'estro armonico, Op. 3 No. 4
+553|C|4 violins, strings|B♭ major|
+552|C|Violin, violin in echo, strings|A major|Con violino principale con altro per eco in lontano
+567|C|4 violins, cello, strings|F major|L'estro armonico, Op. 3 No. 7
+580|C|4 violins, cello, strings|B minor|L'estro armonico, Op. 3 No. 10 (Bach BWV 1065)
+585|C|4 violins, 4 recorders, 3 cellos, organ, double string orchestra|A major|
+111a|S|Strings|C major|Related to the sinfonia from the opera Giustino, RV 717
+112|S|Strings|C major|
+116|S|Strings|C major|Inauthentic. Withdrawn and moved to Anh. 144
+802|S|Strings|C major|Improvvisata
+122|S|Strings|D major|
+125|S|Strings|D major|Incomplete
+131|S|Strings|E major|
+132|S|Strings|E major|Inauthentic. Composed by Johann Gottlieb Janitsch
+135|S|Strings|F major|
+137|S|Strings|F major|
+140|S|Strings|F major|Also listed as a concerto by Ryom
+146|S|Strings|G major|Also listed as a concerto; in the Breitkopf catalog under Johann Georg Roellig
+147|S|Strings|G major|
+148|S|Strings|G major|Inauthentic; moved to Anh. 68; composed by Domenico Gallo
+149|S|Strings|G major|
+162|S|Strings|B♭ major|
+168|S|Strings|B minor|
+169|S|Strings|B minor|Sinfonia al Santo Sepolcro
+192|S|Violin, strings|C major|
+192a|S|Violin, strings|C major|Different 3rd movement from RV 192; incomplete
+741|S|Unknown|C major|Lost
+746|O|Organ|A major|Largo and Andante arranged from RV 758
+38|N|Cello|D minor|Lost
+39|N|Cello|E♭ major|
+40|N|Cello|E minor|
+41|N|Cello|F major|
+42|N|Cello|G minor|
+43|N|Cello|A minor|
+44|N|Cello|A minor|
+45|N|Cello|B♭ major|
+46|N|Cello|B♭ major|
+47|N|Cello|B♭ major|
+48|N|Flute|C major|
+809|N|Flute|C major|Inauthentic; withdrawn and moved to Anh. 136; arrangement of a sonata by Gaetano Meneghetti
+49|N|Flute|D minor|Inauthentic. Withdrawn and moved to Anh. 99
+50|N|Flute|E minor|Inauthentic. Withdrawn and moved to Anh. 100
+51|N|Flute|G minor|
+54|N|Musette or other instrument|C major|Il pastor fido (inauthentic). By Nicolas Chédeville
+55|N|Musette or other instrument|C major|Il pastor fido (inauthentic). By Nicolas Chédeville
+56|N|Musette or other instrument|C major|Il pastor fido (inauthentic). By Nicolas Chédeville
+57|N|Musette or other instrument|G major|Il pastor fido (inauthentic). By Nicolas Chédeville
+58|N|Musette or other instrument|G minor|Il pastor fido (inauthentic). By Nicolas Chédeville
+59|N|Musette or other instrument|A major|Il pastor fido (inauthentic). By Nicolas Chédeville
+53|N|Oboe|C minor|
+52|N|Recorder|F major|
+806|N|Recorder|G major|Related to RV 810
+1|N|Violin|C major|Op. 2 No. 6
+2|N|Violin|C major|Dedicated to Pisendel. Related to RV 4
+4|N|Violin|C major|Incomplete; related to RV 2
+815|N|Violin|C major|
+5|N|Violin|C minor|
+7|N|Violin|C minor|
+7a|N|Violin|C minor|Incomplete
+8|N|Violin|C minor|Op. 2 No. 7
+9|N|Violin|D major|Op. 2 No. 11
+10|N|Violin|D major|
+11|N|Violin|D major|Incomplete
+785|N|Violin|D major|Inauthentic. Composed by Andrea Zani
+798|N|Violin|D major|Bergamo
+810|N|Violin|D major|Related to RV 806
+816|N|Violin|D major|
+13|N|Violin|D minor|Inauthentic (possibly by Johan Helmich Roman)
+14|N|Violin|D minor|Op. 2 No. 3
+15|N|Violin|D minor|
+16|N|Violin|E minor|Op. 2 No. 9
+17|N|Violin|E minor|Incomplete
+18|N|Violin|F major|Op. 5 No. 1
+19|N|Violin|F major|Dedicated to Pisendel
+20|N|Violin|F major|Op. 2 No. 4
+21|N|Violin|F minor|Op. 2 No. 10
+23|N|Violin|G major|Op. 2 No. 8
+24|N|Violin|G major|Inauthentic; withdrawn and moved to Anh. 140
+25|N|Violin|G major|Dedicated to Pisendel
+820|N|Violin|G major|
+26|N|Violin|G minor|
+27|N|Violin|G minor|Op. 2 No. 1
+28|N|Violin|G minor|
+29|N|Violin|A major|Dedicated to Pisendel
+30|N|Violin|A major|Op. 5 No. 2
+31|N|Violin|A major|Op. 2 No. 2
+829|N|Violin|A major|
+32|N|Violin|A minor|Op. 2 No. 12
+33|N|Violin|B♭ major|Op. 5 No. 3
+34|N|Violin|B♭ major|
+791|N|Violin|B♭ major|Incomplete
+35|N|Violin|B minor|Op. 5 No. 4
+36|N|Violin|B minor|Op. 2 No. 5
+37|N|Violin|B minor|Incomplete
+37a|N|Violin|B minor|Rediscovered in 2022
+3|N|Violin|C major|Manchester Sonata No. 1
+12|N|Violin|D minor|Manchester Sonata No. 2
+757|N|Violin|G minor|Manchester Sonata No. 3
+755|N|Violin|D major|Manchester Sonata No. 4
+759|N|Violin|B♭ major|Manchester Sonata No. 5
+758|N|Violin|A major|Manchester Sonata No. 6
+6|N|Violin|C minor|Manchester Sonata No. 7, dedicated to Pisendel
+22|N|Violin|G major|Manchester Sonata No. 8
+17a|N|Violin|E minor|Manchester Sonata No. 9, related to RV 314
+760|N|Violin|B minor|Manchester Sonata No. 10
+756|N|Violin|E♭ major|Manchester Sonata No. 11
+754|N|Violin|C major|Manchester Sonata No. 12
+776|N|Violin|G major|Probably an inauthentic pastiche
+130|N|2 violins, viola|E♭ major|Sonata al Santo Sepolcro
+779|N|Violin, oboe, organ obbligato|C major|
+779a|N|2 violins, oboe|C major|
+801|N|2 oboes, bassoon|C major|Del Signore Hendel
+60|T|2 violins|C major|
+61|T|2 violins|C major|Op. 1 No. 3
+62|T|2 violins|D major|Op. 1 No. 6
+63|T|2 violins|D minor|Op. 1 No. 12, La follia
+64|T|2 violins|D minor|Op. 1 No. 8
+65|T|2 violins|E♭ major|Op. 1 No. 7
+66|T|2 violins|E major|Op. 1 No. 4
+67|T|2 violins|E minor|Op. 1 No. 2
+68|T|2 violins|F major|
+69|T|2 violins|F major|Op. 1 No. 5
+70|T|2 violins|F major|
+71|T|2 violins|G major|
+72|T|2 violins|G minor|Op. 5 No. 6
+73|T|2 violins|G minor|Op. 1 No. 1
+74|T|2 violins|G minor|
+75|T|2 violins|A major|Op. 1 No. 9
+76|T|2 violins|B♭ major|Op. 5 No. 5
+77|T|2 violins|B♭ major|
+78|T|2 violins|B♭ major|Op. 1 No. 10
+79|T|2 violins|B minor|Op. 1 No. 11
+828|T|2 violins|A minor|
+82|T|Violin, lute|C major|
+83|T|Violin, cello|C minor|
+84|T|Flute, violin|D major|
+80|T|2 recorders|G major|Inauthentic. Withdrawn and moved to Anh. 101
+81|T|2 oboes|G minor|Di Lund
+85|T|Violin, lute|G minor|
+800|T|2 flutes|A major|
+86|T|Recorder, bassoon|A minor|

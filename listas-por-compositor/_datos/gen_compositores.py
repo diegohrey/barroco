@@ -162,7 +162,11 @@ def school_file(c, part=None):
 
 files_by_school = {}
 FULL = {"johann-sebastian-bach": ("bach-obra-completa/index.html", "Obra completa de Bach",
-         "Todo el catálogo BWV, 1.511 entradas por categorías, con buscador y enlaces para escuchar cada obra →")}
+         "Todo el catálogo BWV, 1.511 entradas por categorías, con buscador y enlaces para escuchar cada obra →"),
+        "antonio-vivaldi": ("vivaldi-obra-completa/index.html", "Obra completa de Vivaldi",
+         "Todo el catálogo RV, 860 entradas por géneros, con buscador y enlaces para escuchar cada obra →"),
+        "georg-friedrich-handel": ("handel-obra-completa/index.html", "Obra completa de Händel",
+         "Todo el catálogo HWV, 662 entradas por géneros, con buscador y enlaces para escuchar cada obra →")}
 def full_link(c):
     if c["slug"] not in FULL: return ""
     h, t, d = FULL[c["slug"]]

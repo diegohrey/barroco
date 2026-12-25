@@ -1,0 +1,75 @@
+586|SA|Missa Sacrum|Disputed; withdrawn and moved to Anh. 112
+587|SA|Kyrie|
+588|SA|Gloria|
+589|SA|Gloria|
+590|SA|Gloria|Lost
+591|SA|Credo|
+592|SA|Credo|Disputed
+593|SA|Domine ad adiuvandum me festina|
+594|SA|Dixit Dominus|
+595|SA|Dixit Dominus|Di Praga
+596|SA|Confitebor tibi, Domine|
+597|SA|Beatus vir|
+598|SA|Beatus vir|
+599|SA|Beatus vir|Lost
+600|SA|Laudate pueri Dominum|
+601|SA|Laudate pueri Dominum|Psalm 112
+602|SA|Laudate pueri Dominum|
+602a|SA|Laudate pueri Dominum|
+603|SA|Laudate pueri Dominum|
+604|SA|In exitu Israel|
+605|SA|Credidi propter quod|Now Anh. 35b
+606|SA|Laudate Dominum|
+607|SA|Laetatus sum|
+608|SA|Nisi Dominus|
+609|SA|Lauda Jerusalem|
+610|SA|Magnificat|
+611|SA|Magnificat|
+612|SA|Deus tuorum militum|
+613|SA|Gaude Mater Ecclesia|
+614|SA|Laudate Dominum|Disputed
+615|SA|Regina coeli|Incomplete
+616|SA|Salve Regina|
+617|SA|Salve Regina|
+618|SA|Salve Regina|
+619|SA|Salve Regina|Lost
+620|SA|Sanctorum meritis|
+621|SA|Stabat Mater|
+622|SA|Te Deum|Lost
+623|MO|Canta in prato, ride in monte|
+624|MO|Carae rosae respirate|Incomplete
+625|MO|Clarae, stellae|
+626|MO|In furore iustissimae irae|
+627|MO|In turbato mare|
+628|MO|Invicti bellate|Incomplete
+629|MO|Longe mala, umbrae, terrores|
+630|MO|Nulla in mundo pax sincera|
+631|MO|O qui coeli terraeque serenitas|
+632|MO|Sum in medio tempestatum|
+633|MO|Vestro principi divino|
+634|MO|Vos aurae per montes|
+635|MO|Ascende laeta|Introduction to the Dixit RV 595
+636|MO|Canta in prato, ride in fonte|Introduction to a Dixit
+637|MO|Cur sagittas|Introduction to a Gloria
+638|MO|Filiae maestae Jerusalem|Introduction to a Miserere
+639|MO|Jubilate o amoeni chori|Introduction to the Gloria RV 588
+639a|MO|Jubilate o amoeni chori|Introduction to the Gloria RV 588
+640|MO|Longe mala, umbrae, terrores|Introduction to the Gloria RV 589
+641|MO|Non in pratis|Introduction to a Miserere
+642|MO|Ostro picta|Introduction to the Gloria RV 589
+811|MO|Vos invito, barbare faces|
+643|OR|Moyses Deus Pharaonis|Lost; only libretto remains
+644|OR|Juditha triumphans|
+645|OR|L'adorazione delli tre re magi al bambino Gesù|Lost
+782|OR|La vittoria navale predetta dal Santo Pontefice Pio V Ghisilieri|Lost
+646|SA|Ad corda reclina|New text on an aria from Arsilda, RV 700
+647|SA|Eja voces plausum date|New text on an aria from Orlando furioso, RV 728
+648|SA|Ihr Himmel nun|New text on an aria from Arsilda, RV 700
+748|SA|Aria per la communione|Lost
+789|SA|Confitebor tibi, Domine|Manuscript in damaged condition
+795|SA|Beatus vir|
+797|SA|Magnificat|Lost
+803|SA|Nisi Dominus|
+804|SA|Salve Regina|Lost
+807|SA|Dixit Dominus|
+827|SA|Laetatus sum|

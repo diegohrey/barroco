@@ -1,0 +1,30 @@
+A1|PA|L'Elpidia, overo Li rivali generosi||1725, London|Pasticcio arranged by Handel
+A3|PA|Ormisda||1730, London|Pasticcio arranged by Handel
+A4|PA|Venceslao||1731, London|Pasticcio arranged by Handel
+A6|PA|Lucio Papirio dittatore||1732, London|Pasticcio arranged by Handel
+A7|PA|Catone||1732, London|Pasticcio arranged by Handel
+A8|PA|Semiramide riconosciuta||1733, London|Pasticcio arranged by Handel
+A9|PA|Caio Fabbricio||1733, London|Pasticcio arranged by Handel
+A10|PA|Arbace||1734, London|Pasticcio arranged by Handel
+A12|PA|Didone abbandonata||1737, London|Pasticcio by Handel on music by Leonardo Vinci
+s/n 1|SN|The beauteous Cloe (Cloe, you're witty)|||Aria reworked from Ottone, possibly by Handel himself
+s/n 2|SN|Dicente mis ojos|||Reworked final aria of the Spanish cantata HWV 140
+s/n 3|SN|The Dream (Beneath a shady willow)|||Song based on Acis and Galatea
+s/n 4|SN|Gloria||c. 1703-09|Latin cantata for soprano, identified in 2001; manuscript not in Handel's hand
+s/n 5|SN|Lusinga questo cor||c. 1712-17|Italian aria for soprano
+s/n 6|SN|March in Judas Maccabaeus|F major|c. 1747-48|
+s/n 7|SN|March for winds|G major|c. 1746-47|Wind version of the march from Judas Maccabaeus
+s/n 8|SN|Marche lentement for winds|C major|c. 1741|Wind version of the Dead March from Samson
+s/n 9|SN|No Kossi presto nò|||Italian aria for soprano
+s/n 10|SN|Der Mund spricht zwar|||Reworked aria from Almira
+s/n 11|SN|Lucio Vero||1745, London|Pasticcio with music by Handel
+s/n 12|SN|Oratorio (benefit pasticcio)||1738, London|Bilingual pasticcio
+s/n 13|SN|Nabal||1764, London|Oratorio pasticcio, compiled after Handel's death
+s/n 14|SN|Rebecca|||Oratorio pasticcio
+s/n 15|SN|Gideon||1769, London|Oratorio pasticcio, compiled after Handel's death
+s/n 16|SN|Quand on suit l'amoureuse loi|||Short aria in gavotte style
+s/n 17|SN|Rossane||1743, London|Arranged by Lampugnani from Alessandro
+s/n 18|SN|Sans y penser (second version)|||Version of HWV 155
+s/n 19|SN|Sa perchè pena il cor||c. 1712-17|Italian aria for alto
+s/n 20|SN|Water Music chamber suite|||Authenticity uncertain
+s/n 21|SN|Tobit|||Oratorio compiled by J. C. Smith from Handel's music

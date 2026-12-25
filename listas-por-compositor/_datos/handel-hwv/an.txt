@@ -1,0 +1,63 @@
+246|AN|O be joyful in the Lord (Chandos Anthem 1)|D major|1717-18, Cannons|Jubilate, Psalm 100
+247|AN|In the Lord put I my trust (Chandos Anthem 2)||1717-18, Cannons|
+248|AN|Have mercy upon me (Chandos Anthem 3)||1717-18, Cannons|Psalm 51
+249a|AN|O sing unto the Lord a new song||1714, London|Psalm 96
+249b|AN|O sing unto the Lord a new song (Chandos Anthem 4)||1717-18, Cannons|
+250a|AN|I will magnify thee (Chandos Anthem 5)||1717-18, Cannons|
+250b|AN|I will magnify thee||1724, London|
+251a|AN|As pants the hart||1713, London|Organ and continuo only
+251b|AN|As pants the hart (Chandos Anthem 6)||1717-18, Cannons|
+251c|AN|As pants the hart||c. 1722, London|
+251d|AN|As pants the hart||c. 1722|Organ and continuo only
+251e|AN|As pants the hart||1738, London|
+252|AN|My song shall be alway (Chandos Anthem 7)||1717-18, Cannons|
+253|AN|O come, let us sing unto the Lord (Chandos Anthem 8)||1717-18, Cannons|
+254|AN|O praise the Lord with one consent (Chandos Anthem 9)||1717-18, Cannons|
+255|AN|The Lord is my light (Chandos Anthem 10)||1717-18, Cannons|
+256a|AN|Let God arise (Chandos Anthem 11)||1717-18, Cannons|
+256b|AN|Let God arise||1726, London|
+257|AN|O praise the Lord, ye angels of his|||Spurious; by Maurice Greene
+258|AN|Zadok the Priest (Coronation Anthem 1)||1727, Westminster Abbey|Coronation of George II
+259|AN|Let thy hand be strengthened (Coronation Anthem 2)||1727, Westminster Abbey|Coronation of George II
+260|AN|The King shall rejoice (Coronation Anthem 3)||1727, Westminster Abbey|Coronation of George II
+261|AN|My heart is inditing (Coronation Anthem 4)||1727, Westminster Abbey|Coronation of George II
+262|AN|This is the day which the Lord hath made||1734, London|Wedding of Princess Anne
+263|AN|Sing unto God||1736, London|Wedding of Frederick, Prince of Wales
+264|AN|The ways of Zion do mourn (Funeral Anthem for Queen Caroline)||1737, Westminster Abbey|
+265|AN|The King shall rejoice (Dettingen Anthem)||1743, London|
+266|AN|How beautiful are the feet (Peace Anthem)||1749, London|Peace of Aix-la-Chapelle
+267|AN|First draft of the Peace Anthem||1749|Incomplete
+268|AN|Blessed are they that consider the poor (Foundling Hospital Anthem)||1749, London|
+278|TE|Utrecht Te Deum|D major|1713, London|
+279|TE|Utrecht Jubilate|D major|1713, London|
+280|TE|Te Deum (Queen Caroline)|D major|1714, London|
+281|TE|Te Deum (Chandos)|B♭ major|c. 1717-18, Cannons|
+282|TE|Te Deum|A major|1726, London|
+283|TE|Dettingen Te Deum|D major|1743, London|
+287|CO|Oboe concerto no. 3|G minor|c. 1704-05, Hamburg|
+288|CO|Sonata a 5 for violin|B♭ major|c. 1707, Italy|
+289|CO|Organ concerto, Op. 4 no. 1|G minor|1736, London|
+290|CO|Organ concerto, Op. 4 no. 2|B♭ major|1735, London|
+291|CO|Organ concerto, Op. 4 no. 3|G minor|1735, London|
+292|CO|Organ concerto, Op. 4 no. 4|F major|1735, London|
+293|CO|Organ concerto, Op. 4 no. 5|F major|1735, London|
+294|CO|Harp concerto, later organ, Op. 4 no. 6|B♭ major|c. 1730-36, London|
+295|CO|Organ concerto no. 13 (The Cuckoo and the Nightingale)|F major|1739, London|
+296a|CO|Organ concerto no. 14|A major|1739, London|
+296b|CO|Organ concerto|A major|c. 1743-46|Pasticcio arranged by Handel
+297|CO|Organ concerto no. 15|D minor|1740|Arranged from Op. 6 no. 10
+298|CO|Organ concerto no. 16|G major|1740|Arranged from Op. 6 no. 1
+299|CO|Organ concerto no. 17|D major|1740|Arranged from Op. 6 no. 5
+300|CO|Organ concerto no. 18|G minor|1740|Arranged from Op. 6 no. 6
+301|CO|Oboe concerto no. 1|B♭ major|1740|
+302a|CO|Oboe concerto no. 2|B♭ major|1740|
+303|CO|Adagio for two organs|D minor|c. 1738|
+304|CO|Organ concerto|D minor|c. 1746|
+305|CO|Organ concerto|F major|c. 1747-48|Arranged from the Concerto a due cori HWV 334
+306|CO|Organ concerto, Op. 7 no. 1|B♭ major|1740, London|
+307|CO|Organ concerto, Op. 7 no. 2|A major|1743, London|
+308|CO|Organ concerto, Op. 7 no. 3|B♭ major|1751, London|Handel's last orchestral work
+309|CO|Organ concerto, Op. 7 no. 4|D minor|c. 1744|
+310|CO|Organ concerto, Op. 7 no. 5|G minor|1750, London|
+311|CO|Organ concerto, Op. 7 no. 6|B♭ major|c. 1748-49|Assembled after Handel's death by J. C. Smith
+343|CO|Organ concerto (fragment)|G major|c. 1738-39|Fragmentary outline

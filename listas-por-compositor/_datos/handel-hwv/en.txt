@@ -1,0 +1,56 @@
+226|SO|Hunting Song (The morning is charming)||1743, London|
+228-1|SO|The unhappy Lovers (As Celia's fatal arrows flew)||c. 1730|
+228-2|SO|Charming Cloris (Ask not the cause)||c. 1730|
+228-3|SO|As on a sunshine summer's day||c. 1729|
+228-4|SO|Bacchus' speech in praise of wine||c. 1730|
+228-5|SO|The Polish Minuet (Charming is your shape and air)||c. 1720|
+228-6|SO|The Sailor's Complaint (Come and listen to my ditty)||c. 1735|
+228-7|SO|Di godere ha speranza il mio core (Oh my dearest, my lovely creature)||c. 1719|
+228-8|SO|The forsaken Maid's Complaint (Faithless ungrateful)||c. 1720|
+228-9|SO|From scourging rebellion||1746, London|Song on the victory at Culloden
+228-10|SO|The forsaken Nymph (Guardian angels now protect me)||c. 1735|
+228-11|SO|I like the am'rous youth that's free||1737, London|
+228-12|SO|Phillis (My fair, ye swains, is gone astray)||c. 1725|
+228-13|SO|Not, Cloe, that I better am||c. 1730|
+228-14|SO|Strephon's Complaint of Love (Oh cruel tyrant Love)||c. 1730|
+228-15|SO|The Satyr's Advice to a Stock-Jobber (On the shore of a low ebbing sea)||c. 1730|
+228-16|SO|Phillis be kind and hear||c. 1730|
+228-17|SO|Phillis advised (Phillis the lovely)||c. 1739|
+228-18|SO|Stand round, my brave boys||1745, London|Song for the Gentlemen Volunteers of the City of London
+228-19|SO|The faithful Maid ('Twas when the seas were roaring)||1715, London|
+228-20|SO|The Rapture (When I survey Clarinda's charms)||c. 1725|
+228-21|SO|The Death of the Stag (When Phoebus the tops of the hills does adorn)||c. 1740|
+228-22|SO|Who to win a woman's favour||c. 1746|
+228-23|SO|An Answer to Collin's Complaint (Ye winds to whom Collin complains)||c. 1716|
+228-24|SO|Yes, I'm in love||c. 1740|
+229-1|GC|Das ganze Haupt ist krank||c. 1700-03, Halle|Music lost
+229-2|GC|Es ist der alte Bund, Mensch||c. 1700-03, Halle|Music lost
+229-3|GC|Fürwahr, er trug unsere Krankheit||c. 1700-03, Halle|Music lost
+229-4|GC|Tue Rechnung von deinem Haushalten||c. 1700-03, Halle|Music lost
+229-5|GC|Victoria. Der Tod ist verschlungen||c. 1700-03, Halle|Music lost
+229-6|GC|Was werden wir essen||c. 1700-03, Halle|Music lost
+229-7|GC|Wer ist der, so von Edom kömmt||c. 1700-03, Halle|Music lost
+230|IS|Ah! che troppo ineguali (O del ciel! Maria regina)||1707-08, Rome|
+233|IS|Donna, che in ciel||1708, Rome|
+234|IS|Il pianto di Maria (Giunta l'ora fatal)|||Spurious; by Giovanni Battista Ferrandini
+231|LA|Coelestis dum spirat aura|D major|1707, Rome|Motet for the feast of St Anthony of Padua
+232|LA|Dixit Dominus|G minor|1707, Rome|Psalm 110; earliest dated autograph
+235|LA|Haec est Regina virginum|G major|1707, Rome|Antiphon
+236|LA|Laudate pueri Dominum|F major|c. 1706, Hamburg|Psalm 113; earliest surviving autograph
+237|LA|Laudate pueri Dominum|D major|1707, Rome|Psalm 113
+238|LA|Nisi Dominus|G major|1707, Rome|Psalm 127
+239|LA|O qualis de coelo sonus|G major|1707, Rome|Motet for Pentecost
+240|LA|Saeviat tellus inter rigores|D major|1707, Rome|Motet
+241|LA|Salve Regina|G minor|1707, Rome|Antiphon
+242|LA|Silete venti|B♭ major|c. 1723-25, London|Motet
+243|LA|Te decus virgineum|G minor|1707, Rome|Antiphon
+244|LA|Kyrie eleison|||Misattributed; by Antonio Lotti, copied by Handel
+245|LA|Gloria in excelsis Deo|||Misattributed; by Antonio Lotti, copied by Handel
+269|LA|Amen, alleluja|D minor|1735-46|Probably a vocal study
+270|LA|Amen|F major|1735-46|Probably a vocal study
+271|LA|Amen, alleluja|G minor|1735-46|Probably a vocal study
+272|LA|Alleluja, amen|D minor|1735-46|Probably a vocal study
+273|LA|Alleluja, amen|G major|1735-46|Probably a vocal study
+274|LA|Alleluja, amen|A minor|1735-46|Probably a vocal study
+276|LA|Amen, hallelujah|F major|1744-47|Probably a vocal study
+277|LA|Hallelujah, amen|F major|1744-47|Probably a vocal study
