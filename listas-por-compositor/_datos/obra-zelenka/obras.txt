@@ -1,0 +1,239 @@
+1|misas|Misas|Missa Sanctae Caeciliae|sol mayor|c. 1711||
+2|misas|Misas|Missa Judica me|fa mayor|1714||
+3|misas|Misas|Missa Corporis Domini|do mayor|c. 1719||
+4|misas|Misas|Missa Sancti Spiritus|re mayor|1723||
+5|misas|Misas|Missa Spei|do mayor|1724|perdida|P
+6|misas|Misas|Missa Fidei|do mayor|1725||
+7|misas|Misas|Missa Paschalis|re mayor|1726||
+8|misas|Misas|Missa Nativitatis Domini|re mayor|1726||
+9|misas|Misas|Missa Corporis Domini|re mayor|c. 1727||
+10|misas|Misas|Missa Charitatis|re mayor|1727||
+11|misas|Misas|Missa Circumcisionis Dei Nostri Jesu Christi|re mayor|1728||
+12|misas|Misas|Missa Divi Xaverii|re mayor|1729||
+13|misas|Misas|Missa Gratias agimus tibi|re mayor|1730||
+14|misas|Misas|Missa Sancti Josephi|re mayor|c. 1731||
+15|misas|Misas|Missa Eucharistica|re mayor|1733||
+16|misas|Misas|Missa Purificationis Beatae Virginis Mariae|re mayor|1733||
+17|misas|Misas|Missa Sanctissimae Trinitatis|la menor|1736||
+18|misas|Misas|Missa Votiva|mi menor|1739||
+19|misas|Misas|Missa Dei Patris|do mayor|1740||
+20|misas|Misas|Missa Dei Filii|do mayor|c. 1740||
+21|misas|Misas|Missa Omnium Sanctorum|la menor|1741||
+22|misas|Misas|Missa Sancti Blasii|do mayor||atribuida; fecha desconocida|D
+23|misas|Misas|Missa|re mayor||atribuida; fecha desconocida|D
+26|misas|Partes de misa|Kyrie, Sanctus, Agnus Dei|re menor|c. 1723||
+27|misas|Partes de misa|Kyrie|la menor|1725||
+28|misas|Partes de misa|Kyrie|re menor|||
+29|misas|Partes de misa|Christe eleison|mi menor|c. 1740||
+30|misas|Partes de misa|Gloria|fa mayor|1724||
+31|misas|Partes de misa|Credo|re menor|c. 1728|para la Missa Providentiae de Caldara|
+32|misas|Partes de misa|Credo a due chori|fa mayor|c. 1724|a dos coros|
+33|misas|Partes de misa|Credo|sol menor|c. 1725||
+34|misas|Partes de misa|Sanctus, Agnus|sol menor|c. 1728||
+35|misas|Partes de misa|Sanctus|la menor|1725||
+36|misas|Partes de misa|Sanctus|re menor|c. 1728||
+37|misas|Partes de misa|Agnus Dei|do mayor|c. 1723||
+38|misas|Partes de misa|Agnus Dei|sol mayor|1725||
+39|misas|Partes de misa|Agnus Dei|sol menor|||
+45|difuntos|Réquiem y oficio de difuntos|Requiem|do menor|||
+46|difuntos|Réquiem y oficio de difuntos|Requiem|re mayor|1733||
+47|difuntos|Réquiem y oficio de difuntos|Invitatorium, Lectiones et Responsoria||1733||
+48|difuntos|Réquiem y oficio de difuntos|Requiem|re menor|c. 1731||
+49|difuntos|Réquiem y oficio de difuntos|Requiem|fa mayor|antes de 1730||
+50|difuntos|Réquiem y oficio de difuntos|De profundis|re menor|1724||
+53/1|difuntos|Semana Santa|Lamentationes pro hebdomada sancta n.º 1|do menor|1722|serie de 6 lamentaciones|
+53/2|difuntos|Semana Santa|Lamentationes pro hebdomada sancta n.º 2|fa mayor|1722|serie de 6 lamentaciones|
+53/3|difuntos|Semana Santa|Lamentationes pro hebdomada sancta n.º 3|si bemol mayor|1722|serie de 6 lamentaciones|
+53/4|difuntos|Semana Santa|Lamentationes pro hebdomada sancta n.º 4|sol menor|1722|serie de 6 lamentaciones|
+53/5|difuntos|Semana Santa|Lamentationes pro hebdomada sancta n.º 5|la mayor|1722|serie de 6 lamentaciones|
+53/6|difuntos|Semana Santa|Lamentationes pro hebdomada sancta n.º 6|fa mayor|1722|serie de 6 lamentaciones|
+54/1|difuntos|Semana Santa|Lamentationes pro hebdomada sancta n.º 1|si bemol mayor|1723|serie de 3 lamentaciones|
+54/2|difuntos|Semana Santa|Lamentationes pro hebdomada sancta n.º 2|fa mayor|1723|serie de 3 lamentaciones|
+54/3|difuntos|Semana Santa|Lamentationes pro hebdomada sancta n.º 3|fa mayor|1723|serie de 3 lamentaciones|
+55|difuntos|Semana Santa|Responsoria pro hebdomada sancta||c. 1723|27 responsorios|
+56|difuntos|Semana Santa|Miserere|re menor|1722||
+57|difuntos|Semana Santa|Miserere|do menor|1738||
+58|oratorios|Obras tempranas|Immisit Dominus pestilentiam||1709||
+59|oratorios|Obras tempranas|Attendite et videte||1712||
+60|oratorios|Obras tempranas|Deus Dux fortissime||1716||
+61|oratorios|Oratorios|Il serpente di bronzo||1730|oratorio|
+62|oratorios|Oratorios|Gesù al Calvario||1735|oratorio|
+63|oratorios|Oratorios|I penitenti al Sepolcro del Redentore||1736|oratorio|
+175|oratorios|Obras escénicas y profanas|Sub olea pacis et palma virtutis: Melodrama de Sancto Wenceslao||1723|melodrama|
+176|oratorios|Obras escénicas y profanas|Arias italianas|||colección de arias|
+177|oratorios|Obras escénicas y profanas|Il Diamante||1737|serenata|
+66|salmos|Salmos|Dixit Dominus|la menor|c. 1725|salmo 110; SATB (solistas y coro), 2 oboes, 2 violines, 2 violas, continuo|
+67|salmos|Salmos|Dixit Dominus|do mayor|c. 1728|SATB (solistas y coro), 2 oboes, 2 violines, viola, continuo|
+68|salmos|Salmos|Dixit Dominus|re mayor|1726|SATB (solistas y coro), 2 trompetas, timbales, 2 oboes, 2 violines, 2 violas, continuo|
+69|salmos|Salmos|Dixit Dominus|fa mayor|c. 1728|perdido|P
+70|salmos|Salmos|Confitebor tibi Domine|la menor|c. 1728|SATB (solistas y coro), 2 oboes, 2 violines, viola, continuo|
+71|salmos|Salmos|Confitebor tibi Domine|do menor|1729|bajo solista, 2 oboes, 2 violines, viola, órgano|
+72|salmos|Salmos|Confitebor tibi Domine|mi menor|1725|SATB (solistas y coro), 2 oboes, 2 violines, 2 violas, continuo|
+73|salmos|Salmos|Confitebor tibi Domine|mi menor|c. 1728|SATB (solistas y coro), 2 oboes, 2 violines, viola, continuo|
+74|salmos|Salmos|Confitebor tibi Domine|sol mayor|c. 1726|perdido|P
+75|salmos|Salmos|Beatus vir|la menor|1725|contralto solista, coro SATB, 2 oboes, 2 violines, 2 violas, continuo|
+76|salmos|Salmos|Beatus vir|do mayor|1726|SATB (solistas y coro), 2 oboes, 2 violines, 2 violas, continuo|
+77|salmos|Salmos|Beatus vir|re menor||perdido|P
+78|salmos|Salmos|Laudate pueri|la mayor|c. 1726|perdido|P
+79|salmos|Salmos|Laudate pueri|la menor|c. 1728|perdido|P
+80|salmos|Salmos|Laudate pueri|la menor||perdido|P
+81|salmos|Salmos|Laudate pueri|re mayor|c. 1729||
+82|salmos|Salmos|Laudate pueri|fa mayor|c. 1725||
+83|salmos|Salmos|In exitu Israel|re menor|c. 1725||
+84|salmos|Salmos|In exitu Israel|sol menor|c. 1728||
+85|salmos|Salmos|Credidi|la menor|c. 1728||
+86|salmos|Salmos|Laudate Dominum|fa mayor||perdido|P
+87|salmos|Salmos|Laudate Dominum|fa mayor|c. 1728||
+88|salmos|Salmos|Laetatus sum|re mayor|c. 1726||
+89|salmos|Salmos|Laetatus sum|re mayor||perdido|P
+90|salmos|Salmos|Laetatus sum|la mayor|c. 1730|perdido|P
+91|salmos|Salmos|In convertendo|sol menor|c. 1728||
+92|salmos|Salmos|Nisi Dominus|la menor|c. 1726||
+93|salmos|Salmos|Nisi Dominus|la menor||perdido|P
+94|salmos|Salmos|Beati omnes|sol menor|c. 1728||
+95|salmos|Salmos|De profundis|la menor|1728||
+96|salmos|Salmos|De profundis|do menor|c. 1727||
+97|salmos|Salmos|De profundis|re menor|c. 1724||
+98|salmos|Salmos|Memento Domine David|mi mayor|c. 1728||
+99|salmos|Salmos|Ecce nunc benedicite|la menor|c. 1739||
+100|salmos|Salmos|Confitebor tibi Domine|si bemol mayor|c. 1728||
+101|salmos|Salmos|Domine probasti me|fa mayor|c. 1728||
+102|salmos|Salmos|Lauda Jerusalem|la menor|c. 1728||
+103|salmos|Salmos|Lauda Jerusalem|re menor|c. 1728|perdido|P
+104|salmos|Salmos|Lauda Jerusalem|fa mayor|c. 1727||
+106|salmos|Magnificat|Magnificat|la menor||perdido|P
+107|salmos|Magnificat|Magnificat|do mayor|c. 1727||
+108|salmos|Magnificat|Magnificat|re mayor|1725||
+110|himnos|Himnos|Ave maris stella|re menor|c. 1726||
+111|himnos|Himnos|Creator alme siderum|re menor|1725||
+112|himnos|Himnos|Crudelis Herodes|sol menor|1732||
+113|himnos|Himnos|Deus tuorum militum|do mayor|c. 1729||
+114|himnos|Himnos|Exsultet orbis gaudiis|re mayor|c. 1730||
+115|himnos|Himnos|Jam sol recessit|re menor|c. 1726||
+116|himnos|Himnos|Jesu corona virginum|re menor|c. 1729||
+117|himnos|Himnos|Iste confessor|la menor|c. 1729||
+118|himnos|Himnos|Ut queant laxis|la menor|c. 1726||
+119|himnos|Himnos|Veni Creator Spiritus|la menor|c. 1726||
+120|himnos|Himnos|Veni Creator Spiritus|do mayor|c. 1729||
+123|himnos|Antífonas marianas|Alma Redemptoris Mater|la mayor|c. 1727||
+124|himnos|Antífonas marianas|Alma Redemptoris Mater|la menor|c. 1725||
+125|himnos|Antífonas marianas|Alma Redemptoris Mater|la menor|c. 1729||
+126|himnos|Antífonas marianas|Alma Redemptoris Mater|re mayor|c. 1730||
+127|himnos|Antífonas marianas|Alma Redemptoris Mater|re menor|c. 1728||
+128/1|himnos|Antífonas marianas|Ave Regina coelorum n.º 1|la menor|1737|serie de 6 antífonas|
+128/2|himnos|Antífonas marianas|Ave Regina coelorum n.º 2|re menor|1737|serie de 6 antífonas|
+128/3|himnos|Antífonas marianas|Ave Regina coelorum n.º 3|do mayor|1737|serie de 6 antífonas|
+128/4|himnos|Antífonas marianas|Ave Regina coelorum n.º 4|sol menor|1737|serie de 6 antífonas|
+128/5|himnos|Antífonas marianas|Ave Regina coelorum n.º 5|sol mayor|1737|serie de 6 antífonas|
+128/6|himnos|Antífonas marianas|Ave Regina coelorum n.º 6|la menor|1737|serie de 6 antífonas|
+129/1|himnos|Antífonas marianas|Regina coeli n.º 1|do mayor|después de 1728|serie de 3 antífonas|
+129/2|himnos|Antífonas marianas|Regina coeli n.º 2|la menor|después de 1728|serie de 3 antífonas|
+129/3|himnos|Antífonas marianas|Regina coeli n.º 3|do mayor|después de 1728|serie de 3 antífonas|
+130|himnos|Antífonas marianas|Regina coeli|la mayor|1729||
+131|himnos|Antífonas marianas|Regina coeli|la mayor||perdida|P
+132|himnos|Antífonas marianas|Regina coeli|do mayor||perdida|P
+133|himnos|Antífonas marianas|Regina coeli|re mayor|c. 1731|boceto incompleto|P
+134|himnos|Antífonas marianas|Regina coeli|fa mayor|c. 1726||
+135|himnos|Antífonas marianas|Salve Regina|la menor|1730||
+136|himnos|Antífonas marianas|Salve Regina|la menor|c. 1727||
+137|himnos|Antífonas marianas|Salve Regina|la menor|||
+138/1|himnos|Antífonas marianas|Salve Regina n.º 1|do mayor||perdida; par de antífonas|P
+138/2|himnos|Antífonas marianas|Salve Regina n.º 2|re mayor||perdida; par de antífonas|P
+139|himnos|Antífonas marianas|Salve Regina|re menor|1724||
+140|himnos|Antífonas marianas|Salve Regina|sol menor|c. 1725||
+141|himnos|Antífonas marianas|Salve Regina|sol menor|||
+145|letanias|Te Deum|Te Deum|re mayor|c. 1724||
+146|letanias|Te Deum|Te Deum|re mayor|1731||
+147|letanias|Letanías|Litaniae de Venerabili Sacramento|do mayor|1727||
+148|letanias|Letanías|Litaniae de Venerabili Sacramento|re mayor|1729||
+149|letanias|Letanías|Litaniae Lauretanae|do mayor|1718||
+150|letanias|Letanías|Litaniae Lauretanae|sol mayor|1725||
+151|letanias|Letanías|Litaniae Lauretanae «Consolatrix afflictorum»|sol mayor|1744||
+152|letanias|Letanías|Litaniae Lauretanae «Salus infirmorum»|fa mayor|1744||
+153|letanias|Letanías|Litaniae Omnium Sanctorum|la menor|c. 1735||
+154|letanias|Letanías|Litaniae Xaverianae|re mayor|1723||
+155|letanias|Letanías|Litaniae Xaverianae|do menor|1727||
+156|letanias|Letanías|Litaniae de Sancto Xaverio|fa mayor|1729||
+157/1|letanias|Sub tuum praesidium y música procesional|Sub tuum praesidium n.º 1|sol menor|1734|serie de 10 antífonas|
+157/2|letanias|Sub tuum praesidium y música procesional|Sub tuum praesidium n.º 2|do menor|1734|serie de 10 antífonas|
+157/3|letanias|Sub tuum praesidium y música procesional|Sub tuum praesidium n.º 3|re menor|1734|serie de 10 antífonas|
+157/4|letanias|Sub tuum praesidium y música procesional|Sub tuum praesidium n.º 4|re menor|1734|serie de 10 antífonas|
+157/5|letanias|Sub tuum praesidium y música procesional|Sub tuum praesidium n.º 5|mi menor|1734|serie de 10 antífonas|
+157/6|letanias|Sub tuum praesidium y música procesional|Sub tuum praesidium n.º 6|fa mayor|1734|serie de 10 antífonas|
+157/7|letanias|Sub tuum praesidium y música procesional|Sub tuum praesidium n.º 7|sol menor|1734|serie de 10 antífonas|
+157/8|letanias|Sub tuum praesidium y música procesional|Sub tuum praesidium n.º 8|sol mayor|1734|serie de 10 antífonas|
+157/9|letanias|Sub tuum praesidium y música procesional|Sub tuum praesidium n.º 9|re menor|1734|serie de 10 antífonas|
+157/10|letanias|Sub tuum praesidium y música procesional|Sub tuum praesidium n.º 10|sol menor|1734|serie de 10 antífonas|
+158|letanias|Sub tuum praesidium y música procesional|Statio quadruplex pro Processione Theophorica|si bemol mayor|antes de 1710|para la procesión del Corpus|
+159|letanias|Sub tuum praesidium y música procesional|Pange lingua «pro stationibus Theophoriae»|do menor||faltan partes|P
+161|motetes|Motetes, ofertorios e himnos|Angelus Domini descendit|la mayor|1723|ofertorio|
+162/1|motetes|Motetes, ofertorios e himnos|O sponsa amata|re mayor||aria; atribuida|D
+162/2|motetes|Motetes, ofertorios e himnos|Sion salvatorum|sol mayor||aria; atribuida|D
+163/1|motetes|Motetes, ofertorios e himnos|Asperges me n.º 1|fa mayor|c. 1724|serie de 4 piezas|
+163/2|motetes|Motetes, ofertorios e himnos|Asperges me n.º 2|fa mayor|c. 1724|serie de 4 piezas|
+163/3|motetes|Motetes, ofertorios e himnos|Asperges me n.º 3|sol mayor|c. 1724|serie de 4 piezas|
+163/4|motetes|Motetes, ofertorios e himnos|Asperges me n.º 4|sol mayor|c. 1724|serie de 4 piezas|
+164|motetes|Motetes, ofertorios e himnos|Barbara dira effera|fa mayor|c. 1733|motete|
+165|motetes|Motetes, ofertorios e himnos|Chvalte Boha silného|sol mayor||motete en checo|
+166|motetes|Motetes, ofertorios e himnos|Currite ad aras|do mayor|1716|ofertorio|
+167|motetes|Motetes, ofertorios e himnos|Da pacem Domine|si bemol mayor|c. 1740||
+168|motetes|Motetes, ofertorios e himnos|Gaude laetare|la mayor|1731|motete|
+169|motetes|Motetes, ofertorios e himnos|Haec dies|do mayor|1730|himno|
+170|motetes|Motetes, ofertorios e himnos|Haec dies|fa mayor|c. 1726|himno|
+171|motetes|Motetes, ofertorios e himnos|O magnum mysterium|mi menor|1723|motete|
+172|motetes|Motetes, ofertorios e himnos|Pro, quos criminis|fa mayor|1723|himno|
+178|motetes|Cánones vocales|Cánones cangrejo «Emit amor»|do mayor|c. 1723|2 cánones|
+179|motetes|Cánones vocales|Cantilena circularis «Vide Domine»|do mayor|1722|canon circular|
+181/1|instrumental|Sonatas|Sonata n.º 1|fa mayor|c. 1721|serie de 6 sonatas a trío o cuarteto|
+181/2|instrumental|Sonatas|Sonata n.º 2|sol menor|c. 1721|serie de 6 sonatas a trío o cuarteto|
+181/3|instrumental|Sonatas|Sonata n.º 3|si bemol mayor|c. 1721|serie de 6 sonatas a trío o cuarteto|
+181/4|instrumental|Sonatas|Sonata n.º 4|sol menor|c. 1721|serie de 6 sonatas a trío o cuarteto|
+181/5|instrumental|Sonatas|Sonata n.º 5|fa mayor|c. 1721|serie de 6 sonatas a trío o cuarteto|
+181/6|instrumental|Sonatas|Sonata n.º 6|do menor|c. 1721|serie de 6 sonatas a trío o cuarteto|
+182|instrumental|Obras orquestales|Capriccio|re mayor|c. 1717||
+183|instrumental|Obras orquestales|Capriccio|sol mayor|1718||
+184|instrumental|Obras orquestales|Capriccio|fa mayor|c. 1718||
+185|instrumental|Obras orquestales|Capriccio|la mayor|1718||
+186|instrumental|Obras orquestales|Concerto à 8 concertanti|sol mayor|1723||
+187|instrumental|Obras orquestales|Hipocondrie à 7 concertanti|la mayor|1723||
+188|instrumental|Obras orquestales|Ouverture à 7 concertanti|fa mayor|1723||
+189|instrumental|Obras orquestales|Simphonie à 8 concertanti|la menor|1723||
+190|instrumental|Obras orquestales|Capriccio|sol mayor|1729||
+191|instrumental|Cánones|Cánones sobre el hexacordo||c. 1721|9 cánones|
+200|apendice|ZWV 200–221|Misa|do mayor|||
+201|apendice|ZWV 200–221|Credo|re mayor|||
+202|apendice|ZWV 200–221|Sanctus, Agnus|sol mayor|c. 1725||
+203|apendice|ZWV 200–221|Lamentationes Ieremiae Prophetae||||
+204|apendice|ZWV 200–221|Salve Regina|la menor|c. 1719||
+205|apendice|ZWV 200–221|Salve Regina|fa mayor|||
+206|apendice|ZWV 200–221|Benedictus Dominus|sol menor|c. 1723||
+207|apendice|ZWV 200–221|Benedictus sit Deus Pater|re mayor|c. 1729||
+208|apendice|ZWV 200–221|Graduale «Propter veritatem»|fa mayor||gradual|
+209|apendice|ZWV 200–221|Sollicitus fossor|re mayor|c. 1730|motete|
+210|apendice|ZWV 200–221|Veni Sancte Spiritus|re mayor|c. 1739||
+211|apendice|ZWV 200–221|Qui nihil sortis felicis|si bemol mayor|1730|motete|
+212|apendice|ZWV 200–221|Fanfarrias para trompetas||c. 1722|6 piezas|
+213|apendice|ZWV 200–221|Misa|re mayor|||
+214|apendice|ZWV 200–221|Misa|re mayor|||
+215|apendice|ZWV 200–221|Misa|sol menor|||
+216|apendice|ZWV 200–221|Credo|re mayor|||
+217|apendice|ZWV 200–221|Salve Regina duplex|fa mayor|||
+218|apendice|ZWV 200–221|Salve Regina||||
+219|apendice|ZWV 200–221|Salve Regina||||
+220|apendice|ZWV 200–221|Cantiones sacrae|||18 piezas; la fuente sugiere con interrogación a Palestrina (segundo libro de motetes)|D
+221|apendice|ZWV 200–221|O sing unto the Lord|||anthem; transcripción del siglo XIX|
+230|apendice|ZWV 230–249|Agnus Dei|la menor||citada en el inventario|P
+231|apendice|ZWV 230–249|Aria animae poenitentis|do menor||citada en el inventario|P
+232|apendice|ZWV 230–249|Ave Regina|la menor||citada en el inventario|P
+233|apendice|ZWV 230–249|Eja triumphos pangite|do mayor|antes de 1715?|ofertorio|
+234|apendice|ZWV 230–249|Gaudia mille|do mayor||motete; citada en el inventario|P
+236|apendice|ZWV 230–249|Iste confessor|do mayor||himno; citada en el inventario|P
+240|apendice|ZWV 230–249|Missa Sanctae Conservationis|||perdida|P
+241|apendice|ZWV 230–249|Missa Theophorica a 2 cori|||a dos coros; citada en el inventario|P
+242|apendice|ZWV 230–249|Missa tranquilli animi||||
+243|apendice|ZWV 230–249|Quid statis. De Beata Virgine Maria|||citada en el inventario|P
+244|apendice|ZWV 230–249|Tantum ergo|do menor|||
+245|apendice|ZWV 230–249|Via laureata||1704|drama escolar; perdida|P
+247|apendice|ZWV 230–249|Requiem||1724?||
+248|apendice|ZWV 230–249|Missa in honorem B. Alberti Magni|re mayor|||
+249|apendice|ZWV 230–249|Missa|re mayor|||

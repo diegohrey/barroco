@@ -169,9 +169,22 @@ FULL = {"johann-sebastian-bach": ("bach-obra-completa/index.html", "Obra complet
          "Todo el catálogo HWV, 662 entradas por géneros, con buscador y enlaces para escuchar cada obra →"),
         "domenico-scarlatti": ("scarlatti-obra-completa/index.html", "Obra completa de Scarlatti",
          "Las 555 sonatas del catálogo K, con tonalidad, tempo y números de Longo y Pestelli, buscador y enlaces para escuchar cada una →")}
+FULL["johann-sebastian-bach"] += ("Catálogo BWV completo",)
+FULL["antonio-vivaldi"] += ("Catálogo RV completo",)
+FULL["georg-friedrich-handel"] += ("Catálogo HWV completo",)
+FULL["domenico-scarlatti"] += ("Las 555 sonatas K",)
+import glob as _glob
+for _m in sorted(_glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "obra-*", "meta.json"))):
+    _M = json.load(open(_m, encoding="utf-8"))
+    _n = sum(1 for _l in open(os.path.join(os.path.dirname(_m), "obras.txt"), encoding="utf-8") if _l.strip())
+    _n = f"{_n:,}".replace(",", ".")
+    _cat = _M["prefijo"] if _M["slug"] not in ("alessandro-scarlatti", "giovanni-battista-pergolesi", "barbara-strozzi", "arcangelo-corelli") else ""
+    FULL[_M["slug"]] = (_M["carpeta"] + "/index.html", "Obra completa de " + _M["nombre"],
+        (f"El catálogo {_cat}: " if _cat else "Su catálogo: ") + f"{_n} entradas por géneros, con buscador y enlaces para escuchar cada obra →",
+        (f"Catálogo {_cat} completo" if _cat else "Catálogo completo"))
 def full_link(c):
     if c["slug"] not in FULL: return ""
-    h, t, d = FULL[c["slug"]]
+    h, t, d = FULL[c["slug"]][:3]
     return f'<a class="own" href="{h}"><h3>{E(t)}</h3>{E(d)}</a>'
 
 
@@ -251,7 +264,7 @@ for key, base, title, sub in SCHOOLS:
 # ---- índice ----
 mains = [c for c in comps if c["main"]]
 cards = "".join(f'<a class="card" href="{c["slug"]}.html" data-s><b>{E(clean_name(c["name"]))}</b><span>{E(c["dates"])} · {c["n"]} obras</span></a>' for c in mains)
-cards += "".join(f'<a class="card" href="{FULL[k][0]}" data-s><b>{E(FULL[k][1])}</b><span>Catálogo BWV completo</span></a>' for k in FULL)
+fulls = " · ".join(f'<a href="{FULL[k][0]}">{E(FULL[k][1].replace("Obra completa de ", ""))}</a>' for k in FULL)
 groups = ""
 for key, base, title, sub in SCHOOLS:
     members = [c for p in school_pages[key] for c in p[1]]
@@ -267,6 +280,7 @@ body = (f'<h1>El barroco por compositor</h1>'
         'Toca cualquier obra para abrirla en YouTube, Spotify o YouTube Music.</p>'
         '<div class="bar"><input id="f" type="search" placeholder="Buscar un compositor…" aria-label="Buscar un compositor"></div>'
         f'<h2>Los grandes, con página propia</h2><div class="grid">{cards}</div>'
+        f'<h2>Obra completa, catálogo por catálogo</h2><p class="intro">Cada obra de su catálogo, con buscador y enlaces para escucharla: {fulls}.</p>'
         f'<h2 style="color:var(--wine)">Todos, por escuela</h2>{groups}')
 open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page("El barroco por compositor: listas de escucha", body))
 

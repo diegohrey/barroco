@@ -1,0 +1,129 @@
+1|ballets||Le temps||1654||
+2|ballets||Les plaisirs||1655||
+3|ballets||Dialogue de la Guerre avec la Paix||||
+4|ballets||Les bienvenus||1655||
+5|ballets||La revente des habits de ballet et de comédie||||
+6|ballets||Psyché, ou La puissance de l'amour||1656||
+7|ballets||La galanterie du temps||1657||
+8|ballets||Amour malade||||
+9|ballets||Alcidiane||1658|Con Boësset|
+10|instrumental||Première marche des mousquetaires||||
+11|ballets||La raillerie||1659||
+12|ballets||Intermèdes de Xerxes||1660||
+13|ballets||Ballet mascarade||||
+14|ballets||L'impatience||1661||
+15|ballets||Les saisons||1661||
+16|comedias||Les fâcheux||1661||
+17|ballets||L'Hercule amoureux||1662||
+18|ballets||Les arts||1663||
+19|ballets||Les Noces de village||1663||
+20|comedias||Le mariage forcé||1664||
+21|ballets||Les amours déguisés||1664||
+22|comedias||Les Plaisirs de l'Île enchantée||1664|Incluye La Princesse d'Élide y Le Palais d'Alcine|
+23|ballets||Entractes d'Œdipe||1664||
+24|ballets||Mascarade du Capitaine||1665||
+25|sacra|Motetes y obras sacras|Miserere||1664|Salmo 51|
+26|sacra|Motetes y obras sacras|O Lachrymae fideles||1664||
+27|ballets||La naissance de Vénus||1665||
+28|ballets||Les gardes, ou Les délices de la campagne||1665||
+29|comedias||L'Amour médecin||1665||
+30|ballets||Le triomphe de Bacchus dans les Indes||1666||
+31|instrumental||Branles||||
+32|ballets||Les muses||1666||
+33|comedias||La pastorale comique||||
+34|comedias||Le Sicilien, ou L'Amour peintre||1667||
+35|instrumental||18 Trios pour le coucher du roi||||
+36|ballets||Le carnaval||1668||
+37|sacra|Motetes y obras sacras|Plaude laetare Gallia||1668||
+38|comedias||George Dandin||1668|Incluye Le Grand Divertissement royal de Versailles|
+39|pastorales||La grotte de Versailles||1668||
+40|ballets||Flore||1669||
+41|comedias||Monsieur de Pourceaugnac||1669|Incluye Le Divertissement de Chambord|
+42|comedias||Les Amants magnifiques||1670|Incluye Le Divertissement royal|
+43|comedias||Le bourgeois gentilhomme||1670|Incluye el Ballet des nations|
+44|instrumental||Marches et batteries de tambour||||
+45|comedias||Psyché||1671|Tragedia-ballet con Molière, Corneille y Quinault|
+46|ballets||Ballet des ballets||||
+47|pastorales||Les Fêtes de l'Amour et de Bacchus||1672|Pastoral; el manuscrito la titula Le triomphe de l’amour et de Bachus|
+48|instrumental||Marche||||
+49|tragedias||Cadmus et Hermione||1673||
+50|tragedias||Alceste, ou Le triomphe d'Alcide||1674||
+51|tragedias||Thésée||1675||
+52|ballets||Le carnaval||||
+53|tragedias||Atys||1676||
+54|tragedias||Isis||1677||
+55|sacra|Motetes y obras sacras|Te Deum||1677||
+56|tragedias||Psyché||1678|Tragedia en música (distinta de la tragedia-ballet LWV 45)|
+57|tragedias||Bellérophon||1679||
+58|tragedias||Proserpine||1680||
+59|ballets||Le triomphe de l'amour||1681||
+60|tragedias||Persée||1682||
+61|tragedias||Phaëton||1683||
+62|sacra|Motetes y obras sacras|De profundis|sol menor|1683|Salmo 130|
+63|tragedias||Amadis||1684||
+64/1|sacra|Motetes y obras sacras|Dies irae|sol menor|1683||
+64/2|sacra|Motetes y obras sacras|Benedictus Dominus Deus Israel||1683|Cántico|
+65|tragedias||Roland||1685||
+66|instrumental||Marches pour le régiment de Savoie||||
+67|sacra|Motetes y obras sacras|Quare fremuerunt||1684|Salmo 2|
+68|pastorales||Idylle sur la paix||1685||
+69|ballets||Le temple de la paix||1685||
+70|instrumental||Pièces de symphonie||||
+71|tragedias||Armide||1686||
+72|instrumental||Airs pour le carrousel de Monseigneur||||
+73|pastorales||Acis et Galatée||1686||
+74|tragedias||Achille et Polyxène||1687|Terminada por Pascal Collasse|
+75|instrumental||Marches||||
+76/1|airs||Ingrate bergère||||
+76/2|airs||Aunque prodigoas||||
+76/3|airs||Scoca pur tutti||||
+76/4|airs||A la fin petit Desfarges||||
+76/5|airs||D'un beau pêcheur la pêche malheureuse||||
+76/6|airs||Un tendre coeur||||
+76/7|airs||Courage, Amour, la paix est faite||||
+76/8|airs||Non vi è più bel piacer||||
+76/9|airs||Le printemps, aimable Silvie||||
+76/10|airs||Tous les jours cent bergères||||
+76/11|airs||Viens, mon aimable bergère||||
+76/12|airs||Qui les aura, mes secrètes amours||||
+76/13|airs||Où êtes-vous allez, mes belles||||
+76/14|airs||Nous meslons toute notre gloire||||
+76/15|airs||Pendant que ces flambeaux||||
+76/16|airs||La langueur des beaux yeux||||
+76/17|airs||On dit que vos yeux sont trompeurs||||
+76/18|airs||Que vous connaissez peu trop aimable Climène||||
+76/19|airs||Si je n'ay parlé de ma flamme||||
+76/20|airs||En ces lieux je ne vois que des promenades||||
+76/21|airs||Ah qu'il est doux de se rendre||||
+76/22|airs||J'ai fait serment, cruelle, de suivre une autre loi||||
+76/23|airs||Le printemps ramène la verdure||||
+76/24|airs||Depuis que l'on soupire sous l'amoureux empire||||
+76/25|airs||Sans mentir on est bien misérable||||
+76/26|airs||Venerabilis barba capucinorum|||Aire à boire|
+77/1|sacra|Petits motets y otras obras sacras (LWV 77)|Anima Christi||||
+77/2|sacra|Petits motets y otras obras sacras (LWV 77)|Ave coeli munus supernum||||
+77/3|sacra|Petits motets y otras obras sacras (LWV 77)|Dixit Dominus||||
+77/4|sacra|Petits motets y otras obras sacras (LWV 77)|Domine salvum fac regem||||
+77/5|sacra|Petits motets y otras obras sacras (LWV 77)|Exaudi Deus deprecationem||||
+77/6|sacra|Petits motets y otras obras sacras (LWV 77)|Iste Sanctus||||
+77/7|sacra|Petits motets y otras obras sacras (LWV 77)|Laudate pueri Dominum||||
+77/8|sacra|Petits motets y otras obras sacras (LWV 77)|Magnificat anima mea||||
+77/9|sacra|Petits motets y otras obras sacras (LWV 77)|O dulcissime Domine||||
+77/10|sacra|Petits motets y otras obras sacras (LWV 77)|Omnes Gentes plaudite||||
+77/11|sacra|Petits motets y otras obras sacras (LWV 77)|O sapientia in misterio||||
+77/12|sacra|Petits motets y otras obras sacras (LWV 77)|Regina coeli||||
+77/13|sacra|Petits motets y otras obras sacras (LWV 77)|Salve regina||||
+77/14|sacra|Petits motets y otras obras sacras (LWV 77)|Domine salvum fac regem||||
+77/15|sacra|Petits motets y otras obras sacras (LWV 77)|Exaudiat te Dominus||1684|Salmo 20|
+77/16|sacra|Petits motets y otras obras sacras (LWV 77)|Jubilate Deo||1660|Salmo 100|
+77/17|sacra|Petits motets y otras obras sacras (LWV 77)|Notus in Judea Deus||1685|Salmo 76|
+77/18|sacra|Petits motets y otras obras sacras (LWV 77)|Il faut mourir, pécheur|||Cántico espiritual en francés|
+s/n|sinlwv||Mascarade de la foire Saint-Germain||1652|Obra escénica que la fuente cita sin número LWV|
+s/n|sinlwv||Les proverbes||1654|Obra escénica que la fuente cita sin número LWV|
+s/n|sinlwv||Les noces de Pélée et de Thétis||1654|Obra escénica que la fuente cita sin número LWV|
+s/n|sinlwv||Les plaisirs troublés||1657|Obra escénica que la fuente cita sin número LWV|
+s/n|sinlwv||L'Impromptu de Versailles||1663|Obra escénica que la fuente cita sin número LWV|
+s/n|sinlwv||Petit ballet de Fontainebleau||1665|Obra escénica que la fuente cita sin número LWV|
+s/n|sinlwv||La jeunesse||1669|Obra escénica que la fuente cita sin número LWV|
+s/n|sinlwv||Les jeux pythiens||1670|Obra escénica que la fuente cita sin número LWV|
+s/n|sinlwv||La Comtesse d'Escarbagnas||1671|Obra escénica que la fuente cita sin número LWV|

@@ -1,0 +1,82 @@
+641|TE|Teclado: piezas sueltas|Aire|G major|
+642|TE|Teclado: piezas sueltas|Almand y Corant|A minor|
+644|TE|Teclado: piezas sueltas|Corant|G major|
+645|TE|Teclado: piezas sueltas|Ground on Gamut|G major|
+646|TE|Teclado: piezas sueltas|A New Irish Tune (Lilliburlero)|G major|1687
+647|TE|Teclado: piezas sueltas|Marcha|C major|1687
+648|TE|Teclado: piezas sueltas|Marcha|C major|1687
+649|TE|Teclado: piezas sueltas|Minueto|A minor|1687
+650|TE|Teclado: piezas sueltas|Minueto|A minor|1687
+651|TE|Teclado: piezas sueltas|Minueto|G major|
+652|TE|Teclado: piezas sueltas|Preludio|A minor|
+653|TE|Teclado: piezas sueltas|Rigadoon|C major|1687
+654|TE|Teclado: piezas sueltas|Zarabanda|A minor|
+655|TE|Teclado: piezas sueltas|A New Scotch Tune|G major|1687
+656|TE|Teclado: piezas sueltas|Sefauchi's Farewell|D minor|1687
+660|TE|Teclado: suites|Suite|G major|1696
+661|TE|Teclado: suites|Suite|G minor|1696
+662|TE|Teclado: suites|Suite|G major|1696
+663|TE|Teclado: suites|Suite|A minor|1696
+665|TE|Teclado: suites|Suite|C major|1687
+666|TE|Teclado: suites|Suite|C major|1696
+667|TE|Teclado: suites|Suite|D major|1696
+668|TE|Teclado: suites|Suite|D minor|1696
+669|TE|Teclado: suites|Suite|F major|1696
+670|TE|Teclado: piezas sueltas|The Queen's Dolour|A minor|
+716|TE|Órgano|Verso|F major|
+717|TE|Órgano|Voluntario|C major|
+718|TE|Órgano|Voluntario (para órgano de un teclado)|D minor|c. 1690
+719|TE|Órgano|Voluntario (para órgano de dos teclados)|D minor|c. 1690
+720|TE|Órgano|Voluntario|G major|
+721|TE|Órgano|Voluntario sobre el Salmo 100|A major|
+730|CA|Fantasías e In nomine para violas (1680)|Chacony|G minor|
+731|CA|Fantasías e In nomine para violas (1680)|Fantasía sobre un bajo obstinado|D major / F major|
+732|CA|Fantasías e In nomine para violas (1680)|Fantasía|D minor|1680
+733|CA|Fantasías e In nomine para violas (1680)|Fantasía|F major|1680
+734|CA|Fantasías e In nomine para violas (1680)|Fantasía|G minor|1680
+735|CA|Fantasías e In nomine para violas (1680)|Fantasía|G minor|1680
+736|CA|Fantasías e In nomine para violas (1680)|Fantasía|B-flat major|1680
+737|CA|Fantasías e In nomine para violas (1680)|Fantasía|F major|1680
+738|CA|Fantasías e In nomine para violas (1680)|Fantasía|C minor|1680
+739|CA|Fantasías e In nomine para violas (1680)|Fantasía|D minor|1680
+740|CA|Fantasías e In nomine para violas (1680)|Fantasía|A minor|1680
+741|CA|Fantasías e In nomine para violas (1680)|Fantasía|E minor|1680
+742|CA|Fantasías e In nomine para violas (1680)|Fantasía|G major|1680
+743|CA|Fantasías e In nomine para violas (1680)|Fantasía|D minor|1680
+744|CA|Fantasías e In nomine para violas (1680)|Fantasía (incompleta)|A minor|1680
+745|CA|Fantasías e In nomine para violas (1680)|Fantasía sobre una nota|F major|1680
+746|CA|Fantasías e In nomine para violas (1680)|In nomine|G minor|1680
+747|CA|Fantasías e In nomine para violas (1680)|In nomine dórico|G minor|1680
+748|CA|Pavanas y oberturas|Pavana|A major|1680
+749|CA|Pavanas y oberturas|Pavana|A minor|1680
+750|CA|Pavanas y oberturas|Pavana|B-flat major|1680
+751|CA|Pavanas y oberturas|Pavana|G minor|1680
+752|CA|Pavanas y oberturas|Pavana|G minor|1680
+770|CA|Pavanas y oberturas|Obertura|G minor|1680
+771|CA|Pavanas y oberturas|Obertura|D minor|
+772|CA|Pavanas y oberturas|Obertura|G minor|
+780|CA|Sonatas|Sonata en trío|G minor|
+790|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 1|G minor|c. 1680
+791|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 2|B-flat major|c. 1680
+792|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 3|D minor|c. 1680
+793|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 4|F major|c. 1680
+794|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 5|A minor|c. 1680
+795|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 6|C major|c. 1680
+796|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 7|E minor|c. 1680
+797|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 8|G major|c. 1680
+798|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 9|C minor|c. 1680
+799|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 10|A major|c. 1680
+800|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 11|F minor|c. 1680
+801|CA|Sonnata's of III Parts (doce sonatas, c. 1680)|Sonata en trío n.º 12|D major|c. 1680
+802|CA|Ten Sonatas in Four Parts (diez sonatas, c. 1680)|Sonata n.º 1|B minor|c. 1680
+803|CA|Ten Sonatas in Four Parts (diez sonatas, c. 1680)|Sonata n.º 2|E-flat major|c. 1680
+804|CA|Ten Sonatas in Four Parts (diez sonatas, c. 1680)|Sonata n.º 3|A minor|c. 1680
+805|CA|Ten Sonatas in Four Parts (diez sonatas, c. 1680)|Sonata n.º 4|D minor|c. 1680
+806|CA|Ten Sonatas in Four Parts (diez sonatas, c. 1680)|Sonata n.º 5|G minor|c. 1680
+807|CA|Ten Sonatas in Four Parts (diez sonatas, c. 1680)|Sonata n.º 6 (chacona)|G minor|c. 1680
+808|CA|Ten Sonatas in Four Parts (diez sonatas, c. 1680)|Sonata n.º 7|C major|c. 1680
+809|CA|Ten Sonatas in Four Parts (diez sonatas, c. 1680)|Sonata n.º 8|G minor|c. 1680
+810|CA|Ten Sonatas in Four Parts (diez sonatas, c. 1680)|Sonata n.º 9 «The Golden Sonata»|F major|c. 1680
+811|CA|Ten Sonatas in Four Parts (diez sonatas, c. 1680)|Sonata n.º 10|D major|c. 1680
+850|CA|Sonatas|Sonata para trompeta|D major|1694
+860|FU|Funeral de la reina María (1695)|Music for the Funeral of Queen Mary: marcha y canzona||1695

@@ -1,0 +1,25 @@
+{
+ "slug": "francois-couperin",
+ "carpeta": "couperin-obra-completa",
+ "nombre": "Couperin",
+ "nombre_completo": "François Couperin",
+ "busqueda": "François Couperin",
+ "prefijo": "",
+ "sin_numero": "s/n",
+ "catalogo": "Sin catálogo numérico de uso general: ordenada por colecciones (libros y órdenes de clave, conciertos, música sacra)",
+ "fuente": "Lista de obras de la Wikipedia en inglés («List of compositions by François Couperin»), con los cuatro libros de Pièces de clavecin pieza por pieza; consulta de diciembre de 2026.",
+ "fuente_url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Fran%C3%A7ois_Couperin",
+ "incompleto": "La fuente no detalla los versos de las dos misas para órgano ni los movimientos de los Concerts royaux, Les goûts-réunis, Les Nations y las suites para violas; da una sola tonalidad por orden aunque varios órdenes mezclan modo mayor y menor.",
+ "intro": "La obra de François Couperin, «el Grande», organizada por colecciones: los 27 órdenes de sus cuatro libros de piezas de clave, pieza por pieza, las misas para órgano, la música de cámara (sonatas, Concerts royaux, Les goûts-réunis, Les Nations, Apothéoses, piezas para violas), la música sacra y los aires y cánones. Couperin no tiene catálogo numérico, por eso las obras van sin número.",
+ "categorias": [
+  {"id": "libro1", "titulo": "Primer libro de piezas de clave (1713)", "corto": "Clave, libro I", "desc": "Órdenes 1 a 5."},
+  {"id": "libro2", "titulo": "Segundo libro de piezas de clave (1717)", "corto": "Clave, libro II", "desc": "Órdenes 6 a 12, con Les baricades mistérieuses."},
+  {"id": "libro3", "titulo": "Tercer libro de piezas de clave (1722)", "corto": "Clave, libro III", "desc": "Órdenes 13 a 19, con Les folies françoises y Le tic-toc-choc."},
+  {"id": "libro4", "titulo": "Cuarto libro de piezas de clave (1730)", "corto": "Clave, libro IV", "desc": "Órdenes 20 a 27."},
+  {"id": "arte", "titulo": "L'Art de toucher le clavecin (1716)", "corto": "L'Art de toucher", "desc": "Los ocho preludios y la allemande del tratado de clave."},
+  {"id": "organo", "titulo": "Misas para órgano (1690)", "corto": "Órgano", "desc": "Las dos misas de las Pièces d'orgue."},
+  {"id": "camara", "titulo": "Música de cámara", "corto": "Cámara", "desc": "Sonatas en trío, Concerts royaux, Les goûts-réunis, Les Nations, Apothéoses y piezas para violas."},
+  {"id": "sacra", "titulo": "Música sacra", "corto": "Sacra", "desc": "Leçons de ténèbres, antífonas, elevaciones y motetes."},
+  {"id": "profana", "titulo": "Aires y cánones", "corto": "Aires", "desc": "Cánones y aires profanos."}
+ ]
+}

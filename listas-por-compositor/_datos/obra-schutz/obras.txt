@@ -1,0 +1,514 @@
+1|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|O primavera||1611|madrigal a 5 voces|
+2|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|O dolcezze amarissime||1611|madrigal a 5 voces|
+3|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Selve beate||1611|madrigal a 5 voces|
+4|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Alma afflitta||1611|madrigal a 5 voces|
+5|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Così morir debb'io||1611|madrigal a 5 voces|
+6|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|D'orrida selce alpina||1611|madrigal a 5 voces|
+7|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Ride la primavera||1611|madrigal a 5 voces|
+8|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Fuggi o mio core||1611|madrigal a 5 voces|
+9|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Feritevi, ferite||1611|madrigal a 5 voces|
+10|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Flamma ch'allacia||1611|madrigal a 5 voces|
+11|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Quella damma son io||1611|madrigal a 5 voces|
+12|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Mi saluta costei||1611|madrigal a 5 voces|
+13|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Io moro, eccho ch'io moro||1611|madrigal a 5 voces|
+14|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Sospir che del bel petto||1611|madrigal a 5 voces|
+15|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Dunque addio||1611|madrigal a 5 voces|
+16|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Tornate, o cari baci||1611|madrigal a 5 voces|
+17|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Di marmo siete voi||1611|madrigal a 5 voces|
+18|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Giunto è pur, Lidia||1611|madrigal a 5 voces|
+19|madrigales|Il primo libro de madrigali, op. 1 (Venecia, 1611)|Vasto mar||1611|madrigal dedicatorio a Moritz, landgrave de Hesse, a 8 voces|
+20|sueltas|Piezas de boda (1618)|Wohl dem, der ein tugendsam Weib hat||1618|para la boda de Joseph Avenarius y Anna Dorothea Görlitz, Dresde, 21 de abril de 1618|
+21|sueltas|Piezas de boda (1618)|Haus und Güter erbet man von Eltern||1618|para la boda de Michael Thomas y Anna Schultes, Leipzig, 15 de junio de 1618|
+22|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Der Herr sprach zu meinem Herren||1619|Salmo 110|
+23|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Warum toben die Heiden||1619|Salmo 2|
+24|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Ach, Herr, straf mich nicht||1619|Salmo 6|
+25|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Aus der Tiefe||1619|Salmo 130|
+26|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Ich freu mich des||1619|Salmo 122|
+27|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Herr, unser Herrscher||1619|Salmo 8|
+28|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Wohl dem, der nicht wandelt||1619|Salmo 1|
+29|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Wie lieblich sind deine Wohnungen||1619|Salmo 84|
+30|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Wohl dem, der den Herren fürchtet||1619|Salmo 128|
+31|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Ich hebe meine Augen auf||1619|Salmo 121|
+32|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Danket dem Herren, denn er ist freundlich||1619|Salmo 136|
+33|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Der Herr ist mein Hirt||1619|Salmo 23|
+34|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Ich danke dem Herrn||1619|Salmo 111|
+35|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Singet dem Herrn ein neues Lied||1619|Salmo 98|
+36|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Jauchzet dem Herren, alle Welt||1619|Salmo 100|
+37|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|An den Wassern zu Babel||1619|Salmo 137|
+38|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Alleluja! Lobet den Herren||1619|Salmo 150|
+39|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Lobe den Herren, meine Seele||1619|concierto|
+40|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Ist nicht Ephraim mein teurer Sohn||1619|motete|
+41|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Nun lob, mein Seel, den Herren||1619|canzona sobre el coral de Johann Gramann|
+42|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Die mit Tränen säen||1619|motete|
+43|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Nicht uns, Herr||1619|Salmo 115|
+44|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Wohl dem, der den Herren fürchtet||1619|Salmo 128|
+45|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Danket dem Herren, denn er ist freundlich||1619|Salmo 136|
+46|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Zion spricht, der Herr hat mich verlassen||1619|concierto|
+47|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Jauchzet dem Herren, alle Welt||1619|concierto|
+48|salmos|Psalmen Davids, op. 2 (Dresde, 1619)|Siehe, wie fein und lieblich ist's||1619||
+50|historias|Historias y Pasiones|Historia der Auferstehung Jesu Christi||1623|Historia de la Resurrección|
+51|sueltas|Obras sueltas y de circunstancia (SWV 49–96)|Das ist mir lieb||1623|Salmo 116; una de las dieciséis versiones de distintos compositores para Angst der Hellen und Friede der Seelen (1623)|
+52|sueltas|Obras sueltas y de circunstancia (SWV 49–96)|Kläglicher Abschied von der Churfürstlichen Grufft zu Freybergk||1623|texto de Schütz; por la muerte de la duquesa Sofía de Brandeburgo, 7 de diciembre de 1622|
+53|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|O bone, o dulcis, o benigne Jesu||1625||
+54|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Et ne despicias humiliter te petentem||1625||
+55|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Deus misereatur nostri, et benedicat nobis||1625||
+56|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Quid commisisti, o dulcissime puer?||1625||
+57|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Ego sum tui plaga doloris||1625||
+58|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Ego enim inique egi||1625||
+59|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Quo, nate Dei, quo tua descendit humilitas||1625||
+60|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Calicem salutaris accipiam||1625||
+61|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Verba mea auribus percipe, Domine||1625||
+62|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Quoniam ad te clamabo, Domine||1625||
+63|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Ego dormio, et cor meum vigilat||1625||
+64|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Vulnerasti cor meum, filia charissima||1625||
+65|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Heu mihi, Domine, quia peccavi nimis||1625||
+66|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|In te, Domine, speravi||1625||
+67|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Dulcissime et benignissime Christe||1625||
+68|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Sicut Moses serpentem in deserto exaltabit||1625||
+69|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Spes mea, Christe Deus, hominum tu dolcis amator||1625||
+70|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Turbabor, sed non pertubabor||1625||
+71|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Ad Dominum cum tribularer clamavi||1625||
+72|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Quid detur tibi aut quid apponatur tibi||1625||
+73|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Aspice pater piissimum filium||1625||
+74|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Nonne hic est, mi Domine, innocens ille||1625||
+75|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Reduc, Domine Deus meus, oculos majestatis||1625||
+76|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Supereminet omnem scientiam, o bone Jesu||1625||
+77|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Pro hoc magno mysterio pietatis||1625||
+78|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Domine, non est exaltatum cor meum||1625||
+79|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Si non humiliter sentiebam||1625||
+80|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Speret Israel in Domino||1625||
+81|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Cantate Domino canticum novum||1625||
+82|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Inter brachia Salvatoris mei||1625||
+83|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Veni, rogo in cor meum||1625||
+84|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Ecce advocatus meus apud te, Deum patrem||1625||
+85|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Domine, ne in furore tuo arguas me||1625||
+86|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Quoniam non est in morte qui memor sit tui||1625||
+87|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Discedite a me omnes qui operamini||1625||
+88|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Oculi omnium in te sperant, Domine||1625||
+89|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Pater noster, qui es in cœlis||1625||
+90|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Domine Deus, pater cœlestis, benedic nobis||1625||
+91|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Confitemini Domino, quoniam ipse bonus||1625||
+92|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Pater noster: Repetatur ut supra||1625||
+93|cantiones|Cantiones sacrae, op. 4 (Freiberg, 1625)|Gratias agimus tibi, Domine Deus Pater||1625||
+94|sueltas|Obras sueltas y de circunstancia (SWV 49–96)|De vitae fugacitate||1625|«Ich hab mein Sach Gott heimgestellt»; por la muerte de Anna Maria Wildeck, cuñada de Schütz, tres semanas antes de la muerte de su esposa Magdalena|
+95|sueltas|Obras sueltas y de circunstancia (SWV 49–96)|Ultima verba psalmi 23||1625|«Gutes und Barmherzigkeit»; Salmo 23; por la muerte del estudiante Jakob Schultes|
+96|sueltas|Obras sueltas y de circunstancia (SWV 49–96)|Glück zu dem Helikon||1625|para la graduación de Johann Nauwach|
+49|sueltas|Obras sueltas y de circunstancia (SWV 49–96)|En novus Elysiis||1621|motete ceremonial para el juramento de fidelidad de la nobleza silesia|
+97|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wer nicht sitzt im Gottlosen Rat||1628|Salmo 1|
+98|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Was haben doch die Leut im Sinn||1628|Salmo 2|
+99|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ach wie groß ist der Feinde Rott||1628|Salmo 3|
+100|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Erhör mich, wenn ich ruf zu dir||1628|Salmo 4|
+101|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, hör, was ich will bitten dich||1628|Salmo 5|
+102|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ach Herr mein Gott, straf mich doch nicht||1628|Salmo 6|
+103|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Auf dich trau ich, mein Herr und Gott||1628|Salmo 7|
+104|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Mit Dank wir sollen loben||1628|Salmo 8|
+105|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Mit fröhlichem Gemüte||1628|Salmo 9|
+106|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wie meinst du's doch, ach Herr, mein Gott||1628|Salmo 10|
+107|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich trau auf Gott, was soll's denn sein||1628|Salmo 11|
+108|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ach Gott, von Himmel sieh darein||1628|Salmo 12|
+109|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ach Herr, wie lang willst du denn noch||1628|Salmo 13|
+110|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Es spricht der Unweisen Mund wohl||1628|Salmo 14|
+111|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wer wird, Herr, in der Hütten dein||1628|Salmo 15|
+112|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Bewahr mich, Gott, ich trau auf dich||1628|Salmo 16|
+113|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr Gott, erhör die Grechtigkeit||1628|Salmo 17|
+114|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich lieb dich, Herr, von Herzen sehr||1628|Salmo 18|
+115|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Die Himmel, Herr, preisen Dein göttliche Macht und Ehr||1628|Salmo 19|
+116|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Der Herr erhört dich in der Not||1628|Salmo 20|
+117|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Hoch freuet sich der König||1628|Salmo 21|
+118|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Mein Gott, mein Gott, ach Herr, mein Gott||1628|Salmo 22, 1.ª parte|
+119|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich will verkündgen in der Gmein||1628|Salmo 22, 2.ª parte|
+120|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Der Herr ist mein getreuer Hirt||1628|Salmo 23|
+121|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Die Erd und was sich auf ihr regt||1628|Salmo 24|
+122|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Nach dir verlangt mich||1628|Salmo 25|
+123|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, schaff mir Recht, nimm dich mein an||1628|Salmo 26|
+124|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Mein Licht und Heil ist Gott der Herr||1628|Salmo 27|
+125|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich ruf zu dir, Herr Gott, mein Hort||1628|Salmo 28|
+126|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Bring Ehr und Preis dem Herren||1628|Salmo 29|
+127|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich preis dich, Herr, zu aller Stund||1628|Salmo 30|
+128|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|In dich hab ich gehoffet, Herr||1628|Salmo 31|
+129|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Der Mensch vor Gott wohl selig ist||1628|Salmo 32|
+130|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Freut euch des Herrn, ihr Christen all||1628|Salmo 33|
+131|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich will bei meinem Leben rühmen den Herren mein||1628|Salmo 34|
+132|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, hader mit den Hadrern mein||1628|Salmo 35|
+133|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich sag's von Grund meins Herzens frei||1628|Salmo 36|
+134|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Erzürn dich nicht so sehre||1628|Salmo 37|
+135|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, straf mich nicht in deinem Zorn||1628|Salmo 38|
+136|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|In meinem Herzen hab ich mir||1628|Salmo 39|
+137|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich harrete des Herren||1628|Salmo 40|
+138|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wohl mag der sein ein selig Mann||1628|Salmo 41|
+139|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Gleich wie ein Hirsch eilt mit Begier||1628|Salmo 42|
+140|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Gott, führ mein Sach und richte mich||1628|Salmo 43|
+141|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wir haben, Herr, mit Fleiß gehört||1628|Salmo 44|
+142|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Mein Herz dichtet ein Lied mit Fleiß||1628|Salmo 45|
+143|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ein feste Burg ist unser Gott||1628|Salmo 46|
+144|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Frohlockt mit Freud, ihr Völker all||1628|Salmo 47|
+145|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Groß ist der Herr und hoch gepreist||1628|Salmo 48|
+146|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Hört zu ihr Völker in gemein||1628|Salmo 49|
+147|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Gott unser Herr, mächtig durchs Wort||1628|Salmo 50|
+148|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Erbarm dich mein, o Herre Gott||1628|Salmo 51|
+149|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Was trotzst denn du, Tyrann, so hoch||1628|Salmo 52|
+150|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Es spricht der Unweisen Mund wohl||1628|Salmo 53|
+151|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Hilf mir, Gott, durch den Namen dein||1628|Salmo 54|
+152|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Erhör mein Gebet, du treuer Gott||1628|Salmo 55|
+153|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr Gott, erzeig mir Hülf und Gnad||1628|Salmo 56|
+154|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Sei mir gnädig, o Gott, mein Herr||1628|Salmo 57|
+155|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wie nun, ihr Herren, seid ihr stumm||1628|Salmo 58|
+156|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Hilf, Herre Gott, errette mich||1628|Salmo 59|
+157|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ach Gott, der du vor dieser Zeit||1628|Salmo 60|
+158|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Gott, mein Geschrei erhöre||1628|Salmo 61|
+159|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Mein Seel ist still in meinem Gott||1628|Salmo 62|
+160|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|O Gott, du mein getreuer Gott||1628|Salmo 63|
+161|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Erhör mein Stimm, Herr, wenn ich klag||1628|Salmo 64|
+162|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Gott, man lobt dich in der Still||1628|Salmo 65|
+163|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Jauchzet Gott, alle Lande sehr||1628|Salmo 66|
+164|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Es woll uns Gott genädig sein||1628|Salmo 67|
+165|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Es steh Gott auf, daß seine Feind||1628|Salmo 68|
+166|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Gott hilf mir, denn das Wasser dringt||1628|Salmo 69|
+167|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Eil, Herr mein Gott, zu retten mich||1628|Salmo 70|
+168|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Auf dich, Herr, trau ich alle Zeit||1628|Salmo 71|
+169|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Gott, gib dem König auserkorn||1628|Salmo 72|
+170|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Dennoch hat Israel zum Trost||1628|Salmo 73|
+171|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Warum verstößt du uns so gar||1628|Salmo 74|
+172|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Aus unsers Herzen Grunde||1628|Salmo 75|
+173|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|In Juda ist der Herr bekannt||1628|Salmo 76|
+174|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich ruf zu Gott mit meiner Stimm||1628|Salmo 77|
+175|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Hör, mein Volk, mein Gesetz und Weis||1628|Salmo 78|
+176|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ach Herr, es ist der Heiden Herr||1628|Salmo 79|
+177|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Du Hirt Israel, höre uns||1628|Salmo 80|
+178|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Singet mit Freuden unserm Gott||1628|Salmo 81|
+179|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Merkt auf, die ihr an Gottes Statt||1628|Salmo 82|
+180|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Gott, schweig du nicht so ganz und gar||1628|Salmo 83|
+181|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wie sehr lieblich und schöne sind doch die Wohnung dein||1628|Salmo 84|
+182|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, der du vormals gnädig warst||1628|Salmo 85|
+183|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, neig zu mir dein gnädigs Ohr||1628|Salmo 86|
+184|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Fest ist gegründet Gottes Stadt||1628|Salmo 87|
+185|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr Gott, mein Heiland, Nacht und Tag||1628|Salmo 88|
+186|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich will von Gnade singen||1628|Salmo 89, 1.ª parte|
+187|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ach Gott, warum verstößt du nun||1628|Salmo 89, 2.ª parte|
+188|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr Gott Vater im höchsten Thron||1628|Salmo 90|
+189|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wer sich des Höchsten Schirm vertraut||1628|Salmo 91|
+190|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Es ist fürwahr ein köstlich Ding||1628|Salmo 92|
+191|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Der Herr ist König herrlich schön||1628|Salmo 93|
+192|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Gott, dem alle Rach heimfällt||1628|Salmo 94|
+193|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Kommt herzu, laßt uns fröhlich sein||1628|Salmo 95|
+194|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Singet dem Herrn ein neues Lied||1628|Salmo 96|
+195|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Der Herr ist König überall||1628|Salmo 97|
+196|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Singet dem Herrn ein neues Lied||1628|Salmo 98|
+197|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Der Herr ist König und residiert||1628|Salmo 99|
+198|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Jauchzet dem Herren, alle Welt||1628|Salmo 100|
+199|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Von Gnad und Recht soll singen||1628|Salmo 101|
+200|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Hör mein Gebet und laß zu dir||1628|Salmo 102|
+201|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Nun lob, mein Seel, den Herren||1628|Salmo 103|
+202|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, dich lob die Seele mein||1628|Salmo 104|
+203|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Danket dem Herren, lobt ihn frei||1628|Salmo 105|
+204|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Danket dem Herrn, erzeigt ihm Ehr||1628|Salmo 106|
+205|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Danket dem Herren, unserm Gott||1628|Salmo 107|
+206|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Mit rechtem Ernst und fröhlichm Mut||1628|Salmo 108|
+207|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr Gott, deß ich mich rühmte viel||1628|Salmo 109|
+208|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Der Herr sprach zu meim Herren||1628|Salmo 110|
+209|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich will von Herzen danken Gott dem Herren||1628|Salmo 111|
+210|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Der ist fürwahr ein selig Mann||1628|Salmo 112|
+211|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Lobet, ihr Knecht, den Herren||1628|Salmo 113|
+212|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Als das Volk Israel auszog||1628|Salmo 114|
+213|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Nicht uns, nicht uns, Herr, lieber Gott||1628|Salmo 115|
+214|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Meim Herzen ist's ein große Freud||1628|Salmo 116|
+215|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Lobt Gott mit Schall, ihr Heiden all||1628|Salmo 117|
+216|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Laßt uns Gott, unserm Herren||1628|Salmo 118|
+217|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wohl denen, die da leben||1628|Salmo 119, partes 1, 2|
+218|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Tu wohl, Herr, deinem Knechte||1628|Salmo 119, partes 3, 4, 5|
+219|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Laß mir Gnad widerfahren||1628|Salmo 119, partes 6, 7, 8|
+220|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Du trust viel Guts beweisen||1628|Salmo 119, partes 9, 10, 11|
+221|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Dein Wort, Herr, nicht vergehet||1628|Salmo 119, partes 12, 13, 14|
+222|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich haß die Flattergeister||1628|Salmo 119, partes 15, 16, 17|
+223|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Dir gbührt allein die Ehre||1628|Salmo 119, partes 18, 19, 20|
+224|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Fürsten sind meine Feinde||1628|Salmo 119, partes 21, 22|
+225|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich ruf zu dir, mein Herr und Gott||1628|Salmo 120|
+226|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich heb mein Augen sehnlich auf||1628|Salmo 121|
+227|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Es ist ein Freud dem Herzen mein||1628|Salmo 122|
+228|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich heb mein Augen auf zu dir||1628|Salmo 123|
+229|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wär Gott nicht mit uns diese Zeit||1628|Salmo 124|
+230|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Die nur vertraulich stellen||1628|Salmo 125|
+231|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wenn Gott einmal erlösen wird||1628|Salmo 126|
+232|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wo Gott zum Haus nicht gibt sein Gunst||1628|Salmo 127|
+233|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wohl dem, der in Gottesfurcht steht||1628|Salmo 128|
+234|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Die Feind haben mich oft gedrängt||1628|Salmo 129|
+235|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Aus tiefer Not schrei ich zu dir||1628|Salmo 130|
+236|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, mein Gemüt und Sinn du weißt||1628|Salmo 131|
+237|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|In Gnaden, Herr, wollst eindenk sein||1628|Salmo 132|
+238|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Wie ist's so fein, lieblich und schön||1628|Salmo 133|
+239|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Den Herren lobt mit Freuden||1628|Salmo 134|
+240|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Lobt Gott von Herzengrunde||1628|Salmo 135|
+241|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Danket dem Herren, gebt ihn Ehr||1628|Salmo 136|
+242|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|An Wasserflüssen Babylon||1628|Salmo 137|
+243|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Aus meines Herzens Grunde||1628|Salmo 138|
+244|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, du erforschst mein Sinne||1628|Salmo 139|
+245|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Von bösen Menschen rette mich||1628|Salmo 140|
+246|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, mein Gott, wenn ich ruf zu dir||1628|Salmo 141|
+247|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich schrei zu meinem lieben Gott||1628|Salmo 142|
+248|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Herr, mein Gebet erhör in Gnad||1628|Salmo 143|
+249|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Gelobet sei der Herr, mein Hort||1628|Salmo 144|
+250|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Ich will sehr hoch erhöhen dich||1628|Salmo 145|
+251|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Mein Seel soll loben Gott den Herrn||1628|Salmo 146|
+252|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Zu Lob und Ehr mit Freuden singt||1628|Salmo 147|
+253|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Lobet, ihr Himmel, Gott den Herrn||1628|Salmo 148|
+254|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Die heilige Gemeine||1628|Salmo 149|
+255|salmos|Psalmen Davids según Cornelius Becker, op. 5 (Freiberg, 1628; revisión, Dresde, 1661)|Lobt Gott in seinem Heiligtum||1628|Salmo 150|
+256|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Responsorium||1629||
+257|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Paratum cor meum, Deus||1629||
+258|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Exultavit cor meum in Domino||1629||
+259|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|In te, Domine, speravi||1629||
+260|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Cantabo domino in vita mea||1629||
+261|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Venite ad me omnes qui laboratis||1629||
+262|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Jubilate Deo omnis terra||1629||
+263|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Anima mea liquefacta est||1629||
+264|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Adjuro vos, filiae Jerusalem||1629||
+265|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|O quam tu pulchra es, amica mea||1629||
+266|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Veni de Libano, veni, amica mea||1629||
+267|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Benedicam Dominum in omni tempore||1629||
+268|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Exquisivi Dominum et exaudivit me||1629||
+269|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Fili mi, Absalon||1629||
+270|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Attendite, popule meus||1629||
+271|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Domine, labia mea aperies||1629||
+272|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|In lectulo per noctes||1629||
+273|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Invenerunt me costudes civitatis||1629||
+274|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Veni, dilecte mi, in hortum meum||1629||
+275|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Buccinate in neomenia tuba||1629||
+276|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Jubilate Deo in chordis||1629||
+277|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|Das ist je gewißlich wahr||1629||
+278|symphoniae|Symphoniae sacrae I, op. 6 (Venecia, 1629)|O der großen Wuntertaten||1629||
+279|exequien|Musikalische Exequien, op. 7 (Dresde, 1636)|Nacket bin ich vom Mutterleib gekommen||1636|música fúnebre para Heinrich II de Reuss-Gera|
+280|exequien|Musikalische Exequien, op. 7 (Dresde, 1636)|Herr, wenn ich nur dich habe||1636|música fúnebre para Heinrich II de Reuss-Gera|
+281|exequien|Musikalische Exequien, op. 7 (Dresde, 1636)|Herr, nun lässest du deinen Diener in Friede fahren||1636|música fúnebre para Heinrich II de Reuss-Gera|
+282|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Eile, mich, Gott, zu erretten, Herr, mir zu helfen||1636||
+283|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Bringt her dem Herren, ihr Gewaltigen||1636||
+284|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Ich danke dem Herrn von ganzem Herzen||1636||
+285|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|O süßer, o freundlicher, o gütiger Herr Jesu Christe||1636||
+286|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Der Herr ist groß||1636||
+287|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|O lieber Herre Gott||1636||
+288|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Ihr Heiligen, lobsinget dem Herren||1636||
+289|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Erhöre mich, wenn ich rufe||1636||
+290|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Wohl dem, der nicht wandelt im Rat der Gottlosen||1636||
+291|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Schaffe in mir, Gott, ein reines Herz||1636||
+292|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Der Herr schauet vom Himmel||1636||
+293|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Lobet den Herren, der zu Zion wohnet||1636||
+294|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Eins bitte ich vom Herren||1636||
+295|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|O hilf, Christe, Gottes Sohn||1636||
+296|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Fürchte dich nicht||1636||
+297|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|O Herr hilf||1636||
+298|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Das Blut Jesu Christi||1636||
+299|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Die Gottseligkeit||1636||
+300|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Himmel und Erde vergehen||1636||
+301|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Nun komm, der Heiden Heiland||1636|sobre el coral «Nun komm, der Heiden Heiland»|
+302|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Ein Kind ist uns geboren||1636||
+303|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Wir gläuben all an einen Gott||1636||
+304|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Siehe, mein Fürsprecher ist im Himmel||1636||
+305|kleine|Kleine geistliche Konzerte I, op. 8 (Leipzig, 1636)|Ich hab mein Sach Gott heimgestellt||1636||
+306|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Ich will den Herren loben allezeit||1639||
+307|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Was hast du verwirket||1639||
+308|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|O Jesu, nomen dulce||1639||
+309|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|O misericordissime Jesu||1639||
+310|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Ich liege und schlafe||1639||
+311|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Habe deine Lust an dem Herren||1639||
+312|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Herr, ich hoffe darauf||1639||
+313|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Bone Jesu, verbum Patris||1639||
+314|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Verbum caro factum est||1639||
+315|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Hodie Christus natus est||1639||
+316|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Quando se clandunt lumina||1639||
+317|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Meister, wir haben die ganze Nacht gearbeitet||1639||
+318|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Die Furcht des Herren ist der Weisheit Anfang||1639||
+319|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Ich beuge meine Knie||1639||
+320|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Ich bin jung gewesen und bin alt worden||1639||
+321|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Herr, wenn ich nur dich habe||1639||
+322|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Rorate coeli desuper||1639||
+323|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Joseph, du Sohn David||1639||
+324|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Ich bin die Auferstehung||1639||
+325|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Die Seele Christi heilige mich||1639||
+326|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Te Christe supplex in voco||1639||
+327|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Allein Gott in der Höh sei Ehr||1639||
+328|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Veni, sancte Spiritus||1639||
+329|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Ist Gott für uns||1639||
+330|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Wer will uns scheiden von der Liebe Gottes?||1639||
+331|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Die Stimm des Herren geht auf den Wassern||1639||
+332|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Jubilate Deo omnis terra||1639||
+333|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Sei gegrüßet, Maria||1639||
+334|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Ave, Maria||1639||
+335|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Was betrübst du dich, meine Seele||1639||
+336|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Quemadmodum desiderat||1639||
+337|kleine|Kleine geistliche Konzerte II, op. 9 (Leipzig, 1639)|Aufer immensam, Deus, aufer iram||1639||
+338|sueltas|Obras sueltas y de circunstancia (SWV 338–434)|Teutoniam dudum belli atra pericla molestant||1621; publ. 1641|pieza ceremonial, probablemente para el juramento de fidelidad de los estamentos silesios a Johann Georg; existe con texto eclesiástico alternativo como SWV 338:2|
+339|sueltas|Obras sueltas y de circunstancia (SWV 338–434)|Ich beschwöre euch, ihr Töchter zu Jerusalem||1641|diálogo|
+340|sueltas|Obras sueltas y de circunstancia (SWV 338–434)|O du allersüßester und liebster Herr Jesu||1646||
+341|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Mein Herz ist bereit, Gott, mein Herz ist bereit||1647||
+342|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Singet dem Herren ein neues Lied||1647||
+343|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Herr, unser Herrscher, wie herrlich ist dein Nam||1647||
+344|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Meine Seele erhebt den Herren||1647||
+345|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Der Herr ist meine Stärke||1647||
+346|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Ich werde nicht sterben||1647||
+347|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Ich danke dir, Herr, von ganzem Herzen||1647||
+348|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Herzlich lieb hab ich dich, o Herr||1647|sobre el coral de Schalling|
+349|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Frohlocket mit Händen||1647||
+350|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Lobet den Herrn in seinem Heiligtum||1647||
+351|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Hütet euch, daß eure Herzen nicht beschweret werden||1647||
+352|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Herr, nun lässest du deinen Diener im Friede fahren||1647||
+353|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Was betrübst du dich, meine Seele||1647||
+354|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Verleih uns Frieden genädiglich||1647||
+355|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Gib unsern Fürsten und aller Obrigkeit||1647||
+356|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Es steh Gott auf||1647||
+357|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Wie ein Rubin in feinem Golde leuchtet||1647||
+358|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Iß dein Brot mit Freuden||1647||
+359|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Der Herr ist mein Licht und mein Heil||1647||
+360|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Zweierlei bitte ich, von dir, Herr||1647||
+361|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Herr, neige deine Himmel und fahr herab||1647||
+362|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Von Aufgang der Sonnen||1647||
+363|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Lobet den Herrn, alle Heiden||1647||
+364|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Die so ihr den Herren fürchtet||1647||
+365|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Drei schöne Dinge seind||1647||
+366|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Von Gott will ich nicht lassen||1647||
+367|symphoniae|Symphoniae sacrae II, op. 10 (Dresde, 1647)|Freuet euch des Herren, ihr Gerechten||1647||
+368|sueltas|Obras sueltas y de circunstancia (SWV 338–434)|Fürstliche Gnade zu Wasser und zu Lande||1647|canción de acción de gracias para el cumpleaños de Eleonora, esposa de Guillermo IV de Sajonia-Weimar; texto de Christian Timotheus Dufft; el ballet que la acompañaba se ha perdido|
+369|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Es wird das Scepter von Juda nicht entwendet werden||1648||
+370|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Er wird sein Kleid in Wein waschen||1648||
+371|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Es ist erschienen die heilsame Gnade Gottes allen Menschen||1648||
+372|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Verleih uns Frieden genädiglich||1648||
+373|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Gib unserm Fürsten und aller Obrigkeit||1648||
+374|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Unser keiner lebet sich selber||1648||
+375|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Viel werden kommen von Morgen und von Abend||1648||
+376|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Sammelt zuvor das Unkraut||1648||
+377|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Herr, auf dich traue ich||1648||
+378|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Die mit Tränen säen werden mit Freuden ernten||1648||
+379|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|So fahr ich hin zu Jesu Christ||1648||
+380|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Also hat Gott die Welt geliebt||1648||
+381|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|O lieber Herre Gott||1648||
+382|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Tröstet, tröstet mein Volk||1648||
+383|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Ich bin eine rufende Stimme||1648||
+384|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Ein Kind ist uns geboren||1648||
+385|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Das Wort ward Fleisch||1648||
+386|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Die Himmel erzählen die Ehre Gottes||1648||
+387|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Herzlich lieb hab ich dich, o Herr||1648||
+388|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Das ist je gewißlich wahr||1648||
+389|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Ich bin ein rechter Weinstock||1648||
+390|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Unser Wandel ist im Himmel||1648||
+391|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Selig sind die Toten||1648||
+392|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Was mein Gott will, das g'scheh allzeit||1648||
+393|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Ich weiß, daß mein Erlöser lebt||1648||
+394|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Sehet an den Feigenbaum||1648||
+395|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Der Engel sprach zu den Hirten||1648||
+396|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Auf dem Gebirge hat man ein Geschrei gehöret||1648||
+397|chormusik|Geistliche Chormusik, op. 11 (Dresde, 1648)|Du Schalksknecht||1648||
+398|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Der Herr ist mein Hirt||1650|S, A, T, 2 vl, complemento de 4 voces e instrumentos ad lib., bc|
+399|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Ich hebe meine Augen auf||1650|A, T, B, 2 vl, complemento de 4 voces e instrumentos ad lib., bc|
+400|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Wo der Herr nicht das Haus bauet||1650|2 S, B, vl, cornettino/vl, complemento de 4 voces e instrumentos ad lib., bc|
+401|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Mein Sohn, warum hast du uns das getan||1650|en diálogo; S, Mz, B, 2 vl, complemento de 4 voces e instrumentos ad lib., bc|
+402|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|O Herr hilf||1650|2 S, T, 2 vl, bc|
+403|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Siehe, es erschien der Engel des Herren||1650|S, 2 T, B, 2 vl, complemento de 4 voces e instrumentos ad lib., bc|
+404|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Feget den alten Sauerteig aus||1650|S, A, T, B, 2 vl, bc|
+405|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|O süsser Jesu Christ||1650|2 S, A, T, 2 vl, complemento de 4 voces e instrumentos ad lib., bc|
+406|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|O Jesu süss, wer dein gedenkt||1650|sobre «Lilia convallium» de Alessandro Grandi; 2 S, 2 T, 2 vl, bc|
+407|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Lasset uns doch den Herren, unsern Gott, loben||1650|2 S, T, B, 2 vl, complemento de 4 voces e instrumentos ad lib., bc|
+408|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Es ging ein Sämann aus zu säen||1650|S, A, T, B, 2 vl, fagot, complemento de 4 voces e instrumentos ad lib., bc|
+409|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Seid barmherzig||1650|S, A, T, B, 2 vl, fagot (+ B), complemento de 4 voces e instrumentos ad lib., bc|
+410|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Siehe, dieser wird gesetzt zu einem Fall||1650|2 S, A, T, B, 2 vl, bc|
+411|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Vater unser, der du bist im Himmel||1650|S, Mz, 2 T, B, 2 vl, complemento de 4 voces e instrumentos ad lib., bc|
+412|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Siehe, wie fein und lieblich ist||1650|2 S, A, T, B, 2 vl, fagot, complemento de 2 instrumentos ad lib., bc|
+413|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Hütet euch, dass eure Herzen||1650|2 S, A, 2 T, B, 2 vl, bc|
+414|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Meister, wir wissen, dass du wahrhaftig bist||1650|2 S, A, T, B, 2 vl, fagot, complemento de 4 voces e instrumentos ad lib., bc|
+415|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Saul, Saul, was verfolgst du mich||1650|2 S, A, T, 2 B, 2 vl, 2 capella S, A, T, B ad lib., bc|
+416|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Herr, wie lang willt du mein so gar vergessen||1650|2 S, A, 2 T, B, 2 vl, complemento de 4 violas ad lib., bc|
+417|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Komm, heiliger Geist||1650|S, Mz, 2 T, Bar, B, 2 vl, 2 capella S, A, T, B ad lib., bc|
+418|symphoniae|Symphoniae sacrae III, op. 12 (Dresde, 1650)|Nun danket alle Gott||1650|2 S, A, 2 T, B, 2 vl, complemento de 4 voces e instrumentos ad lib., bc|
+419|sueltas|Obras sueltas y de circunstancia (SWV 338–434)|O meine Seel, warum bist du betrübet||1652|canción fúnebre; S, A, T, B; por la muerte de Anna Margaretha Brehme, esposa del bibliotecario de la corte, Dresde, 21 de septiembre de 1652|
+420|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|Kyrie, Gott Vater in Ewigkeit||1657|sobre la misa «Fons bonitatis»; S, A, T, B, bc|
+421|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|All Ehr und Lob soll Gottes sein||1657|Das teutsche Gloria in excelsis; S, A, T, B, bc|
+422|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|Ich gläube an einen einigen Gott||1657|Der nicänische Glaube; S, A, T, B, bc|
+423|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|Unser Herr Jesus Christus, in der Nacht||1657|Die Wort der Einsetzung des heiligen Abendmahls; 2 S, A, B, bc|
+424|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|Ich danke dem Herrn von ganzem Herzen||1657|Der 111. Psalm; 2 S, A, B, bc|
+425|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|Danksagen wir alle Gott||1657|2 S, A, T, bc|
+426|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|Meine Seele erhebt den Herren||1657|Magnificat; S, A, T, B, bc|
+427|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|O süsser Jesu Christ||1657|Des H. Bernhardi Freudengesang; 2 S, A, B; I: 2 S, A, B; II: 2 S, A, B; bc|
+428|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|Kyrie eleison, Christe eleison||1657|Die teutsche gemeine Litaney; S, A, T, B, bc|
+429|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|Aller Augen warten auf dich||1657|Das Benedicite vor dem Essen; S, A, T, B, bc|
+430|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|Danket dem Herren, denn er ist freundlich||1657|Das Gratias nach dem Essen; S, A, T, B, bc|
+431|tardias|Zwölf geistliche Gesänge, op. 13 (Dresde, 1657)|Christe fac ut sapiam||1657|Hymnus pro vera sapientia; S, A, T, B; I: S, A, T, B; II: S, A, T, B; bc|
+432–433|sueltas|Obras sueltas y de circunstancia (SWV 338–434)|Herr, nun lässest du deinen Diener||1657|Cántico de Simeón; por la muerte del elector Juan Jorge I de Sajonia, Dresde, 8 de octubre de 1657|
+434|sueltas|Obras sueltas y de circunstancia (SWV 338–434)|Wie wenn der Adler sich aus seiner Klippe schwingt||1651|S, bc; por el compromiso de la princesa Magdalena Sibila de Sajonia con Federico Guillermo II, duque de Sajonia-Altemburgo, Dresde, 1651|
+435|historias|Historias y Pasiones|Historia der Geburt Jesu Christi («Die Geburt unsers Herren Jesu Christi»)||1664|Historia de la Navidad|
+436|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Ego autem sum|||[B], bc|
+437|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Veni, Domine|||[S], bc|
+438|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Die Erde trinkt für sich|||madrigal; texto de Opitz; A, T, bc|
+439|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Heute ist Christus der Herr geboren|||3 S, bc|
+440|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Güldne Haare, gleich Aurore|||canzonetta; 2 S, 2 vl|
+441|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Liebster, sagt in süssem Schmerzen|||texto de Opitz; 2 S, 2 vl, bc|
+442|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Tugend ist der beste Freund|||texto de Opitz; 2 S, 2 vl, bc|
+443|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Weib, was weinest du|||diálogo para Pascua; 2 S, A, T, bc|
+444|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Es gingen zweene Menschen hinauf|||en diálogo; 2 S, A, Bar, bc|
+445|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Ach bleib mit deiner Gnade||||D
+446|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|In dich hab ich gehoffet, Herr||||D
+447|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Erbarm dich mein, o Herre Gott|||S, 2 violas/vl, 2 violas, violone, bc|
+448|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Gelobet seist du, Herr|||Gesang der dreyer Menner im feurig Ofen; 2 S, A, T, B, 2 cornettinos ad lib., 3 trombones ad lib., [capella 2 S, A, T, B ad lib.], capella 2 vl, 2 violas, violone ad lib., bc|
+449|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Herr, unser Herrscher|||Salmo 8; 2 S, A, T, B (+ capella ad lib.), cornettino/vl ad lib., vl/corneta ad lib., 4 trombones ad lib., bc (órgano, violone)|
+450|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Ach Herr, du Schöpfer aller Ding|||madrigal espiritual; S, A, 2 T, B, bc|
+451|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Nachdem ich lag in meinem öden Bette|||texto de Opitz; S, B, 2 vl, 2 instrumentos, bc|
+452|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Lässt Salomon sein Bette nicht umgeben|||texto de Opitz; S, B, 2 vl, 2 instrumentos, bc|
+453|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Freue dich des Weibes deiner Jugend|||S, A, T, B (+ tutti [ad lib.]), trompeta, corneta, 3 trombones ad lib., bc|
+454|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Nun lasst uns Gott dem Herren||||D
+455|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Die Himmel erzählen die Ehre Gottes|||Salmo 19; 2 S, A, 2 T, B (+ capella ad lib.), bc|
+456|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Hodie Christus natus est|||2 S, A, 2 T, B, bc|
+457|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Ich weiss, dass mein Erlöser lebet|||2 S, A, 2 T, B|
+458|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Kyrie eleison, Christe eleison|||letanía; 2 S, A, 2 T, B, bc|
+459|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Saget den Gästen|||S, A, T, B, 2 vl, fagot, bc|
+460|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Itzt blicken durch des Himmels Saal|||madrigal; texto de Opitz; 2 S, A, T, B, 2 vl, bc|
+461|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Herr, der du bist vormals genädig gewest|||2 S, 2 T, B, 2 vl, 3 trombones ad lib., capella S, A, T, B ad lib., bc|
+462|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Auf dich, Herr, traue ich|||Salmo 7; I: S, A, T, B; II: S, A, T, B; coro añadido (2 vl, viola, corneta, 3 trombones), ad lib., bc|
+463|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Cantate Domino canticum novum|||Coro I: S, A, T, B; Coro II: S, A, T, B, bc|
+464|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Ich bin die Auferstehung|||Coro I: S, A, T, B; Coro II: S, A, T, B; por la muerte de Anton Colander, antes de 1620|
+465|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Da pacem Domine|||Coro I: 5 violas + 1/2vv; Coro II: S, A, T, B, bc|
+466|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Herr, wer wird wohnen in deiner Hütten|||Salmo 15; Coro I: A, B, 2 vl, violone; Coro II: S, T, 3 trombones, bc|
+467|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Wo Gott der Herr nicht bei uns hält|||Coro I: S, laúdes; Coro II: S, 3 violas; Coro III: S, 3 trombones, bc; sobre el coral «Wo Gott der Herr nicht bei uns hält»|
+468|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Magnificat anima mea|||S, A, T, B, 2 vl, 3 trombones, 2 capella S, A, T, B ad lib., bc|
+469|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Surrexit pastor bonus|||2 S, A, 2 T, B, 2 vl, 3 trombones, 2 capella S, A, T, B ad lib., bc|
+470|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Christ ist erstanden|||S, A, T, 4 violas, 4 trombones, bc|
+471|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|O bone Jesu, fili Mariae|||2 S, 2 A, T, B (+ ripieno ad lib.), 2 vl/violas, 4 violas, bc|
+472|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Herr Gott, dich loben wir||||D
+473|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Wo der Herr nicht das Haus bauet|||Salmo 127; Coro I: 2 S, A, T, B, 2 vl, 3 trombones; Coro II (capella): S, A, T, B; bc|
+474|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Ach wie soll ich doch in Freuden leben|||Coro I: S, laúdes; Coro II: S, 3 violas; Coro III: S, 3 trombones; capella A, T, B, vl, corneta, bc|
+475|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Veni, Sancte Spiritus|||Coro I: 2 S, fagot; Coro II: B, 2 cornetas; Coro III: 2 T, 3 trombones; Coro IV: A, T, vl, flauta, violone; bc|
+476|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Domini est terra|||Coro I: S, A, T, B (+ tutti ad lib.); Coro II: S, A, T, B (+ tutti ad lib.); 2 cornetas, 5 fagot, 2 vl, 4 trombones; bc|
+477|sueltas|Conciertos, motetes y madrigales sueltos (SWV 436–477)|Vater Abraham, erbarme dich mein|||Dialogus divitis Epulonis cum Abrahamo; 2 S, A, T, B, 2 vl (alternando con 2 flautas), violone, bc|
+478|historias|Historias y Pasiones|Die sieben Wortte unsers lieben Erlösers und Seeligmachers Jesu Christi|||«Da Jesus an dem Kreuze stund»; S, A, 2 T, B (+ capella ad lib.), 5 instrumentos, bc|
+479|historias|Historias y Pasiones|Historia des Leidens und Sterbens unsers Herrn und Heylandes Jesu Christi nach dem Evangelisten S. Matheum||1666|1666; 2 S, A, 3 T, 2 B, coro a 4|
+480|historias|Historias y Pasiones|Historia des Leidens und Sterbens Jesu Christi nach dem Evangelisten St. Lucam|||S, A, 3 T, 2 B, coro a 4|
+481|historias|Historias y Pasiones|Historia des Leidens und Sterbens Jesu Christi nach dem Evangelisten St. Johannem|||S, 3 T, 2 B, coro a 4|
+482|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Wohl denen, die ohne Wandel leben||1671|Salmo 119; secciones Aleph y Beth|
+483|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Tue wohl deinem Knechte, dass ich lebe||1671|Salmo 119; secciones Gimel y Daleth|
+484|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Zeige mir, Herr, den Weg deiner Rechte||1671|Salmo 119; secciones He y Vav|
+485|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Gedenke deinem Knechte an dein Wort||1671|Salmo 119; secciones Dsaïn y Vhet|
+486|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Du trust Guts deinem Knechte||1671|Salmo 119; secciones Thet y Jod|
+487|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Meine Seele verlanget nach deinem Heil||1671|Salmo 119; secciones Caph y Lamed|
+488|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Wie habe ich deine Gesetze so lieb||1671|Salmo 119; secciones Mem y Nun|
+489|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Ich hasse die Flattergeister||1671|Salmo 119; secciones Samech y Ain|
+490|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Deine Zeugnisse sind wunderbarlich||1671|Salmo 119; secciones Pe y Zade|
+491|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Ich rufe von ganzem Herzen||1671|Salmo 119; secciones Koph y Resch|
+492|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Die Fürsten verfolgen mich ohn Ursach||1671|Salmo 119; secciones Schin y Tav|
+493|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Jauchzet dem Herren, alle Welt||1671|Salmo 100|
+494|tardias|Schwanengesang, «Opus ultimum» (Dresde, 1671)|Meine Seele erhebt den Herren||1671|Magníficat alemán|
+495|sueltas|Obras sueltas (SWV 495–501)|Unser Herr Jesus Christus, in der Nacht|||I: S, A, T, B; II: S, A, T, B|
+496|sueltas|Obras sueltas (SWV 495–501)|Esaja, dem Propheten, das geschah|||B, 8 voces, 2 cornetas (alternando con 2 flautas de pico), 7 voces, bc|
+497|sueltas|Obras sueltas (SWV 495–501)|Ein Kind ist uns geboren|||2 T, bc|
+498|sueltas|Obras sueltas (SWV 495–501)|Stehe auf; meine Freundin|||I: S, A, T, B; II: S, A, T, B|
+499|sueltas|Obras sueltas (SWV 495–501)|Tulerunt Dominum meum, et nescio ubi posuerunt eum|||María Magdalena; 4 trompetas, 20 partes, bc|
+500|sueltas|Obras sueltas (SWV 495–501)|An den Wassern zu Babel|||Salmo 137; I: T, 4 trombones; II: 2 S, B; bc|
+501|sueltas|Obras sueltas (SWV 495–501)|Mit dem Amphion zwar mein Orgel und mein Harfe||1625|canción fúnebre; T, bc; por la muerte de Magdalena Schütz, Dresde, 6 de septiembre de 1625|
+Anh. 1|apendice||Vier Hirtinnen, gleich jung, gleich schon|||2 S, A, T, bc|
+Anh. 2|apendice||Ach Herr, du Sohn David||||D
+Anh. 3|apendice||Der Gott Abraham||||D
+Anh. 4|apendice||Stehe auf, meine Freundin||||D
+Anh. 5|apendice||Benedicam Dominum in omni tempore||||D
+Anh. 6|apendice||Freuet euch mit mir||||D
+Anh. 7|apendice||Herr, höre mein Wort||||D
+Anh. 8|apendice||Machet die Tore weit||||D
+Anh. 9|apendice||Sumite psalmum||||D
+Anh. 10|apendice||Dominus illuminatio mea||||D
+Anh. 11|apendice||Es erhub sich ein Streit||||D
+s/n|escena|Obras escénicas sin número SWV|Dafne||1627|Torgau, 1627; primera ópera alemana; adaptación alemana de Martin Opitz del libreto de Ottavio Rinuccini|
+s/n|escena|Obras escénicas sin número SWV|Orpheus und Eurydike||1638|Dresde, 1638; ballet; libreto de August Buchner|
+s/n|escena|Obras escénicas sin número SWV|Paris und Helena|||«Sing-Ballet» en cinco actos; libreto de David Schirmer; para la doble boda en Dresde de Mauricio, duque de Sajonia-Zeitz, y Cristián I, duque de Sajonia-Merseburgo|

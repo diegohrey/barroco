@@ -1,0 +1,27 @@
+{
+ "slug": "marc-antoine-charpentier",
+ "carpeta": "charpentier-obra-completa",
+ "nombre": "Charpentier",
+ "nombre_completo": "Marc-Antoine Charpentier",
+ "busqueda": "Charpentier",
+ "prefijo": "H",
+ "sin_numero": "sin H",
+ "catalogo": "Catálogo Hitchcock (H)",
+ "fuente": "Lista de obras por número H de la Wikipedia en inglés («List of compositions by Marc-Antoine Charpentier»), completada con CPDL e IMSLP para los cuatro Te Deum H.145–148; consulta de diciembre de 2026.",
+ "fuente_url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Marc-Antoine_Charpentier",
+ "incompleto": "La fuente no da títulos individuales para H.349–351 ni título para algunas piezas (H.428–430, H.435–438, H.544), no incluye H.549 ni los tratados teóricos (H.550–551), y casi no da fechas ni tonalidades.",
+ "intro": "Toda la obra de Marc-Antoine Charpentier según el catálogo de H. Wiley Hitchcock: misas, antífonas, himnos, Magnificat, lecciones de tinieblas, Te Deum y salmos, cientos de motetes y elevaciones, historias sacras, aires, pastorales, óperas, música para las comedias de Molière y piezas instrumentales. Las obras siguen el orden del catálogo, que agrupa por género.",
+ "categorias": [
+  {"id": "misas", "titulo": "Misas", "corto": "Misas", "desc": "Las misas de H.1 a H.11, de la misa a cuatro coros a Assumpta est Maria."},
+  {"id": "himnos", "titulo": "Prosas, antífonas e himnos", "corto": "Antífonas e himnos", "desc": "Secuencias, antífonas marianas y de vísperas, y los himnos litúrgicos (H.12–71)."},
+  {"id": "magnificat", "titulo": "Magnificat y letanías", "corto": "Magnificat", "desc": "Los Magnificat y las Letanías de la Virgen (H.72–90)."},
+  {"id": "tinieblas", "titulo": "Lecciones y responsorios de tinieblas", "corto": "Tinieblas", "desc": "Música para los oficios de Semana Santa (H.91–144)."},
+  {"id": "salmos", "titulo": "Te Deum y salmos", "corto": "Te Deum y salmos", "desc": "Los cuatro Te Deum y los salmos en latín (H.145–232)."},
+  {"id": "motetes", "titulo": "Elevaciones y motetes", "corto": "Motetes", "desc": "Elevaciones, Domine salvum y motetes para fiestas, santos y ocasiones (H.233–390 y H.426–439)."},
+  {"id": "historias", "titulo": "Historias sacras y diálogos", "corto": "Historias sacras", "desc": "Oratorios latinos, cantica y diálogos dramáticos (H.391–425)."},
+  {"id": "airs", "titulo": "Aires, cantatas y obras italianas", "corto": "Aires y cantatas", "desc": "Aires franceses, canciones italianas, serenatas y cantatas (H.440–478)."},
+  {"id": "escena", "titulo": "Pastorales, óperas y música de escena", "corto": "Escena", "desc": "Pastorales, óperas como Médée y David et Jonathas, y música para el teatro de Molière y otros (H.479–507)."},
+  {"id": "instrumental", "titulo": "Música instrumental", "corto": "Instrumental", "desc": "Preludios, sinfonías, oberturas, noëls y piezas de cámara (H.508–549 bis)."},
+  {"id": "perdidas", "titulo": "Obras perdidas sin número", "corto": "Perdidas", "desc": "Obras que la fuente menciona como perdidas y sin número de catálogo."}
+ ]
+}

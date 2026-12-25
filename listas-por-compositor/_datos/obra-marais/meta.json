@@ -1,0 +1,25 @@
+{
+ "slug": "marin-marais",
+ "carpeta": "marais-obra-completa",
+ "nombre": "Marais",
+ "nombre_completo": "Marin Marais",
+ "busqueda": "Marin Marais",
+ "prefijo": "",
+ "sin_numero": "s/n",
+ "catalogo": "Numeración de las piezas dentro de cada libro de Pièces de viole (libro/pieza)",
+ "fuente": "Listas de movimientos de IMSLP para los cinco libros de Pièces de viole, Pièces en trio y La gamme; óperas y obras perdidas según el artículo «Marin Marais» de la Wikipedia en inglés; consulta de diciembre de 2026.",
+ "fuente_url": "https://imslp.org/wiki/Pi%C3%A8ces_de_viole,_Livre_1_(Marais,_Marin)",
+ "incompleto": "IMSLP no da el detalle de movimientos de las seis suites de Pièces en trio; IMSLP traduce al inglés algunos nombres de danza (aquí devueltos al francés) y algunos títulos tienen erratas que se corrigieron solo cuando la forma correcta era evidente.",
+ "intro": "La obra de Marin Marais, el gran violista de Luis XIV: sus cinco libros de Pièces de viole pieza por pieza (cerca de 600 piezas, numeradas como libro/pieza), las Pièces en trio, La gamme y sus cuatro óperas, más las obras que se perdieron. Dentro de cada libro, las piezas siguen el orden y la numeración de la edición original.",
+ "categorias": [
+  {"id": "libro1", "titulo": "Pièces de viole, libro I (1686)", "corto": "Viola, libro I", "desc": "Cuatro suites, piezas para dos violas y piezas cuyo solo se conserva el continuo."},
+  {"id": "libro2", "titulo": "Pièces de viole, libro II (1701)", "corto": "Viola, libro II", "desc": "Ocho suites, con las Couplets de folies y los tombeaux de Lully y Sainte-Colombe."},
+  {"id": "libro3", "titulo": "Pièces de viole, libro III (1711)", "corto": "Viola, libro III", "desc": "Nueve suites."},
+  {"id": "libro4", "titulo": "Pièces de viole, libro IV (1717)", "corto": "Viola, libro IV", "desc": "Seis suites, la Suite d'un goût étranger y dos suites para tres violas."},
+  {"id": "libro5", "titulo": "Pièces de viole, libro V (1725)", "corto": "Viola, libro V", "desc": "Siete suites, con Le Tableau de l'Opération, y cuatro piezas sueltas."},
+  {"id": "trio", "titulo": "Pièces en trio (1692)", "corto": "Tríos", "desc": "Seis suites para dos instrumentos agudos y bajo continuo."},
+  {"id": "gamme", "titulo": "La gamme et autres morceaux de symphonie (1723)", "corto": "La gamme", "desc": "Tres obras de cámara para violín, viola da gamba y clave, con la Sonnerie de Sainte-Geneviève."},
+  {"id": "operas", "titulo": "Óperas", "corto": "Óperas", "desc": "Sus cuatro tragedias en música, de Alcide a Sémélé."},
+  {"id": "perdidas", "titulo": "Obras perdidas", "corto": "Perdidas", "desc": "Obras escénicas y sacras cuya música no se conserva."}
+ ]
+}

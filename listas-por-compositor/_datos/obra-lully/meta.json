@@ -1,0 +1,24 @@
+{
+ "slug": "jean-baptiste-lully",
+ "carpeta": "lully-obra-completa",
+ "nombre": "Lully",
+ "nombre_completo": "Jean-Baptiste Lully",
+ "busqueda": "Lully",
+ "prefijo": "LWV",
+ "sin_numero": "sin LWV",
+ "catalogo": "Lully-Werke-Verzeichnis (LWV), de Herbert Schneider",
+ "fuente": "Tabla de obras por número LWV de la Wikipedia en inglés («List of compositions by Jean-Baptiste Lully»), con las fechas de sus listas de obras escénicas y sacras; consulta de diciembre de 2026.",
+ "fuente_url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Jean-Baptiste_Lully",
+ "incompleto": "La tabla de la fuente solo da número y título (las fechas salen de otras listas de la misma página y faltan para varias obras); repite los títulos de LWV 76/19–26 como LWV 77/19–26, repetición que aquí se omitió; no detalla las piezas dentro de cada ballet u ópera.",
+ "intro": "La obra de Jean-Baptiste Lully según el catálogo LWV, que sigue el orden cronológico: los ballets de cour de su juventud, las comedias-ballet con Molière, las catorce tragedias en música que fundaron la ópera francesa, las pastorales, la música sacra, los aires y la música instrumental. Al final, obras escénicas que la fuente menciona sin número LWV.",
+ "categorias": [
+  {"id": "ballets", "titulo": "Ballets de cour, mascaradas e intermedios", "corto": "Ballets", "desc": "Ballets para la corte de Luis XIV, mascaradas e intermedios para óperas italianas."},
+  {"id": "comedias", "titulo": "Comedias-ballet", "corto": "Comedias-ballet", "desc": "La música para las comedias de Molière, de Les fâcheux a Le bourgeois gentilhomme, y la tragedia-ballet Psyché."},
+  {"id": "tragedias", "titulo": "Tragedias en música", "corto": "Tragedias", "desc": "Las catorce óperas de Lully, de Cadmus et Hermione (1673) a Achille et Polyxène (1687)."},
+  {"id": "pastorales", "titulo": "Pastorales e idilios", "corto": "Pastorales", "desc": "Pastorales, églogas e idilios, con Acis et Galatée."},
+  {"id": "sacra", "titulo": "Música sacra", "corto": "Sacra", "desc": "Grandes motetes como el Te Deum y el Miserere, y los petits motets de LWV 77."},
+  {"id": "airs", "titulo": "Aires", "corto": "Aires", "desc": "Aires franceses, italianos y españoles (LWV 76)."},
+  {"id": "instrumental", "titulo": "Música instrumental", "corto": "Instrumental", "desc": "Marchas, tríos, branles y piezas de sinfonía."},
+  {"id": "sinlwv", "titulo": "Obras escénicas sin número LWV", "corto": "Sin LWV", "desc": "Obras que la fuente cita en sus listas sin darles número de catálogo."}
+ ]
+}

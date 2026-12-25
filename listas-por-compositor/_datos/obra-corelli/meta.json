@@ -1,0 +1,64 @@
+{
+ "slug": "arcangelo-corelli",
+ "carpeta": "corelli-obra-completa",
+ "nombre": "Corelli",
+ "nombre_completo": "Arcangelo Corelli",
+ "busqueda": "Corelli",
+ "prefijo": "Op.",
+ "sin_numero": "sin número",
+ "catalogo": "seis opus publicados, WoO y Anh. del catálogo de Hans Joachim Marx",
+ "fuente": "Lista de obras de Arcangelo Corelli de IMSLP (diciembre de 2026), con los números WoO y Anh. del catálogo de Hans Joachim Marx (1980). Las tonalidades del Op. 6 no figuran en esa lista y se añaden por ser de conocimiento general.",
+ "fuente_url": "https://imslp.org/wiki/List_of_works_by_Arcangelo_Corelli",
+ "incompleto": "La lista de IMSLP solo recoge diez obras sin opus (WoO 1–10) y algunas obras dudosas del apéndice; el catálogo de Marx tiene más números.",
+ "intro": "Toda la obra publicada de Corelli, sonata por sonata: las cuatro colecciones de sonatas a tres (de iglesia y de cámara), las doce sonatas para violín del Op. 5, con La Follia, y los doce concerti grossi del Op. 6, con el Concierto de Navidad, además de las obras sin opus y las dudosas.",
+ "categorias": [
+  {
+   "id": "op1",
+   "titulo": "Sonatas a tres de iglesia, Op. 1",
+   "corto": "Op. 1",
+   "desc": "Doce sonate da chiesa para dos violines y continuo, Roma, 1681."
+  },
+  {
+   "id": "op2",
+   "titulo": "Sonatas a tres de cámara, Op. 2",
+   "corto": "Op. 2",
+   "desc": "Doce sonate da camera para dos violines y continuo, Roma, 1685."
+  },
+  {
+   "id": "op3",
+   "titulo": "Sonatas a tres de iglesia, Op. 3",
+   "corto": "Op. 3",
+   "desc": "Doce sonate da chiesa para dos violines y continuo, Roma, 1689."
+  },
+  {
+   "id": "op4",
+   "titulo": "Sonatas a tres de cámara, Op. 4",
+   "corto": "Op. 4",
+   "desc": "Doce sonate da camera para dos violines y continuo, Roma, 1694."
+  },
+  {
+   "id": "op5",
+   "titulo": "Sonatas para violín, Op. 5",
+   "corto": "Op. 5",
+   "desc": "Seis sonatas de iglesia y seis de cámara para violín y continuo, Roma, 1700; la última son las variaciones sobre La Follia."
+  },
+  {
+   "id": "op6",
+   "titulo": "Concerti grossi, Op. 6",
+   "corto": "Op. 6",
+   "desc": "Doce concerti grossi publicados en Ámsterdam en 1714; el n.º 8 es el Concierto de Navidad."
+  },
+  {
+   "id": "woo",
+   "titulo": "Obras sin opus (WoO)",
+   "corto": "Sin opus",
+   "desc": "Sinfonía para un oratorio de Lulier, sonatas a cuatro y seis sonatas a tres publicadas después de su muerte."
+  },
+  {
+   "id": "anh",
+   "titulo": "Obras dudosas y espurias (Anh.)",
+   "corto": "Dudosas",
+   "desc": "Obras atribuidas a Corelli que hoy se consideran dudosas o de otros autores."
+  }
+ ]
+}

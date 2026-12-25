@@ -1,0 +1,642 @@
+1|misas||Messe||c. 1670||
+2|misas||Messe pour les Trépassés à 8||c. 1670||
+3|misas||Messe à 8 voix et 8 violons et flûtes||c. 1670||
+4|misas||Messe à quatre chœurs||c. 1670||
+5|misas||Messe pour le Port Royal||c. 1680||
+6|misas||Messe à 4 voix, 4 violons, 2 flûtes et 2 hautbois pour Mr Mauroy||c. 1690||
+7|misas||Messe des morts à quatre voix||c. 1690||
+7a|misas||Messe des morts à quatre voix||c. 1690|Versión alternativa|
+8|misas||Messe pour le samedi de Pâques à 4 voix||c. 1690||
+9|misas||Messe de minuit pour Noël à 4 voix, flûtes, et violons||c. 1690||
+10|misas||Messe des morts à 4 voix et symphonie||c. 1690||
+11|misas||Assumpta est Maria: Missa sex vocibus cum simphonia||1702||
+11a|misas||Assumpta est Maria: Missa sex vocibus cum simphonia||1702|Versión alternativa|
+12|himnos|Prosas y secuencias|Prose des morts||||
+13|himnos|Prosas y secuencias|Prose pour le jour de Pâques||||
+14|himnos|Prosas y secuencias|Prose du Saint Sacrement||||
+15|himnos|Prosas y secuencias|Stabat Mater pour des religieuses||||
+16|himnos|Antífonas|Antienne, "Regina caeli"||||
+17|himnos|Antífonas|Autre antienne, "Veni sponsa Christi"||||
+18|himnos|Antífonas|Salve Regina||||
+19|himnos|Antífonas|Ave Regina coelorum||||
+20|himnos|Antífonas|Sub tuum praesidium||||
+21|himnos|Antífonas|Alma Redemptoris mater||||
+22|himnos|Antífonas|Ave Regina||||
+23|himnos|Antífonas|Salve Regina à 3 voix pareilles||||
+23a|himnos|Antífonas|Prélude pour Salve Regina à 3|||Preludio|
+24|himnos|Antífonas|Salve Regina à 3 choeurs||||
+25|himnos|Antífonas|Antiphona in honorem Beatae Virginis, "Beata es Maria"||||
+26|himnos|Antífonas|Antienne||||
+27|himnos|Antífonas|Salve Regina des Jésuites||||
+28|himnos|Antífonas|Antiphona sine organo ad Virginem||||
+29|himnos|Antífonas|Antiphona in honorem beate Genovefae / voce sola||||
+30|himnos|Antífonas|Antienne||||
+31|himnos|Antífonas|Regina coeli voce sola cum (? flauti)||||
+32|himnos|Antífonas|Antienne à la vierge à 2 dessus, "Regina caeli"||||
+32a|himnos|Antífonas|Regina coeli par Charpentier||||
+32b|himnos|Antífonas|Troisième Regina coeli à 2 dessus||||
+33|himnos|Antífonas|Première antienne pour les vêpres d'un confesseur non pontife|||Antífonas para las vísperas de un confesor no pontífice (H.33–35)|
+34|himnos|Antífonas|Troisième antienne pour les vêpres d'un confesseur non pontife|||Antífonas para las vísperas de un confesor no pontífice (H.33–35)|
+35|himnos|Antífonas|Cinquième antienne pour les vêpres d'un confesseur non pontife|||Antífonas para las vísperas de un confesor no pontífice (H.33–35)|
+36|himnos|Antífonas|Salut pour la veille des Ö||||
+37|himnos|Antífonas|Premier Ô||||
+38|himnos|Antífonas|Second Ô||||
+39|himnos|Antífonas|Troisième Ô||||
+40|himnos|Antífonas|Quatrième Ô||||
+41|himnos|Antífonas|Cinquième Ô||||
+42|himnos|Antífonas|Sixième Ô||||
+43|himnos|Antífonas|Septième Ô||||
+44|himnos|Antífonas|Antienne à la Vierge depuis les vêpres du samedi de devant le premier dimanche de l'Avant jusqu'aux complies du jour de la Purification inclusivement / Alma Redemptoris à Quatre voix et deux violons|||Ciclo de antífonas a la Virgen para el año litúrgico (H.44–47)|
+45|himnos|Antífonas|Antienne à la Vierge depuis le lendemain de la purification jusqu'aux vêpres du Jeudi saint exclusivement / Ave regina coelorum à quatre voix et deux dessus de violon|||Ciclo de antífonas a la Virgen para el año litúrgico (H.44–47)|
+46|himnos|Antífonas|Antienne à la Vierge depuis les complies du samedi saint jusqu'à none inclusivement du premier samedi d'après la Pentecôte / Regina coeli à quatre voix et deux dessus de violon|||Ciclo de antífonas a la Virgen para el año litúrgico (H.44–47)|
+47|himnos|Antífonas|Antienne à la Vierge depuis les vêpres de la veille de la Trinité jusqu'à none du samedi devant le premier dimanche de l'Avant/ Salve regina à quatre voix et deux violons|||Ciclo de antífonas a la Virgen para el año litúrgico (H.44–47)|
+48|himnos|Antífonas|Antienne à la Vierge pour toutes les saisons de l'année / Inviolata reformé||||
+49|himnos|Antífonas|Antienne à 3 voix pareilles pour la veille des Ô||||
+50|himnos|Antífonas|Après Dixit Dominus|||Antífonas para las vísperas de la Asunción (H.50–52)|
+51|himnos|Antífonas|Pour les mêmes vêpres / Antienne après Laetatus sum|||Antífonas para las vísperas de la Asunción (H.50–52)|
+52|himnos|Antífonas|Antienne pour les mêmes vêpres après Lauda Jerusalem Dominum|||Antífonas para las vísperas de la Asunción (H.50–52)|
+53|himnos|Himnos|Jesu corona Virginum: hymne au commun des vierges à deux dessus et une flûte||||
+54|himnos|Himnos|Hymne du Saint Esprit à trois voix pareilles avec symphonie et choeur si l'on veut||||
+55|himnos|Himnos|Hymnus ad Vesperas|||Para san Nicasio, arzobispo de Ruan (H.55–57)|
+56|himnos|Himnos|Hymnus in eundem at matutinem|||Para san Nicasio, arzobispo de Ruan (H.55–57)|
+57|himnos|Himnos|In eundem ad laudes|||Para san Nicasio, arzobispo de Ruan (H.55–57)|
+58|himnos|Himnos|Pange lingua||||
+59|himnos|Himnos|Gaudia Virginis Mariae||||
+60|himnos|Himnos|Hymne pour toutes les fêtes de la Vierge||||
+61|himnos|Himnos|Pour un reposoir / Pange flingua||||
+62|himnos|Himnos|Pange flingua pour des religieuses / Pour le Port Royal||||
+63|himnos|Himnos|Hymne à la Vierge, "Ave maris stella"||||
+64|himnos|Himnos|Hymne du Saint Sacrement||||
+65|himnos|Himnos|Ave maris stella||||
+66|himnos|Himnos|Hymne du Saint Esprit / Veni Creator||||
+67|himnos|Himnos|Ave maris stella||||
+68|himnos|Himnos|Pange lingua à 4 voix pour le Jeudi saint||||
+69|himnos|Himnos|Veni Creator pour un dessus seul au catéchisme||||
+70|himnos|Himnos|Veni Creator Spiritus pour un dessus seul pour le catéchisme||||
+71|himnos|Himnos|Iste Confessor||||
+72|magnificat|Magnificat|Magnificat||||
+73|magnificat|Magnificat|Magnificat||||
+74|magnificat|Magnificat|Magnificat à 8 voix et 8 instruments||||
+75|magnificat|Magnificat|Magnificat à 3 dessus||||
+76|magnificat|Magnificat|Canticum B.V.M||||
+76a|magnificat|Magnificat|Prélude pour le premier Magnificat à 4 voix sans instruments|||Preludio|
+77|magnificat|Magnificat|Magnificat||||
+78|magnificat|Magnificat|Magnificat||||
+79|magnificat|Magnificat|Troisième Magnificat à 4 voix avec instruments||||
+80|magnificat|Magnificat|Magnificat||||
+81|magnificat|Magnificat|Magnificat pour le Port Royal||||
+82|magnificat|Letanías de la Virgen|Litanies de la Vierge à 3 voix pareilles||||
+83|magnificat|Letanías de la Virgen|Litanies de la Vierge à 6 voix et deux dessus de viole||||
+84|magnificat|Letanías de la Virgen|Litanies de la Vierge à 3 voix pareilles avec instruments||||
+85|magnificat|Letanías de la Virgen|Litanies de la Vierge||||
+86|magnificat|Letanías de la Virgen|Litanies de la Vierge à deux dessus et une basse chantante||||
+87|magnificat|Letanías de la Virgen|Litanies de la vierge à 4 voix||||
+88|magnificat|Letanías de la Virgen|Litanies de la Vierge à 4 voix||||
+89|magnificat|Letanías de la Virgen|Litanies de la Vierge||||
+90|magnificat|Letanías de la Virgen|Courtes Litanies de la Vierge à 4 voix||||
+91|tinieblas|Lecciones y responsorios de tinieblas|Leçon de ténèbres||||
+92|tinieblas|Lecciones y responsorios de tinieblas|Autre leçon de ténèbres / Troisième du Mercredi saint||||
+93|tinieblas|Lecciones y responsorios de tinieblas|Autre leçon de ténèbres / 3ème du Jeudi saint||||
+94|tinieblas|Lecciones y responsorios de tinieblas|Autre Jerusalem pour les leçons de ténèbres à 2 voix / pour la la seconde du Jeudi saint||||
+95|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon du Vendredi Saint||||
+96|tinieblas|Lecciones y responsorios de tinieblas|Première leçon du Mercredi saint|||Les neuf leçons de ténèbres (H.96–110)|
+97|tinieblas|Lecciones y responsorios de tinieblas|Seconde leçon du Mercredi saint|||Les neuf leçons de ténèbres (H.96–110)|
+98|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon de Mercredi saint|||Les neuf leçons de ténèbres (H.96–110)|
+99|tinieblas|Lecciones y responsorios de tinieblas|Lettres hébraïques de la première leçon de ténèbres du Vendredi saint|||Les neuf leçons de ténèbres (H.96–110)|
+99a|tinieblas|Lecciones y responsorios de tinieblas|Première lettre||||
+99b|tinieblas|Lecciones y responsorios de tinieblas|Seconde lettre||||
+99c|tinieblas|Lecciones y responsorios de tinieblas|Troisième lettre||||
+100|tinieblas|Lecciones y responsorios de tinieblas|Ritournelles pour la première leçon de ténèbres du Vendredi saint|||Les neuf leçons de ténèbres (H.96–110)|
+100a|tinieblas|Lecciones y responsorios de tinieblas|Prélude devant De lamentatione pour le Jeudi et le Vendredi saint|||Preludio|
+100b|tinieblas|Lecciones y responsorios de tinieblas|Misericordiae Domini tacet / Ritournelles après miserationes jus||||
+100c|tinieblas|Lecciones y responsorios de tinieblas|Les violes / Novi dilucolo tacet / Ritournelles après fides tua||||
+100d|tinieblas|Lecciones y responsorios de tinieblas|Ritournelles pour la première leçon du vendredi||||
+100e|tinieblas|Lecciones y responsorios de tinieblas|Ritournelles pour la première leçon du vendredi||||
+100f|tinieblas|Lecciones y responsorios de tinieblas|Ritournelles pour la première leçon du vendredi||||
+100g|tinieblas|Lecciones y responsorios de tinieblas|Ritournelles pour la première leçon du vendredi||||
+101|tinieblas|Lecciones y responsorios de tinieblas|Prélude pour la première leçon de ténèbres du Mercredi saint|||Les neuf leçons de ténèbres (H.96–110)|
+102|tinieblas|Lecciones y responsorios de tinieblas|Première leçon de ténèbres du Jeudi saint|||Les neuf leçons de ténèbres (H.96–110)|
+103|tinieblas|Lecciones y responsorios de tinieblas|Seconde leçon du Jeudi Saint|||Les neuf leçons de ténèbres (H.96–110)|
+104|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon du Jeudi saint|||Les neuf leçons de ténèbres (H.96–110)|
+105|tinieblas|Lecciones y responsorios de tinieblas|Première leçon du Vendredi saint|||Les neuf leçons de ténèbres (H.96–110)|
+105 bis|tinieblas|Lecciones y responsorios de tinieblas|Première leçon du Vendredi saint (transposée en Sol Majeur)|sol mayor||Versión transportada a sol mayor; la fuente la numera también H.105|
+106|tinieblas|Lecciones y responsorios de tinieblas|Seconde leçon du Vendredi saint|||Les neuf leçons de ténèbres (H.96–110)|
+107|tinieblas|Lecciones y responsorios de tinieblas|Seconde leçon du Jeudi saint à voix seule|||Les neuf leçons de ténèbres (H.96–110)|
+108|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon du Mercredi à trois parties|||Les neuf leçons de ténèbres (H.96–110)|
+109|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon du Jeudi saint à 3 voix|||Les neuf leçons de ténèbres (H.96–110)|
+110|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon du Vendredi saint|||Les neuf leçons de ténèbres (H.96–110)|
+111|tinieblas|Lecciones y responsorios de tinieblas|Premier répons après la première leçon du premier nocturne|||Los nueve responsorios del Miércoles Santo (H.111–119)|
+112|tinieblas|Lecciones y responsorios de tinieblas|Second répons après le seconde leçon du premier nocturne|||Los nueve responsorios del Miércoles Santo (H.111–119)|
+113|tinieblas|Lecciones y responsorios de tinieblas|Troisième répons après la troisième leçon du premier nocturne|||Los nueve responsorios del Miércoles Santo (H.111–119)|
+114|tinieblas|Lecciones y responsorios de tinieblas|Quatrième répons après la première leçon du second nocturne|||Los nueve responsorios del Miércoles Santo (H.111–119)|
+115|tinieblas|Lecciones y responsorios de tinieblas|Cinquième répons après la seconde leçon du second nocturne|||Los nueve responsorios del Miércoles Santo (H.111–119)|
+116|tinieblas|Lecciones y responsorios de tinieblas|Sixième répons après la troisième leçon du second nocturne|||Los nueve responsorios del Miércoles Santo (H.111–119)|
+117|tinieblas|Lecciones y responsorios de tinieblas|Septième répons après la première leçon du troisième nocturne|||Los nueve responsorios del Miércoles Santo (H.111–119)|
+118|tinieblas|Lecciones y responsorios de tinieblas|Huitième répons après la seconde leçon du troisième nocturne|||Los nueve responsorios del Miércoles Santo (H.111–119)|
+119|tinieblas|Lecciones y responsorios de tinieblas|Neuvième répons après la troisième leçon du troisième nocturne du Mercredi saint|||Los nueve responsorios del Miércoles Santo (H.111–119)|
+120|tinieblas|Lecciones y responsorios de tinieblas|Première leçon de ténèbres du Mercredi saint pour une basse|||Serie de lecciones de tinieblas (H.120–122)|
+121|tinieblas|Lecciones y responsorios de tinieblas|Première leçon de ténèbres du Jeudi saint pour une basse|||Serie de lecciones de tinieblas (H.120–122)|
+122|tinieblas|Lecciones y responsorios de tinieblas|Première leçon de ténèbres du Vendredi saint pour une basse|||Serie de lecciones de tinieblas (H.120–122)|
+123|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon de ténèbres du Mercredi saint pour une basse taille avec 2 flûtes et deux violons|||Serie de lecciones de tinieblas (H.123–125)|
+124|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon de ténèbres du Jeudi saint pour une basse taille avec 2 flûtes et 2 violons|||Serie de lecciones de tinieblas (H.123–125)|
+125|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon de ténèbres du Vendredi saint pour une basse taille avec 2 flûtes et deux violons|||Serie de lecciones de tinieblas (H.123–125)|
+126|tinieblas|Lecciones y responsorios de tinieblas|Second répons après la seconde leçon du premier nocturne du Mercredi saint||||
+127|tinieblas|Lecciones y responsorios de tinieblas|Premier répons après la première leçon du second nocturne du Jeudi saint||||
+128|tinieblas|Lecciones y responsorios de tinieblas|Second répons après la seconde leçon du premier nocturne du Jeudi saint||||
+129|tinieblas|Lecciones y responsorios de tinieblas|Second répons après la seconde leçon du second nocturne du Jeudi Saint||||
+130|tinieblas|Lecciones y responsorios de tinieblas|Second répons après la seconde leçon du premier nocturne de Vendredi saint||||
+131|tinieblas|Lecciones y responsorios de tinieblas|Troisième répons après la 3ème leçon du second nocturne du Vendredi saint||||
+132|tinieblas|Lecciones y responsorios de tinieblas|Troisième répons après la troisième leçon du second nocturne du Mercredi saint||||
+133|tinieblas|Lecciones y responsorios de tinieblas|Premier répons après la première leçon du second nocturne du Jeudi saint||||
+134|tinieblas|Lecciones y responsorios de tinieblas|Second répons après la seconde leçon du second nocturne du Vendredi saint||||
+135|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon de ténèbres du Mercredi saint|||Serie de lecciones de tinieblas (H.135–137)|
+136|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon de ténèbres du Jeudi saint|||Serie de lecciones de tinieblas (H.135–137)|
+137|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon de ténèbres du Vendredi saint|||Serie de lecciones de tinieblas (H.135–137)|
+138|tinieblas|Lecciones y responsorios de tinieblas|Seconde leçon de ténèbres du Mercredi saint|||Serie de lecciones de tinieblas (H.138–140)|
+139|tinieblas|Lecciones y responsorios de tinieblas|Seconde leçon de ténèbres du Jeudi saint|||Serie de lecciones de tinieblas (H.138–140)|
+140|tinieblas|Lecciones y responsorios de tinieblas|Seconde leçon de ténèbres du Vendredi saint|||Serie de lecciones de tinieblas (H.138–140)|
+141|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon de ténèbres du Mercredi saint pour une basse|||Serie de lecciones de tinieblas (H.141–143)|
+142|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon de ténèbres du Jeudi saint pour une basse|||Serie de lecciones de tinieblas (H.141–143)|
+143|tinieblas|Lecciones y responsorios de tinieblas|Troisième leçon de ténèbres du Vendredi saint pour une basse|||Serie de lecciones de tinieblas (H.141–143)|
+144|tinieblas|Lecciones y responsorios de tinieblas|Répons après la première leçon de ténèbres du Jeudi saint pour une haute taille et 2 flûtes||||
+145|salmos|Te Deum|Te Deum||1672|A 8 voces con flautas y violines (H.145a: preludio)|
+145a|salmos|Te Deum|Prélude pour le Te Deum|||Preludio del Te Deum H.145|
+146|salmos|Te Deum|Te Deum||||
+147|salmos|Te Deum|Te Deum|||A 4 voces|
+148|salmos|Te Deum|Te Deum||1699|A 4 voces, con tiples divididos y bajo continuo|
+149|salmos|Salmos|Psaume 112||||
+150|salmos|Salmos|Paume 126||||
+151|salmos|Salmos|Confitebor à 4 voix et 2 violons||||
+152|salmos|Salmos|Psaume 116||||
+153|salmos|Salmos|Psaume 109||||
+154|salmos|Salmos|Psaume 111||||
+155|salmos|Salmos|Psaume 131||||
+156|salmos|Salmos|De profundis||||
+157|salmos|Salmos|Miserere à 2 dessus, 2 flûtes, et basse continue||||
+158|salmos|Salmos|Psalmus David||||
+159|salmos|Salmos|Psaume 116||||
+160|salmos|Salmos|Psalmus 2 us 6 us supra centisium à 4 voix "Nisi Dominus"||||
+160a|salmos|Salmos|Prélude pour Nisi Dominum à 4 voix sans instruments|||Preludio|
+161|salmos|Salmos|Psalmus David vigesimus primus post centesimum||||
+162|salmos|Salmos|Exaudiat à 8 voix, flûtes et violons||||
+163|salmos|Salmos|Psalmus David VIII||||
+164|salmos|Salmos|Prière pour le Roi||||
+165|salmos|Salmos|Precacio pro Rege||||
+166|salmos|Salmos|Precacio pro Filio Regis||||
+167|salmos|Salmos|Quam dilecta: Psalmus David octogésimus tertius||||
+168|salmos|Salmos|Psalmus David 5 us (recte 2 us) in tempore belli pro Rege||||
+168a|salmos|Salmos|Prélude pour quatre fremuerunt ventes à 8 voix|||Preludio|
+169|salmos|Salmos|Psalmus David 125 us||||
+170|salmos|Salmos|Psalmus David centesimus trigesimus sextus: Super flumina Babylonis||||
+171|salmos|Salmos|Super flumina / Psalmus 136 octo vocibus cum instrumentis||||
+171a|salmos|Salmos|Prélude pour Super flumina|||Preludio|
+172|salmos|Salmos|Psalmus 3 us||||
+173|salmos|Salmos|Miserere à deux voix, une haute-contre et basse continue||||
+174|salmos|Salmos|Psaume 41||||
+175|salmos|Salmos|Psaume 1||||
+176|salmos|Salmos|Psaume 97||||
+177|salmos|Salmos|Psaume 148||||
+178|salmos|Salmos|Psalmus Davidis centisemus vigesimus septimus||||
+179|salmos|Salmos|Psalmus David septuagesimus quints||||
+180|salmos|Salmos|Exaudiat pour le Roi à 4||||
+180a|salmos|Salmos|Premier prélude pour l'Exaudiat à 4 voix sans instruments D la re sol à 2 violons||||
+180b|salmos|Salmos|Second prélude à 4 violons pour le même Exaudiat||||
+181|salmos|Salmos|Psalmus David octogesimus quartus||||
+182|salmos|Salmos|Psalmus David centesimus sexdecimus sine organo||||
+183|salmos|Salmos|Psalmus David 107||||
+184|salmos|Salmos|Psalmus David, 5 us (recte 2 dus)||||
+185|salmos|Salmos|Psalmus David nonagesimus primus||||
+186|salmos|Salmos|Psalmus David octogesimus tertius||||
+187|salmos|Salmos|Psalmus 86||||
+188|salmos|Salmos|Psalmus 62||||
+189|salmos|Salmos|De profundis||||
+190|salmos|Salmos|Psalmus 109 us: Dixit Dominus à 8 vocibus et todidem instrumentis||||
+191|salmos|Salmos|Psalmus 147||||
+192|salmos|Salmos|Psaume 46||||
+193|salmos|Salmos|Psalmus David 50 mus / Miserere des Jésuites||||
+193a|salmos|Salmos|Prélude pour le Miserere à 6 voix et instruments|||Preludio|
+194|salmos|Salmos|Psalmus David nonagesimus 9 nus||||
+195|salmos|Salmos|Bonum est confiteri Domino / Psalmus David 91 us||||
+196|salmos|Salmos|Psalmus David 12 us||||
+197|salmos|Salmos|Psalmus David 109 us||||
+197a|salmos|Salmos|Prélude pour le premier Dixit Dominus en petit en G re sol bémol|sol menor||Preludio|
+198|salmos|Salmos|Psalmus David 4 us||||
+199|salmos|Salmos|Psalmus David Centesimus Undecimus, "Beatus vir"||||
+199a|salmos|Salmos|Prélude pour le premier Beatus vir à 4 voix|||Preludio|
+200|salmos|Salmos|Psaume 110 e: "Confitebor tibi"||||
+200a|salmos|Salmos|Prélude pour le premier Confitebor à 4 voix sans instruments|||Preludio|
+201|salmos|Salmos|Psalmus David 34 us||||
+202|salmos|Salmos|Dixit Dominus:Psalmus David 109 us||||
+202a|salmos|Salmos|Dixit Dominus: Psalmus David 109 / Prélude||||
+203|salmos|Salmos|Psalmus supra centesimum duodecimus, "Laudate pueri"||||
+203a|salmos|Salmos|Prélude pour Laudate pueri Dominum à 4 voix sans instruments en G re sol naturel|sol mayor||Preludio|
+204|salmos|Salmos|Psaume 109||||
+205|salmos|Salmos|Gloria Patri pour le De profundis en C sol ut bémol à quatre voix, 4 violons et flûtes|do menor|||
+206|salmos|Salmos|Psalmus David 5 us post septuagesimum||||
+207|salmos|Salmos|Psalmus Davidis post octogesimum septimus||||
+208|salmos|Salmos|Psalmus undecimus Davidis post centesimum: Beatus vir qui timet Dominum 4 vocibus cum symphonia||||
+209|salmos|Salmos|Psalmus David 115 us, "Credidi propter"||||
+209a|salmos|Salmos|Prélude pour Credidi à 4 voix sans instruments en sol ut|||Preludio|
+210|salmos|Salmos|Lauda Jerusalem: Psalmus David 147 us||||
+211|salmos|Salmos|Psalmus Davidis vigesimus nonus super centesimum / De profundis à quatre voix||||
+212|salmos|Salmos|Psalmus David 120 us quatuor vocibus||||
+213|salmos|Salmos|De profundis||||
+213a|salmos|Salmos|De profundis||||
+214|salmos|Salmos|Psalmus Davidis decimus sextus post centesimum||||
+215|salmos|Salmos|Psalmus David 67us||||
+216|salmos|Salmos|Psalmus Davidis CXXI us||||
+217|salmos|Salmos|Psalmus 123us||||
+218|salmos|Salmos|Psalmus David 45 us||||
+219|salmos|Salmos|Miserere Psalmus 50 à 4 voix et 4 instruments||||
+220|salmos|Salmos|Psalmus David 110 us à 4 voix, "Confitebor tibi Domine"||||
+221|salmos|Salmos|Psalmus David 111 à 4 voix, "Beatus vir"||||
+222|salmos|Salmos|Court De profundis à 4 voix||||
+223|salmos|Salmos|Laudate Dominum omnes gentes octo vocibus et totidem instrumentis||||
+224|salmos|Salmos|Beatus vir qui timet Dominum 8 vocibus et totidem instrumentis||||
+225|salmos|Salmos|Confitebor à 4 voix et instruments||||
+226|salmos|Salmos|Dixit Dominus pour le Port Royal||||
+227|salmos|Salmos|Laudate Dominum omnes gentes pour le Port Royal||||
+228|salmos|Salmos|Psalmus David LXX: 3e psaume (sic) du 1er nocturne du Mercredi saint||||
+229|salmos|Salmos|Psalmus David 26 tus: 3e psaume (sic) du 1er nocturne du Jeudi saint||||
+230|salmos|Salmos|Psalmus David 15 us: 3e psaume (sic) du 1er nocturne du Vendredi saint||||
+231|salmos|Salmos|Psaume 126||||
+232|salmos|Salmos|De profundis||||
+233|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation, "Ave verum corpus"||c. 1670||
+234|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||c. 1670||
+235|motetes|Elevaciones y motetes para el Santísimo Sacramento|O sacrum convivium à 3 dessus: Elevatio||c. 1670||
+236|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||c. 1670||
+237|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation pour la paix||c. 1670||
+237a|motetes|Elevaciones y motetes para el Santísimo Sacramento|Prélude en A pour O Bone Jesu à 3 voix pareilles pour la paix|||Preludio|
+238|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||c. 1670||
+239|motetes|Elevaciones y motetes para el Santísimo Sacramento|O sacrum à trois||||
+239a|motetes|Elevaciones y motetes para el Santísimo Sacramento|O sacrum convivium de Charpentier pars||1670||
+240|motetes|Elevaciones y motetes para el Santísimo Sacramento|O sacrum pour trois religieuses||||
+241|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+242|motetes|Elevaciones y motetes para el Santísimo Sacramento|Ecce panis voce sola / Elévation||||
+243|motetes|Elevaciones y motetes para el Santísimo Sacramento|Panis angelicus voce sola / Elévation||||
+244|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation à 2 dessus et une basse chantante||||
+245|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+246|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+247|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+248|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+249|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+250|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+251|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation à 5 sans dessus de violon, "Transfige dulcissime Jesu"||||
+252|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+253|motetes|Elevaciones y motetes para el Santísimo Sacramento|O amor: Elévation à 2 dessus et une basse chantante||||
+253a|motetes|Elevaciones y motetes para el Santísimo Sacramento|Prélude pour O amor à 3 violons|||Preludio|
+254|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation, "O pretiosum et admirabile convivium"||||
+255|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+256|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation à 3 dessus||||
+257|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation, "Gustate et videte"||||
+258|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation, "Nonne Deo subjecta erit"||||
+259|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+260|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+261|motetes|Elevaciones y motetes para el Santísimo Sacramento|O salutaris à 3 dessus||||
+262|motetes|Elevaciones y motetes para el Santísimo Sacramento|O salutaris||||
+263|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+264|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation au Saint Sacrement||||
+264a|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation à 3 voix pareilles||||
+265|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+266|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+267|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+268|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation à voix seule pour une taille||||
+269|motetes|Elevaciones y motetes para el Santísimo Sacramento|A l'elévation de la sainte hostie||||
+270|motetes|Elevaciones y motetes para el Santísimo Sacramento|Pour le Saint Sacrement à 3 voix pareilles||||
+271|motetes|Elevaciones y motetes para el Santísimo Sacramento|Pour le Saint Sacrement à 3 voix pareilles||||
+272|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation à 2 dessus et une basse||||
+273|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+274|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+275|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+276|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation||||
+277|motetes|Elevaciones y motetes para el Santísimo Sacramento|Elévation, "Cantemus Domino"||||
+278|motetes|Elevaciones y motetes para el Santísimo Sacramento|Motet du Saint Sacrement à 4 / Charpentier||||
+279|motetes|Elevaciones y motetes para el Santísimo Sacramento|Motet à voix seule pour une Elévation||||
+280|motetes|Elevaciones y motetes para el Santísimo Sacramento|Motet du Saint Sacrement||||
+281|motetes|Domine salvum fac regem|Domine salvum||||
+282|motetes|Domine salvum fac regem|Domine salvum||||
+283|motetes|Domine salvum fac regem|Domine salvum de la messe à 8||||
+284|motetes|Domine salvum fac regem|Domine salvum à 3 voix pareilles avec orgue||||
+285|motetes|Domine salvum fac regem|Domine salvum||||
+286|motetes|Domine salvum fac regem|Domine Salvum||||
+287|motetes|Domine salvum fac regem|Domine salvum||||
+288|motetes|Domine salvum fac regem|Domine salvum pour trois religieuses||||
+289|motetes|Domine salvum fac regem|Domine salvum||||
+290|motetes|Domine salvum fac regem|Domine salvum sine organo en C sol ut||||
+291|motetes|Domine salvum fac regem|Domine salvum||||
+292|motetes|Domine salvum fac regem|Domine salvum||||
+293|motetes|Domine salvum fac regem|Domine salvum||||
+294|motetes|Domine salvum fac regem|Domine salvum||||
+295|motetes|Domine salvum fac regem|Domine salvum||||
+296|motetes|Domine salvum fac regem|Domine salvum||||
+297|motetes|Domine salvum fac regem|Domine salvum pour un haut et un bas dessus||||
+298|motetes|Domine salvum fac regem|Domine salvum||||
+299|motetes|Domine salvum fac regem|Domine salvum||||
+300|motetes|Domine salvum fac regem|Domine salvum à 3 dessus||||
+301|motetes|Domine salvum fac regem|Domine salvum à 3 voix pareilles||||
+302|motetes|Domine salvum fac regem|Domine salvum à 3 voix pareilles||||
+303|motetes|Domine salvum fac regem|Domine salvum||||
+304|motetes|Domine salvum fac regem|Domine salvum||||
+305|motetes|Domine salvum fac regem|Motet, "Domine salvum fac regem"||||
+306|motetes|Motetes para fiestas, santos y ocasiones|Pour St Bernard, "Gaudete fideles"||||
+307|motetes|Motetes para fiestas, santos y ocasiones|Pour St Augustin, "O doctor optime"||||
+308|motetes|Motetes para fiestas, santos y ocasiones|Pour Pâques, "Haec dies quam fecit"||||
+309|motetes|Motetes para fiestas, santos y ocasiones|Nativité de la Vierge, "Sicut spina rosam"||||
+310|motetes|Motetes para fiestas, santos y ocasiones|St François, "Jubilate Deo fideles"||||
+311|motetes|Motetes para fiestas, santos y ocasiones|Motet pour les trépassés à 8 / Plainte des âmes du purgatoire||||
+312|motetes|Motetes para fiestas, santos y ocasiones|O filii à 3 voix pareilles||||
+313|motetes|Motetes para fiestas, santos y ocasiones|Pour la conception de la Vierge, "Conceptio tua Dei genitrix"||||
+314|motetes|Motetes para fiestas, santos y ocasiones|In nativitatem Domini canticum||||
+315|motetes|Motetes para fiestas, santos y ocasiones|Pour Ste Anne, "Gaude felix Anna"||||
+316|motetes|Motetes para fiestas, santos y ocasiones|In circumcisione Domini||||
+317|motetes|Motetes para fiestas, santos y ocasiones|Pour le jour de Ste Geneviève||||
+318|motetes|Motetes para fiestas, santos y ocasiones|In festo purificationis||||
+319|motetes|Motetes para fiestas, santos y ocasiones|Motet pour la Trinité||||
+320|motetes|Motetes para fiestas, santos y ocasiones|Motet de St Louis||||
+321|motetes|Motetes para fiestas, santos y ocasiones|Motet de St Laurent||||
+322|motetes|Motetes para fiestas, santos y ocasiones|Motet de la Vierge pour toutes ses fêtes||||
+323|motetes|Motetes para fiestas, santos y ocasiones|In honorem santi Ludovici Regis Galliae canticum tribus vocibus cum symphonia||||
+324|motetes|Motetes para fiestas, santos y ocasiones|In nomine Jesu||||
+325|motetes|Motetes para fiestas, santos y ocasiones|Canticum Annae||||
+326|motetes|Motetes para fiestas, santos y ocasiones|Graciarum actiones ex sacris codicibus excerptae pro restituta serenissimi Galliarum Delphini salute||||
+327|motetes|Motetes para fiestas, santos y ocasiones|Motet pour toutes les fêtes de la Vierge||||
+328|motetes|Motetes para fiestas, santos y ocasiones|Supplicacio pro defunctis ad beatam Virginem||||
+329|motetes|Motetes para fiestas, santos y ocasiones|Pour un reposoir||||
+330|motetes|Motetes para fiestas, santos y ocasiones|Gaudia beatae Virginis Mariae||||
+331|motetes|Motetes para fiestas, santos y ocasiones|Luctus de morte augustissimae Mariae Theresiae reginae Galliae||||
+332|motetes|Motetes para fiestas, santos y ocasiones|In honorem Sancti Ludovici regis Galliae||||
+333|motetes|Motetes para fiestas, santos y ocasiones|Pro omnibus festis B.V.M||||
+334|motetes|Motetes para fiestas, santos y ocasiones|Motet pour la Vierge, "Alma Dei creatoris"||||
+335|motetes|Motetes para fiestas, santos y ocasiones|Ver||||
+336|motetes|Motetes para fiestas, santos y ocasiones|Aestas||||
+336a|motetes|Motetes para fiestas, santos y ocasiones|Prélude pour l'été 3 flûtes|||Preludio|
+337|motetes|Motetes para fiestas, santos y ocasiones|Autumnus||||
+338|motetes|Motetes para fiestas, santos y ocasiones|Hyems||||
+339|motetes|Motetes para fiestas, santos y ocasiones|Chant joyeux de Pâques||||
+340|motetes|Motetes para fiestas, santos y ocasiones|Ad beatam Virginem canticum||||
+341|motetes|Motetes para fiestas, santos y ocasiones|Gratiarum actiones pro restituta Regis christianissimi sanitate anno 1686||||
+342|motetes|Motetes para fiestas, santos y ocasiones|Ste Thérèse||||
+343|motetes|Motetes para fiestas, santos y ocasiones|Magdalena lugens voce sola cum symphonia||||
+343a|motetes|Motetes para fiestas, santos y ocasiones|Magdalena Lugens||||
+344|motetes|Motetes para fiestas, santos y ocasiones|In festo corporis Christi canticum||||
+345|motetes|Motetes para fiestas, santos y ocasiones|Canticum Zachariae||||
+346|motetes|Motetes para fiestas, santos y ocasiones|Pour le Saint Sacrement au reposoir||||
+347|motetes|Motetes para fiestas, santos y ocasiones|In honorem Sti Benediti, "Exultet omnium"||||
+348|motetes|Motetes para fiestas, santos y ocasiones|Motet du Saint Sacrement pour un reposoir||||
+349|motetes|Motetes para fiestas, santos y ocasiones|Pour la Passion de Notre Seigneur|||Grupo H.349–351; la fuente no da títulos individuales|
+350|motetes|Motetes para fiestas, santos y ocasiones|Pour la Passion de Notre Seigneur|||Grupo H.349–351; la fuente no da títulos individuales|
+351|motetes|Motetes para fiestas, santos y ocasiones|Pour la Passion de Notre Seigneur|||Grupo H.349–351; la fuente no da títulos individuales|
+352|motetes|Motetes para fiestas, santos y ocasiones|Second motet pour le catéchisme à la pause du milieu / à la Vierge||||
+353|motetes|Motetes para fiestas, santos y ocasiones|In Assumptione Beatae Mariae Virginis||||
+354|motetes|Motetes para fiestas, santos y ocasiones|Motet pour St François de Borgia||||
+355|motetes|Motetes para fiestas, santos y ocasiones|In honorem Sancti Xaverij canticum||||
+355a|motetes|Motetes para fiestas, santos y ocasiones|Canticum de Sto Xaverio||||
+356|motetes|Motetes para fiestas, santos y ocasiones|O filii pour les voix, violons, flûtes et orgue||||
+357|motetes|Motetes para fiestas, santos y ocasiones|In purificationem B. V. M canticum, "Psallite caelites"||||
+358|motetes|Motetes para fiestas, santos y ocasiones|In festo corporis Christi canticum||||
+359|motetes|Motetes para fiestas, santos y ocasiones|Motet pour la Vierge à 2 voix, "Omni die hic Mariae"||||
+360|motetes|Motetes para fiestas, santos y ocasiones|Pour la Vierge, "Felix namque es"||||
+361|motetes|Motetes para fiestas, santos y ocasiones|Pour plusieurs martyrs / motet à voix seule sans accompagnement||||
+362|motetes|Motetes para fiestas, santos y ocasiones|Pour le Saint Esprit||||
+363|motetes|Motetes para fiestas, santos y ocasiones|Motet pendant la guerre||||
+364|motetes|Motetes para fiestas, santos y ocasiones|Pour le Saint Esprit||||
+364a|motetes|Motetes para fiestas, santos y ocasiones|Pour Le Saint Esprit||||
+365|motetes|Motetes para fiestas, santos y ocasiones|In honorem Sancti Ludovici regis Galliae canticum||||
+365a|motetes|Motetes para fiestas, santos y ocasiones|In honorem Sancti Ludovici regis Galliae canticum||||
+366|motetes|Motetes para fiestas, santos y ocasiones|Pour le Saint Esprit||||
+367|motetes|Motetes para fiestas, santos y ocasiones|La prière à la vierge du père Bernard||||
+368|motetes|Motetes para fiestas, santos y ocasiones|Motet de St Joseph||||
+369|motetes|Motetes para fiestas, santos y ocasiones|Pro virginie non martyre||||
+370|motetes|Motetes para fiestas, santos y ocasiones|Pour le catéchisme, "Gloria in excelsis Deo"||||
+371|motetes|Motetes para fiestas, santos y ocasiones|A la Vierge à 4 voix pareilles||||
+372|motetes|Motetes para fiestas, santos y ocasiones|Pour la seconde fois que le Saint Sacrement vient au même reposoir||||
+373|motetes|Motetes para fiestas, santos y ocasiones|Pour Marie Madeleine, "Sola vivebat in antris"||||
+374|motetes|Motetes para fiestas, santos y ocasiones|Pour Ste Thérèse, "Flores o Gallia"||||
+375|motetes|Motetes para fiestas, santos y ocasiones|Pour un confesseur non pontife, "Euge serve bone"||||
+376|motetes|Motetes para fiestas, santos y ocasiones|Pour un confesseur||||
+377|motetes|Motetes para fiestas, santos y ocasiones|Pour tous les saints||||
+378|motetes|Motetes para fiestas, santos y ocasiones|Pour le Carême||||
+379|motetes|Motetes para fiestas, santos y ocasiones|Pour plusieurs fêtes||||
+380|motetes|Motetes para fiestas, santos y ocasiones|Première méditation||||
+381|motetes|Motetes para fiestas, santos y ocasiones|Deuxième méditation||||
+382|motetes|Motetes para fiestas, santos y ocasiones|Troisième méditation||||
+383|motetes|Motetes para fiestas, santos y ocasiones|Quatrième méditation||||
+384|motetes|Motetes para fiestas, santos y ocasiones|Cinquième méditation||||
+385|motetes|Motetes para fiestas, santos y ocasiones|Sixième méditation||||
+386|motetes|Motetes para fiestas, santos y ocasiones|Septième méditation||||
+387|motetes|Motetes para fiestas, santos y ocasiones|Huitième méditation||||
+388|motetes|Motetes para fiestas, santos y ocasiones|Neuvième méditation: Magdalena lugens||||
+389|motetes|Motetes para fiestas, santos y ocasiones|Dixième méditation||||
+390|motetes|Motetes para fiestas, santos y ocasiones|Motet de la Vierge à 4||||
+391|historias|Historias sacras, oratorios y diálogos|Judith sive Bethulia liberata||1675||
+392|historias|Historias sacras, oratorios y diálogos|Canticum pro pace||1675–76||
+393|historias|Historias sacras, oratorios y diálogos|Canticum in nativitatem||1675–76||
+394|historias|Historias sacras, oratorios y diálogos|In honorem Caeciliae, Valeriani et Tiburtij canticum||1676||
+395|historias|Historias sacras, oratorios y diálogos|Pour la fête de l'Epiphanie||1677||
+396|historias|Historias sacras, oratorios y diálogos|Historia Esther||1677||
+397|historias|Historias sacras, oratorios y diálogos|Caecilia virgo et martyr octo vocibus||1683–85||
+398|historias|Historias sacras, oratorios y diálogos|Pestis Mediolanensis||1679||
+398a|historias|Historias sacras, oratorios y diálogos|Prélude pour Horrenda pestis||1680–83|Preludio|
+399|historias|Historias sacras, oratorios y diálogos|Filius prodigus||1680||
+399a|historias|Historias sacras, oratorios y diálogos|Prélude pour l'Enfant prodigue||1680–83|Preludio|
+400|historias|Historias sacras, oratorios y diálogos|Canticum in honorem Beatae Virginis Mariae inter homines et angelos||1680||
+401|historias|Historias sacras, oratorios y diálogos|Extremum Dei judicium||1680||
+402|historias|Historias sacras, oratorios y diálogos|Sacrificium Abrahae||1681–83/92||
+402a|historias|Historias sacras, oratorios y diálogos|Symphonies ajustées au sacrifice d'Abraham||1680–83||
+403|historias|Historias sacras, oratorios y diálogos|Mors Saülis et Jonathae||1681–82||
+404|historias|Historias sacras, oratorios y diálogos|Josue||1681–82||
+404a|historias|Historias sacras, oratorios y diálogos|Prélude||fin 1680–83|Preludio|
+405|historias|Historias sacras, oratorios y diálogos|In resurrectione Domini Nostri Jesu Christi||1682||
+406|historias|Historias sacras, oratorios y diálogos|In circumcisione Domini / Dialogus inter angelum et pastores||fin 1683||
+407|historias|Historias sacras, oratorios y diálogos|Dialogus inter esurientem et Christum||1682–83||
+408|historias|Historias sacras, oratorios y diálogos|Elévation||fin 1683||
+409|historias|Historias sacras, oratorios y diálogos|In obitum augustissimae nec non piissimae Gallorum regina lamentum||1683||
+410|historias|Historias sacras, oratorios y diálogos|Praelium Michaelis Archangeli factum in coelo cum dracone||fin 1683||
+411|historias|Historias sacras, oratorios y diálogos|Caedes sanctorum innocentium||1683–84||
+412|historias|Historias sacras, oratorios y diálogos|Nuptiae sacrae||1684||
+413|historias|Historias sacras, oratorios y diálogos|Caecilia virgo et martyr||1684||
+414|historias|Historias sacras, oratorios y diálogos|In nativitatem Domini Nostri Jesu Christi canticum||1684||
+415|historias|Historias sacras, oratorios y diálogos|Caecilia virgo et martyr||1685||
+415a|historias|Historias sacras, oratorios y diálogos|Prologue de la Ste Cécile||1686||
+416|historias|Historias sacras, oratorios y diálogos|In nativitatem Domini canticum||1690||
+417|historias|Historias sacras, oratorios y diálogos|Dialogus inter Christum et homines||1692||
+418|historias|Historias sacras, oratorios y diálogos|In honorem Sancti Ludovici regis Galliae||1692–93||
+419|historias|Historias sacras, oratorios y diálogos|Pour St Augustin mourant||1687||
+420|historias|Historias sacras, oratorios y diálogos|Dialogus inter angelos et pastores Judeae||1687||
+421|historias|Historias sacras, oratorios y diálogos|In nativitatem Domini Nostri Jesu Christi canticum||1698||
+422|historias|Historias sacras, oratorios y diálogos|Judicium Salomonis||1702||
+423|historias|Historias sacras, oratorios y diálogos|Dialogus inter Magdalena et Jesum 2 vocibus Canto et Alto cum organo||||
+424|historias|Historias sacras, oratorios y diálogos|Le Reniement de St Pierre||||
+425|historias|Historias sacras, oratorios y diálogos|Dialogus inter Christum et peccatores||||
+425a|historias|Historias sacras, oratorios y diálogos|Prélude pour Mementote peccatores||1685–86|Preludio|
+426|motetes|Otros motetes|"Quae est ista"||||
+427|motetes|Otros motetes|Pie Jesu||||
+428|motetes|Otros motetes|Sin título|||La fuente no da título|
+429|motetes|Otros motetes|Sin título|||La fuente no da título|
+430|motetes|Otros motetes|Sin título|||La fuente no da título|
+431|motetes|Otros motetes|Gratitudinis erga Deum canticum||||
+432|motetes|Otros motetes|Offertoire pour le sacre d'un évêque à 4 parties de voix et d'instruments||||
+433|motetes|Otros motetes|Domine non secundum pour une basse taille avec 2 violons||||
+434|motetes|Otros motetes|Motet pour une longue offrande / Motet pour l'offertoire de la Messe Rouge||||
+435|motetes|Otros motetes|Sin título|||La fuente no da título|
+436|motetes|Otros motetes|Sin título|||La fuente no da título|
+437|motetes|Otros motetes|Sin título|||La fuente no da título|
+438|motetes|Otros motetes|Sin título|||La fuente no da título|
+439|motetes|Otros motetes|Bone Pastor||||
+440|airs|Aires franceses|A ta haute valeur||||
+441|airs|Aires franceses|Ah! laissez moi rêver||||
+442|airs|Aires franceses|Ah! qu'ils sont courts les beaux jours||||
+443|airs|Aires franceses|Ah! qu'on est malheureux d'avoir eu des désirs||||
+443 bis|airs|Aires franceses|Au bord d'une fontaine||||
+444|airs|Aires franceses|Allons sous ce vert feuillage||||
+445|airs|Aires franceses|Amour vous avez beau redoubler mes alarmes||||
+446|airs|Aires franceses|Auprès du feu l'on fait l'amour||||
+447|airs|Aires franceses|Ayant bu du vin clairet||||
+448|airs|Aires franceses|Beaux petits yeux d'écarlate||||
+449|airs|Aires franceses|Brillantes fleurs naissez|||Texto de Jean de La Fontaine|
+449a|airs|Aires franceses|Feuillages verts naissez|||Variante de H.449|
+449b|airs|Aires franceses|Charmantes fleurs naissez|||Variante de H.449|
+449c|airs|Aires franceses|Printemps, vous renaissez|||Variante de H.449|
+449d|airs|Aires franceses|Aimables fleurs naissez|||Variante de H.449|
+449e|airs|Aires franceses|Climène sur ses bords|||Variante de H.449|
+450|airs|Aires franceses|Celle qui fait tout mon tourment||||
+451|airs|Aires franceses|Consolez vous, chers enfants de Bacchus||||
+452|airs|Aires franceses|En vain rivaux assidus||||
+453|airs|Aires franceses|Faites trêve à vos chansonnettes||||
+454|airs|Aires franceses|Fenchon, la gentille Fenchon||||
+454 bis|airs|Aires franceses|Il faut aimer, c'est un mal nécessaire||||
+455|airs|Aires franceses|Non, non je ne l'aime plus||||
+456|airs|Aires franceses|Oiseaux de ces bocages||||
+457|airs|Aires franceses|Percé jusqu'au fond du coeur|||Estancias de Le Cid, de Pierre Corneille|
+458|airs|Aires franceses|Père, maitresse, honneur, amour|||Estancias de Le Cid, de Pierre Corneille|
+459|airs|Aires franceses|Que je sens de rudes combats|||Estancias de Le Cid, de Pierre Corneille|
+459 bis|airs|Aires franceses|Que Louis par sa vaillance||||
+460|airs|Aires franceses|Qu'il est doux, charmante Climène||||
+460a|airs|Aires franceses|Deux beaux yeux un teint de jaunisse||||
+460b|airs|Aires franceses|Le beau jour dit une bergère||||
+460c|airs|Aires franceses|Un flambeau, Jeannette, Isabelle|||La fuente lo da como aire de Emile Blamont|D
+461|airs|Aires franceses|Quoi je ne verrai plus||||
+462|airs|Aires franceses|Quoi rien ne peut vous arrêter?||||
+463|airs|Aires franceses|Rendez moi mes plaisirs||||
+464|airs|Aires franceses|Rentrez, trop indiscrets soupirs||||
+465|airs|Aires franceses|Retirons nous, fuyons||||
+466|airs|Aires franceses|Ruisseau qui nourrit dans ce bois||||
+467|airs|Aires franceses|Sans frayeur dans ce bois||||
+468|airs|Aires franceses|Tout renait, tout fleurit||||
+469|airs|Aires franceses|Tristes déserts, sombre retraite||||
+470|airs|Aires franceses|Veux tu, compère Grégoire||||
+471|airs|Obras italianas y cantatas|Orphée descendant aux enfers|||Cantata francesa|
+472|airs|Obras italianas y cantatas|Serenata a tre voci e sinfonia|||Serenata para tres voces e instrumentos|
+473|airs|Obras italianas y cantatas|Epithalamio in lode dell'Altezza serenissima Elettorale|||Epitalamio para la boda del elector Max Emanuel de Baviera, cinco voces e instrumentos|
+474|airs|Obras italianas y cantatas|Epitaphium Carpentarii|||Epitafio|
+475|airs|Obras italianas y cantatas|Beate mie pene|||Dúo para dos voces|
+476|airs|Obras italianas y cantatas|Superbo amore|||Canción italiana|
+477|airs|Obras italianas y cantatas|Il mondo cosi va|||Canción italiana|
+478|airs|Obras italianas y cantatas|Cantate française de M. Charpentier|||Cantata francesa|
+479|escena|Pastorales, óperas y divertimentos|Petite pastorale (Jugement de Pan)|||Pastoral|
+480|escena|Pastorales, óperas y divertimentos|Les Plaisirs de Versailles|||Divertimento|
+481|escena|Pastorales, óperas y divertimentos|Actéon|||Pastoral en música|
+481a|escena|Pastorales, óperas y divertimentos|Actéon changé en biche|||Variante de H.481|
+482|escena|Pastorales, óperas y divertimentos|Sur la naissance de Notre Seigneur Jésus Christ|||Pastoral de Navidad|
+483|escena|Pastorales, óperas y divertimentos|Pastorale sur la naissance de notre Seigneur|||Pastoral de Navidad|
+483a|escena|Pastorales, óperas y divertimentos|Seconde partie du noël français|||Segunda parte de la pastoral de Navidad|
+483b|escena|Pastorales, óperas y divertimentos|Seconde partie du noël français|||Variante de H.483 a|
+484|escena|Pastorales, óperas y divertimentos|Il faut rire et chanter: dispute de bergers|||Disputa de pastores|
+485|escena|Pastorales, óperas y divertimentos|La Fête de Rueil|||Divertimento|
+485a|escena|Pastorales, óperas y divertimentos|La Fête de Rueil|||Variante de H.485|
+486|escena|Pastorales, óperas y divertimentos|La Couronne de fleurs||1685|Pastoral|
+487|escena|Pastorales, óperas y divertimentos|Les Arts florissants|||Ópera|
+487a|escena|Pastorales, óperas y divertimentos|Les Arts florissants|||Variante de H.487|
+488|escena|Pastorales, óperas y divertimentos|La Descente d'Orphée aux enfers|||Ópera|
+489|escena|Pastorales, óperas y divertimentos|Idyle sur le retour de la santé du Roi|||Idilio|
+490|escena|Pastorales, óperas y divertimentos|David et Jonathas|||Tragedia en música; libreto de P. Bretonneau|
+490a|escena|Pastorales, óperas y divertimentos|Ouverture de Mr Charpentier|||Obertura|
+491|escena|Pastorales, óperas y divertimentos|Médée|||Tragedia en música; libreto de Thomas Corneille|
+491a|escena|Pastorales, óperas y divertimentos|Parodie de deux airs de Médée|||Parodia de arias de Médée|
+491b|escena|Pastorales, óperas y divertimentos|Parodie de deux airs de Médée|||Parodia de arias de Médée|
+491c|escena|Pastorales, óperas y divertimentos|Parodie de deux airs de Médée|||Parodia de arias de Médée|
+492|escena|Pastorales, óperas y divertimentos|Amor vince ogni cosa (Pastoraletta 1a)|||Pastoral italiana|
+493|escena|Pastorales, óperas y divertimentos|Pastoraletta italiana IIa|||Pastoral italiana|
+494|escena|Música de escena para teatro|Le Mariage forcé|||Música para la comedia de Molière|
+494 i|escena|Música de escena para teatro|La Comtesse d'Escarbagnas|||Música para la comedia de Molière|
+494 ii|escena|Música de escena para teatro|Le Mariage forcé|||Música para la comedia de Molière|
+495|escena|Música de escena para teatro|Le malade imaginaire, première version|||Música para la comedia de Molière|
+495a|escena|Música de escena para teatro|Le malade imaginaire, seconde version|||Música para la comedia de Molière|
+495b|escena|Música de escena para teatro|Le malade imaginaire, troisième version|||Música para la comedia de Molière|
+495c|escena|Música de escena para teatro|Profitez du printemps|||Relacionado con Le malade imaginaire|
+496|escena|Música de escena para teatro|Circé||1675|Música de escena; texto de Thomas Corneille y Donneau de Visé|
+496a|escena|Música de escena para teatro|Parodie de 2 airs de Circé|||Parodia de arias de Circé|
+496b|escena|Música de escena para teatro|Parodie de 8 airs de Circé|||Parodia de arias de Circé|
+496c|escena|Música de escena para teatro|Parodie de 8 airs de Circé|||Parodia de arias de Circé|
+497|escena|Música de escena para teatro|Sérénade pour le Sicilien|||Música para Le Sicilien de Molière|
+498|escena|Música de escena para teatro|Ouverture du prologue de Polieucte|||Música de escena (Corneille)|
+499|escena|Música de escena para teatro|L'Inconnu|||Música de escena; texto de Donneau de Visé|
+499a|escena|Música de escena para teatro|Le Bavolet|||Música de escena|
+499b|escena|Música de escena para teatro|Si Claudine ma voisine|||Aire|
+500|escena|Música de escena para teatro|Les Fous divertissants|||Música de escena; comedia de Raymond Poisson|
+501|escena|Música de escena para teatro|La Pierre philosophale||1681|Música de escena; texto de Thomas Corneille y Donneau de Visé|
+502|escena|Música de escena para teatro|Endimion|||Música de escena|
+503|escena|Música de escena para teatro|Air pour des paysans dans la Noce de village|||Música de escena; comedia de Brécourt|
+504|escena|Música de escena para teatro|Andromède||1682|Música de escena para la tragedia de Pierre Corneille|
+505|escena|Música de escena para teatro|Le rendez vous des Tuileries|||Música de escena; comedia de Baron|
+506|escena|Música de escena para teatro|Dialogue d'Angélique et de Médor|||Música de escena; comedia de Dancourt|
+507|escena|Música de escena para teatro|Vénus et Adonis|||Música de escena; texto de Donneau de Visé|
+508|instrumental||Symphonies pour un reposoir||||
+509|instrumental||Symphonie devant Regina coeli||||
+510|instrumental||Préludes (sin título)||||
+511|instrumental||Prélude pour O filii et filiae||||
+512|instrumental||Sin título|||Agrupado con H.510 en la fuente|
+513|instrumental||Messe pour plusieurs instruments au lieu des orgues|||Misa instrumental|
+514|instrumental||Offerte pour l'orgue et pour les violons, flûtes et hautbois||||
+515|instrumental||Symphonies pour un reposoir||||
+516|instrumental||Après Confitebor: antienne en D la re sol bécarre|re mayor|||
+517|instrumental||Après Beati omnes: antienne en G re sol bécarre|sol mayor|||
+518|instrumental||Pour le sacre d'un évêque||||
+519|instrumental||Symphonies pour le Jugement de Salomon||||
+520|instrumental||Prélude, menuet et passe-pied pour les flûtes et hautbois||||
+521|instrumental||Prélude pour ce que l'on voudra non encore employé||||
+522|instrumental||Offerte non encore exécutée||||
+523|instrumental||Pour un reposoir: Ouverture dès que la procession parait||||
+524|instrumental||Ouverture pour l'église||||
+525|instrumental||Antienne||||
+526|instrumental||Antienne||||
+527|instrumental||Prélude pour Sub tuum praesidium à trois violons||||
+528|instrumental||Prélude en G re sol bémol à 4 pour les violons et flûtes|sol menor|||
+529|instrumental||Symphonie en G re sol bémol à 3 flûtes ou violons|sol menor|||
+530|instrumental||Prélude en C sol ut bécarre à quatre parties de violons avec flûtes|do mayor|||
+531|instrumental||Noël pour les instruments||||
+532|instrumental||Antienne pour les violons, flûtes et hautbois à quatre parties||||
+533|instrumental||Prélude pour le second Magnificat à 4 voix sans instruments en D la re bécarre|re mayor|||
+534|instrumental||Noël sur les instruments||||
+535|instrumental||Prélude pour le Domine salvum en F ut fa à 4 voix|fa mayor|||
+536|instrumental||Ouverture pour le sacre d'un évêque||||
+537|instrumental||Ouverture pour le sacre d'un évêque pour les violons, flûtes et hautbois||||
+538|instrumental||Prélude|||El título está incompleto en la fuente|
+539|instrumental||Prélude pour le second Dixit Dominus à 4 voix sans instruments en F ut fa|fa mayor|||
+540|instrumental||Ouverture pour quelque belle entreprise à cinq||||
+541|instrumental||Deux menuets||||
+542|instrumental||Caprice pour trois violons||||
+543|instrumental||Pièces de viole||||
+544|instrumental||Sin título||||
+545|instrumental||Concert pour quatre parties de violes||||
+546|instrumental||Commencement d'ouverture pour ce que l'on voudra, en la rectifiant un peu||||
+547|instrumental||Deux airs de trompette||||
+548|instrumental||Sonate pour 2 flûtes allemandes, 2 dessus de violon, basse de viole, basse de violon à 5 cordes, clavecin et téorbe||||
+548 bis|instrumental||Trio de Mr Charpentier||||
+548 ter|instrumental||Menuet de Mr Charpentier et Menuet en suite||||
+549 bis|instrumental||Menuet de Strasbourg||||
+s/n|perdidas|Obras perdidas sin número H|Philomèle|||Compuesta con el duque de Orléans|P
+s/n|perdidas|Obras perdidas sin número H|Le Retour du Printemps||||P
+s/n|perdidas|Obras perdidas sin número H|Artaxerse||||P
+s/n|perdidas|Obras perdidas sin número H|La Dori e Orente||||P
+s/n|perdidas|Obras perdidas sin número H|Psyché||1684|Texto de Corneille, Molière y Quinault|P
+s/n|perdidas|Obras perdidas sin número H|Les fâcheux|||Comedia de Molière|P
+s/n|perdidas|Obras perdidas sin número H|Le Dépit amoureux, ouverture||1679|Comedia de Molière|P
+s/n|perdidas|Obras perdidas sin número H|L'Inconnu||1675|Texto de Donneau de Visé y Thomas Corneille|P
+s/n|perdidas|Obras perdidas sin número H|Le triomphe des dames||1676|Texto de Thomas Corneille|P
+s/n|perdidas|Obras perdidas sin número H|Celse Martyr|||Texto de P. Bretonneau|P
+s/n|perdidas|Obras perdidas sin número H|Apothéose de Laodamus|||Texto de P. de Longuemare|P
+s/n|perdidas|Obras perdidas sin número H|Le roi d'Assyrie mourant||||P
+s/n|perdidas|Obras perdidas sin número H|Les Amours d'Acis et Galatée|||Texto de La Fontaine; incompleta|P
+s/n|perdidas|Obras perdidas sin número H|Airs italiens et français||||P
+s/n|perdidas|Obras perdidas sin número H|Symphonies de Charpentier|||Colección Philidor, vol. XXV|P

@@ -1,0 +1,901 @@
+1|anthems||Awake, put on thy strength||c. 1682–85|Verse anthem (con solistas)|
+2|anthems||Behold, I bring you glad tidings||1687|Verse anthem (con solistas)|
+3|anthems||Behold now, praise the Lord||c. 1680|Verse anthem (con solistas)|
+4|anthems||Be merciful unto me||1683 o antes|Verse anthem (con solistas)|
+5|anthems||Blessed are they that fear the Lord||1688|Verse anthem (con solistas)|
+6|anthems||Blessed be the Lord my strength||antes de 1679|Verse anthem (con solistas)|
+7|anthems||Blessed is he that considereth the poor||c. 1688|Verse anthem (con solistas)|
+8|anthems||Blessed is he whose unrighteousness is forgiven||c. 1680–92|Verse anthem (con solistas)|
+9|anthems||Blessed is the man that feareth the Lord||c. 1688|Verse anthem (con solistas)|
+10|anthems||Blow up the trumpet in Sion||antes de 1679|Full anthem (coral)|
+11|anthems||Bow down thine ear, O Lord||c. 1680–82|Verse anthem (con solistas)|
+12|anthems||Give sentence with me, O Lord||antes de 1681|Verse anthem (con solistas)|
+13|anthems||Hear me, O Lord, and that soon||c. 1680–82|Verse anthem (con solistas); hay dos versiones (A y B)|
+14|anthems||Hear my prayer, O God||antes de 1683|Verse anthem (con solistas)|
+15|anthems||Hear my prayer, O Lord|do menor|antes de 1683|Full anthem (coral)|
+16|anthems||In thee, O Lord, do I put my trust||c. 1682|Verse anthem (con solistas)|
+17|anthems||In the midst of life||antes de 1682|Full anthem (coral); hay dos versiones (A y B)|
+18|anthems||It is a good thing to give thanks||c. 1682–85|Verse anthem (con solistas)|
+19|anthems||I was glad when they said unto me|sol mayor|c. 1682–83|Verse anthem (con solistas)|
+20|anthems||I will give thanks unto Thee, O Lord||c. 1682–85|Verse anthem (con solistas)|
+21|anthems||I will give thanks unto the Lord||c. 1680–82|Verse anthem (con solistas)|
+22|anthems||I will sing unto the Lord||antes de 1679|Full anthem (coral)|
+23|anthems||Let God arise||antes de 1679|Verse anthem (con solistas)|
+24|anthems||Let mine eyes run down with tears||c. 1682|Verse anthem (con solistas)|
+25|anthems||Lord, how long wilt Thou be angry?||c. 1680–82|Full anthem (coral)|
+26|anthems||Lord, who can tell how oft he offendeth?||c. 1677|Verse anthem (con solistas)|
+27|anthems||Man that is born of woman||c. 1680–82|Full anthem (coral)|
+28|anthems||My beloved spake|fa mayor|antes de 1677|Verse anthem (con solistas)|
+29|anthems||My heart is fixed, O God||c. 1682–85|Verse anthem (con solistas)|
+30|anthems||My heart is inditing||1685|Verse anthem (con solistas)|
+31|anthems||My song shall be always||1690|Verse anthem (con solistas)|
+32|anthems||O consider my adversity|||Verse anthem (con solistas)|
+33|anthems||O give thanks unto the Lord||1693|Verse anthem (con solistas)|
+34|anthems||O God, the king of glory|si menor|antes de 1679|Full anthem (coral)|
+35|anthems||O God, thou art my god||c. 1680–82|Full anthem (coral)|
+36|anthems||O God, thou hast cast us out||c. 1680–82|Full anthem (coral)|
+37|anthems||O Lord God of hosts||c. 1680–82|Full anthem (coral)|
+38|anthems||O Lord, grant the King a long life||1685|Verse anthem (con solistas)|
+39|anthems||O Lord, our governor|do menor|antes de 1679|Verse anthem (con solistas)|
+40|anthems||O Lord, rebuke me not|||Verse anthem (con solistas)|
+41|anthems||O Lord, Thou art my God||c. 1680–82|Verse anthem (con solistas)|
+42|anthems||O praise God in his holiness||c. 1682–85|Verse anthem (con solistas)|
+43|anthems||O praise the Lord, all ye heathen||antes de 1681|Verse anthem (con solistas)|
+44|anthems||O sing unto the Lord||1688|Verse anthem (con solistas)|
+45|anthems||Out of the deep have I called||c. 1680|Verse anthem (con solistas)|
+46|anthems||Praise the Lord, O Jerusalem||1689|Verse anthem (con solistas)|
+46a|anthems||Praise the Lord, ye Servants||1698|Verse anthem (con solistas); fragmento del Z. 46|
+47|anthems||Praise the Lord, O my soul, and all that is within me||c. 1682–85|Verse anthem (con solistas)|
+48|anthems||Praise the Lord, O my soul, O Lord my God||1687|Verse anthem (con solistas)|
+49|anthems||Rejoice in the Lord alway|do mayor|c. 1682–85|Verse anthem (con solistas)|
+50|anthems||Remember not, Lord, our offences|la menor|c. 1679–82|Full anthem (coral)|
+51|anthems||Save me, O God||antes de 1681|Full anthem (coral)|
+52|anthems||Sing unto God||1687|Verse anthem (con solistas)|
+53|anthems||The Lord is king, be the people never so impatient|||Verse anthem (con solistas)|
+54|anthems||The Lord is King, the earth may be glad thereof||1688|Verse anthem (con solistas)|
+55|anthems||The Lord is my light||c. 1682–85|Verse anthem (con solistas)|
+56|anthems||The way of God is an undefiled way||1694|Verse anthem (con solistas)|
+57|anthems||They that go down to the sea in ships||1685|Verse anthem (con solistas)|
+58|anthems||Thou knowest, Lord, the secrets of our hearts||1687|Verse anthem (con solistas); hay dos versiones, 58b es la coral|
+59|anthems||Thy righteousness, O God, is very high|||Full anthem (coral)|
+60|anthems||Thy way, O God, is holy||1687|Verse anthem (con solistas)|
+61|anthems||Thy word is a lantern unto my feet|||Verse anthem (con solistas)|
+62|anthems||Turn thou us, O good Lord|||Verse anthem (con solistas)|
+63|anthems||Unto Thee will I cry||c. 1682–85|Verse anthem (con solistas)|
+64|anthems||Who hath believed our report?||c. 1679–80|Verse anthem (con solistas)|
+65|anthems||Why do the heathen so furiously rage together?||c. 1682–85|Verse anthem (con solistas)|
+101|himnos|Glorias y cánones|Joy, mirth, triumphs I do defy|||catch; quizá fue originalmente un aleluya|
+103|himnos|Glorias y cánones|Gloria Patri et Filio||c. 1680|Gloria Patri|
+104|himnos|Glorias y cánones|Gloria Patri et Filio||c. 1680|Gloria Patri; canon 3 en 1|
+105|himnos|Glorias y cánones|Gloria Patri et Filio|re menor|c. 1680|Gloria Patri; canon 4 en 1|
+106|himnos|Glorias y cánones|Gloria Patri et Filio||c. 1680|Gloria Patri; canon 4 en 1|
+107|himnos|Glorias y cánones|Gloria Patri et Filio|||Gloria Patri; canon 7 en 1|
+108|himnos|Glorias y cánones|Laudate Dominum|||canon 3 en 1|
+109|himnos|Glorias y cánones|Miserere mei||1687|canon 4 en 2|
+120|himnos|Salmodias|Salmodia anglicana en la menor|||autoría dudosa|D
+121|himnos|Salmodias|Salmodia anglicana en sol mayor|||autoría dudosa|D
+122|himnos|Salmodias|Salmodia anglicana en sol mayor|||autoría dudosa|D
+123|himnos|Salmodias|Salmodia anglicana en re menor|||autoría dudosa|D
+124|himnos|Salmodias|Salmodia anglicana en sol mayor|||autoría dudosa|D
+125|himnos|Salmodias|Burford, melodía de salmo en sol menor|||autoría dudosa|D
+130|himnos|Himnos y salmos a varias voces|Ah! few and full of sorrow||c. 1680||
+131|himnos|Himnos y salmos a varias voces|Beati omnes qui timent Dominum|sol menor|c. 1680||
+132|himnos|Himnos y salmos a varias voces|Early, O Lord, my fainting soul||c. 1680||
+133|himnos|Himnos y salmos a varias voces|Hear me, O Lord, the great support||1680–82||
+134|himnos|Himnos y salmos a varias voces|In guilty night||1693||
+135|himnos|Himnos y salmos a varias voces|Jehova, quam multi sunt hostes|la menor|c. 1680|salmo|
+136|himnos|Himnos y salmos a varias voces|Lord, I can suffer thy rebukes|sol menor|c. 1680||
+137|himnos|Himnos y salmos a varias voces|Lord, not to us, but to thy name||c. 1680||
+138|himnos|Himnos y salmos a varias voces|O all ye people, clap your hands||c. 1680||
+139|himnos|Himnos y salmos a varias voces|O happy man that fears the Lord||||
+140|himnos|Himnos y salmos a varias voces|O, I'm sick of life||c. 1680||
+141|himnos|Himnos y salmos a varias voces|O Lord our governor||c. 1680||
+142|himnos|Himnos y salmos a varias voces|Plung'd in the confines of despair||c. 1680||
+143|himnos|Himnos y salmos a varias voces|Since God, so tender a regard||c. 1680||
+144|himnos|Himnos y salmos a varias voces|When on my sickbed I languish||c. 1680||
+181|himnos|Himnos y canciones sacras|Awake, and with attention hear||1681||
+182|himnos|Himnos y canciones sacras|Awake, ye dead||1693||
+183|himnos|Himnos y canciones sacras|Begin the song, and strike the living lyre||1681||
+184|himnos|Himnos y canciones sacras|Close thine eyes and sleep secure||1688||
+185|himnos|Himnos y canciones sacras|Full of wrath his threatening breath||||
+186|himnos|Himnos y canciones sacras|Great God and just||1688||
+187|himnos|Himnos y canciones sacras|Hosanna to the highest||||
+188|himnos|Himnos y canciones sacras|How have I strayed||1688||
+189|himnos|Himnos y canciones sacras|How long, great God?||1688||
+190|himnos|Himnos y canciones sacras|In the black dismal dungeon of despair||1688||
+191|himnos|Himnos y canciones sacras|Let the night perish||1688||
+192|himnos|Himnos y canciones sacras|Lord, what is man?||1693||
+193|himnos|Himnos y canciones sacras|Now that the sun hath veiled his light||1688|An Evening Hymn on a Ground|
+195|himnos|Himnos y canciones sacras|Sleep, Adam, sleep and take thy rest||1688||
+196|himnos|Himnos y canciones sacras|Tell me, some pitying angel||1693||
+197|himnos|Himnos y canciones sacras|The earth trembled||1688||
+198|himnos|Himnos y canciones sacras|Thou wakeful shepherd||1688||
+199|himnos|Himnos y canciones sacras|We sing to him, whose wisdom form'd the ear||1688||
+200|himnos|Himnos y canciones sacras|With sick and famish'd eyes||1688||
+230/1|himnos|Servicios|Te Deum laudamus en si bemol mayor||antes de 1682|Servicio de la mañana|
+230/2|himnos|Servicios|Benedictus en si bemol mayor||antes de 1682|Servicio de la mañana|
+230/3|himnos|Servicios|Benedicite omnia opera en si bemol mayor||antes de 1682|Servicio de la mañana|
+230/4|himnos|Servicios|Jubilate Deo en si bemol mayor||antes de 1682|Servicio de la mañana|
+230/5|himnos|Servicios|Kyrie eleison en si bemol mayor||antes de 1682|Servicio de comunión|
+230/6|himnos|Servicios|Credo niceno en si bemol mayor||antes de 1682|Servicio de comunión|
+230/7|himnos|Servicios|Magnificat en si bemol mayor||antes de 1682|Servicio de la tarde|
+230/8|himnos|Servicios|Nunc dimittis en si bemol mayor||antes de 1682|Servicio de la tarde|
+230/9|himnos|Servicios|Cantate Domino en si bemol mayor||antes de 1682|Servicio de la tarde|
+230/10|himnos|Servicios|Deus misereatur en si bemol mayor||antes de 1682|Servicio de la tarde|
+231|himnos|Servicios|Servicio de la tarde en sol menor||||
+232|himnos|Servicios|Te Deum y Jubilate Deo en re mayor||1694||
+240|catches||A health to the nut-brown lass||1685|catch (canon cómico)|
+241|catches||An ape, a lion, a fox and an ass||1686|catch (canon cómico)|
+242|catches||As Roger last night to Jenny lay close|||catch (canon cómico)|
+243|catches||Bring the bowl and cool Nantz||1693–94|catch (canon cómico)|
+244|catches||Call for the reckoning|||catch (canon cómico)|
+245|catches||Come let us drink|||catch (canon cómico)|
+246|catches||Come my hearts, play your parts||1685|catch (canon cómico)|
+247|catches||Down, down with Bacchus||1693|catch (canon cómico)|
+248|catches||Drink on till night be spent||1686|catch (canon cómico)|
+249|catches||Full bags, a brisk bottle||1686|catch (canon cómico)|
+250|catches||God save our sovereign Charles||1685|catch (canon cómico)|
+251|catches||Great Apollo and Bacchus|||catch (canon cómico)|
+252|catches||Here's a health, pray let it pass|||catch (canon cómico)|
+253|catches||Here's that will challenge all the fair||1680|catch (canon cómico)|
+254|catches||He that drinks is immortal||1686|catch (canon cómico)|
+255|catches||If all be true that I do think||1689|catch (canon cómico)|
+256|catches||I gave her cakes and I gave her ale||1690|catch (canon cómico)|
+257|catches||Is Charleroy's siege come too?||1693|catch (canon cómico)|
+258|catches||Let the grave folks go preach||1685|catch (canon cómico)|
+259|catches||Let us drink to the blades||1691|catch (canon cómico)|
+260|catches||My lady's coachman, John||1688|catch (canon cómico)|
+261|catches||Now England's great council's assembled||1685|catch (canon cómico)|
+262|catches||Now, now we are met and humours agree||1688|catch (canon cómico)|
+263|catches||Of all the instruments that are||1693|catch (canon cómico)|
+264|catches||Once in our lives let us drink to our wives||1686|catch (canon cómico)|
+265|catches||Once, twice, thrice, I Julia tried|||catch (canon cómico)|
+266|catches||One industrious insect|||catch (canon cómico)|
+267|catches||Pale faces, stand by||1688|catch (canon cómico)|
+268|catches||Pox on you for a fop|||catch (canon cómico)|
+269|catches||Prithee be n't so sad and serious|||catch (canon cómico)|
+270|catches||Room for th'express||1694|catch (canon cómico)|
+271|catches||Since the duke is return'd||1685|catch (canon cómico)|
+272|catches||Since time so kind to us does prove|||catch (canon cómico)|
+273|catches||Sir Walter enjoying his damsel|||catch (canon cómico)|
+274|catches||Soldier, soldier, take off thy wine|||catch (canon cómico)|
+275|catches||Sum up all the delights||1688|catch (canon cómico)|
+276|catches||The Macedon youth||1686|catch (canon cómico)|
+277|catches||The miller's daughter riding||1686|catch (canon cómico)|
+278|catches||The surrender of Limerick||1691|catch (canon cómico)|
+279|catches||'Tis easy to force||1685|catch (canon cómico)|
+280|catches||'Tis too late for a coach||1686|catch (canon cómico)|
+281|catches||'Tis women makes us love||1685|catch (canon cómico)|
+282|catches||To all lovers of music||1687|catch (canon cómico)|
+283|catches||To thee, to thee and to a maid||1685|catch (canon cómico)|
+284|catches||True Englishmen drink a good health||c. 1689|catch (canon cómico)|
+285|catches||Under a green elm lies Luke Shepherd's helm||1686|catch (canon cómico)|
+286|catches||Under this stone lies Gabriel John||1686|catch (canon cómico)|
+287|catches||When V and I together meet||1686|catch (canon cómico)|
+288|catches||Who comes there?||1685|catch (canon cómico)|
+289|catches||Wine in a morning makes us frolic and gay||1686|catch (canon cómico)|
+290|catches||Would you know how we meet||1685|catch (canon cómico)|
+291|catches||Young Colin cleaving of a beam||1691|catch (canon cómico)|
+292|catches||Young John the gard'ner||1683|catch (canon cómico)|
+320|odas||Arise my Muse||1690||
+321|odas||Celebrate this festival||1693||
+322|odas||Celestial music did the gods inspire||1689||
+323|odas||Come ye sons of art|re mayor|1694||
+324|odas||Fly, bold rebellion||1683||
+325|odas||From hardy climes and dangerous toils of war||1683||
+326|odas||From those serene and rapturous joys||1684||
+327|odas||Great parent, hail!||1694||
+328|odas||Hail, bright Cecilia!|re mayor|1692|Oda para el día de santa Cecilia de 1692|
+329|odas||Laudate Ceciliam||1683||
+331|odas||Love's goddess sure was blind||1692||
+332|odas||Now does the glorious day appear||1689||
+333|odas||Of old when heroes thought it base||1690|Yorkshire Feast Song|
+334|odas||Raise, raise the voice||c. 1685||
+335|odas||Sound the trumpet, beat the drum||1687|Oda de bienvenida para Jacobo II|
+336|odas||Swifter, Isis, swifter flow||1681||
+337|odas||The summer's absence unconcerned we bear||1682||
+338|odas||Welcome, welcome glorious morn||1691||
+339|odas||Welcome to all the pleasures||1683||
+340|odas||Welcome, vicegerent of the mighty king||1680||
+341|odas||What, what shall be done in behalf of the man?||1682||
+342|odas||Who can from joy refrain?|do mayor|1695|Oda de cumpleaños para el duque de Gloucester|
+343|odas||Why, why are all the Muses mute?||1685||
+344|odas||Ye tuneful Muses||1686||
+351|canciones|Z 351–444|Aaron thus propos'd to Moses||1688|autoría incierta|D
+352|canciones|Z 351–444|Ah! Cruel nymph, you give despair||||
+353|canciones|Z 351–444|Ah! how pleasant 'tis to love||1688||
+354|canciones|Z 351–444|Ah! Cruel nymph, you give despair||||
+355|canciones|Z 351–444|Amidst the shades and cool refreshing streams||1687||
+356|canciones|Z 351–444|Amintas, to my grief I see||1679||
+357|canciones|Z 351–444|Amintor, heedless of his flocks||1681||
+358|canciones|Z 351–444|Ask me to love no more||1694||
+359|canciones|Z 351–444|A thousand sev'ral ways I tried||1684||
+360|canciones|Z 351–444|Bacchus is a power divine||||
+361|canciones|Z 351–444|Beware, poor Shepherds||1684||
+362|canciones|Z 351–444|Cease, anxious world||1687||
+363|canciones|Z 351–444|Cease, O my sad soul||1678||
+364|canciones|Z 351–444|Celia's fond, too long I've loved her||1694||
+365|canciones|Z 351–444|Corinna is divinely fair||1692||
+367|canciones|Z 351–444|Cupid, the slyest rogue alive||1685||
+368|canciones|Z 351–444|Farewell, all joys||1685||
+369|canciones|Z 351–444|Fly swift, ye hours||1692||
+370|canciones|Z 351–444|From silent shades and the Elysian groves||1683||
+371|canciones|Z 351–444|Hears not my Phyllis (The Knotting Song)||1695||
+372|canciones|Z 351–444|He himself courts his own ruin||1684||
+373|canciones|Z 351–444|How delightful's the life of an innocent swain||||
+374|canciones|Z 351–444|How I sigh when I think of the charms||1681||
+375|canciones|Z 351–444|I came, I saw, and was undone||||
+376|canciones|Z 351–444|I envy not a monarch's fate||1693||
+377|canciones|Z 351–444|I fain would be free||||
+378|canciones|Z 351–444|If grief has any power to kill||1685||
+379|canciones|Z 351–444|If music be the food of love||1692–95||
+380|canciones|Z 351–444|If prayers and tears||||
+381|canciones|Z 351–444|I lov'd fair Celia||1694||
+382|canciones|Z 351–444|I love and I must||||
+383|canciones|Z 351–444|Incassum Lesbia, incassum rogas||1695||
+384|canciones|Z 351–444|In Cloris all soft charms||1684||
+385|canciones|Z 351–444|In vain we dissemble||1685||
+386|canciones|Z 351–444|I resolve against cringing||1679||
+387|canciones|Z 351–444|I saw that you were grown so high||1678||
+388|canciones|Z 351–444|I take no pleasure in the sun's bright beams||1681||
+389|canciones|Z 351–444|Leave these useless arts in loving||||
+390|canciones|Z 351–444|Let each gallant heart||1683||
+391|canciones|Z 351–444|Let formal lovers still pursue||1687||
+392|canciones|Z 351–444|Love arms himself in Celia's eyes||||
+393|canciones|Z 351–444|Love is now become a trade||1685||
+394|canciones|Z 351–444|Lovely Albina's come ashore||||
+395|canciones|Z 351–444|Love's power in my heart shall find no compliance||1688||
+396|canciones|Z 351–444|Love, thou canst hear, tho' thou art blind||1695||
+397|canciones|Z 351–444|More love or more disdain I crave||1678||
+399|canciones|Z 351–444|My heart, wherever you appear||1685||
+400|canciones|Z 351–444|Not all my torments can your pity move||||
+401|canciones|Z 351–444|No watch, dear Celia, just is found||1693||
+402|canciones|Z 351–444|O! fair Cedaria, hide those eyes||||
+403|canciones|Z 351–444|O! how happy's he||1690||
+404|canciones|Z 351–444|Olinda in the shades unseen||||
+405|canciones|Z 351–444|On the brow of Richmond Hill||1692||
+406|canciones|Z 351–444|O solitude, my sweetest choice||1687||
+407|canciones|Z 351–444|Pastora's beauties when unblown||1681||
+408|canciones|Z 351–444|Phyllis, I can ne'er forgive it||1688||
+409|canciones|Z 351–444|Phillis, talk no more of passion||1685||
+410|canciones|Z 351–444|Pious Celinda goes to prayers||1695||
+411|canciones|Z 351–444|Rashly I swore I would disown||1683||
+412|canciones|Z 351–444|Sawney is a bonny lad||1694||
+413|canciones|Z 351–444|She loves and she confesses too||1683||
+414|canciones|Z 351–444|She that would gain a faithful lover||1695||
+415|canciones|Z 351–444|She who my poor heart possesses||1683||
+416|canciones|Z 351–444|Since one poor view has drawn my heart||1681||
+417|canciones|Z 351–444|Spite of the godhead, pow'rful love||1687||
+418|canciones|Z 351–444|Sweet, be no longer sad||1678||
+420|canciones|Z 351–444|Sylvia, now your scorn give over||1688||
+421|canciones|Z 351–444|The fatal hour comes on apace||||
+422|canciones|Z 351–444|They say you're angry||1685||
+423|canciones|Z 351–444|This poet sings the Trojan wars||1688||
+424|canciones|Z 351–444|Through mournful shades and solitary groves||1684||
+425|canciones|Z 351–444|Turn then thine eyes||||
+426|canciones|Z 351–444|Urge me no more||||
+427|canciones|Z 351–444|We now, my Thyrsis, never find||1693||
+428|canciones|Z 351–444|What a sad fate is mine||||
+429|canciones|Z 351–444|What can we poor females do?||1694||
+430|canciones|Z 351–444|When first Amintas sued for a kiss||1687||
+431|canciones|Z 351–444|When first my shepherdess and I||1687||
+432|canciones|Z 351–444|When her languishing eyes said 'love'||1681||
+433|canciones|Z 351–444|When I a lover pale do see||1678||
+434|canciones|Z 351–444|When my Aemelia smiles||||
+435|canciones|Z 351–444|When Strephon found his passion vain||1683||
+436|canciones|Z 351–444|When Thyrsis did the splendid eye||1675||
+437|canciones|Z 351–444|While Thyrsis, wrapt in downy sleep||1685||
+438|canciones|Z 351–444|Whilst Cynthia sung, all angry winds lay still||1686||
+440|canciones|Z 351–444|Who but a slave can well express||||
+441|canciones|Z 351–444|Who can behold Florella's charms?||1695||
+442|canciones|Z 351–444|Why so serious, why so grave?||||
+443|canciones|Z 351–444|Ye happy swains, whose nymphs are kind||1685||
+444|canciones|Z 351–444|Stript of their green our groves appear||1692||
+461|canciones|Z 461–473|Beneath a dark and melancholy grove||||
+462|canciones|Z 461–473|Draw near, you lovers||||
+463|canciones|Z 461–473|Farewell, ye rocks||1685||
+464|canciones|Z 461–473|Gently shepherds, you that know||1687||
+465|canciones|Z 461–473|High on a throne of glitt'ring ore||1690||
+466|canciones|Z 461–473|Let us, kind Lesbia, give away||1684||
+467|canciones|Z 461–473|Musing on cares of human fate||1685||
+468|canciones|Z 461–473|No, to what purpose should I speak||||
+469|canciones|Z 461–473|Scarce had the rising sun appear'd||1679||
+470|canciones|Z 461–473|See how the fading glories of the year||1689||
+471|canciones|Z 461–473|Since the pox or the plague||1679||
+472|canciones|Z 461–473|What hope for us remains now he is gone?||1679||
+473|canciones|Z 461–473|Young Thyrsis' fate, ye hills and groves, deplore||||
+482|canciones|Z 482–525|Alas, how barbarous we are||||
+483|canciones|Z 482–525|Come, dear companions of th'Arcadian fields||1686||
+484|canciones|Z 482–525|Come, lay by all care||1685||
+485|canciones|Z 482–525|Dulcibella, when e'er I sue for a kiss||1694||
+486|canciones|Z 482–525|Fair Cloe, my breast so alarms||1692||
+487|canciones|Z 482–525|Fill the bowl with rosy wine||1687||
+489|canciones|Z 482–525|Go tell Amynta, gentle swain||||
+490|canciones|Z 482–525|Haste, gentle Charon||||
+491|canciones|Z 482–525|Has yet your breast no pity learn'd?||1688||
+492|canciones|Z 482–525|Hence, fond deceiver||1687||
+493|canciones|Z 482–525|Here's to thee, Dick||1688||
+494|canciones|Z 482–525|How great are the blessings (A Health to King James)||1686||
+495|canciones|Z 482–525|How sweet is the air and refreshing||1687||
+496|canciones|Z 482–525|In all our Cynthia's shining sphere||||
+497|canciones|Z 482–525|In some kind dream||1687||
+498|canciones|Z 482–525|I saw fair Cloris all alone||1687||
+499|canciones|Z 482–525|I spy Celia, Celia eyes me||1687||
+500|canciones|Z 482–525|Julia, your unjust disdain||1687||
+501|canciones|Z 482–525|Let Hector, Achilles and each brave commander||1689||
+502|canciones|Z 482–525|Lost is my quiet forever||1691||
+503|canciones|Z 482–525|Nestor, who did to thrice man's age attain||1689||
+504|canciones|Z 482–525|O dive custos Auriacae domus||1695||
+505|canciones|Z 482–525|Oft am I by the women told||1687||
+506|canciones|Z 482–525|Oh! what a scene does entertain my sight||||
+507|canciones|Z 482–525|Saccharissa's grown old||1686||
+508|canciones|Z 482–525|See where she sits||||
+509|canciones|Z 482–525|Sit down, my dear Sylvia||1685||
+510|canciones|Z 482–525|Soft notes and gently raised||1685||
+511|canciones|Z 482–525|Sylvia, thou brighter eye of night||||
+512|canciones|Z 482–525|Sylvia, 'tis true you're fair||1686||
+513|canciones|Z 482–525|There never was so wretched lover as I||||
+514|canciones|Z 482–525|Though my mistress be fair||1685||
+515|canciones|Z 482–525|Trip it, trip it in a ring||||
+516|canciones|Z 482–525|Underneath this myrtle shade||1692||
+517|canciones|Z 482–525|Were I to choose the greatest bliss||1689||
+518|canciones|Z 482–525|What can we poor females do?||||
+519|canciones|Z 482–525|When gay Philander left the plain||1684||
+520|canciones|Z 482–525|When, lovely Phyllis, thou art kind||1685||
+521|canciones|Z 482–525|When Myra sings||1695||
+522|canciones|Z 482–525|When Teucer from his father fled||1686||
+523|canciones|Z 482–525|While bolts and bars my days control||||
+524|canciones|Z 482–525|While you for me alone had charms||||
+525|canciones|Z 482–525|Why, my Daphne, why complaining?||1691||
+541|canciones|Z 541–547|Hark Damon, hark||||
+542|canciones|Z 541–547|Hark how the wild musicians sing||||
+543|canciones|Z 541–547|How pleasant is this flowery plain||1688||
+544|canciones|Z 541–547|If ever I more riches did desire||||
+545|canciones|Z 541–547|In a deep vision's intellectual scene (The Complaint)||||
+546|canciones|Z 541–547|'Tis wine was made to rule the day||||
+547|canciones|Z 541–547|We reap all the pleasures||||
+570/1|teatro|Abdelazer, or The Moor's Revenge (Z. 570, 1695)|Obertura||1695|Música de escena para la obra de teatro Abdelazer, or The Moor's Revenge|
+570/2|teatro|Abdelazer, or The Moor's Revenge (Z. 570, 1695)|Rondeau||1695|Música de escena para la obra de teatro Abdelazer, or The Moor's Revenge|
+570/3|teatro|Abdelazer, or The Moor's Revenge (Z. 570, 1695)|Aire||1695|Música de escena para la obra de teatro Abdelazer, or The Moor's Revenge|
+570/4|teatro|Abdelazer, or The Moor's Revenge (Z. 570, 1695)|Aire||1695|Música de escena para la obra de teatro Abdelazer, or The Moor's Revenge|
+570/5|teatro|Abdelazer, or The Moor's Revenge (Z. 570, 1695)|Minueto||1695|Música de escena para la obra de teatro Abdelazer, or The Moor's Revenge|
+570/6|teatro|Abdelazer, or The Moor's Revenge (Z. 570, 1695)|Aire||1695|Música de escena para la obra de teatro Abdelazer, or The Moor's Revenge|
+570/7|teatro|Abdelazer, or The Moor's Revenge (Z. 570, 1695)|Giga||1695|Música de escena para la obra de teatro Abdelazer, or The Moor's Revenge|
+570/8|teatro|Abdelazer, or The Moor's Revenge (Z. 570, 1695)|Hornpipe||1695|Música de escena para la obra de teatro Abdelazer, or The Moor's Revenge|
+570/9|teatro|Abdelazer, or The Moor's Revenge (Z. 570, 1695)|Aire||1695|Música de escena para la obra de teatro Abdelazer, or The Moor's Revenge|
+570/10|teatro|Abdelazer, or The Moor's Revenge (Z. 570, 1695)|Canción: "Lucinda is bewitching fair"||1695|Música de escena para la obra de teatro Abdelazer, or The Moor's Revenge|
+571/1|teatro|A Fool's Preferment, or The Three Dukes of Dunstable (Z. 571, 1688)|Canción: "I sigh'd, and I pin'd"||1688|Música de escena para la obra de teatro A Fool's Preferment, or The Three Dukes of Dunstable|
+571/2|teatro|A Fool's Preferment, or The Three Dukes of Dunstable (Z. 571, 1688)|Canción: "There's nothing so fatal as woman"||1688|Música de escena para la obra de teatro A Fool's Preferment, or The Three Dukes of Dunstable|
+571/3|teatro|A Fool's Preferment, or The Three Dukes of Dunstable (Z. 571, 1688)|Canción: "Fled is my love"||1688|Música de escena para la obra de teatro A Fool's Preferment, or The Three Dukes of Dunstable|
+571/4|teatro|A Fool's Preferment, or The Three Dukes of Dunstable (Z. 571, 1688)|Canción: "'Tis death alone"||1688|Música de escena para la obra de teatro A Fool's Preferment, or The Three Dukes of Dunstable|
+571/5|teatro|A Fool's Preferment, or The Three Dukes of Dunstable (Z. 571, 1688)|Canción: "I'll mount to yon blue Coelum"||1688|Música de escena para la obra de teatro A Fool's Preferment, or The Three Dukes of Dunstable|
+571/6|teatro|A Fool's Preferment, or The Three Dukes of Dunstable (Z. 571, 1688)|Canción: "I'll sail upon the Dog-star"||1688|Música de escena para la obra de teatro A Fool's Preferment, or The Three Dukes of Dunstable|
+571/7|teatro|A Fool's Preferment, or The Three Dukes of Dunstable (Z. 571, 1688)|Canción: "Jenny, 'gin you can love"||1688|Música de escena para la obra de teatro A Fool's Preferment, or The Three Dukes of Dunstable|
+571/8|teatro|A Fool's Preferment, or The Three Dukes of Dunstable (Z. 571, 1688)|Canción: "If thou wilt give me back my love"||1688|Música de escena para la obra de teatro A Fool's Preferment, or The Three Dukes of Dunstable|
+572/1|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Obertura||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+572/2|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Zarabanda||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+572/3|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Canción: "Celia, that I once was blest"||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+572/4|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Hornpipe||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+572/5|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Tonada escocesa||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+572/6|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Canción: "For Iris I sigh"||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+572/7|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Aire||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+572/8|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Minueto||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+572/9|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Hornpipe||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+572/11|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Canción: "Fair Iris and her swain"||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+572/12|teatro|Amphitryon, or The Two Sosias (Z. 572, 1690)|Bourrée||1690|Música de escena para la obra de teatro Amphitryon, or The Two Sosias|
+573/1|teatro|Aureng-Zebe, or The Great Mogul (Z. 573, 1692)|Canción: "I see, she flies me"||1692|Música de escena para la obra de teatro Aureng-Zebe, or The Great Mogul|
+574/1|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Obertura||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/2|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Aire||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/3|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Hornpipe||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/4|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Aire||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/5|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Hornpipe||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/6|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Aire||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/7|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Minueto||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/10|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Catch: "Jack, thou'rt a toper"||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/11|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Preludio y canción: "Hear us great Rugwith"||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/12|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Canción: "Hear, ye Gods of Britain"||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/13|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Canción: "Sing, sing, ye Druids"||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/14|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Canción: "Divine Andate, president of war"||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/15|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Sinfonía y canción: "To arms"||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/16|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Preludio y canción: "Britons, strike home!"||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+574/17|teatro|Bonduca, or The British Heroine (Z. 574, 1695)|Preludio y canción: "O lead me to some peaceful gloom"||1695|Música de escena para la obra de teatro Bonduca, or The British Heroine|
+575/1|teatro|Circe (Z. 575, 1690)|Preludio y canción: "We must assemble by a sacrifice"||1690|Música de escena para la obra de teatro Circe|
+575/2|teatro|Circe (Z. 575, 1690)|Canción: "Their necessary aid you use"||1690|Música de escena para la obra de teatro Circe|
+575/3|teatro|Circe (Z. 575, 1690)|Canción: "Come every demon"||1690|Música de escena para la obra de teatro Circe|
+575/4|teatro|Circe (Z. 575, 1690)|Canción: "Lovers, who to their first embraces go"||1690|Música de escena para la obra de teatro Circe|
+575/5|teatro|Circe (Z. 575, 1690)|Magician's danza||1690|Música de escena para la obra de teatro Circe|
+575/6|teatro|Circe (Z. 575, 1690)|Canción: "Pluto arise!"||1690|Música de escena para la obra de teatro Circe|
+576/1|teatro|Cleomenes, the Spartan Hero (Z. 576, 1692)|Canción: "No, no, poor suff'ring heart"||1692|Música de escena para la obra de teatro Cleomenes, the Spartan Hero|
+577/1|teatro|Distressed Innocence, or The Princess of Persia (Z. 577, 1694)|Obertura||1694|Música de escena para la obra de teatro Distressed Innocence, or The Princess of Persia|
+577/2|teatro|Distressed Innocence, or The Princess of Persia (Z. 577, 1694)|Aire||1694|Música de escena para la obra de teatro Distressed Innocence, or The Princess of Persia|
+577/3|teatro|Distressed Innocence, or The Princess of Persia (Z. 577, 1694)|Aire lento||1694|Música de escena para la obra de teatro Distressed Innocence, or The Princess of Persia|
+577/4|teatro|Distressed Innocence, or The Princess of Persia (Z. 577, 1694)|Aire||1694|Música de escena para la obra de teatro Distressed Innocence, or The Princess of Persia|
+577/5|teatro|Distressed Innocence, or The Princess of Persia (Z. 577, 1694)|Hornpipe||1694|Música de escena para la obra de teatro Distressed Innocence, or The Princess of Persia|
+578/1|teatro|The Comical History of Don Quixote (Z. 578, 1694–95)|Canción: "Sing all ye Muses"||1694–95|Música de escena para la obra de teatro The Comical History of Don Quixote|
+578/2|teatro|The Comical History of Don Quixote (Z. 578, 1694–95)|Canción: "When the world first knew creation"||1694–95|Música de escena para la obra de teatro The Comical History of Don Quixote|
+578/3|teatro|The Comical History of Don Quixote (Z. 578, 1694–95)|Canción: "Let the dreadful engines"||1694–95|Música de escena para la obra de teatro The Comical History of Don Quixote|
+578/4|teatro|The Comical History of Don Quixote (Z. 578, 1694–95)|Preludio||1694–95|Música de escena para la obra de teatro The Comical History of Don Quixote|
+578/5|teatro|The Comical History of Don Quixote (Z. 578, 1694–95)|Canción: "With this sacred charming wand"||1694–95|Música de escena para la obra de teatro The Comical History of Don Quixote|
+578/6|teatro|The Comical History of Don Quixote (Z. 578, 1694–95)|Canción: "Since times are so bad"||1694–95|Música de escena para la obra de teatro The Comical History of Don Quixote|
+578/7|teatro|The Comical History of Don Quixote (Z. 578, 1694–95)|Preludio y canción: "Genius of England"||1694–95|Música de escena para la obra de teatro The Comical History of Don Quixote|
+578/8|teatro|The Comical History of Don Quixote (Z. 578, 1694–95)|Canción: "Lads and Lasses, blith and gay"||1694–95|Música de escena para la obra de teatro The Comical History of Don Quixote|
+578/9|teatro|The Comical History of Don Quixote (Z. 578, 1694–95)|Canción: "From rosie bow'rs"||1694–95|Música de escena para la obra de teatro The Comical History of Don Quixote|
+579/1|teatro|Epsom Wells (Z. 579, 1693)|Canción: "Leave these useless arts"||1693|Música de escena para la obra de teatro Epsom Wells|
+580/1|teatro|Henry the Second, King of England (Z. 580, 1692)|Canción: "In vain, 'gainst Love, in vain I strove"||1692|Música de escena para la obra de teatro Henry the Second, King of England|
+581/1|teatro|The History of King Richard the Second, or The Sicilian Usurper (Z. 581, 1681)|Canción: "Retir'd from any mortal's sight"||1681|Música de escena para la obra de teatro The History of King Richard the Second, or The Sicilian Usurper|
+582/1|teatro|Love Triumphant, or Nature Will Prevail (Z. 582, 1693)|Canción: "How happy's the husband"||1693|Música de escena para la obra de teatro Love Triumphant, or Nature Will Prevail|
+583/1|teatro|Oedipus (Z. 583, 1692)|Preludio y canción: "Hear, ye sullen powers below"||1692|Música de escena para la obra de teatro Oedipus|
+583/2|teatro|Oedipus (Z. 583, 1692)|Canción: "Music for a while"||1692|Música de escena para la obra de teatro Oedipus|
+583/3|teatro|Oedipus (Z. 583, 1692)|Canción: "Come away, do not stay"||1692|Música de escena para la obra de teatro Oedipus|
+583/4|teatro|Oedipus (Z. 583, 1692)|Canción: "Laius! Hear, hear"||1692|Música de escena para la obra de teatro Oedipus|
+584/1|teatro|Oroonoko (Z. 584, 1695)|Canción: "Celemene, pray tell me"||1695|Música de escena para la obra de teatro Oroonoko|
+585/1|teatro|Pausanias, the Betrayer of his Country (Z. 585, 1695)|Canción: "Sweeter than roses"||1695|Música de escena para la obra de teatro Pausanias, the Betrayer of his Country|
+585/2|teatro|Pausanias, the Betrayer of his Country (Z. 585, 1695)|Canción: "My dearest, my fairest"||1695|Música de escena para la obra de teatro Pausanias, the Betrayer of his Country|
+586/1|teatro|Regulus, or The Faction of Carthage (Z. 586, 1692)|Canción: "Ah me! to many deaths"||1692|Música de escena para la obra de teatro Regulus, or The Faction of Carthage|
+587/1|teatro|Rule a Wife and Have a Wife (Z. 587, 1693)|Canción: "There's not a swain"||1693|Música de escena para la obra de teatro Rule a Wife and Have a Wife|
+588/1|teatro|Sir Anthony Love, or The Rambling Lady (Z. 588, 1692)|Obertura||1692|Música de escena para la obra de teatro Sir Anthony Love, or The Rambling Lady|
+588/2|teatro|Sir Anthony Love, or The Rambling Lady (Z. 588, 1692)|Preludio y canción: "Pursuing Beauty"||1692|Música de escena para la obra de teatro Sir Anthony Love, or The Rambling Lady|
+588/3|teatro|Sir Anthony Love, or The Rambling Lady (Z. 588, 1692)|Canción: "No more, Sir, no more"||1692|Música de escena para la obra de teatro Sir Anthony Love, or The Rambling Lady|
+588/4|teatro|Sir Anthony Love, or The Rambling Lady (Z. 588, 1692)|Canción: "In vain Clemene"||1692|Música de escena para la obra de teatro Sir Anthony Love, or The Rambling Lady|
+588/5|teatro|Sir Anthony Love, or The Rambling Lady (Z. 588, 1692)|Bajo obstinado||1692|Música de escena para la obra de teatro Sir Anthony Love, or The Rambling Lady|
+589/1|teatro|Sir Barnaby Whigg, or No Wit Like a Woman's (Z. 589, 1681)|Canción: "Blow, blow, Boreas, blow"||1681|Música de escena para la obra de teatro Sir Barnaby Whigg, or No Wit Like a Woman's|
+590/1|teatro|Sophonisba, or Hannibal's Overthrow (Z. 590, 1685)|Canción: "Beneath the poplar's shadow"||1685|Música de escena para la obra de teatro Sophonisba, or Hannibal's Overthrow|
+591/1|teatro|The Canterbury Guests, or A Bargain Broken (Z. 591, 1694)|Canción: "Good neighbour why?"||1694|Música de escena para la obra de teatro The Canterbury Guests, or A Bargain Broken|
+592/1|teatro|The Double Dealer (Z. 592, 1693)|Obertura||1693|Música de escena para la obra de teatro The Double Dealer|
+592/2|teatro|The Double Dealer (Z. 592, 1693)|Hornpipe||1693|Música de escena para la obra de teatro The Double Dealer|
+592/3|teatro|The Double Dealer (Z. 592, 1693)|Minueto||1693|Música de escena para la obra de teatro The Double Dealer|
+592/4|teatro|The Double Dealer (Z. 592, 1693)|Aire||1693|Música de escena para la obra de teatro The Double Dealer|
+592/5|teatro|The Double Dealer (Z. 592, 1693)|Hornpipe||1693|Música de escena para la obra de teatro The Double Dealer|
+592/6|teatro|The Double Dealer (Z. 592, 1693)|Minueto||1693|Música de escena para la obra de teatro The Double Dealer|
+592/7|teatro|The Double Dealer (Z. 592, 1693)|Minueto||1693|Música de escena para la obra de teatro The Double Dealer|
+592/8|teatro|The Double Dealer (Z. 592, 1693)|Aire||1693|Música de escena para la obra de teatro The Double Dealer|
+592/9|teatro|The Double Dealer (Z. 592, 1693)|Aire||1693|Música de escena para la obra de teatro The Double Dealer|
+592/10|teatro|The Double Dealer (Z. 592, 1693)|Canción: "Cynthia frowns"||1693|Música de escena para la obra de teatro The Double Dealer|
+594/1|teatro|The English Lawyer (Z. 594, 1685)|Catch: "My wife has a tongue"||1685|Música de escena para la obra de teatro The English Lawyer|
+595/1|teatro|The Fatal Marriage, or The Innocent Adultery (Z. 595, 1694)|Canción: "The danger is over"||1694|Música de escena para la obra de teatro The Fatal Marriage, or The Innocent Adultery|
+595/2|teatro|The Fatal Marriage, or The Innocent Adultery (Z. 595, 1694)|Canción: "I sigh'd and owned my love"||1694|Música de escena para la obra de teatro The Fatal Marriage, or The Innocent Adultery|
+596/1|teatro|The Female Virtuosos (Z. 596, 1693)|Canción: "Love, thou art best"||1693|Música de escena para la obra de teatro The Female Virtuosos|
+597/1|teatro|The Gordian Knot Unty'd (Z. 597, 1691)|Obertura||1691|Música de escena para la obra de teatro The Gordian Knot Unty'd|
+597/2|teatro|The Gordian Knot Unty'd (Z. 597, 1691)|Aire||1691|Música de escena para la obra de teatro The Gordian Knot Unty'd|
+597/3|teatro|The Gordian Knot Unty'd (Z. 597, 1691)|Rondeau minueto||1691|Música de escena para la obra de teatro The Gordian Knot Unty'd|
+597/4|teatro|The Gordian Knot Unty'd (Z. 597, 1691)|Aire||1691|Música de escena para la obra de teatro The Gordian Knot Unty'd|
+597/5|teatro|The Gordian Knot Unty'd (Z. 597, 1691)|Giga||1691|Música de escena para la obra de teatro The Gordian Knot Unty'd|
+597/6|teatro|The Gordian Knot Unty'd (Z. 597, 1691)|Chacona||1691|Música de escena para la obra de teatro The Gordian Knot Unty'd|
+597/7|teatro|The Gordian Knot Unty'd (Z. 597, 1691)|Aire||1691|Música de escena para la obra de teatro The Gordian Knot Unty'd|
+597/8|teatro|The Gordian Knot Unty'd (Z. 597, 1691)|Minueto||1691|Música de escena para la obra de teatro The Gordian Knot Unty'd|
+598/1|teatro|The Indian Emperor, or The Conquest of Mexico (Z. 598, 1691)|Canción: "I look'd and saw within"||1691|Música de escena para la obra de teatro The Indian Emperor, or The Conquest of Mexico|
+599/1|teatro|The Knight of Malta (Z. 599, 1691)|Catch: "At the close of the ev'ning"||1691|Música de escena para la obra de teatro The Knight of Malta|
+600/1|teatro|The Libertine, or The Libertine Destroyed (Z. 600, 1692)|Canción: "Nymphs and Shepherds"||1692|Música de escena para la obra de teatro The Libertine, or The Libertine Destroyed|
+600/2|teatro|The Libertine, or The Libertine Destroyed (Z. 600, 1692)|Preludio y canción: "Prepare, prepare, new guests draw near"||1692|Música de escena para la obra de teatro The Libertine, or The Libertine Destroyed|
+600/3|teatro|The Libertine, or The Libertine Destroyed (Z. 600, 1692)|Preludio y canción: "To arms, heroic prince"||1692|Música de escena para la obra de teatro The Libertine, or The Libertine Destroyed|
+601/1|teatro|The Maid's Last Prayer, or Any Rather Than Fail (Z. 601, 1693)|Canción: "Though you make no return"||1693|Música de escena para la obra de teatro The Maid's Last Prayer, or Any Rather Than Fail|
+601/2|teatro|The Maid's Last Prayer, or Any Rather Than Fail (Z. 601, 1693)|Canción: "No, resistance is but vain"||1693|Música de escena para la obra de teatro The Maid's Last Prayer, or Any Rather Than Fail|
+601/3|teatro|The Maid's Last Prayer, or Any Rather Than Fail (Z. 601, 1693)|Canción: "Tell me no more"||1693|Música de escena para la obra de teatro The Maid's Last Prayer, or Any Rather Than Fail|
+602/1|teatro|The Marriage-hater Match'd (Z. 602, 1693)|Canción: "As soon as the chaos"||1693|Música de escena para la obra de teatro The Marriage-hater Match'd|
+602/2|teatro|The Marriage-hater Match'd (Z. 602, 1693)|Canción: "How vile are the sordid intrigues"||1693|Música de escena para la obra de teatro The Marriage-hater Match'd|
+603/1|teatro|The Married Beau, or The Curious Impertinent (Z. 603, 1694)|Obertura||1694|Música de escena para la obra de teatro The Married Beau, or The Curious Impertinent|
+603/2|teatro|The Married Beau, or The Curious Impertinent (Z. 603, 1694)|Aire lento||1694|Música de escena para la obra de teatro The Married Beau, or The Curious Impertinent|
+603/3|teatro|The Married Beau, or The Curious Impertinent (Z. 603, 1694)|Hornpipe||1694|Música de escena para la obra de teatro The Married Beau, or The Curious Impertinent|
+603/4|teatro|The Married Beau, or The Curious Impertinent (Z. 603, 1694)|Aire||1694|Música de escena para la obra de teatro The Married Beau, or The Curious Impertinent|
+603/5|teatro|The Married Beau, or The Curious Impertinent (Z. 603, 1694)|Hornpipe||1694|Música de escena para la obra de teatro The Married Beau, or The Curious Impertinent|
+603/6|teatro|The Married Beau, or The Curious Impertinent (Z. 603, 1694)|Giga||1694|Música de escena para la obra de teatro The Married Beau, or The Curious Impertinent|
+603/7|teatro|The Married Beau, or The Curious Impertinent (Z. 603, 1694)|Aire de trompeta||1694|Música de escena para la obra de teatro The Married Beau, or The Curious Impertinent|
+603/8|teatro|The Married Beau, or The Curious Impertinent (Z. 603, 1694)|Marcha||1694|Música de escena para la obra de teatro The Married Beau, or The Curious Impertinent|
+603/9|teatro|The Married Beau, or The Curious Impertinent (Z. 603, 1694)|Hornpipe sobre un bajo obstinado||1694|Música de escena para la obra de teatro The Married Beau, or The Curious Impertinent|
+603/10|teatro|The Married Beau, or The Curious Impertinent (Z. 603, 1694)|Canción: "See! where repenting Celia lyes"||1694|Música de escena para la obra de teatro The Married Beau, or The Curious Impertinent|
+604/1|teatro|The Massacre of Paris (Z. 604, 1693)|Canción: "Thy genius, lo"||1693|Música de escena para la obra de teatro The Massacre of Paris|
+605/1|teatro|The Mock Marriage (Z. 605, 1695)|Canción: "Oh! how you protest"||1695|Música de escena para la obra de teatro The Mock Marriage|
+605/2|teatro|The Mock Marriage (Z. 605, 1695)|Canción: "'Twas within a furlong"||1695|Música de escena para la obra de teatro The Mock Marriage|
+605/3|teatro|The Mock Marriage (Z. 605, 1695)|Canción: "Man is for the woman made"||1695|Música de escena para la obra de teatro The Mock Marriage|
+606/1|teatro|Theodosius, or The Force of Love (Z. 606, 1680)|Canción: "Prepare, prepare, the rites begin"||1680|Música de escena para la obra de teatro Theodosius, or The Force of Love|
+606/2|teatro|Theodosius, or The Force of Love (Z. 606, 1680)|Canción: "Can'st thou, Marina"||1680|Música de escena para la obra de teatro Theodosius, or The Force of Love|
+606/3|teatro|Theodosius, or The Force of Love (Z. 606, 1680)|Canción: "The gate to bliss"||1680|Música de escena para la obra de teatro Theodosius, or The Force of Love|
+606/4|teatro|Theodosius, or The Force of Love (Z. 606, 1680)|Preludio y canción: "Hark! Hark! behold the heav'nly choir"||1680|Música de escena para la obra de teatro Theodosius, or The Force of Love|
+606/5|teatro|Theodosius, or The Force of Love (Z. 606, 1680)|Canción: "Now the fight's done"||1680|Música de escena para la obra de teatro Theodosius, or The Force of Love|
+606/6|teatro|Theodosius, or The Force of Love (Z. 606, 1680)|Canción: "Sad as death at dead of night"||1680|Música de escena para la obra de teatro Theodosius, or The Force of Love|
+606/7|teatro|Theodosius, or The Force of Love (Z. 606, 1680)|Canción: "Dream no more of pleasures past"||1680|Música de escena para la obra de teatro Theodosius, or The Force of Love|
+606/8|teatro|Theodosius, or The Force of Love (Z. 606, 1680)|Canción: "Hail to the myrtle shade"||1680|Música de escena para la obra de teatro Theodosius, or The Force of Love|
+606/9|teatro|Theodosius, or The Force of Love (Z. 606, 1680)|Canción: "Ah cruel, bloody fate"||1680|Música de escena para la obra de teatro Theodosius, or The Force of Love|
+607/1|teatro|The Old Bachelor (Z. 607, 1691)|Obertura||1691|Música de escena para la obra de teatro The Old Bachelor|
+607/2|teatro|The Old Bachelor (Z. 607, 1691)|Hornpipe||1691|Música de escena para la obra de teatro The Old Bachelor|
+607/3|teatro|The Old Bachelor (Z. 607, 1691)|Aire lento||1691|Música de escena para la obra de teatro The Old Bachelor|
+607/4|teatro|The Old Bachelor (Z. 607, 1691)|Hornpipe||1691|Música de escena para la obra de teatro The Old Bachelor|
+607/5|teatro|The Old Bachelor (Z. 607, 1691)|Rondeau||1691|Música de escena para la obra de teatro The Old Bachelor|
+607/6|teatro|The Old Bachelor (Z. 607, 1691)|Minueto||1691|Música de escena para la obra de teatro The Old Bachelor|
+607/7|teatro|The Old Bachelor (Z. 607, 1691)|Bourrée||1691|Música de escena para la obra de teatro The Old Bachelor|
+607/8|teatro|The Old Bachelor (Z. 607, 1691)|Marcha||1691|Música de escena para la obra de teatro The Old Bachelor|
+607/9|teatro|The Old Bachelor (Z. 607, 1691)|Giga||1691|Música de escena para la obra de teatro The Old Bachelor|
+607/10|teatro|The Old Bachelor (Z. 607, 1691)|Canción: "Thus to a ripe, consenting maid"||1691|Música de escena para la obra de teatro The Old Bachelor|
+607/11|teatro|The Old Bachelor (Z. 607, 1691)|Canción: "As Amoret and Thyrsis lay"||1691|Música de escena para la obra de teatro The Old Bachelor|
+608/1|teatro|The Richmond Heiress, or A Woman Once in the Right (Z. 608, 1691)|Canción: "Behold the man"||1691|Música de escena para la obra de teatro The Richmond Heiress, or A Woman Once in the Right|
+609/1|teatro|The Rival Sisters, or The Violence of Love (Z. 609, 1695)|Obertura||1695|Música de escena para la obra de teatro The Rival Sisters, or The Violence of Love|
+609/10|teatro|The Rival Sisters, or The Violence of Love (Z. 609, 1695)|Canción: "Celia has a thousand charms"||1695|Música de escena para la obra de teatro The Rival Sisters, or The Violence of Love|
+609/11|teatro|The Rival Sisters, or The Violence of Love (Z. 609, 1695)|Canción: "Take not a woman's anger ill"||1695|Música de escena para la obra de teatro The Rival Sisters, or The Violence of Love|
+609/12|teatro|The Rival Sisters, or The Violence of Love (Z. 609, 1695)|Canción: "How happy, how happy is she"||1695|Música de escena para la obra de teatro The Rival Sisters, or The Violence of Love|
+610/1|teatro|The Spanish Friar, or The Double Discovery (Z. 610, 1694–95)|Canción: "Whilst I with grief"||1694–95|Música de escena para la obra de teatro The Spanish Friar, or The Double Discovery|
+611/1|teatro|The Virtuous Wife, or Good Luck at Last (Z. 611, 1694)|Obertura||1694|Música de escena para la obra de teatro The Virtuous Wife, or Good Luck at Last|
+611/2|teatro|The Virtuous Wife, or Good Luck at Last (Z. 611, 1694)|Tonada||1694|Música de escena para la obra de teatro The Virtuous Wife, or Good Luck at Last|
+611/3|teatro|The Virtuous Wife, or Good Luck at Last (Z. 611, 1694)|Aire lento||1694|Música de escena para la obra de teatro The Virtuous Wife, or Good Luck at Last|
+611/4|teatro|The Virtuous Wife, or Good Luck at Last (Z. 611, 1694)|Aire||1694|Música de escena para la obra de teatro The Virtuous Wife, or Good Luck at Last|
+611/5|teatro|The Virtuous Wife, or Good Luck at Last (Z. 611, 1694)|Preludio||1694|Música de escena para la obra de teatro The Virtuous Wife, or Good Luck at Last|
+611/6|teatro|The Virtuous Wife, or Good Luck at Last (Z. 611, 1694)|Hornpipe||1694|Música de escena para la obra de teatro The Virtuous Wife, or Good Luck at Last|
+611/7|teatro|The Virtuous Wife, or Good Luck at Last (Z. 611, 1694)|Minueto||1694|Música de escena para la obra de teatro The Virtuous Wife, or Good Luck at Last|
+611/8|teatro|The Virtuous Wife, or Good Luck at Last (Z. 611, 1694)|Minueto||1694|Música de escena para la obra de teatro The Virtuous Wife, or Good Luck at Last|
+612/1|teatro|The Wives' Excuse, or Cuckolds Make Themselves (Z. 612, 1691)|Canción: "Ingrateful love!"||1691|Música de escena para la obra de teatro The Wives' Excuse, or Cuckolds Make Themselves|
+612/2|teatro|The Wives' Excuse, or Cuckolds Make Themselves (Z. 612, 1691)|Canción: "Hang this whining way of wooing"||1691|Música de escena para la obra de teatro The Wives' Excuse, or Cuckolds Make Themselves|
+612/3|teatro|The Wives' Excuse, or Cuckolds Make Themselves (Z. 612, 1691)|Canción: "Say, cruel Amoret"||1691|Música de escena para la obra de teatro The Wives' Excuse, or Cuckolds Make Themselves|
+612/4|teatro|The Wives' Excuse, or Cuckolds Make Themselves (Z. 612, 1691)|Canción: "Corinna, I excuse thy face"||1691|Música de escena para la obra de teatro The Wives' Excuse, or Cuckolds Make Themselves|
+613/1|teatro|Tyrannic Love, or The Royal Martyr (Z. 613, 1694)|Canción: "Hark! my Damilcar!"||1694|Música de escena para la obra de teatro Tyrannic Love, or The Royal Martyr|
+613/2|teatro|Tyrannic Love, or The Royal Martyr (Z. 613, 1694)|Canción: "Ah! how sweet it is to love"||1694|Música de escena para la obra de teatro Tyrannic Love, or The Royal Martyr|
+626/1|operas|Dido and Aeneas (Z. 626, hacia 1688)|Obertura||hacia 1688|Ópera Dido and Aeneas|
+626/2a|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria: "Shake the cloud from off your brow"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/2b|operas|Dido and Aeneas (Z. 626, hacia 1688)|Coro: "Banish sorrow, banish care"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/3|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria: "Ah! Belinda, I am prest with torment"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/4|operas|Dido and Aeneas (Z. 626, hacia 1688)|Dúo: "Grief increases by concealing"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/5|operas|Dido and Aeneas (Z. 626, hacia 1688)|Coro: "When monarchs unite"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/6|operas|Dido and Aeneas (Z. 626, hacia 1688)|Trío: "Whence could so much virtue spring?"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/7|operas|Dido and Aeneas (Z. 626, hacia 1688)|Dúo y coro: "Fear no danger"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/8|operas|Dido and Aeneas (Z. 626, hacia 1688)|Trío: "See, your royal guest appears"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/9|operas|Dido and Aeneas (Z. 626, hacia 1688)|Coro: "Cupid only throws the dart"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/10|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria: "If not for mine"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/11|operas|Dido and Aeneas (Z. 626, hacia 1688)|Preludio y aria: "Pursue thy conquest, love"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/12|operas|Dido and Aeneas (Z. 626, hacia 1688)|Coro: "To the hills and the vales"||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/13|operas|Dido and Aeneas (Z. 626, hacia 1688)|Danza, The triumphing dance||hacia 1688|Ópera Dido and Aeneas, acto I|
+626/14|operas|Dido and Aeneas (Z. 626, hacia 1688)|Preludio y aria: "Wayward sisters"||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/15|operas|Dido and Aeneas (Z. 626, hacia 1688)|Coro: "Harm's our delight"||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/16|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria: "The queen of Carthage, whom we hate"||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/17-20|operas|Dido and Aeneas (Z. 626, hacia 1688)|Coro: "Ho ho ho!"||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/21|operas|Dido and Aeneas (Z. 626, hacia 1688)|Coro: "In our deep vaulted cell"||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/22|operas|Dido and Aeneas (Z. 626, hacia 1688)|Eco dance of the furies||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/23|operas|Dido and Aeneas (Z. 626, hacia 1688)|Ritornello||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/24a-b|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria y coro: "Thanks to these lonesome vales"||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/24c|operas|Dido and Aeneas (Z. 626, hacia 1688)|Danza, Gittar ground||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/25a|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria: "Oft she visits this lone mountain"||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/25b|operas|Dido and Aeneas (Z. 626, hacia 1688)|Ritornello, A Danza to entertain Aeneas by Dido's Women||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/26|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria: "Behold, upon my bended spear"||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/27|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria y coro: "Haste, haste to town"||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/28|operas|Dido and Aeneas (Z. 626, hacia 1688)|Dúo: "Stay, Prince"||hacia 1688|Ópera Dido and Aeneas, acto II|
+626/29|operas|Dido and Aeneas (Z. 626, hacia 1688)|Preludio y aria: "Come away, fellow sailors"||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/30|operas|Dido and Aeneas (Z. 626, hacia 1688)|Danza, The sailor's dance||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/31|operas|Dido and Aeneas (Z. 626, hacia 1688)|Trío: "See the flags and the streamers curling"||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/32|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria: "Our next motion"||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/33|operas|Dido and Aeneas (Z. 626, hacia 1688)|Coro: "Destruction's our delight"||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/34|operas|Dido and Aeneas (Z. 626, hacia 1688)|Danza, The witches' dance||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/35a|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria: "Your counsel all is urg'd in vain"||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/35b|operas|Dido and Aeneas (Z. 626, hacia 1688)|Trío: "See, madam, where the Prince appears"||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/36|operas|Dido and Aeneas (Z. 626, hacia 1688)|Coro: "Great minds against themselves conspire"||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/37|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria: "Thy hand, Belinda, darkness shades me"||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/38|operas|Dido and Aeneas (Z. 626, hacia 1688)|Aria: "When I am laid in earth" (Lamento de Dido)||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/39|operas|Dido and Aeneas (Z. 626, hacia 1688)|Coro: "With drooping wings"||hacia 1688|Ópera Dido and Aeneas, acto III|
+626/40|operas|Dido and Aeneas (Z. 626, hacia 1688)|Epílogo: "All that we know the angels do above"||hacia 1688|Ópera Dido and Aeneas, acto III|
+627/1|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Primera música||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/2|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Segunda música||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/3|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Obertura||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/4|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Música del acto 1 (hornpipe)||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/5|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Preludio, Aria y Coro: "Great Diocles the boar has killed"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/6|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Preludio y aria: "Charon, the peaceful shade invites"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/7|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Sinfonía||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/8|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Dúo y coro: "Let all mankind the pleasures share"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/9|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Preludio, Aria y Coro: "Let the soldiers rejoice"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/10|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Ritornello||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/11|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Trío y coro: "To Mars let 'em raise"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/12|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Ritornello||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/13a|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Preludio, A Sinfonía of flutes in the air||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/13b-c|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Aria y coro: "Since the toils and hazards of war"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/13d|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Aria: "With dances and songs"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/13e|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Cuarteto y coro: "Let the priests with processions"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/14|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Danza of the furies||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/15|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Música del acto 2||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/16|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Chacona (dos en uno sobre un bajo obstinado)||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/16a|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Aria: "When first I saw"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/17|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Danza, The Chair Danza||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/18|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Preludio y aria: "What shall I do"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/19|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Música del acto 3||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/20|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Danza, Butterfly Danza||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/21|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Tonada de trompeta||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/22-23|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Aria y coro: "Sound Fame"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/24|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Música del acto 4||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/25|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Danza, Country Danza||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/26|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Preludio y mascarada: "Call the Nymphs and the fauns"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/27|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Dúo: "Come, come away"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/28|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Preludio y coro: "Behold, O mightiest of gods"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/29|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Paspe||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/30|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Dúo: "O, the sweet delights of love"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/31|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Aria y coro: "Let monarchs fight"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/31a|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Aria: "Since from my dear Astrea's sight"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/32a|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Preludio||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/32b|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Dúo: "Make room for the great god of wine"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/32c|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Coro: "I'm here with my jolly crew"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/32d|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Danza, Danza of the Bacchanals||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/33|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Aria: "Still I'm wishing"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/34|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Canarios||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/35|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Dúo: "Tell me why my charming fair"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/36|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Danza||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/37|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Aria y coro: "All our days"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/37a|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Aria: "Let us dance"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/38|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Trío: "Triumph, victorious love"||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+627/39|operas|Dioclesian (The Prophetess, or The History of Dioclesian) (Z. 627, 1690)|Coro||1690|Semiópera Dioclesian (The Prophetess, or The History of Dioclesian)|
+628/1|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Primera música||1691|Semiópera King Arthur, or The British Worthy|
+628/2|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Segunda música||1691|Semiópera King Arthur, or The British Worthy|
+628/3|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aire||1691|Semiópera King Arthur, or The British Worthy|
+628/4|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Obertura||1691|Semiópera King Arthur, or The British Worthy|
+628/5|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Preludio y aria: "Woden, first to thee"||1691|Semiópera King Arthur, or The British Worthy|
+628/6|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria: "The white horse"||1691|Semiópera King Arthur, or The British Worthy|
+628/7-8|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Preludio, Aria y Coro: "Brave Souls"||1691|Semiópera King Arthur, or The British Worthy|
+628/9|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria: "I call ye all to Woden's hall"||1691|Semiópera King Arthur, or The British Worthy|
+628/10|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Sinfonía, Aria y Coro: "Come if you dare"||1691|Semiópera King Arthur, or The British Worthy|
+628/11|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Música del acto 1||1691|Semiópera King Arthur, or The British Worthy|
+628/12|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Preludio y aria: "Hither this way bend"||1691|Semiópera King Arthur, or The British Worthy|
+628/13|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria: "Let not a moon-born Elf"||1691|Semiópera King Arthur, or The British Worthy|
+628/14|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Diálogo y coro: "Come follow me"||1691|Semiópera King Arthur, or The British Worthy|
+628/15|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Danza, Aria y Coro: "How blest are Shepherds"||1691|Semiópera King Arthur, or The British Worthy|
+628/16|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Sinfonía y dúo: "Shepherd, leave decoying"||1691|Semiópera King Arthur, or The British Worthy|
+628/17|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Coro y hornpipe: "Come Shepherds"||1691|Semiópera King Arthur, or The British Worthy|
+628/18|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Música del acto 2||1691|Semiópera King Arthur, or The British Worthy|
+628/19|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Preludio y aria: "What ho"||1691|Semiópera King Arthur, or The British Worthy|
+628/20|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Preludio y aria: "What power art thou" (Escena del frío)||1691|Semiópera King Arthur, or The British Worthy|
+628/21|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria: "Thou doting fool forbear"||1691|Semiópera King Arthur, or The British Worthy|
+628/22|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria: "Great love"||1691|Semiópera King Arthur, or The British Worthy|
+628/23|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria: "No part"||1691|Semiópera King Arthur, or The British Worthy|
+628/24|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Preludio, Coro y Danza: "See, see"||1691|Semiópera King Arthur, or The British Worthy|
+628/25|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria y coro: "'Tis I, that have warm'd ye"||1691|Semiópera King Arthur, or The British Worthy|
+628/26|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Preludio y dúo: "Sound a Parley"||1691|Semiópera King Arthur, or The British Worthy|
+628/28|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Música del acto 3 (aire)||1691|Semiópera King Arthur, or The British Worthy|
+628/29|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Dúo: "Two Daughters"||1691|Semiópera King Arthur, or The British Worthy|
+628/30a|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Passacaglia||1691|Semiópera King Arthur, or The British Worthy|
+628/30b-d|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria y coro: "How happy the Lover"||1691|Semiópera King Arthur, or The British Worthy|
+628/30e-i|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Diálogo y coro: "No, no joy"||1691|Semiópera King Arthur, or The British Worthy|
+628/31|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Música del acto 4||1691|Semiópera King Arthur, or The British Worthy|
+628/32a|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Preludio (tonada de trompeta)||1691|Semiópera King Arthur, or The British Worthy|
+628/32b-c|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria: "Ye Blust'ring Brethren"||1691|Semiópera King Arthur, or The British Worthy|
+628/33|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Sinfonía||1691|Semiópera King Arthur, or The British Worthy|
+628/34|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Dúo y coro: "Round thy coasts"||1691|Semiópera King Arthur, or The British Worthy|
+628/35a|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria: "You say 'tis love"||1691|Semiópera King Arthur, or The British Worthy|
+628/35b-c|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria y coro: "'Tis not my passion"||1691|Semiópera King Arthur, or The British Worthy|
+628/35d-e|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria y coro: "But one soft moment"||1691|Semiópera King Arthur, or The British Worthy|
+628/36|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Dúo: "For folded flocks"||1691|Semiópera King Arthur, or The British Worthy|
+628/37|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria y coro: "Your hay is mown"||1691|Semiópera King Arthur, or The British Worthy|
+628/38|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Aria: "Fairest Isle"||1691|Semiópera King Arthur, or The British Worthy|
+628/39|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Coro: "St George"||1691|Semiópera King Arthur, or The British Worthy|
+628/40|operas|King Arthur, or The British Worthy (Z. 628, 1691)|Música del acto 5 (chacona)||1691|Semiópera King Arthur, or The British Worthy|
+629/1|operas|The Fairy-Queen (Z. 629, 1692)|Primera música (preludio y hornpipe)||1692|Semiópera The Fairy-Queen|
+629/2|operas|The Fairy-Queen (Z. 629, 1692)|Segunda música (aire y rondeau)||1692|Semiópera The Fairy-Queen|
+629/3|operas|The Fairy-Queen (Z. 629, 1692)|Obertura||1692|Semiópera The Fairy-Queen|
+629/4|operas|The Fairy-Queen (Z. 629, 1692)|Preludio y aria: "Come, come, come, let us leave the town"||1692|Semiópera The Fairy-Queen|
+629/5|operas|The Fairy-Queen (Z. 629, 1692)|Preludio, Aria y Coro: "Fill up the bowl!"||1692|Semiópera The Fairy-Queen|
+629/6|operas|The Fairy-Queen (Z. 629, 1692)|Música del acto 1 (giga)||1692|Semiópera The Fairy-Queen|
+629/7|operas|The Fairy-Queen (Z. 629, 1692)|Preludio y aria: "Come all ye songsters of the sky"||1692|Semiópera The Fairy-Queen|
+629/8a|operas|The Fairy-Queen (Z. 629, 1692)|Preludio||1692|Semiópera The Fairy-Queen|
+629/8b|operas|The Fairy-Queen (Z. 629, 1692)|Trío: "May the god of wit inspire"||1692|Semiópera The Fairy-Queen|
+629/8c|operas|The Fairy-Queen (Z. 629, 1692)|Eco||1692|Semiópera The Fairy-Queen|
+629/9|operas|The Fairy-Queen (Z. 629, 1692)|Coro: "Now join your warbling voices all"||1692|Semiópera The Fairy-Queen|
+629/10a-b|operas|The Fairy-Queen (Z. 629, 1692)|Aria y coro: "Sing while we trip it on the green"||1692|Semiópera The Fairy-Queen|
+629/10c|operas|The Fairy-Queen (Z. 629, 1692)|A dance of the fairies||1692|Semiópera The Fairy-Queen|
+629/11|operas|The Fairy-Queen (Z. 629, 1692)|Preludio y aria: "See, even Night herself is here"||1692|Semiópera The Fairy-Queen|
+629/12|operas|The Fairy-Queen (Z. 629, 1692)|Aria: "I am come to lock all fast"||1692|Semiópera The Fairy-Queen|
+629/13|operas|The Fairy-Queen (Z. 629, 1692)|Preludio y aria: "One charming night"||1692|Semiópera The Fairy-Queen|
+629/14|operas|The Fairy-Queen (Z. 629, 1692)|Aria y coro: "Hush, no more, be silent all"||1692|Semiópera The Fairy-Queen|
+629/15|operas|The Fairy-Queen (Z. 629, 1692)|Danza, A dance for the followers of the night||1692|Semiópera The Fairy-Queen|
+629/16|operas|The Fairy-Queen (Z. 629, 1692)|Música del acto 2 (aire)||1692|Semiópera The Fairy-Queen|
+629/17|operas|The Fairy-Queen (Z. 629, 1692)|Preludio, Aria y Coro: "If love's a sweet passion"||1692|Semiópera The Fairy-Queen|
+629/18|operas|The Fairy-Queen (Z. 629, 1692)|Sinfonía while the swans come forward||1692|Semiópera The Fairy-Queen|
+629/19|operas|The Fairy-Queen (Z. 629, 1692)|Danza for the fairies||1692|Semiópera The Fairy-Queen|
+629/20|operas|The Fairy-Queen (Z. 629, 1692)|Danza for the green men||1692|Semiópera The Fairy-Queen|
+629/21|operas|The Fairy-Queen (Z. 629, 1692)|Aria: "Ye gentle spirits of the air appear"||1692|Semiópera The Fairy-Queen|
+629/22|operas|The Fairy-Queen (Z. 629, 1692)|Aria: "Now the maids and the men"||1692|Semiópera The Fairy-Queen|
+629/23|operas|The Fairy-Queen (Z. 629, 1692)|Aria: "When I have often heard"||1692|Semiópera The Fairy-Queen|
+629/24a|operas|The Fairy-Queen (Z. 629, 1692)|A dance of haymakers||1692|Semiópera The Fairy-Queen|
+629/24b|operas|The Fairy-Queen (Z. 629, 1692)|Danza for a clown||1692|Semiópera The Fairy-Queen|
+629/25|operas|The Fairy-Queen (Z. 629, 1692)|Aria y coro: "A thousand thousand ways we'll find"||1692|Semiópera The Fairy-Queen|
+629/26|operas|The Fairy-Queen (Z. 629, 1692)|Música del acto 3 (hornpipe)||1692|Semiópera The Fairy-Queen|
+629/27|operas|The Fairy-Queen (Z. 629, 1692)|Sinfonía, Sonata while the sun rises||1692|Semiópera The Fairy-Queen|
+629/28|operas|The Fairy-Queen (Z. 629, 1692)|Aria y coro: "Now the night is chas'd away"||1692|Semiópera The Fairy-Queen|
+629/29|operas|The Fairy-Queen (Z. 629, 1692)|Dúo: "Let the fifes, and the clarions"||1692|Semiópera The Fairy-Queen|
+629/30|operas|The Fairy-Queen (Z. 629, 1692)|Entry of phoebus||1692|Semiópera The Fairy-Queen|
+629/31|operas|The Fairy-Queen (Z. 629, 1692)|Preludio y aria: "When a cruel long winter"||1692|Semiópera The Fairy-Queen|
+629/32|operas|The Fairy-Queen (Z. 629, 1692)|Coro: "Hail! Great parent of us all"||1692|Semiópera The Fairy-Queen|
+629/33|operas|The Fairy-Queen (Z. 629, 1692)|Preludio y aria: "Thus the ever grateful spring"||1692|Semiópera The Fairy-Queen|
+629/34|operas|The Fairy-Queen (Z. 629, 1692)|Preludio y aria: "Here's the summer, sprightly, gay"||1692|Semiópera The Fairy-Queen|
+629/35|operas|The Fairy-Queen (Z. 629, 1692)|Preludio y aria: "See my many colour'd fields"||1692|Semiópera The Fairy-Queen|
+629/36|operas|The Fairy-Queen (Z. 629, 1692)|Preludio y aria: "Next, winter comes slowly"||1692|Semiópera The Fairy-Queen|
+629/37|operas|The Fairy-Queen (Z. 629, 1692)|Coro: "Hail! Great parent of us all"||1692|Semiópera The Fairy-Queen|
+629/38|operas|The Fairy-Queen (Z. 629, 1692)|Música del acto 4 (aire)||1692|Semiópera The Fairy-Queen|
+629/39a|operas|The Fairy-Queen (Z. 629, 1692)|Preludio to juno's song||1692|Semiópera The Fairy-Queen|
+629/39b-c|operas|The Fairy-Queen (Z. 629, 1692)|Aria: "Thrice happy lovers"||1692|Semiópera The Fairy-Queen|
+629/40|operas|The Fairy-Queen (Z. 629, 1692)|Aria: "O let me weep" (The Plaint)||1692|Semiópera The Fairy-Queen|
+629/41|operas|The Fairy-Queen (Z. 629, 1692)|Entry dance||1692|Semiópera The Fairy-Queen|
+629/42|operas|The Fairy-Queen (Z. 629, 1692)|Sinfonía||1692|Semiópera The Fairy-Queen|
+629/43|operas|The Fairy-Queen (Z. 629, 1692)|Aria: "Thus the gloomy world at first began to shine"||1692|Semiópera The Fairy-Queen|
+629/44|operas|The Fairy-Queen (Z. 629, 1692)|Preludio, Aria y Coro: "Thus happy and free"||1692|Semiópera The Fairy-Queen|
+629/45|operas|The Fairy-Queen (Z. 629, 1692)|Aria: "Yes, Daphne, in your looks I find"||1692|Semiópera The Fairy-Queen|
+629/46|operas|The Fairy-Queen (Z. 629, 1692)|Monkeys' dance||1692|Semiópera The Fairy-Queen|
+629/47|operas|The Fairy-Queen (Z. 629, 1692)|Preludio y aria: "Hark how all things in one sound agree"||1692|Semiópera The Fairy-Queen|
+629/48|operas|The Fairy-Queen (Z. 629, 1692)|Aria y coro: "Hark! Now the echoing air"||1692|Semiópera The Fairy-Queen|
+629/49|operas|The Fairy-Queen (Z. 629, 1692)|Dúo y coro: "Sure the dull god of marriage"||1692|Semiópera The Fairy-Queen|
+629/50a|operas|The Fairy-Queen (Z. 629, 1692)|Preludio||1692|Semiópera The Fairy-Queen|
+629/50b|operas|The Fairy-Queen (Z. 629, 1692)|Aria: "See, see, I obey"||1692|Semiópera The Fairy-Queen|
+629/50c|operas|The Fairy-Queen (Z. 629, 1692)|Dúo: "Turn then thine eyes"||1692|Semiópera The Fairy-Queen|
+629/50d|operas|The Fairy-Queen (Z. 629, 1692)|Aria: "My torch, indeed, will from such brightness shine"||1692|Semiópera The Fairy-Queen|
+629/50e-f|operas|The Fairy-Queen (Z. 629, 1692)|Trío: "They shall be as happy"||1692|Semiópera The Fairy-Queen|
+629/51|operas|The Fairy-Queen (Z. 629, 1692)|Chacona, Danza for the Chinese man y woman||1692|Semiópera The Fairy-Queen|
+630/1|operas|The Indian Queen (Z. 630, 1695)|Primera música (aire y hornpipe)||1695|Semiópera The Indian Queen|
+630/2|operas|The Indian Queen (Z. 630, 1695)|Segunda música (aire y hornpipe)||1695|Semiópera The Indian Queen|
+630/3|operas|The Indian Queen (Z. 630, 1695)|Obertura||1695|Semiópera The Indian Queen|
+630/4a|operas|The Indian Queen (Z. 630, 1695)|Tonada de trompeta||1695|Semiópera The Indian Queen|
+630/4b|operas|The Indian Queen (Z. 630, 1695)|Aria: "Wake Quivera, wake"||1695|Semiópera The Indian Queen|
+630/4c|operas|The Indian Queen (Z. 630, 1695)|Preludio||1695|Semiópera The Indian Queen|
+630/4d|operas|The Indian Queen (Z. 630, 1695)|Aria: "Why should men quarrel"||1695|Semiópera The Indian Queen|
+630/5|operas|The Indian Queen (Z. 630, 1695)|Sinfonía||1695|Semiópera The Indian Queen|
+630/6|operas|The Indian Queen (Z. 630, 1695)|Aria y coro: "I come to sing great Zempoalla's story"||1695|Semiópera The Indian Queen|
+630/7|operas|The Indian Queen (Z. 630, 1695)|Trío: "What flatt'ring noise is this"||1695|Semiópera The Indian Queen|
+630/8|operas|The Indian Queen (Z. 630, 1695)|Tonada de trompeta||1695|Semiópera The Indian Queen|
+630/9|operas|The Indian Queen (Z. 630, 1695)|Sinfonía||1695|Semiópera The Indian Queen|
+630/10|operas|The Indian Queen (Z. 630, 1695)|Danza||1695|Semiópera The Indian Queen|
+630/11|operas|The Indian Queen (Z. 630, 1695)|Música del acto 2 (tonada de trompeta)||1695|Semiópera The Indian Queen|
+630/12|operas|The Indian Queen (Z. 630, 1695)|Danza||1695|Semiópera The Indian Queen|
+630/13|operas|The Indian Queen (Z. 630, 1695)|Aria: "Ye twice ten hundred deities"||1695|Semiópera The Indian Queen|
+630/14|operas|The Indian Queen (Z. 630, 1695)|Sinfonía||1695|Semiópera The Indian Queen|
+630/15|operas|The Indian Queen (Z. 630, 1695)|Aria: "Seek not to know what must not be reveal'd"||1695|Semiópera The Indian Queen|
+630/16|operas|The Indian Queen (Z. 630, 1695)|Trumpet obertura||1695|Semiópera The Indian Queen|
+630/17a|operas|The Indian Queen (Z. 630, 1695)|Dúo y cuarteto: "Ah! Ah! How happy are we!"||1695|Semiópera The Indian Queen|
+630/18|operas|The Indian Queen (Z. 630, 1695)|Música del acto 3 (rondeau)||1695|Semiópera The Indian Queen|
+630/19|operas|The Indian Queen (Z. 630, 1695)|Aria: "They tell us that you mighty powers above"||1695|Semiópera The Indian Queen|
+630/20|operas|The Indian Queen (Z. 630, 1695)|Música del acto 4||1695|Semiópera The Indian Queen|
+630/21a|operas|The Indian Queen (Z. 630, 1695)|Preludio y coro: "While thus we bow before your shrine"||1695|Semiópera The Indian Queen|
+630/21b|operas|The Indian Queen (Z. 630, 1695)|Aria: "You who at the altar stand"||1695|Semiópera The Indian Queen|
+630/21c|operas|The Indian Queen (Z. 630, 1695)|Preludio||1695|Semiópera The Indian Queen|
+630/21d|operas|The Indian Queen (Z. 630, 1695)|Coro: "All dismal sounds thus on these off'rings wait"||1695|Semiópera The Indian Queen|
+630/22|operas|The Indian Queen (Z. 630, 1695)|Aire||1695|Semiópera The Indian Queen|
+631/1|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Obertura||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/2|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Dúo y coro: "Where does the black fiend Ambition reside"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/3|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Preludio y aria: "Arise, ye subterranean winds"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/4|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Danza||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/5|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Aria y coro: "Come unto these yellow sands"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/6|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Preludio, Aria y Coro: "Full fathom five"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/7|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Aria: "Dry those eyes"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/8|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Preludio y aria: "Kind fortune smiles"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/9|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Danza of devils||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/10|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Aria: "Dear pretty youth"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/11a|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Recitativo: "Great Neptune!"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/11b-d|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Aria: "Fair and serene"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/12|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Coro: "The Nereids and the Tritons"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/13|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Aria: "Aeolus, you must appear"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/14|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Aria: "Your awful voice I hear"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/15|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Preludio y aria: "Halcyon days"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/16|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Preludio y aria: "See, see, the heavens smile"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+631/17|operas|The Tempest, or The Enchanted Island (Z. 631, c. 1695)|Dúo y coro: "No stars again shall hurt you"||c. 1695|Semiópera (autoría discutida) The Tempest, or The Enchanted Island|D
+632/1|operas|Timon of Athens (Z. 632, 1695)|Obertura||1695|Semiópera (mascarada) Timon of Athens|
+632/2|operas|Timon of Athens (Z. 632, 1695)|Dúo: "Hark! how the songsters of the grove"||1695|Semiópera (mascarada) Timon of Athens|
+632/3|operas|Timon of Athens (Z. 632, 1695)|Aria: "Love in their little veins inspires"||1695|Semiópera (mascarada) Timon of Athens|
+632/4|operas|Timon of Athens (Z. 632, 1695)|Trío: "But ah! how much are our delights"||1695|Semiópera (mascarada) Timon of Athens|
+632/5|operas|Timon of Athens (Z. 632, 1695)|Aria: "Hence! Hence! Hence with your trifling deity"||1695|Semiópera (mascarada) Timon of Athens|
+632/6|operas|Timon of Athens (Z. 632, 1695)|Coro: "But over us no griefs prevail"||1695|Semiópera (mascarada) Timon of Athens|
+632/7|operas|Timon of Athens (Z. 632, 1695)|Aria: "Come all to me"||1695|Semiópera (mascarada) Timon of Athens|
+632/8|operas|Timon of Athens (Z. 632, 1695)|Coro: "Who can resist such mighty charms"||1695|Semiópera (mascarada) Timon of Athens|
+632/9|operas|Timon of Athens (Z. 632, 1695)|Aria: "Return, revolting rebels"||1695|Semiópera (mascarada) Timon of Athens|
+632/10|operas|Timon of Athens (Z. 632, 1695)|Aria: "The cares of lovers"||1695|Semiópera (mascarada) Timon of Athens|
+632/11|operas|Timon of Athens (Z. 632, 1695)|Aria: "Love quickly is pall'd"||1695|Semiópera (mascarada) Timon of Athens|
+632/12|operas|Timon of Athens (Z. 632, 1695)|Dúo y coro: "Come, let us agree"||1695|Semiópera (mascarada) Timon of Athens|
+632/13|operas|Timon of Athens (Z. 632, 1695)|Música de telón sobre un bajo obstinado||1695|Semiópera (mascarada) Timon of Athens|
+641|teclado|Teclado: piezas sueltas|Aire|sol mayor|||
+642|teclado|Teclado: piezas sueltas|Almand y Corant|la menor|||
+644|teclado|Teclado: piezas sueltas|Corant|sol mayor|||
+645|teclado|Teclado: piezas sueltas|Ground on Gamut|sol mayor|||
+646|teclado|Teclado: piezas sueltas|A New Irish Tune (Lilliburlero)|sol mayor|1687||
+647|teclado|Teclado: piezas sueltas|Marcha|do mayor|1687||
+648|teclado|Teclado: piezas sueltas|Marcha|do mayor|1687||
+649|teclado|Teclado: piezas sueltas|Minueto|la menor|1687||
+650|teclado|Teclado: piezas sueltas|Minueto|la menor|1687||
+651|teclado|Teclado: piezas sueltas|Minueto|sol mayor|||
+652|teclado|Teclado: piezas sueltas|Preludio|la menor|||
+653|teclado|Teclado: piezas sueltas|Rigadoon|do mayor|1687||
+654|teclado|Teclado: piezas sueltas|Zarabanda|la menor|||
+655|teclado|Teclado: piezas sueltas|A New Scotch Tune|sol mayor|1687||
+656|teclado|Teclado: piezas sueltas|Sefauchi's Farewell|re menor|1687||
+660|teclado|Teclado: suites|Suite|sol mayor|1696||
+661|teclado|Teclado: suites|Suite|sol menor|1696||
+662|teclado|Teclado: suites|Suite|sol mayor|1696||
+663|teclado|Teclado: suites|Suite|la menor|1696||
+665|teclado|Teclado: suites|Suite|do mayor|1687||
+666|teclado|Teclado: suites|Suite|do mayor|1696||
+667|teclado|Teclado: suites|Suite|re mayor|1696||
+668|teclado|Teclado: suites|Suite|re menor|1696||
+669|teclado|Teclado: suites|Suite|fa mayor|1696||
+670|teclado|Teclado: piezas sueltas|The Queen's Dolour|la menor|||
+716|teclado|Órgano|Verso|fa mayor|||
+717|teclado|Órgano|Voluntario|do mayor|||
+718|teclado|Órgano|Voluntario (para órgano de un teclado)|re menor|c. 1690||
+719|teclado|Órgano|Voluntario (para órgano de dos teclados)|re menor|c. 1690||
+720|teclado|Órgano|Voluntario|sol mayor|||
+721|teclado|Órgano|Voluntario sobre el Salmo 100|la mayor|||
+730|camara|Fantasías e In nomine para violas (1680)|Chacony|sol menor|||
+731|camara|Fantasías e In nomine para violas (1680)|Fantasía sobre un bajo obstinado|re mayor / fa mayor|||
+732|camara|Fantasías e In nomine para violas (1680)|Fantasía|re menor|1680||
+733|camara|Fantasías e In nomine para violas (1680)|Fantasía|fa mayor|1680||
+734|camara|Fantasías e In nomine para violas (1680)|Fantasía|sol menor|1680||
+735|camara|Fantasías e In nomine para violas (1680)|Fantasía|sol menor|1680||
+736|camara|Fantasías e In nomine para violas (1680)|Fantasía|si bemol mayor|1680||
+737|camara|Fantasías e In nomine para violas (1680)|Fantasía|fa mayor|1680||
+738|camara|Fantasías e In nomine para violas (1680)|Fantasía|do menor|1680||
+739|camara|Fantasías e In nomine para violas (1680)|Fantasía|re menor|1680||
+740|camara|Fantasías e In nomine para violas (1680)|Fantasía|la menor|1680||
+741|camara|Fantasías e In nomine para violas (1680)|Fantasía|mi menor|1680||
+742|camara|Fantasías e In nomine para violas (1680)|Fantasía|sol mayor|1680||
+743|camara|Fantasías e In nomine para violas (1680)|Fantasía|re menor|1680||
+744|camara|Fantasías e In nomine para violas (1680)|Fantasía (incompleta)|la menor|1680||
+745|camara|Fantasías e In nomine para violas (1680)|Fantasía sobre una nota|fa mayor|1680||
+746|camara|Fantasías e In nomine para violas (1680)|In nomine|sol menor|1680||
+747|camara|Fantasías e In nomine para violas (1680)|In nomine dórico|sol menor|1680||
+748|camara|Pavanas y oberturas|Pavana|la mayor|1680||
+749|camara|Pavanas y oberturas|Pavana|la menor|1680||
+750|camara|Pavanas y oberturas|Pavana|si bemol mayor|1680||
+751|camara|Pavanas y oberturas|Pavana|sol menor|1680||
+752|camara|Pavanas y oberturas|Pavana|sol menor|1680||
+770|camara|Pavanas y oberturas|Obertura|sol menor|1680|comparte número con una suite en sol mayor|
+771|camara|Pavanas y oberturas|Obertura|re menor|||
+772|camara|Pavanas y oberturas|Obertura|sol menor|||
+780|camara|Sonatas|Sonata en trío|sol menor|||
+790|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 1|sol menor|c. 1680||
+791|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 2|si bemol mayor|c. 1680||
+792|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 3|re menor|c. 1680||
+793|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 4|fa mayor|c. 1680||
+794|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 5|la menor|c. 1680||
+795|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 6|do mayor|c. 1680||
+796|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 7|mi menor|c. 1680||
+797|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 8|sol mayor|c. 1680||
+798|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 9|do menor|c. 1680||
+799|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 10|la mayor|c. 1680||
+800|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 11|fa menor|c. 1680||
+801|camara|Doce sonatas a tres partes (c. 1680)|Sonata en trío n.º 12|re mayor|c. 1680||
+802|camara|Diez sonatas a cuatro partes (c. 1680)|Sonata n.º 1|si menor|c. 1680||
+803|camara|Diez sonatas a cuatro partes (c. 1680)|Sonata n.º 2|mi bemol mayor|c. 1680||
+804|camara|Diez sonatas a cuatro partes (c. 1680)|Sonata n.º 3|la menor|c. 1680||
+805|camara|Diez sonatas a cuatro partes (c. 1680)|Sonata n.º 4|re menor|c. 1680||
+806|camara|Diez sonatas a cuatro partes (c. 1680)|Sonata n.º 5|sol menor|c. 1680||
+807|camara|Diez sonatas a cuatro partes (c. 1680)|Sonata n.º 6|sol menor|c. 1680||
+808|camara|Diez sonatas a cuatro partes (c. 1680)|Sonata n.º 7|do mayor|c. 1680||
+809|camara|Diez sonatas a cuatro partes (c. 1680)|Sonata n.º 8|sol menor|c. 1680||
+810|camara|Diez sonatas a cuatro partes (c. 1680)|Sonata n.º 9 «The Golden Sonata»|fa mayor|c. 1680||
+811|camara|Diez sonatas a cuatro partes (c. 1680)|Sonata n.º 10|re mayor|c. 1680||
+850|camara|Sonatas|Sonata para trompeta|re mayor|1694||
+860|anthems|Música para el funeral de la reina María (1695)|Music for the Funeral of Queen Mary: marcha y canzona||1695||
+!Z 860/27/17/58c|anthems|Música para el funeral de la reina María (1695)|Funeral Sentences||1695|reúne Man that is born of woman, In the midst of life y Thou knowest, Lord|
+!ZD 4|otras|Números Z con letra (ZD, ZN, ZS)|O God, they that love thy name|||verse anthem; apéndice del catálogo de Zimmerman|
+!ZD 171|otras|Números Z con letra (ZD, ZN, ZS)|A poor blind woman|||canción; apéndice del catálogo de Zimmerman|
+!ZD 172|otras|Números Z con letra (ZD, ZN, ZS)|When the cock begins to crow|||canción; apéndice del catálogo de Zimmerman|
+!ZD 201|otras|Números Z con letra (ZD, ZN, ZS)|When night her purple veil had softly spread|||canción; apéndice del catálogo de Zimmerman|
+!ZD 221|otras|Números Z con letra (ZD, ZN, ZS)|Ground|do menor||teclado; apéndice del catálogo de Zimmerman|
+!ZD 222|otras|Números Z con letra (ZD, ZN, ZS)|Ground|re menor||teclado; apéndice del catálogo de Zimmerman|
+!ZN 66|otras|Números Z con letra (ZD, ZN, ZS)|If the Lord himself|||verse anthem|
+!ZN 773|otras|Números Z con letra (ZD, ZN, ZS)|Preludio|sol menor / re menor||teclado|
+!ZS 69|otras|Números Z con letra (ZD, ZN, ZS)|Sweet tyranness, I now resign||1667|canción; apéndice del catálogo de Zimmerman|
+!ZS 70|otras|Números Z con letra (ZD, ZN, ZS)|Sweet tyranness, I now resign (versión a solo)||1678|canción; apéndice del catálogo de Zimmerman|
+!ZT 675|otras|Arreglos para teclado (ZT)|Aire|re menor|||
+!ZT 676|otras|Arreglos para teclado (ZT)|Aire|re menor|||
+!ZT 677|otras|Arreglos para teclado (ZT)|Canario|si bemol mayor|||
+!ZT 678|otras|Arreglos para teclado (ZT)|Tonada de trompeta|do mayor|1696||
+!ZT 680|otras|Arreglos para teclado (ZT)|Chacona|sol menor|1696||
+!ZT 681|otras|Arreglos para teclado (ZT)|Bajo obstinado|do menor|||
+!ZT 682|otras|Arreglos para teclado (ZT)|A New Ground|mi menor|1687||
+!ZT 683|otras|Arreglos para teclado (ZT)|Hornpipe|si bemol mayor|||
+!ZT 684|otras|Arreglos para teclado (ZT)|Hornpipe|re menor|||
+!ZT 685|otras|Arreglos para teclado (ZT)|Hornpipe|mi menor|||
+!ZT 686|otras|Arreglos para teclado (ZT)|Giga|sol menor|1696||
+!ZT 687|otras|Arreglos para teclado (ZT)|Marcha|do mayor|1696||
+!ZT 688|otras|Arreglos para teclado (ZT)|Minueto|re menor|1687||
+!ZT 689|otras|Arreglos para teclado (ZT)|Minueto|re menor|1687||
+!ZT 690|otras|Arreglos para teclado (ZT)|Obertura|do menor|||
+!ZT 691|otras|Arreglos para teclado (ZT)|Obertura|re mayor|||
+!ZT 692|otras|Arreglos para teclado (ZT)|Obertura|re mayor|||
+!ZT 693/1|otras|Arreglos para teclado (ZT)|Obertura|sol menor|||
+!ZT 693/2|otras|Arreglos para teclado (ZT)|Aire|sol menor|||
+!ZT 694|otras|Arreglos para teclado (ZT)|Tonada|do mayor|1687||
+!ZT 695|otras|Arreglos para teclado (ZT)|Tonada|do mayor|1687||
+!ZT 696/1|otras|Arreglos para teclado (ZT)|Aire|re menor||segunda versión del ZT 675|
+!ZT 696/2|otras|Arreglos para teclado (ZT)|Aire|re menor|||
+!ZT 697|otras|Arreglos para teclado (ZT)|Tonada de trompeta|do mayor|1696||
+!ZT 698|otras|Arreglos para teclado (ZT)|Tonada de trompeta|do mayor|1696||
+s/n|otras|Obras sin número Z|I was glad when they said unto me||1685|full anthem; antes atribuido a John Blow|
+s/n|otras|Obras sin número Z|Aire para teclado|fa|||
+s/n|otras|Obras sin número Z|Preludio para teclado|do||atribuido a Purcell|D
+s/n|otras|Obras sin número Z|Voluntario para teclado|||atribuido a Purcell|D

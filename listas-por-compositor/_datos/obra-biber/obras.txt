@@ -1,0 +1,162 @@
+1|misas|Misas y réquiems|Missa Alleluja à 36||después de 1690|8 voces solistas, coro a 8, orquesta (IMSLP la titula «à 26»)|
+2|misas|Misas y réquiems|Missa catholica|||4 voces solistas, coro a 4, orquesta; incompleta|P
+3|misas|Misas y réquiems|Missa Christi resurgentis||c. 1674|9 voces, orquesta; «à 20» según IMSLP|
+4|misas|Misas y réquiems|Missa ex B|si bemol||6 voces, continuo|
+5|misas|Misas y réquiems|Missa quadragesimalis|||también llamada Missa in contrapuncto; 4 voces, continuo|
+6|misas|Misas y réquiems|Missa Sancti Henrici||1697|«à 19»; 5 voces solistas, coro a 5, orquesta|
+7|misas|Misas y réquiems|Requiem à 15 in Concerto|la|después de 1690|6 voces solistas, coro a 6, orquesta|
+8|misas|Misas y réquiems|Requiem ex F con terza minore|fa menor|después de 1692|«à 14»; 5 voces solistas, coro a 5, cuerdas, 3 trombones, continuo|
+9|sacra|Salmos sueltos|Laetatus sum||1676|B, B, cuerdas, orquesta (así en IMSLP)|
+10|sacra|Salmos sueltos|Nisi Dominus ædificaverit domum||c. 1700|B, violín, violone, órgano|
+11|sacra|Vesperae à 32|Dixit Dominus||1674|8 voces solistas, coro a 8, orquesta|
+12|sacra|Vesperae à 32|Magnificat||1674|8 voces solistas, coro a 8, orquesta|
+13|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Dixit Dominus||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+14|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Confitebor||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+15|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Beatus vir||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+16|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Laudate pueri, Dominum||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+17|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Laudate Dominum||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+18|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Magnificat||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+19|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Dixit Dominus||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+20|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Laudate pueri, Dominum||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+21|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Laetatus sum||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+22|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Nisi Dominus||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+23|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Lauda Jerusalem||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+24|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Magnificat||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+25|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Dixit Dominus||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+26|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Confitebor||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+27|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Beatus vir||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+28|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Laudate pueri, Dominum||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+29|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Laudate Dominum||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+30|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Laudate pueri, Dominum||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+31|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Laetatus sum||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+32|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Nisi Dominus||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+33|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Lauda Jerusalem||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+34|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Magnificat||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+35|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Credidi||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+36|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|In convertendo||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+37|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Domine probasti me||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+38|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|De profundis||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+39|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Memento||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+40|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Beati omnes||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+41|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|In exitu Israel||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+42|sacra|Vesperae longiores ac breviores una cum litaniis Lauretanis (1693)|Litaniae Lauretanae||1693|4 voces solistas, coro a 4, cuerdas, 2 trombones, órgano|
+43|sacra|Motetes, letanías, ofertorios y antífonas|In Festo Trium Regium, Muttetum Natale|||2 voces solistas, 2 flautas de pico, 2 oboes, órgano|
+44|sacra|Motetes, letanías, ofertorios y antífonas|Litaniæ de Sancto Josepho||después de 1690|8 voces solistas, coro a 8, 2 trompetas, 3 trombones, cuerdas, continuo|
+45|sacra|Motetes, letanías, ofertorios y antífonas|Lux perpetua||c. 1673|8 voces solistas, coro a 8, cuerdas, 3 trombones, órgano|
+46|sacra|Motetes, letanías, ofertorios y antífonas|Huc poenitentes||c. 1700|ofertorio; 5 voces solistas, SSATB, cuerdas, 3 trombones ad libitum, 3 órganos|
+47|sacra|Motetes, letanías, ofertorios y antífonas|Ne cedite||después de 1690|ofertorio; 5 voces solistas, SSATB, cuerdas, 3 trombones, 4 órganos|
+48|sacra|Motetes, letanías, ofertorios y antífonas|Quo abiit dilectus tuus|||ofertorio para la fiesta de los Siete Dolores; 4 voces solistas, SATB, cuerdas, 4 órganos|
+49|sacra|Motetes, letanías, ofertorios y antífonas|Salve regina||1663|S, viola da gamba, órgano|
+50|sacra|Motetes, letanías, ofertorios y antífonas|Stabat mater|||SATB, continuo|
+51|escena|Óperas, cantatas y dramas|Arminio, chi la dura la vince||?1690–92|dramma musicale en tres actos; libreto de Raffaelini|
+s/n|escena|Óperas, cantatas y dramas|Applausi festivi di Giove||1687|cantata; solo se conserva el libreto|P
+s/n|escena|Óperas, cantatas y dramas|Li trofei della fede cattolica||1687|cantata; solo se conserva el libreto|P
+App. 20|escena|Óperas, cantatas y dramas|Alessandro in Pietra||1689|ópera; libreto de F. M. Raffaelini; perdida|P
+App. 31|escena|Óperas, cantatas y dramas|Trattenimento musicale del'ossequio di Salisburgo||1699|cantata; solo se conserva el libreto|P
+s/n|escena|Óperas, cantatas y dramas|15 dramas escolares||1679–99|todos perdidos; numerados C App. 21–30 y 32–36|P
+52|danzas|Arias, balletti y Battalia|Arien à 4||1673|violín, 2 violas, violone, continuo; falta la parte de continuo|
+53|danzas|Arias, balletti y Battalia|Arien à 4|la mayor|1673–74|violín, 2 violas, violone, continuo|
+54|danzas|Arias, balletti y Battalia|Ballettæ à 4||c. 1680|violín, 2 violas, violone, continuo; solo se conservan las partes de viola|P
+55|danzas|Arias, balletti y Battalia|Ballettæ à 4 Violettae||1685|violín, 2 violas, violone, continuo; falta la parte de continuo|
+56|danzas|Arias, balletti y Battalia|Balletti à 4|sol mayor|1673–74|violín, 2 violas, violone, continuo; falta la parte de continuo|
+57|danzas|Arias, balletti y Battalia|Balletti à 6||c. 1690|2 trompetas, violín, 2 violas, violone, continuo|
+58|danzas|Arias, balletti y Battalia|Baletti||1670–74|2 violines, 2 violas, violone, continuo; falta la parte de continuo|
+59|danzas|Arias, balletti y Battalia|Balletti lamentabili à 4||1670|violín, 2 violas, violone, continuo|
+60|danzas|Arias, balletti y Battalia|Balletto||1673|violín, 3 violas, violone, continuo; falta la parte de continuo|
+61|danzas|Arias, balletti y Battalia|Battalia à 10||1673|3 violines, 4 violas, 2 violones, continuo; «à 9» según IMSLP|
+62|colecciones|Harmonia artificioso-ariosa: diversi mode accordata (1696)|Partita n.º 1 en re menor|re menor|1696|1–2 violines, viola, 2 violas d'amore, violone, continuo en distintas combinaciones; edición de Núremberg, 1712|
+63|colecciones|Harmonia artificioso-ariosa: diversi mode accordata (1696)|Partita n.º 2 en si menor|si menor|1696|1–2 violines, viola, 2 violas d'amore, violone, continuo en distintas combinaciones; edición de Núremberg, 1712|
+64|colecciones|Harmonia artificioso-ariosa: diversi mode accordata (1696)|Partita n.º 3 en la mayor|la mayor|1696|1–2 violines, viola, 2 violas d'amore, violone, continuo en distintas combinaciones; edición de Núremberg, 1712|
+65|colecciones|Harmonia artificioso-ariosa: diversi mode accordata (1696)|Partita n.º 4 en mi bemol mayor|mi bemol mayor|1696|1–2 violines, viola, 2 violas d'amore, violone, continuo en distintas combinaciones; edición de Núremberg, 1712|
+66|colecciones|Harmonia artificioso-ariosa: diversi mode accordata (1696)|Partita n.º 5 en sol menor|sol menor|1696|1–2 violines, viola, 2 violas d'amore, violone, continuo en distintas combinaciones; edición de Núremberg, 1712|
+67|colecciones|Harmonia artificioso-ariosa: diversi mode accordata (1696)|Partita n.º 6 en re mayor|re mayor|1696|1–2 violines, viola, 2 violas d'amore, violone, continuo en distintas combinaciones; edición de Núremberg, 1712|
+68|colecciones|Harmonia artificioso-ariosa: diversi mode accordata (1696)|Partita n.º 7 en do menor|do menor|1696|1–2 violines, viola, 2 violas d'amore, violone, continuo en distintas combinaciones; edición de Núremberg, 1712|
+69|colecciones|Mensa sonora, seu Musica instrumentalis (1680)|Pars n.º 1 en re mayor|re mayor|1680|violín, 2 violas, violone, continuo; publicada en Salzburgo|
+70|colecciones|Mensa sonora, seu Musica instrumentalis (1680)|Pars n.º 2 en fa mayor|fa mayor|1680|violín, 2 violas, violone, continuo; publicada en Salzburgo|
+71|colecciones|Mensa sonora, seu Musica instrumentalis (1680)|Pars n.º 3 en la menor|la menor|1680|violín, 2 violas, violone, continuo; publicada en Salzburgo|
+72|colecciones|Mensa sonora, seu Musica instrumentalis (1680)|Pars n.º 4 en si bemol mayor|si bemol mayor|1680|violín, 2 violas, violone, continuo; publicada en Salzburgo|
+73|colecciones|Mensa sonora, seu Musica instrumentalis (1680)|Pars n.º 5 en mi mayor|mi mayor|1680|violín, 2 violas, violone, continuo; publicada en Salzburgo|
+74|colecciones|Mensa sonora, seu Musica instrumentalis (1680)|Pars n.º 6 en sol menor|sol menor|1680|violín, 2 violas, violone, continuo; publicada en Salzburgo|
+78|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 1 en si menor|si menor|1683|2 violines, 2 violas, continuo; publicada en Núremberg|
+79|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 2 en fa mayor|fa mayor|1683|2 violines, 2 violas, continuo; publicada en Núremberg|
+80|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 3 en re menor|re menor|1683|2 violines, 2 violas, continuo; publicada en Núremberg|
+81|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 4 en sol menor|sol menor|1683|2 violines, 2 violas, continuo; publicada en Núremberg|
+82|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 5 en do mayor|do mayor|1683|2 violines, 2 violas, continuo; publicada en Núremberg|
+83|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 6 en la menor|la menor|1683|2 violines, 2 violas, continuo; publicada en Núremberg|
+84|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 7 en re mayor|re mayor|1683|violín, 2 violas, continuo; publicada en Núremberg|
+85|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 8 en si bemol mayor|si bemol mayor|1683|violín, 2 violas, continuo; publicada en Núremberg|
+86|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 9 en sol mayor|sol mayor|1683|violín, 2 violas, continuo; publicada en Núremberg|
+87|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 10 en mi mayor|mi mayor|1683|violín, 2 violas, continuo; publicada en Núremberg|
+88|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 11 en do menor|do menor|1683|violín, 2 violas, continuo; publicada en Núremberg|
+89|colecciones|Fidicinium sacro-profanum (1683)|Sonata n.º 12 en la mayor|la mayor|1683|violín, 2 violas, continuo; publicada en Núremberg|
+114|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 1 en do mayor|do mayor|1676|2 trompetas, 2 violines, 2 violas, continuo; publicada en Salzburgo|
+115|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 2 en re mayor|re mayor|1676|2 violines, 3 violas, continuo; publicada en Salzburgo|
+116|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 3 en sol menor|sol menor|1676|2 violines, 3 violas, continuo; publicada en Salzburgo|
+117|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 4 en do mayor|do mayor|1676|trompeta, violín, 2 violas, continuo; publicada en Salzburgo|
+118|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 5 en mi menor|mi menor|1676|2 violines, 3 violas, continuo; publicada en Salzburgo|
+119|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 6 en fa mayor|fa mayor|1676|2 violines, 2 violas, continuo; publicada en Salzburgo|
+120|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 7 en do mayor|do mayor|1676|2 trompetas, 2 violines, continuo; publicada en Salzburgo|
+121|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 8 en sol mayor|sol mayor|1676|2 violines, 2 violas, continuo; publicada en Salzburgo|
+122|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 9 en si bemol mayor|si bemol mayor|1676|2 violines, 2 violas, continuo; publicada en Salzburgo|
+123|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 10 en sol menor|sol menor|1676|trompeta, violín, 2 violas, continuo; publicada en Salzburgo|
+124|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 11 en la mayor|la mayor|1676|2 violines, 2 violas, continuo; publicada en Salzburgo|
+125|colecciones|Sonatae tam aris quam aulis servientes (1676)|Sonata n.º 12 en do mayor|do mayor|1676|2 trompetas, 2 violines, 2 violas, continuo; publicada en Salzburgo|
+75|conjunto|Serenata y música de mesa|Serenada à 5 «Der Nachtwächter»||1673|2 violines, 2 violas, violone, continuo|
+76|conjunto|Serenata y música de mesa|Trombet undt musicalischer Taffeldienst à 4||c. 1673–74|violín, 2 violas, violone, continuo|
+109|conjunto|Sonatas sueltas para conjunto|Sonata à 6||c. 1673|trompeta, 2 violines, 2 violas, violone, órgano|
+110|conjunto|Sonatas sueltas para conjunto|Sonata à 6 «Die pauern kirchfartt genandt»|si bemol mayor|c. 1673|violín solista, 2 violines, 2 violas, violone, continuo|
+111|conjunto|Sonatas sueltas para conjunto|Sonata à 7||1668|6 trompetas, timbales, continuo|
+112|conjunto|Sonatas sueltas para conjunto|Sonata «pro tabula» à 10|do mayor|después de 1670|5 flautas de pico, 2 violines, 2 violas, continuo (Wikipedia indica 3 violas)|
+113|conjunto|Sonatas sueltas para conjunto|Sonata Sancti Polycarpi à 9||1673|8 trompetas, timbales, violone, continuo|
+126|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 1 en do mayor|do mayor||2 trompetas|
+127|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 2 en do mayor|do mayor||2 trompetas|
+128|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 3 en do mayor|do mayor||2 trompetas|
+129|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 4 en do mayor|do mayor||2 trompetas|
+130|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 5 en do mayor|do mayor||2 trompetas|
+131|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 6 en do mayor|do mayor||2 trompetas|
+132|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 7 en do mayor|do mayor||2 trompetas|
+133|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 8 en do mayor|do mayor||2 trompetas|
+134|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 9 en do mayor|do mayor||2 trompetas|
+135|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 10 en do mayor|do mayor||2 trompetas|
+136|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 11 en sol menor|sol menor||2 trompetas|
+137|conjunto|Fanfarrias para dos trompetas|Fanfarria n.º 12 en sol menor|sol menor||2 trompetas|
+77|violin|Fantasía (C 77)|Fantasia|re mayor||violín y continuo|
+90|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 1 en re menor, «La Anunciación»|re menor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+91|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 2 en la mayor, «La Visitación»|la mayor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+92|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 3 en si menor, «La Natividad»|si menor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+93|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 4 en re menor, «La Presentación en el Templo»|re menor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+94|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 5 en la mayor, «El Niño hallado en el Templo»|la mayor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+95|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 6 en do menor, «La oración en el huerto»|do menor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+96|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 7 en fa mayor, «La flagelación»|fa mayor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+97|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 8 en si bemol mayor, «La coronación de espinas»|si bemol mayor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+98|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 9 en la menor, «Jesús con la cruz a cuestas»|la menor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+99|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 10 en sol menor, «La crucifixión»|sol menor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+100|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 11 en sol mayor, «La resurrección»|sol mayor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+101|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 12 en do mayor, «La ascensión»|do mayor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+102|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 13 en re menor, «La venida del Espíritu Santo»|re menor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+103|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 14 en re mayor, «La asunción de la Virgen»|re mayor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+104|violin|Sonatas del Rosario (Sonatas de los Misterios)|Sonata n.º 15 en do mayor, «La coronación de la Virgen»|do mayor|1676|violín en scordatura y continuo; IMSLP la fecha en ?1674|
+105|violin|Sonatas del Rosario (Sonatas de los Misterios)|Passacaglia para violín solo en sol menor|sol menor|1676|violín solo; cierra la colección; IMSLP la fecha en ?1674|
+106|violin|Pastorella y sonatas sueltas (C 106–108)|Pastorella|la mayor||sonata para violín y continuo|
+107|violin|Pastorella y sonatas sueltas (C 106–108)|Sonata en do menor|do menor||violín y continuo|
+108|violin|Pastorella y sonatas sueltas (C 106–108)|Sonata en mi mayor|mi mayor||violín y continuo|
+138|violin|Sonatae violino solo (1681)|Sonata n.º 1 en la mayor|la mayor|1681|violín y continuo; publicada en Núremberg|
+139|violin|Sonatae violino solo (1681)|Sonata n.º 2 en re menor|re menor|1681|violín y continuo; publicada en Núremberg|
+140|violin|Sonatae violino solo (1681)|Sonata n.º 3 en fa mayor|fa mayor|1681|violín y continuo; publicada en Núremberg|
+141|violin|Sonatae violino solo (1681)|Sonata n.º 4 en re mayor|re mayor|1681|violín y continuo; publicada en Núremberg|
+142|violin|Sonatae violino solo (1681)|Sonata n.º 5 en mi menor|mi menor|1681|violín y continuo; publicada en Núremberg|
+143|violin|Sonatae violino solo (1681)|Sonata n.º 6 en do menor|do menor|1681|violín y continuo; publicada en Núremberg|
+144|violin|Sonatae violino solo (1681)|Sonata n.º 7 en sol menor|sol menor|1681|violín y continuo; publicada en Núremberg|
+145|violin|Sonatae violino solo (1681)|Sonata n.º 8 en sol mayor|sol mayor|1681|violín y continuo; publicada en Núremberg|
+146|violin|Otras sonatas para violín (C 146–147)|Sonata violino solo representativa (Representatio Avium)|la mayor|c. 1669|violín y continuo|
+147|violin|Otras sonatas para violín (C 146–147)|Sonata violino solo en la mayor|la mayor|después de 1670|violín y continuo|
+App. 100|apendice|Apéndice del catálogo (C App.)|Missa Bruxellensis à 23||después de 1696|4 voces solistas, coro a 4, orquesta|D
+App. 101|apendice|Apéndice del catálogo (C App.)|Missa Salisburgensis à 54||1682|16 voces, orquesta|D
+App. 106|apendice|Apéndice del catálogo (C App.)|Plaudite tympana à 54||1682|himno; 16 voces, orquesta|D
+App. 111|apendice|Apéndice del catálogo (C App.)|Harmonia Romana||||D
+App. 117|apendice|Apéndice del catálogo (C App.)|Sonata à 3 «AB»||||D
+App. 118|apendice|Apéndice del catálogo (C App.)|Sonata à 3 («AB»)||||D
+App. 119|apendice|Apéndice del catálogo (C App.)|Sonata à 4 («H.B.»)||||D
+App. 121|apendice|Apéndice del catálogo (C App.)|Sonata Jucunda|re mayor||2 violines, 3 violas, continuo|D
+s/n|apendice|Otras obras dudosas sin número|Ballettae ad duos choros|||2 violines, 2 violas, violone, continuo|D
+s/n|apendice|Otras obras dudosas sin número|Balletti; Ciacona|||violín solo, continuo|D

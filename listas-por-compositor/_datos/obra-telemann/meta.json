@@ -1,0 +1,29 @@
+{
+ "slug": "georg-philipp-telemann",
+ "carpeta": "telemann-obra-completa",
+ "nombre": "Telemann",
+ "nombre_completo": "Georg Philipp Telemann",
+ "busqueda": "Telemann",
+ "prefijo": "TWV",
+ "sin_numero": "sin TWV",
+ "catalogo": "Telemann-Werke-Verzeichnis (TWV)",
+ "fuente": "Lista de obras ordenada por TWV de klassika.info (páginas «Werke sortiert nach TWV», grupo por grupo, incluido el apéndice general), consultada en diciembre de 2026; las cantatas perdidas de TWV 1:1–602 se marcan según el artículo «Telemann-Werke-Verzeichnis» de la Wikipedia en inglés, consultado en diciembre de 2026.",
+ "fuente_url": "https://www.klassika.info/Komponisten/Telemann/wv_wvz1.html",
+ "incompleto": "La propia fuente advierte que su lista aún se está completando: faltan algunos números sueltos (p. ej. TWV 1:505, 5:47, 15:24, 55:D16), la mayor parte de TWV 25 (solo hay 10 entradas, dos de ellas agrupan las series 25:39–85 y 25:86–109) y el grupo TWV 37 (Lustiger Mischmasch); las obras perdidas solo están señaladas en TWV 1:1–602, y para la música instrumental la fuente casi nunca da la plantilla exacta ni fechas.",
+ "intro": "Catálogo completo de la obra de Telemann según el Telemann-Werke-Verzeichnis (TWV), con unas 3.740 entradas: más de 1.800 cantatas de iglesia, pasiones, oratorios, música para ocasiones de Hamburgo, cantatas profanas, óperas, música para teclado, de cámara, oberturas-suites y conciertos. Las obras siguen el orden del catálogo, agrupadas por grupos del TWV; en la música instrumental la letra del número indica la tonalidad (mayúscula, mayor; minúscula, menor) y la «A» tras ella señala el apéndice de obras dudosas.",
+ "categorias": [
+  {"id": "cantatas-iglesia", "titulo": "Cantatas de iglesia (TWV 1)", "corto": "Cantatas de iglesia", "desc": "Las cantatas para el año litúrgico, ordenadas alfabéticamente por su íncipit como en el catálogo."},
+  {"id": "cantatas-ocasiones-sacras", "titulo": "Cantatas para consagraciones, ordenaciones y funerales (TWV 2–4)", "corto": "Cantatas de ocasión sacra", "desc": "Cantatas para la consagración de iglesias, la ordenación de pastores y los entierros."},
+  {"id": "pasiones-oratorios", "titulo": "Pasiones y oratorios (TWV 5–6)", "corto": "Pasiones y oratorios", "desc": "Pasiones litúrgicas, oratorios de Pasión y oratorios sacros."},
+  {"id": "salmos-motetes-misas", "titulo": "Salmos, motetes, misas y colecciones (TWV 7–10)", "corto": "Salmos, motetes y misas", "desc": "Salmos, motetes, misas, Magnificat y colecciones de música sacra."},
+  {"id": "musica-ocasional", "titulo": "Música para bodas, cumpleaños, fiestas cívicas y escuelas (TWV 11–15)", "corto": "Música de ocasión", "desc": "Cantatas, serenatas y oratorios para bodas, cumpleaños, celebraciones políticas, escuelas y el gobierno de la ciudad."},
+  {"id": "cantatas-profanas", "titulo": "Cantatas profanas, serenatas y canciones (TWV 20, 24, 25)", "corto": "Cantatas profanas", "desc": "Cantatas profanas, oratorios y serenatas profanos, odas, canciones y obras pedagógicas."},
+  {"id": "operas", "titulo": "Óperas, arias y prólogos (TWV 21–23)", "corto": "Óperas", "desc": "Óperas, arias sueltas, arreglos de óperas de otros compositores y prólogos."},
+  {"id": "teclado", "titulo": "Teclado, órgano y laúd (TWV 30–39)", "corto": "Teclado", "desc": "Fugas, preludios corales, suites, fantasías, minuetos y piezas para clave u órgano, y obras para laúd."},
+  {"id": "camara-solo", "titulo": "Música de cámara sin continuo y sonatas para solista (TWV 40–41)", "corto": "Cámara: solo y dúo", "desc": "Fantasías y dúos sin bajo continuo, y sonatas para un instrumento con bajo continuo."},
+  {"id": "camara-conjunto", "titulo": "Sonatas en trío, cuartetos y conjuntos (TWV 42–45)", "corto": "Cámara: tríos y cuartetos", "desc": "Sonatas en trío, cuartetos, quintetos y conjuntos mayores con bajo continuo, y polonesas."},
+  {"id": "orquesta", "titulo": "Sinfonías y oberturas-suites (TWV 50, 55)", "corto": "Orquesta", "desc": "Sinfonías, divertimentos, marchas y las oberturas-suites para orquesta."},
+  {"id": "conciertos", "titulo": "Conciertos (TWV 51–54)", "corto": "Conciertos", "desc": "Conciertos para uno, dos, tres o más solistas con orquesta."},
+  {"id": "apendice", "titulo": "Apéndice general (TWV Anh.)", "corto": "Apéndice", "desc": "Obras de atribución dudosa o espuria reunidas en el apéndice general del catálogo."}
+ ]
+}

@@ -1,0 +1,88 @@
+OP1|1|F major|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|2|E minor|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|3|A major|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|4|A minor|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|5|B-flat major|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|6|B minor|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|7|C major|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|8|C minor|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|9|G major|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|10|G minor|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|11|D minor|1681|2 violins, violone (or archlute), continuo (organ)|
+OP1|12|D major|1681|2 violins, violone (or archlute), continuo (organ)|
+OP2|1|D major|1685|2 violins, violone, continuo|
+OP2|2|D minor|1685|2 violins, violone, continuo|
+OP2|3|C major|1685|2 violins, violone, continuo|
+OP2|4|E minor|1685|2 violins, violone, continuo|
+OP2|5|B-flat major|1685|2 violins, violone, continuo|
+OP2|6|G minor|1685|2 violins, violone, continuo|
+OP2|7|F major|1685|2 violins, violone, continuo|
+OP2|8|B minor|1685|2 violins, violone, continuo|
+OP2|9|F-sharp minor|1685|2 violins, violone, continuo|
+OP2|10|E major|1685|2 violins, violone, continuo|
+OP2|11|E-flat major|1685|2 violins, violone, continuo|
+OP2|12|G major|1685|2 violins, violone, continuo|
+OP3|1|F major|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|2|D major|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|3|B-flat major|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|4|B minor|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|5|D minor|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|6|G major|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|7|E minor|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|8|C major|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|9|F minor|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|10|A minor|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|11|G minor|1689|2 violins, violone (or archlute), continuo (organ)|
+OP3|12|A major|1689|2 violins, violone (or archlute), continuo (organ)|
+OP4|1|C major|1694|2 violins, violone, continuo|
+OP4|2|G minor|1694|2 violins, violone, continuo|
+OP4|3|A major|1694|2 violins, violone, continuo|
+OP4|4|D major|1694|2 violins, violone, continuo|
+OP4|5|A minor|1694|2 violins, violone, continuo|
+OP4|6|E major|1694|2 violins, violone, continuo|
+OP4|7|F major|1694|2 violins, violone, continuo|
+OP4|8|D minor|1694|2 violins, violone, continuo|
+OP4|9|B-flat major|1694|2 violins, violone, continuo|
+OP4|10|G major|1694|2 violins, violone, continuo|
+OP4|11|C minor|1694|2 violins, violone, continuo|
+OP4|12|B minor|1694|2 violins, violone, continuo|
+OP5|1|D major|1700|violin, continuo|chiesa
+OP5|2|B-flat major|1700|violin, continuo|chiesa
+OP5|3|C major|1700|violin, continuo|chiesa
+OP5|4|F major|1700|violin, continuo|chiesa
+OP5|5|G minor|1700|violin, continuo|chiesa
+OP5|6|A major|1700|violin, continuo|chiesa
+OP5|7|D minor|1700|violin, continuo|camera
+OP5|8|E minor|1700|violin, continuo|camera
+OP5|9|A major|1700|violin, continuo|camera
+OP5|10|F major|1700|violin, continuo|camera
+OP5|11|E major|1700|violin, continuo|camera
+OP5|12|D minor|1700|violin, continuo|camera Follia
+OP6|1|D major|1714|2 violins, cello, strings, continuo|
+OP6|2|F major|1714|2 violins, cello, strings, continuo|
+OP6|3|C minor|1714|2 violins, cello, strings, continuo|
+OP6|4|D major|1714|2 violins, cello, strings, continuo|
+OP6|5|B-flat major|1714|2 violins, cello, strings, continuo|
+OP6|6|F major|1714|2 violins, cello, strings, continuo|
+OP6|7|D major|1714|2 violins, cello, strings, continuo|
+OP6|8|G minor|1714|2 violins, cello, strings, continuo|Natale
+OP6|9|F major|1714|2 violins, cello, strings, continuo|
+OP6|10|C major|1714|2 violins, cello, strings, continuo|
+OP6|11|B-flat major|1714|2 violins, cello, strings, continuo|
+OP6|12|F major|1714|2 violins, cello, strings, continuo|
+WOO|1|D minor|1689|strings, continuo|Lulier
+WOO|2|G minor|1699|2 violins, violetta, bass|
+WOO|3||1699||Incompleta o dudosa
+WOO|4|D major||oboe/trumpet, 2 violins, continuo|
+WOO|5|A major|1714|2 violins, cello, organ|
+WOO|6|D major|1714|2 violins, cello, organ|
+WOO|7|D major|1714|2 violins, cello, organ|
+WOO|8|D major|1714|2 violins, cello, organ|
+WOO|9|G minor|1714|2 violins, cello, organ|
+WOO|10|G minor|1714|2 violins, cello, organ|
+ANH|15|D major|||fuga
+ANH|33|A major||violin, continuo|espuria
+ANH|34|D major|1699|violin, continuo|dudosa4
+ANH|35|A minor|1699|violin, continuo|dudosa5
+ANH|36|D major||violin, continuo|espuria
+ANH|38-49|||violin, continuo|assisi

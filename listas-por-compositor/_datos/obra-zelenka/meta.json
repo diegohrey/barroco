@@ -1,0 +1,70 @@
+{
+ "slug": "jan-dismas-zelenka",
+ "carpeta": "zelenka-obra-completa",
+ "nombre": "Zelenka",
+ "nombre_completo": "Jan Dismas Zelenka",
+ "busqueda": "Zelenka",
+ "prefijo": "ZWV",
+ "sin_numero": "sin ZWV",
+ "catalogo": "Catálogo temático de Wolfgang Reiche (Zelenka-Werkverzeichnis, ZWV)",
+ "fuente": "Wikipedia en inglés, «List of compositions by Jan Dismas Zelenka» (tabla principal y lista complementaria ZWV 200–249, basadas en el catálogo de Reiche de 1985), consultada en diciembre de 2026; los conjuntos de varias piezas (ZWV 53, 54, 128, 129, 138, 157, 162, 163, 181) se desglosan con las tonalidades que da la fuente.",
+ "fuente_url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Jan_Dismas_Zelenka",
+ "incompleto": "La lista de la fuente salta varios números del catálogo (por ejemplo ZWV 24–25, 40–44, 51–52, 64–65, 105, 109, 121–122, 142–144, 160, 173–174, 180, 192–199 y algunos del apéndice), de modo que puede faltar alguna obra; las «Arias italianas» (ZWV 176) y los 27 responsorios (ZWV 55) figuran como un solo conjunto.",
+ "intro": "La obra de Zelenka, compositor bohemio de la corte de Dresde, ordenada según el catálogo ZWV: misas, réquiems y música de Semana Santa, oratorios, salmos de vísperas, himnos, antífonas marianas, letanías, motetes y sus extraordinarias obras instrumentales. Al final, el apéndice del catálogo (ZWV 200 en adelante), con atribuciones, copias y obras conocidas solo por inventarios.",
+ "categorias": [
+  {
+   "id": "misas",
+   "titulo": "Misas y partes de misa",
+   "corto": "Misas",
+   "desc": "Las grandes misas de Dresde, desde la temprana Missa Sanctae Caeciliae (c. 1711) hasta la Missa Omnium Sanctorum (1741), y movimientos sueltos (ZWV 1–39)."
+  },
+  {
+   "id": "difuntos",
+   "titulo": "Réquiem y música de Semana Santa",
+   "corto": "Réquiem y Semana Santa",
+   "desc": "Réquiems, oficio de difuntos, lamentaciones, responsorios y Miserere (ZWV 45–57)."
+  },
+  {
+   "id": "oratorios",
+   "titulo": "Oratorios y obras dramáticas",
+   "corto": "Oratorios",
+   "desc": "Obras latinas tempranas, los tres oratorios italianos, el melodrama de san Wenceslao y la serenata Il Diamante."
+  },
+  {
+   "id": "salmos",
+   "titulo": "Salmos de vísperas y Magnificat",
+   "corto": "Salmos",
+   "desc": "Salmos para las vísperas y Magnificat (ZWV 66–108); varios se han perdido."
+  },
+  {
+   "id": "himnos",
+   "titulo": "Himnos y antífonas marianas",
+   "corto": "Himnos y antífonas",
+   "desc": "Himnos litúrgicos y antífonas a la Virgen: Alma Redemptoris, Ave Regina, Regina coeli, Salve Regina (ZWV 110–141)."
+  },
+  {
+   "id": "letanias",
+   "titulo": "Te Deum, letanías y música procesional",
+   "corto": "Te Deum y letanías",
+   "desc": "Dos Te Deum, letanías lauretanas, del Santísimo y de san Francisco Javier, y música para procesiones (ZWV 145–159)."
+  },
+  {
+   "id": "motetes",
+   "titulo": "Motetes, ofertorios y cánones",
+   "corto": "Motetes",
+   "desc": "Piezas sacras sueltas y cánones vocales (ZWV 161–179)."
+  },
+  {
+   "id": "instrumental",
+   "titulo": "Música instrumental",
+   "corto": "Instrumental",
+   "desc": "Las seis sonatas a trío o cuarteto, los capriccios, la Hipocondrie y demás obras orquestales (ZWV 181–191)."
+  },
+  {
+   "id": "apendice",
+   "titulo": "Apéndice del catálogo",
+   "corto": "Apéndice",
+   "desc": "Obras numeradas desde ZWV 200 en la fuente: atribuciones, copias y obras conocidas solo por inventarios."
+  }
+ ]
+}

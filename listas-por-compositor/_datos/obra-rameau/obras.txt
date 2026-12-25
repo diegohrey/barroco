@@ -1,0 +1,120 @@
+1|clave|Premier livre de pièces de clavecin (1706), suite en la menor|Prélude|la menor|1706||
+1|clave|Premier livre de pièces de clavecin (1706), suite en la menor|Allemande|la menor|1706||
+1|clave|Premier livre de pièces de clavecin (1706), suite en la menor|Deuxième Allemande|la menor|1706||
+1|clave|Premier livre de pièces de clavecin (1706), suite en la menor|Courante|la menor|1706||
+1|clave|Premier livre de pièces de clavecin (1706), suite en la menor|Gigue|la menor|1706||
+1|clave|Premier livre de pièces de clavecin (1706), suite en la menor|Première et deuxième Sarabande|la menor|1706||
+1|clave|Premier livre de pièces de clavecin (1706), suite en la menor|Vénitienne|la menor|1706||
+1|clave|Premier livre de pièces de clavecin (1706), suite en la menor|Gavotte|la menor|1706||
+1|clave|Premier livre de pièces de clavecin (1706), suite en la menor|Menuet|la menor|1706||
+2|clave|Pièces de clavecin avec une méthode (1724), suite en mi menor|Allemande|mi menor|1724|Revisada en 1731|
+2|clave|Pièces de clavecin avec une méthode (1724), suite en mi menor|Courante|mi menor|1724||
+2|clave|Pièces de clavecin avec une méthode (1724), suite en mi menor|Gigue en rondeau|mi menor|1724||
+2|clave|Pièces de clavecin avec une méthode (1724), suite en mi menor|Le rappel des oiseaux|mi menor|1724||
+2|clave|Pièces de clavecin avec une méthode (1724), suite en mi menor|1er et 2me Rigaudon|mi menor|1724||
+2|clave|Pièces de clavecin avec une méthode (1724), suite en mi menor|Double du 2me Rigaudon|mi menor|1724||
+2|clave|Pièces de clavecin avec une méthode (1724), suite en mi menor|Musette en rondeau|mi menor|1724||
+2|clave|Pièces de clavecin avec une méthode (1724), suite en mi menor|Tambourin|mi menor|1724||
+2|clave|Pièces de clavecin avec une méthode (1724), suite en mi menor|La villageoise (Rondeau)|mi menor|1724||
+3|clave|Pièces de clavecin avec une méthode (1724), suite en re mayor|Les tendres plaintes|re mayor|1724||
+3|clave|Pièces de clavecin avec une méthode (1724), suite en re mayor|Les niais de Sologne (con 1er y 2me double)|re mayor|1724||
+3|clave|Pièces de clavecin avec une méthode (1724), suite en re mayor|Les soupirs|re mayor|1724||
+3|clave|Pièces de clavecin avec une méthode (1724), suite en re mayor|La joyeuse|re mayor|1724||
+3|clave|Pièces de clavecin avec une méthode (1724), suite en re mayor|La follette|re mayor|1724||
+3|clave|Pièces de clavecin avec une méthode (1724), suite en re mayor|L'Entretien des Muses|re mayor|1724||
+3|clave|Pièces de clavecin avec une méthode (1724), suite en re mayor|Les tourbillons|re mayor|1724||
+3|clave|Pièces de clavecin avec une méthode (1724), suite en re mayor|Les cyclopes (Rondeau)|re mayor|1724||
+3|clave|Pièces de clavecin avec une méthode (1724), suite en re mayor|Le lardon (Menuet)|re mayor|1724||
+3|clave|Pièces de clavecin avec une méthode (1724), suite en re mayor|La boiteuse|re mayor|1724||
+4|clave|Pièces de clavecin avec une méthode (1724), pieza suelta|Menuet en rondeau|do mayor|1724|Ejemplo de digitación del método; no forma parte de las suites|
+5|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en la menor|Allemande|la menor|1726/27||
+5|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en la menor|Courante|la menor|1726/27||
+5|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en la menor|Sarabande|la menor|1726/27||
+5|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en la menor|Les Trois Mains|la menor|1726/27||
+5|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en la menor|Fanfarinette|la menor|1726/27||
+5|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en la menor|La Triomphante|la menor|1726/27||
+5|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en la menor|Gavotte et six doubles|la menor|1726/27||
+6|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en sol mayor|Les Tricotets (Rondeau)|sol mayor|1726/27||
+6|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en sol mayor|L'Indifférente|sol mayor|1726/27||
+6|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en sol mayor|Menuet I y Menuet II|sol mayor|1726/27||
+6|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en sol mayor|La Poule|sol mayor|1726/27||
+6|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en sol mayor|Les Triolets|sol mayor|1726/27||
+6|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en sol mayor|Les Sauvages|sol mayor|1726/27||
+6|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en sol mayor|L'Enharmonique|sol mayor|1726/27||
+6|clave|Nouvelles suites de pièces de clavecin (1726/27), suite en sol mayor|L'Égyptienne|sol mayor|1726/27||
+12|clave|Piezas sueltas|La Dauphine||1747||
+12 bis|clave|Piezas sueltas|Les petits marteaux||||
+7|conciertos|Primer concierto en do menor|La Coulicam|do menor|1741|Clave con violín o flauta y viola da gamba o segundo violín|
+7|conciertos|Primer concierto en do menor|La Livri (Rondeau gracieux)|do menor|1741||
+7|conciertos|Primer concierto en do menor|Le Vézinet|do menor|1741||
+8|conciertos|Segundo concierto en sol mayor|La Laborde|sol mayor|1741||
+8|conciertos|Segundo concierto en sol mayor|La Boucon (Air gracieux)|sol mayor|1741||
+8|conciertos|Segundo concierto en sol mayor|L'Agaçante|sol mayor|1741||
+8|conciertos|Segundo concierto en sol mayor|Premier et deuxième Menuet|sol mayor|1741||
+9|conciertos|Tercer concierto en la mayor|La Lapoplinière|la mayor|1741||
+9|conciertos|Tercer concierto en la mayor|La Timide (1er y 2e Rondeau)|la mayor|1741||
+9|conciertos|Tercer concierto en la mayor|Premier et deuxième Tambourin en rondeau|la mayor|1741||
+10|conciertos|Cuarto concierto en si bemol mayor|La Pantomime|si bemol mayor|1741||
+10|conciertos|Cuarto concierto en si bemol mayor|L'Indiscrette (Rondeau)|si bemol mayor|1741||
+10|conciertos|Cuarto concierto en si bemol mayor|La Rameau|si bemol mayor|1741||
+11|conciertos|Quinto concierto en re menor|La Forqueray (Fugue)|re menor|1741||
+11|conciertos|Quinto concierto en re menor|La Cupis|re menor|1741||
+11|conciertos|Quinto concierto en re menor|La Marais|re menor|1741||
+13|motetes||Deus noster refugium||c. 1713–1715|Gran motete|
+14|motetes||In convertendo Dominus||antes de 1720; revisado en 1751|Gran motete|
+15|motetes||Quam dilecta tabernacula||c. 1713–1715|Gran motete|
+16|motetes||Laboravi||publicado en 1722|Motete impreso en el Traité de l'harmonie|
+17|canones||Ah! loin de rire, pleurons||publicado en 1722|Canon a cuatro voces (SATB)|
+18|canones||Avec du vin, endormons-nous||1719|Canon a tres voces (SST)|
+18 bis|canones||L'épouse entre deux draps|||Canon a tres voces (SSS); antes atribuido a François Couperin|
+18 ter|canones||Je suis un fou Madame||1720|Canon a tres voces iguales|
+19|canones||Mes chers amis, quittez vos rouges bords||publicado en 1780|Canon a seis voces (SSSBBB)|
+20|canones||Réveillez-vous, dormeur sans fin||publicado en 1722|Canon a cinco voces iguales|
+20 bis|canones||Si tu ne prends garde à toi||1720|Canon a tres voces (SSB)|
+21.1|cantatas|Canciones|L'Amante préoccupée (A l'objet que j'adore)||1763|Soprano y bajo continuo|
+21.2|cantatas|Canciones|Lucas, pour se gausser de nous||publicado en 1707|Soprano, bajo y continuo|
+21.3|cantatas|Canciones|Non, non, le dieu qui sait aimer||1763|Soprano y bajo continuo|
+21.4|cantatas|Canciones|Un Bourbon ouvre sa carrière||1751|Contralto y continuo; de Acante et Céphise, censurada antes del estreno|
+22|cantatas|Cantatas|Les Amants trahis||c. 1720|Cantata|
+23|cantatas|Cantatas|Aquilon et Orithie||1715–1720|Cantata|
+24|cantatas|Cantatas|Le berger fidèle||1728|Cantata|
+25|cantatas|Cantatas|Cantate pour le jour de la Saint-Louis||1740|Cantata|
+26|cantatas|Cantatas|L'Impatience||1715–1720|Cantata|
+27|cantatas|Cantatas|Orphée||c. 1720|Cantata|
+28|cantatas|Cantatas|Thétis||1715–1720|Cantata|
+29|escena||Acante et Céphise (ou La Sympathie)||1751|Pastoral heroica|
+30|escena||Anacréon||1754|Acto de ballet|
+31|escena||Les Boréades (ou Abaris)||1763|Tragedia en música; ensayada en 1763, nunca representada|
+32|escena||Castor et Pollux||1737|Tragedia en música; revisada en 1754|
+33|escena||Les Courses de Tempé||1734|Acto de ballet|
+34|escena||Daphnis et Eglé||1753|Pastoral heroica|
+35|escena||Dardanus||1739|Tragedia en música; revisada en 1744 y 1760|
+36|escena||L'Endriague||1723|Música para la Opéra-Comique, en 3 actos; música casi toda perdida|P
+37|escena||L'enrôlement d'Arlequin||1726|Música para la Opéra-Comique, en 1 acto; música casi toda perdida|P
+38|escena||Les Fêtes de l'Hymen et de l'Amour (ou Les Dieux d'Egypte)||1747|Ópera-ballet|
+39|escena||Les Fêtes de Polymnie||1745|Ópera-ballet|
+40|escena||Les Fêtes de Ramire||1745|Acto de ballet|
+41|escena||Les Fêtes d'Hébé (ou les Talens Lyriques)||1739|Ópera-ballet|
+42|escena||La Guirlande (ou Les Fleurs enchantées)||1751|Acto de ballet|
+43|escena||Hippolyte et Aricie||1733|Tragedia en música; revisada en 1742 y 1757|
+44|escena||Les Indes galantes||1735|Ópera-ballet; revisada en 1736|
+45|escena||Io|||Acto de ballet inacabado|
+46|escena||Linus||1751|Tragedia en música; partitura robada tras un ensayo|P
+47|escena||Lisis et Délie||1753|Pastoral; prevista para el 6 de noviembre de 1753|P
+48|escena||La Naissance d'Osiris (ou La Fête Pamilie)||1754|Acto de ballet|
+49|escena||Naïs||1749|Pastoral heroica|
+50|escena||Nélée et Myrthis|||Acto de ballet|
+51|escena||Les Paladins (ou Le Vénitien)||1760|Comedia lírica|
+52|escena||Pigmalion||1748|Acto de ballet|
+53|escena||Platée (ou Junon jalouse)||1745|Comedia lírica|
+54|escena||La Princesse de Navarre||1744|Comedia-ballet|
+55|escena||La Robe de dissension (ou Le Faux prodige)||1726|Música para la Opéra-Comique, en 2 actos; música casi toda perdida|P
+55 bis|escena||La Rose (ou Les Jardins de l'Hymen)||1744|Música para la Opéra-Comique, prólogo y 1 acto; música casi toda perdida|P
+56|escena||Samson||1733–1736|Tragedia en música; primera versión 1733–34, segunda 1736|P
+57|escena||Les Sibarites (ou Sibaris)||1753|Acto de ballet|
+58|escena||Anacréon||1757|Acto de ballet; obra distinta de RCT 30|
+58.3|escena||Les Surprises de l'Amour||1748|Ópera-ballet; revisada en 1757|
+59|escena||Le Temple de la gloire||1745|Ópera-ballet; revisada en 1746|
+60|escena||Zaïs||1748|Pastoral heroica|
+61|escena||Zéphire|||Acto de ballet|
+62|escena||Zoroastre||1749|Tragedia en música; revisada en 1756 con música nueva en los actos II, III y V|

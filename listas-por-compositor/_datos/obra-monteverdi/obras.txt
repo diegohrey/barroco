@@ -1,0 +1,379 @@
+23|madrigales|Madrigali, libro primo (1587)|Ch'ami la vita mia nel tuo bel nome||1587|5 voces|
+24|madrigales|Madrigali, libro primo (1587)|Se per havervi ohimè donato il core||1587|5 voces|
+25|madrigales|Madrigali, libro primo (1587)|A che tormi il ben mio s'io dico di morire||1587|5 voces|
+26|madrigales|Madrigali, libro primo (1587)|Amor per tua mercè vattene a quella||1587|5 voces|
+27|madrigales|Madrigali, libro primo (1587)|Baci soavi e cari, cibi della mia vita||1587|5 voces|
+28|madrigales|Madrigali, libro primo (1587)|Se pur non mi consenti ch'io ami te||1587|5 voces|
+29|madrigales|Madrigali, libro primo (1587)|Filli cara e amata dimmi per cortesia||1587|5 voces|
+30|madrigales|Madrigali, libro primo (1587)|Poiché del mio dolore tanto ti nutri amore||1587|5 voces|
+31|madrigales|Madrigali, libro primo (1587)|Fumia la pastorella tessendo ghirlandetta||1587|5 voces|
+32|madrigales|Madrigali, libro primo (1587)|Se nel partir da voi vita mia sento||1587|5 voces|
+33|madrigales|Madrigali, libro primo (1587)|Tra mille fiamme e tra mille catene||1587|5 voces|
+34|madrigales|Madrigali, libro primo (1587)|Usciam Ninfe homai fuor di questi boschi||1587|5 voces|
+35|madrigales|Madrigali, libro primo (1587)|Questa ordì il laccio, questa sì bella man||1587|5 voces|
+36|madrigales|Madrigali, libro primo (1587)|La vaga pastorella s'en va tra fiori||1587|5 voces|
+37|madrigales|Madrigali, libro primo (1587)|Amor sil tuo ferire desse tanto martire||1587|5 voces|
+38|madrigales|Madrigali, libro primo (1587)|Donna sio miro voi ghiaccio divengo||1587|5 voces|
+39|madrigales|Madrigali, libro primo (1587)|Ardo sì ma non t'amo||1587|5 voces|
+40|madrigales|Il secondo libro de madrigali (1590)|Non si levava ancor l'alba novella||1590|5 voces|
+41|madrigales|Il secondo libro de madrigali (1590)|Bevea Fillide mia e nel ber dolcemente||1590|5 voces|
+42|madrigales|Il secondo libro de madrigali (1590)|Dolcissimi legami di parole amorose||1590|5 voces|
+43|madrigales|Il secondo libro de madrigali (1590)|Non giacinti o narcisi||1590|5 voces|
+44|madrigales|Il secondo libro de madrigali (1590)|Intorno a due vermiglie e vaghe labra||1590|5 voces|
+45|madrigales|Il secondo libro de madrigali (1590)|Non sono in queste rive fiori così vermigli||1590|5 voces|
+46|madrigales|Il secondo libro de madrigali (1590)|Tutte le bocche belle in questo nero volto||1590|5 voces|
+47|madrigales|Il secondo libro de madrigali (1590)|Donna nel mio ritorno il mio pensiero||1590|5 voces|
+48|madrigales|Il secondo libro de madrigali (1590)|Quell' ombra esser vorrei||1590|5 voces|
+49|madrigales|Il secondo libro de madrigali (1590)|S'andasse Amor a caccia||1590|5 voces|
+50|madrigales|Il secondo libro de madrigali (1590)|Mentre io miravo fiso de la mia donna||1590|5 voces|
+51|madrigales|Il secondo libro de madrigali (1590)|Ecco mormorar l'onde e tremolar le fronde||1590|5 voces|
+52|madrigales|Il secondo libro de madrigali (1590)|Dolcemente dormiva la mia Clori||1590|5 voces|
+53|madrigales|Il secondo libro de madrigali (1590)|Se tu mi lassi perfida tuo danno||1590|5 voces|
+54|madrigales|Il secondo libro de madrigali (1590)|La bocca onde l'asprissime parole solean uscir||1590|5 voces|
+55|madrigales|Il secondo libro de madrigali (1590)|Crudel perchè mi fuggi||1590|5 voces|
+56|madrigales|Il secondo libro de madrigali (1590)|Questo specchio ti dono rosa tu dami||1590|5 voces|
+57|madrigales|Il secondo libro de madrigali (1590)|Non mi è grave il morire||1590|5 voces|
+58|madrigales|Il secondo libro de madrigali (1590)|Ti spontò l'ali amor la donna mia||1590|5 voces|
+59|madrigales|Il secondo libro de madrigali (1590)|Cantai un tempo e se fu dolc' il canto||1590|5 voces|
+60|madrigales|Il terzo libro de madrigali (1592)|La giovinetta pianta||1592|5 voces|
+61|madrigales|Il terzo libro de madrigali (1592)|O come è gran martire a celar suo desire||1592|5 voces|
+62|madrigales|Il terzo libro de madrigali (1592)|Sovra tenere herbette e bianchi fiori||1592|5 voces|
+63|madrigales|Il terzo libro de madrigali (1592)|O dolce anima mia dunque è pur vero||1592|5 voces|
+64|madrigales|Il terzo libro de madrigali (1592)|Stracciami pur il core ragion è ben ingrato||1592|5 voces|
+65|madrigales|Il terzo libro de madrigali (1592)|O rossignuol chin queste verdi fronde||1592|5 voces|
+66|madrigales|Il terzo libro de madrigali (1592)|Se per estremo ardore morir potesse un core||1592|5 voces|
+67|madrigales|Il terzo libro de madrigali (1592)|Vattene pur crudel con quella pace||1592|5 voces|
+68|madrigales|Il terzo libro de madrigali (1592)|O primavera gioventù dell anno||1592|5 voces|
+69|madrigales|Il terzo libro de madrigali (1592)|Perfidissimo volto ben lusata bellezza||1592|5 voces|
+70|madrigales|Il terzo libro de madrigali (1592)|Chio non tami cor mio||1592|5 voces|
+71|madrigales|Il terzo libro de madrigali (1592)|Occhi un tempo mia vita||1592|5 voces|
+72|madrigales|Il terzo libro de madrigali (1592)|Vivrò fra i miei tormenti e le mie cure||1592|5 voces|
+73|madrigales|Il terzo libro de madrigali (1592)|Lumi miei, cari lumi||1592|5 voces|
+74|madrigales|Il terzo libro de madrigali (1592)|Rimanti in pace a la dolente e bella Fillida||1592|5 voces|
+75|madrigales|Il quarto libro de madrigali (1603)|Ah dolente partita, ah fin de la mia vita||1603|5 voces|
+76|madrigales|Il quarto libro de madrigali (1603)|Cor mio mentre vi miro||1603|5 voces|
+77|madrigales|Il quarto libro de madrigali (1603)|Cor mio non mori e mori||1603|5 voces|
+78|madrigales|Il quarto libro de madrigali (1603)|Sfogava con le stelle||1603|5 voces|
+79|madrigales|Il quarto libro de madrigali (1603)|Volgea l'anima mia soavemente||1603|5 voces|
+80|madrigales|Il quarto libro de madrigali (1603)|Anima mia perdona a chi tè cruda||1603|5 voces|
+81|madrigales|Il quarto libro de madrigali (1603)|Luci serene e chiare voi mincendete||1603|5 voces|
+82|madrigales|Il quarto libro de madrigali (1603)|La piaga cho nel core donna onde lieta sei||1603|5 voces|
+83|madrigales|Il quarto libro de madrigali (1603)|Voi pur da me partite anima dura||1603|5 voces|
+84|madrigales|Il quarto libro de madrigali (1603)|A un giro sol de bell occhi lucenti||1603|5 voces|
+85|madrigales|Il quarto libro de madrigali (1603)|Ohimè se tanto amate di sentir||1603|5 voces|
+86|madrigales|Il quarto libro de madrigali (1603)|Io mi son giovinetta e rido e canto||1603|5 voces|
+87|madrigales|Il quarto libro de madrigali (1603)|Quel augellin che canta sì dolcemente||1603|5 voces|
+88|madrigales|Il quarto libro de madrigali (1603)|Non più guerra pietate occhi miei belli||1603|5 voces|
+89|madrigales|Il quarto libro de madrigali (1603)|Sì ch'io vorrei morire hora chio bacio amore||1603|5 voces|
+90|madrigales|Il quarto libro de madrigali (1603)|Anima dolorosa che vivendo||1603|5 voces|
+91|madrigales|Il quarto libro de madrigali (1603)|Anima del cor mio poi che da me misera me||1603|5 voces|
+92|madrigales|Il quarto libro de madrigali (1603)|Longe da te cor mio struggomi di dolore||1603|5 voces|
+93|madrigales|Il quarto libro de madrigali (1603)|Piagn'e sospira e quandi caldi raggi||1603|5 voces|
+94|madrigales|Il quinto libro de madrigali (1605)|Cruda Amarilli che col nome ancora d'amar||1605|sobre todo a 5 voces y continuo|
+95|madrigales|Il quinto libro de madrigali (1605)|O Mirtillo anima mia||1605|sobre todo a 5 voces y continuo|
+96|madrigales|Il quinto libro de madrigali (1605)|Era l'anima mia già presso a l'ultim' hore||1605|sobre todo a 5 voces y continuo|
+97|madrigales|Il quinto libro de madrigali (1605)|Ecco Silvio colei che in odio hai tanto||1605|sobre todo a 5 voces y continuo|
+98|madrigales|Il quinto libro de madrigali (1605)|Ch'io t'ami e t'ami più de la mia vita||1605|sobre todo a 5 voces y continuo|
+99|madrigales|Il quinto libro de madrigali (1605)|Che dar più vi poss' io, caro mio ben prendete||1605|sobre todo a 5 voces y continuo|
+100|madrigales|Il quinto libro de madrigali (1605)|M'è più dolce il penar per Amarilli||1605|sobre todo a 5 voces y continuo|
+101|madrigales|Il quinto libro de madrigali (1605)|Ahi come a un vago sol cortese giro||1605|sobre todo a 5 voces y continuo|
+102|madrigales|Il quinto libro de madrigali (1605)|Troppo ben può questo tiranno amore||1605|sobre todo a 5 voces y continuo|
+103|madrigales|Il quinto libro de madrigali (1605)|Amor se giusto sei fa che la donna mia||1605|sobre todo a 5 voces y continuo|
+104|madrigales|Il quinto libro de madrigali (1605)|T'amo mia vita, la mia cara vita||1605|sobre todo a 5 voces y continuo|
+105|madrigales|Il quinto libro de madrigali (1605)|E così a poco a poco torno farfalla||1605|sobre todo a 5 voces y continuo|
+106|madrigales|Il quinto libro de madrigali (1605)|Questi vaghi concenti che gli augelletti intorno||1605|sobre todo a 5 voces y continuo|
+107|madrigales|Il sesto libro de madrigali (1614)|Lamento d'Arianna a 5||1614|5–7 voces y continuo; versión a 5 voces del Lamento d'Arianna|
+108|madrigales|Il sesto libro de madrigali (1614)|Zefiro torna el bel tempo rimena||1614|5–7 voces y continuo|
+109|madrigales|Il sesto libro de madrigali (1614)|Una donna fra laltre honesta e bella||1614|5–7 voces y continuo|
+110|madrigales|Il sesto libro de madrigali (1614)|A dio Florida bella il cor piagato||1614|5–7 voces y continuo|
+111|madrigales|Il sesto libro de madrigali (1614)|Lagrime d'amante al sepolcro dell amata||1614|5–7 voces y continuo|
+112|madrigales|Il sesto libro de madrigali (1614)|Ohimè il bel viso, ohimè il soave sguardo||1614|5–7 voces y continuo|
+113|madrigales|Il sesto libro de madrigali (1614)|Qui rise o Tirsi e qui ver me rivolse||1614|5–7 voces y continuo|
+114|madrigales|Il sesto libro de madrigali (1614)|Misero Alceo dal caro albergo fore||1614|5–7 voces y continuo|
+114a|madrigales|Il sesto libro de madrigali (1614)|Misero Alceo dal caro albergo fore||1614|5–7 voces y continuo|
+115|madrigales|Il sesto libro de madrigali (1614)|Batto qui pianse Ergasto, ecco la riva||1614|5–7 voces y continuo|
+116|madrigales|Il sesto libro de madrigali (1614)|Presso un fiume tranquillo disse a Filena||1614|5–7 voces y continuo|
+116a|madrigales|Il sesto libro de madrigali (1614)|Presso un fiume tranquillo disse a Filena||1614|5–7 voces y continuo|
+117|madrigales|Concerto: settimo libro de madrigali (1619)|Tempro la cetra e per cantar gli honori di Marte||1619|1–6 voces, continuo y conjunto instrumental|
+118|madrigales|Concerto: settimo libro de madrigali (1619)|Non è di gentil core chi non arde d'amore||1619|1–6 voces, continuo y conjunto instrumental|
+119|madrigales|Concerto: settimo libro de madrigali (1619)|A quest olmo, a quest ombre et a quest onde||1619|1–6 voces, continuo y conjunto instrumental|
+120|madrigales|Concerto: settimo libro de madrigali (1619)|O come sei gentile caro augellino||1619|1–6 voces, continuo y conjunto instrumental|
+121|madrigales|Concerto: settimo libro de madrigali (1619)|Io son pur vezzosetta pastorella||1619|1–6 voces, continuo y conjunto instrumental|
+122|madrigales|Concerto: settimo libro de madrigali (1619)|O viva fiamma, o miei sospiri ardenti||1619|1–6 voces, continuo y conjunto instrumental|
+123|madrigales|Concerto: settimo libro de madrigali (1619)|Vorrei baciarti o Filli||1619|1–6 voces, continuo y conjunto instrumental|
+124|madrigales|Concerto: settimo libro de madrigali (1619)|Dice la mia bellissima Licori||1619|1–6 voces, continuo y conjunto instrumental|
+125|madrigales|Concerto: settimo libro de madrigali (1619)|Ah che non si conviene romper la fede||1619|1–6 voces, continuo y conjunto instrumental|
+126|madrigales|Concerto: settimo libro de madrigali (1619)|Non vedrò mai le stelle||1619|1–6 voces, continuo y conjunto instrumental|
+127|madrigales|Concerto: settimo libro de madrigali (1619)|Ecco vicine, o bella tigre||1619|1–6 voces, continuo y conjunto instrumental|
+128|madrigales|Concerto: settimo libro de madrigali (1619)|Perchè fuggi tra salci, ritrosetta ma bella||1619|1–6 voces, continuo y conjunto instrumental|
+129|madrigales|Concerto: settimo libro de madrigali (1619)|Tornate o cari baci a ritornarmi in vita||1619|1–6 voces, continuo y conjunto instrumental|
+130|madrigales|Concerto: settimo libro de madrigali (1619)|Soave libertate già per si lunga etate||1619|1–6 voces, continuo y conjunto instrumental|
+131|madrigales|Concerto: settimo libro de madrigali (1619)|S'el vostro cor madonna altrui pietoso tanto||1619|1–6 voces, continuo y conjunto instrumental|
+132|madrigales|Concerto: settimo libro de madrigali (1619)|Interrotte speranze, eterna fede||1619|1–6 voces, continuo y conjunto instrumental|
+133|madrigales|Concerto: settimo libro de madrigali (1619)|Augellin che la voce al canto spieghi||1619|1–6 voces, continuo y conjunto instrumental|
+134|madrigales|Concerto: settimo libro de madrigali (1619)|Vaga su spina ascosa e rosa ruggiadosa||1619|1–6 voces, continuo y conjunto instrumental|
+135|madrigales|Concerto: settimo libro de madrigali (1619)|Eccomi pronta ai baci||1619|1–6 voces, continuo y conjunto instrumental|
+136|madrigales|Concerto: settimo libro de madrigali (1619)|Parlo misero o taccio||1619|1–6 voces, continuo y conjunto instrumental|
+137|madrigales|Concerto: settimo libro de madrigali (1619)|Tu dormi, ah crudo core||1619|1–6 voces, continuo y conjunto instrumental|
+138|madrigales|Concerto: settimo libro de madrigali (1619)|Al lume delle stelle Tirsi sotto un alloro||1619|1–6 voces, continuo y conjunto instrumental|
+139|madrigales|Concerto: settimo libro de madrigali (1619)|Con che soavità labbra odorate||1619|1–6 voces, continuo y conjunto instrumental|
+140|madrigales|Concerto: settimo libro de madrigali (1619)|Ohimè dovè il mio ben, dov'è il mio core||1619|1–6 voces, continuo y conjunto instrumental|
+141|madrigales|Concerto: settimo libro de madrigali (1619)|Se i languidi miei sguardi||1619|1–6 voces, continuo y conjunto instrumental|
+142|madrigales|Concerto: settimo libro de madrigali (1619)|Se pur destina e vole||1619|1–6 voces, continuo y conjunto instrumental|
+143|madrigales|Concerto: settimo libro de madrigali (1619)|Chiome doro, bel tesoro||1619|1–6 voces, continuo y conjunto instrumental|
+144|madrigales|Concerto: settimo libro de madrigali (1619)|Amor che deggio far se non mi giova amar||1619|1–6 voces, continuo y conjunto instrumental|
+145|madrigales|Concerto: settimo libro de madrigali (1619)|Tirsi e Clori||1619|1–6 voces, continuo y conjunto instrumental; ballo; representado en Mantua en enero de 1616|
+146|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti guerrieri|Altri canti d'Amor||1638|1–8 voces, continuo y conjunto instrumental|
+147|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti guerrieri|Hor che'l ciel e la terra e'l vento tace||1638|1–8 voces, continuo y conjunto instrumental|
+148|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti guerrieri|Gira il nemico insidioso amore||1638|1–8 voces, continuo y conjunto instrumental|
+149|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti guerrieri|Se vittorie sì belle||1638|1–8 voces, continuo y conjunto instrumental; reeditado en el Libro nono (1651)|
+150|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti guerrieri|Armato il cor dadamantina fede||1638|1–8 voces, continuo y conjunto instrumental; reeditado en los Scherzi musicali de 1632 y en el Libro nono (1651)|
+151|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti guerrieri|Ogni amante è guerrier||1638|1–8 voces, continuo y conjunto instrumental|
+152|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti guerrieri|Ardo avvampo mi struggo, ardo accorete amici||1638|1–8 voces, continuo y conjunto instrumental|
+153|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti guerrieri|Combattimento di Tancredi e Clorinda||1638|1–8 voces, continuo y conjunto instrumental; obra dramática sobre texto de Tasso (Gerusalemme liberata y conquistata), de 1624|
+154|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti guerrieri|Ballo: Movete al mio bel suon le piante snelle||1638|1–8 voces, continuo y conjunto instrumental; ballo sobre texto de Rinuccini (1636)|
+155|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Altri canti di Marte e di sua schiera||1638|1–8 voces, continuo y conjunto instrumental|
+156|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Vago augelletto che cantando vai||1638|1–8 voces, continuo y conjunto instrumental|
+157|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Mentre vaga Angioletta||1638|1–8 voces, continuo y conjunto instrumental|
+158|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Ardo e scoprir ahi lasso||1638|1–8 voces, continuo y conjunto instrumental; reeditado en el Libro nono (1651)|
+159|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|O sia tranquillo il mare||1638|1–8 voces, continuo y conjunto instrumental; reeditado en el Libro nono (1651)|
+160|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Ninfa che scalza il piede||1638|1–8 voces, continuo y conjunto instrumental|
+161|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Dolcissimo uscignolo||1638|1–8 voces, continuo y conjunto instrumental|
+162|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Chi vol haver felice e lieto il core||1638|1–8 voces, continuo y conjunto instrumental|
+163|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Lamento della Ninfa||1638|1–8 voces, continuo y conjunto instrumental|
+164|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Perchè ten fuggi o Fillide||1638|1–8 voces, continuo y conjunto instrumental|
+165|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Non partir ritrosetta troppo lieve e incostante||1638|1–8 voces, continuo y conjunto instrumental|
+166|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Su pastorelli vezzosi||1638|1–8 voces, continuo y conjunto instrumental|
+167|madrigales|Madrigali guerrieri et amorosi, libro ottavo (1638) — Canti amorosi|Ballo delle ingrate||1638|1–8 voces, continuo y conjunto instrumental; Mascherata dell'ingrate, ballo sobre texto de Rinuccini; estrenado el 4 de junio de 1608|
+168|madrigales|Madrigali e canzonette, libro nono (1651)|Bel pastor del cui bel guardo||1651|publicación póstuma|
+169|madrigales|Madrigali e canzonette, libro nono (1651)|Alcun non mi consigli||1651|publicación póstuma|
+170|madrigales|Madrigali e canzonette, libro nono (1651)|Di far sempre gioire||1651|publicación póstuma|
+171|madrigales|Madrigali e canzonette, libro nono (1651)|Quando dentro al tuo seno||1651|publicación póstuma|
+172|madrigales|Madrigali e canzonette, libro nono (1651)|Non voglio amare||1651|publicación póstuma|
+173|madrigales|Madrigali e canzonette, libro nono (1651)|Come dolce hoggi lauretta spira||1651|publicación póstuma|
+174|madrigales|Madrigali e canzonette, libro nono (1651)|Alle danze, alle gioie, ai diletti||1651|publicación póstuma|
+175|madrigales|Madrigali e canzonette, libro nono (1651)|Perchè se modiavi||1651|publicación póstuma|
+176|madrigales|Madrigali e canzonette, libro nono (1651)|Sì chio vamo, occhi vaghi, occhi belli||1651|publicación póstuma|
+177|madrigales|Madrigali e canzonette, libro nono (1651)|Su pastorelli vezzosi||1651|publicación póstuma|
+178|madrigales|Madrigali e canzonette, libro nono (1651)|O mio bene, o mia vita||1651|publicación póstuma|
+1|canzonette|Canzonette a tre voci (1584)|Qual si può dir maggiore||1584|3 voces|
+2|canzonette|Canzonette a tre voci (1584)|Canzonette d'amore che m'uscite del cuore||1584|3 voces|
+3|canzonette|Canzonette a tre voci (1584)|La fiera vista e'l velenoso sguardo||1584|3 voces|
+4|canzonette|Canzonette a tre voci (1584)|Raggi dovè il mio bene non mi date più pene||1584|3 voces|
+5|canzonette|Canzonette a tre voci (1584)|Vita de l'alma mia||1584|3 voces|
+6|canzonette|Canzonette a tre voci (1584)|Il mio martir tengo celat al cuore||1584|3 voces|
+7|canzonette|Canzonette a tre voci (1584)|Son questi i crespi crini e questo il viso||1584|3 voces|
+8|canzonette|Canzonette a tre voci (1584)|Io mi vivea com' Aquila mirando||1584|3 voces|
+9|canzonette|Canzonette a tre voci (1584)|Su ch'el giorno è fore||1584|3 voces|
+10|canzonette|Canzonette a tre voci (1584)|Quando sperai del mio servir mercede||1584|3 voces|
+11|canzonette|Canzonette a tre voci (1584)|Come farò cuor mio quando mi parto||1584|3 voces|
+12|canzonette|Canzonette a tre voci (1584)|Corse a la morte il povero Narciso||1584|3 voces|
+13|canzonette|Canzonette a tre voci (1584)|Tu ridi sempre mai per darmi pene||1584|3 voces|
+14|canzonette|Canzonette a tre voci (1584)|Chi vuol veder d'inverno un dolc' aprile||1584|3 voces|
+15|canzonette|Canzonette a tre voci (1584)|Già mi credev' un sol esser in cielo||1584|3 voces|
+16|canzonette|Canzonette a tre voci (1584)|Godi pur del bel sen felice pulce||1584|3 voces|
+17|canzonette|Canzonette a tre voci (1584)|Giulia quel petto giace un bel giardino||1584|3 voces|
+18|canzonette|Canzonette a tre voci (1584)|Sì come crescon alla terra i fiori||1584|3 voces|
+19|canzonette|Canzonette a tre voci (1584)|Io son Fenice e voi sete la fiamma||1584|3 voces|
+20|canzonette|Canzonette a tre voci (1584)|Chi vuol veder un bosco folto e spesso||1584|3 voces|
+21|canzonette|Canzonette a tre voci (1584)|Hor care canzonette sicuramente andrete||1584|3 voces|
+309|canzonette|Il primo libro delle canzonette a 3 voci (1594)|Io ardo sì, ma'l foco è di tal sorte||1594|3 voces; textos de Scipio Cerreto y otros|
+314|canzonette|Il primo libro delle canzonette a 3 voci (1594)|Occhi miei se mirar più non debb' io||1594|3 voces; textos de Scipio Cerreto y otros|
+324|canzonette|Il primo libro delle canzonette a 3 voci (1594)|Quante son stelle in ciel||1594|3 voces; textos de Scipio Cerreto y otros|
+331|canzonette|Il primo libro delle canzonette a 3 voci (1594)|Se non mi date aita||1594|3 voces; textos de Scipio Cerreto y otros|
+230|canzonette|Scherzi musicali a tre voci (1607)|I bei legami che stami intorno||1607|3 voces, continuo y 2 violines|
+231|canzonette|Scherzi musicali a tre voci (1607)|Amarilli onde m'assale||1607|3 voces, continuo y 2 violines|
+232|canzonette|Scherzi musicali a tre voci (1607)|Fugge il verno dei dolori||1607|3 voces, continuo y 2 violines|
+233|canzonette|Scherzi musicali a tre voci (1607)|Quando lalba in oriente||1607|3 voces, continuo y 2 violines|
+234|canzonette|Scherzi musicali a tre voci (1607)|Non così tosto io miro||1607|3 voces, continuo y 2 violines|
+235|canzonette|Scherzi musicali a tre voci (1607)|Damigella tutta bella||1607|3 voces, continuo y 2 violines|
+236|canzonette|Scherzi musicali a tre voci (1607)|La pastorella mia spietata e rigida||1607|3 voces, continuo y 2 violines|
+237|canzonette|Scherzi musicali a tre voci (1607)|O rosetta, che rosetta||1607|3 voces, continuo y 2 violines|
+238|canzonette|Scherzi musicali a tre voci (1607)|Amorosa pupilletta che saetta||1607|3 voces, continuo y 2 violines|
+239|canzonette|Scherzi musicali a tre voci (1607)|Vaghi rai di cigli ardenti||1607|3 voces, continuo y 2 violines|
+240|canzonette|Scherzi musicali a tre voci (1607)|La violetta chen su lherbetta||1607|3 voces, continuo y 2 violines|
+241|canzonette|Scherzi musicali a tre voci (1607)|Giovinetta ritrosetta||1607|3 voces, continuo y 2 violines|
+242|canzonette|Scherzi musicali a tre voci (1607)|Dolci miei sospiri||1607|3 voces, continuo y 2 violines|
+243|canzonette|Scherzi musicali a tre voci (1607)|Clori amorosa damor rubella||1607|3 voces, continuo y 2 violines|
+244|canzonette|Scherzi musicali a tre voci (1607)|Lidia spina del mio core||1607|3 voces, continuo y 2 violines|
+245|canzonette|Scherzi musicali a tre voci (1607)|Balletto: De la bellezza le dovute lodi||1607|3 voces, continuo y 2 violines; balletto, texto de Striggio o Francesco Gonzaga|
+246|canzonette|Scherzi musicali cioè arie (1632)|Maledetto sia laspetto||1632|1–2 voces y continuo|
+247|canzonette|Scherzi musicali cioè arie (1632)|Quel sguardo sdegnosetto||1632|1–2 voces y continuo|
+248|canzonette|Scherzi musicali cioè arie (1632)|Era già tutta mia||1632|1–2 voces y continuo|
+249|canzonette|Scherzi musicali cioè arie (1632)|Ecco di dolci raggi il sol armato||1632|1–2 voces y continuo|
+249a|canzonette|Scherzi musicali cioè arie (1632)|Ecco di dolci raggi il sol armato||1632|1–2 voces y continuo|
+250|canzonette|Scherzi musicali cioè arie (1632)|Et è pur dunque verò||1632|1–2 voces y continuo|
+251|canzonette|Scherzi musicali cioè arie (1632)|Zefiro torna e di soavi accenti||1632|1–2 voces y continuo; texto de Rinuccini; reeditado en el Libro nono (1651)|
+22|sueltas|Madrigales, arias y lamentos sueltos|Lamento d'Arianna||1608|único número conservado de la ópera L'Arianna (SV 291); publicado en 1623 en versión a 5 secciones (Il maggio fiorito) y en versiones monódicas para voz y continuo|
+290|sueltas|Madrigales, arias y lamentos sueltos|Ahi che si partì il mio bel sol adorno||||
+310|sueltas|Madrigales, arias y lamentos sueltos|La mia Turca che d'Amor non ha fè||1624|voz sola y continuo; en Quarto scherzo delle ariose vaghezze|
+315|sueltas|Madrigales, arias y lamentos sueltos|O come vaghi, o come cari sono Lidia||1624|2–5 voces y continuo; en Madrigali del signor cavaliero Anselmi; texto de Giovanni Battista Anselmi|
+316|sueltas|Madrigales, arias y lamentos sueltos|Ohimè ch'io cado||1624|voz sola y continuo; en Quarto scherzo delle ariose vaghezze|
+319|sueltas|Madrigales, arias y lamentos sueltos|Pensier aspro e crudele||1608|en Il duodecimo libro de madrigali de Giaches de Wert; texto de Orsina Cavaletta; solo se conserva la parte de bajo|P
+320|sueltas|Madrigales, arias y lamentos sueltos|Perchè se m'odiavi||1634|voz sola y continuo; en Arie di diversi|
+321|sueltas|Madrigales, arias y lamentos sueltos|Più lieto il guardo||1634|voz sola y continuo; en Arie di diversi|
+322|sueltas|Madrigales, arias y lamentos sueltos|Prima vedrò ch'in questi prati nascano||||
+329|sueltas|Madrigales, arias y lamentos sueltos|Sdegno la fiamma estinse||1608|en Il duodecimo libro de madrigali de Giaches de Wert; texto de Orsina Cavaletta; solo se conserva la parte de bajo|P
+332|sueltas|Madrigales, arias y lamentos sueltos|Sì dolce è'l tormento||1624|voz sola y continuo; en Quarto scherzo delle ariose vaghezze|
+334|sueltas|Madrigales, arias y lamentos sueltos|Taci Armelin, deh taci||1624|2–5 voces y continuo; en Madrigali del signor cavaliero Anselmi; texto de Giovanni Battista Anselmi|
+337|sueltas|Madrigales, arias y lamentos sueltos|Voglio di vita uscir||||
+A2|sueltas|Apéndice del catálogo|Lamento di Olimpia|||obra atribuida, en el apéndice (A) del catálogo de Stattkus|D
+s/n|sueltas|Obras profanas sin número SV|In nuovo fioretti a 3 voci||1605|3 voces (SSB) y continuo|
+s/n|sueltas|Obras profanas sin número SV|La garda impoverir di pesci egregi||1628|2 voces y continuo; parte de un ciclo de sonetos; texto de Strozzi; cantado el 8 de abril de 1628; música perdida|P
+291|escena|Óperas, ballets y música escénica con número SV|L'Arianna||1608|tragedia in musica; libreto de Ottavio Rinuccini; estrenada el 28 de mayo de 1608; música perdida salvo el Lamento d'Arianna (SV 22)|P
+308|escena|Óperas, ballets y música escénica con número SV|L'Incoronazione di Poppea||1643|ópera; libreto de Giovanni Francesco Busenello; estrenada en Venecia a principios de febrero de 1643|
+318|escena|Óperas, ballets y música escénica con número SV|L'Orfeo||1607|favola in musica; libreto de Alessandro Striggio; estrenada en Mantua el 24 de febrero de 1607|
+323|escena|Óperas, ballets y música escénica con número SV|Proserpina rapita||1630|anatopismo; texto de Strozzi; representada el 16 de abril de 1630; música perdida salvo una canzonetta|P
+325|escena|Óperas, ballets y música escénica con número SV|Il ritorno d'Ulisse in patria||1640|ópera; libreto de Giacomo Badoaro; estrenada en Venecia en febrero de 1640|
+333|escena|Óperas, ballets y música escénica con número SV|Su le penne de' venti||1617|prólogo de la sacra rappresentazione La Maddalena; texto de Giovanni Battista Andreini; Mantua, marzo de 1617|
+A1|escena|Óperas, ballets y música escénica con número SV|Ballo||1637|Ballo del Monte Verde; en el apéndice (A) del catálogo de Stattkus, que lo da como pieza para guitarra|D
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Endimione||1604–05|ballet; música y texto perdidos|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Prólogo para un intermedio||1608|texto de Gabriello Chiabrera; representado el 2 de junio de 1608; música perdida|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Le nozze di Tetide||1616–17|favola marittima; texto de Scipione Agnelli; proyecto cancelado, música perdida|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Andromeda||1620|favola in musica; texto de Ercole Marigliani; estrenada en Mantua en marzo de 1620; música perdida|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Apollo||1620|ballet; texto de Striggio; Mantua, marzo de 1620; texto y música perdidos|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|La contesa di Amore e Cupido||1622|contribuciones al prólogo, cuatro intermedios y licenza; texto de Marigliani; representada en Mantua el 18 de enero de 1622|
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Armida abbandonata||1626|ópera sobre la Gerusalemme liberata de Tasso; música perdida|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|La finta pazza Licori||1627|ópera; texto de Strozzi; música perdida (si llegó a escribirse)|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Gli Argonauti||1628|mascherata; texto de Claudio Achillini; música perdida (si llegó a escribirse)|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Teti e Flora||1628|prólogo y cinco intermedios; texto de Ascanio Pio di Savoia; representado el 13 de diciembre de 1628; música perdida|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Mercurio e Marte||1628|torneo; texto de Achillini; representado el 21 de diciembre de 1628; música perdida|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Le nozze d'Enea e Lavinia||1640|ópera; texto de Michelangelo Torcigliani; Venecia, 1640–41; música perdida|P
+s/n|escena|Obras escénicas sin número SV (casi todas perdidas)|Vittoria d'Amore||1641|ballet; texto de Bernardo Morando; representado en Venecia el 7 de febrero de 1641; música perdida|P
+179|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|Sacrosancta di Dio veraci imago||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+180|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|L'aura del ciel sempre fecond spiri||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+181|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|Aventurosa notte, in cui risplende||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+182|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|D'empi martiri e un mar d'orrori varca||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+183|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|Mentre la stell'appar nell'oriente||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+184|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|La rose lascia, gli amaranti e gigli||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+185|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|L'empio vestia di porpora e di bisso||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+186|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|L'uman discorso, quanto poc'importe||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+187|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|Dal sacro petto esce veloce dardo||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+188|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|Afflito e scalz'ove la sacra sponda||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+189|sacra-colecciones|Madrigali spirituali a quattro voci (Brescia, 1583)|De' miei giovenil anni era l'amore||1583|4 voces; texto de Fulvio Rorario; solo se conserva la parte de bajo|P
+190|sacra-colecciones|Messa a quattro voci et salmi (1650)|Messa a 4 voci da capella||1650|1–8 voces; publicación póstuma|
+191|sacra-colecciones|Messa a quattro voci et salmi (1650)|Dixit dominus I, a 8||1650|1–8 voces; publicación póstuma|
+192|sacra-colecciones|Messa a quattro voci et salmi (1650)|Dixit dominus II, a 8||1650|1–8 voces; publicación póstuma|
+193|sacra-colecciones|Messa a quattro voci et salmi (1650)|Confitebor tibi domine I, a 1||1650|1–8 voces; publicación póstuma|
+194|sacra-colecciones|Messa a quattro voci et salmi (1650)|Confitebor tibi domine II, a 2||1650|1–8 voces; publicación póstuma|
+195|sacra-colecciones|Messa a quattro voci et salmi (1650)|Beatus vir||1650|1–8 voces; publicación póstuma|
+196|sacra-colecciones|Messa a quattro voci et salmi (1650)|Laudate pueri dominum||1650|1–8 voces; publicación póstuma|
+197|sacra-colecciones|Messa a quattro voci et salmi (1650)|Laudate dominum omnes gentes||1650|1–8 voces; publicación póstuma; también en la Raccolta di motetti de Gasparo Casati (1651)|
+197a|sacra-colecciones|Messa a quattro voci et salmi (1650)|Laudate dominum omnes gentes||1650|1–8 voces; publicación póstuma|
+198|sacra-colecciones|Messa a quattro voci et salmi (1650)|Laetatus sum I, a 6||1650|1–8 voces; publicación póstuma|
+199|sacra-colecciones|Messa a quattro voci et salmi (1650)|Laetatus sum II, a 5||1650|1–8 voces; publicación póstuma|
+200|sacra-colecciones|Messa a quattro voci et salmi (1650)|Nisi dominus I, a 3||1650|1–8 voces; publicación póstuma|
+201|sacra-colecciones|Messa a quattro voci et salmi (1650)|Nisi dominus II, a 6||1650|1–8 voces; publicación póstuma|
+202|sacra-colecciones|Messa a quattro voci et salmi (1650)|Lauda Jerusalem dominum I, a 3||1650|1–8 voces; publicación póstuma|
+203|sacra-colecciones|Messa a quattro voci et salmi (1650)|Lauda Jerusalem dominum II, a 5||1650|1–8 voces; publicación póstuma|
+204|sacra-colecciones|Messa a quattro voci et salmi (1650)|Letanie della Beata Vergine||1650|1–8 voces; publicación póstuma; ya publicada en 1620 (6 voces y continuo) y en 1626|
+205|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610)|Missa a 6 voci da capella "In illo tempore"||1610|6 voces (SSATTB) y órgano; sobre el motete In illo tempore de Gombert|
+206:1|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Domine ad adiuvandum||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:2|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Dixit Dominus||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:3|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Nigra sum||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:4|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Laudate pueri Dominum||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:5|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Pulchra es||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:6|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Laetatus sum||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:7|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Duo seraphim||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:8|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Nisi Dominus||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:9|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Audi coelum verba mea||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:10|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Lauda Jerusalem||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:11|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Sonata sopra "Sancta Maria, ora pro nobis"||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:12|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Ave maris stella||1610|hasta 10 voces, continuo y conjunto instrumental|
+206:13|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Magnificat (a 7)||1610|hasta 10 voces, continuo y conjunto instrumental|
+206a:12|sacra-colecciones|Sanctissimae Virgini missa senis vocibus ac vesperae (1610) — Vespro della Beata Vergine|Magnificat (a 6)||1610|hasta 10 voces, continuo y conjunto instrumental|
+207|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Lapidabant Stephanum||1582|3 voces (S, A, T)|
+208|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Veni sponsa Christi||1582|3 voces (S, A, T)|
+209|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Ego sum pastor bonus||1582|3 voces (S, A, T)|
+210|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Surge propera amica mea||1582|3 voces (S, A, T)|
+211|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Ubi duo vel tres congregati fuerint||1582|3 voces (S, A, T)|
+212|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Quam pulchra es et quam decora amica mea||1582|3 voces (S, A, T)|
+213|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Ave Maria gratia plena||1582|3 voces (S, A, T)|
+214|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Domine pater et deus||1582|3 voces (S, A, T)|
+215|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Tu es pastor ovium||1582|3 voces (S, A, T)|
+216|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|O magnum pietatis||1582|3 voces (S, A, T)|
+217|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|O crux benedicta||1582|3 voces (S, A, T)|
+218|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Hodie Christus natus est||1582|3 voces (S, A, T)|
+219|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|O domine Jesu Christe adoro te||1582|3 voces (S, A, T)|
+220|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Pater venit hora clarifica filium tuum||1582|3 voces (S, A, T)|
+221|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|In tua patientia possedisti animam tuam||1582|3 voces (S, A, T)|
+222|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Angelus ad pastores ait||1582|3 voces (S, A, T)|
+223|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Salve crux pretiosa||1582|3 voces (S, A, T)|
+224|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Quia vidisti me Thoma credidisti||1582|3 voces (S, A, T)|
+225|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Lauda Syon salvatorem||1582|3 voces (S, A, T)|
+226|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|O bone Iesu illumina oculos meos||1582|3 voces (S, A, T)|
+227|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Surgens Iesus dominus noster||1582|3 voces (S, A, T)|
+228|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Qui vult venire post me abneget se||1582|3 voces (S, A, T)|
+229|sacra-colecciones|Sacrae cantiunculae tribus vocibus, liber primus (1582)|Iusti tulerunt spolia impiorum||1582|3 voces (S, A, T)|
+252|sacra-colecciones|Selva morale e spirituale (1641)|O ciechi il tanto affaticar che giova||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+253|sacra-colecciones|Selva morale e spirituale (1641)|Voi chascoltate in rime sparse il suono||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+254|sacra-colecciones|Selva morale e spirituale (1641)|E questa vita un lampo||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+255|sacra-colecciones|Selva morale e spirituale (1641)|Spuntava il dì quando la rosa sovra||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+256|sacra-colecciones|Selva morale e spirituale (1641)|Chi vol minnamori||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+257|sacra-colecciones|Selva morale e spirituale (1641)|Messa a 4 da capella||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+257a|sacra-colecciones|Selva morale e spirituale (1641)|Messa a 4 da capella||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+258|sacra-colecciones|Selva morale e spirituale (1641)|Gloria||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+259|sacra-colecciones|Selva morale e spirituale (1641)|Crucifixus||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+260|sacra-colecciones|Selva morale e spirituale (1641)|Et resurrexit||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+261|sacra-colecciones|Selva morale e spirituale (1641)|Et iterum venturus est||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+262|sacra-colecciones|Selva morale e spirituale (1641)|Ab aeterno ordinata sum||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+263|sacra-colecciones|Selva morale e spirituale (1641)|Dixit dominus I, a 8||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+264|sacra-colecciones|Selva morale e spirituale (1641)|Dixit dominus II, a 8||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+265|sacra-colecciones|Selva morale e spirituale (1641)|Confitebor tibi domine I, a 8||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+266|sacra-colecciones|Selva morale e spirituale (1641)|Confitebor tibi domine II, a 3||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+267|sacra-colecciones|Selva morale e spirituale (1641)|Confitebor tibi domine III, a 5||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+267a|sacra-colecciones|Selva morale e spirituale (1641)|Confitebor tibi domine IIIa, a 1||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+268|sacra-colecciones|Selva morale e spirituale (1641)|Beatus vir I, a 6||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+269|sacra-colecciones|Selva morale e spirituale (1641)|Beatus vir II, a 5||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+270|sacra-colecciones|Selva morale e spirituale (1641)|Laudate pueri dominum I, a 5||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+271|sacra-colecciones|Selva morale e spirituale (1641)|Laudate pueri dominum II, a 5||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+272|sacra-colecciones|Selva morale e spirituale (1641)|Laudate dominum omnes gentes I, a 8||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+272a|sacra-colecciones|Selva morale e spirituale (1641)|Laudate dominum omnes gentes Ia, a 5||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+273|sacra-colecciones|Selva morale e spirituale (1641)|Laudate dominum omnes gentes II||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+274|sacra-colecciones|Selva morale e spirituale (1641)|Laudate dominum omnes gentes III||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+275|sacra-colecciones|Selva morale e spirituale (1641)|Credidi propter quod locutus sum||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+276|sacra-colecciones|Selva morale e spirituale (1641)|Memento domine David||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+277|sacra-colecciones|Selva morale e spirituale (1641)|Sanctorum meritis I||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+278|sacra-colecciones|Selva morale e spirituale (1641)|Sanctorum meritis II||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+278a|sacra-colecciones|Selva morale e spirituale (1641)|Deus tuorum militum I, a 1||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+278b|sacra-colecciones|Selva morale e spirituale (1641)|Iste confessor I, a 1||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+279|sacra-colecciones|Selva morale e spirituale (1641)|Iste confessor II, a 2||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+279a|sacra-colecciones|Selva morale e spirituale (1641)|Ut queant laxis||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+280|sacra-colecciones|Selva morale e spirituale (1641)|Deus tuorum militum II, a 3||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+281|sacra-colecciones|Selva morale e spirituale (1641)|Magnificat I, a 6||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+282|sacra-colecciones|Selva morale e spirituale (1641)|Magnificat II, a 4||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+283|sacra-colecciones|Selva morale e spirituale (1641)|Salve Regina I||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+284|sacra-colecciones|Selva morale e spirituale (1641)|Salve Regina II||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+285|sacra-colecciones|Selva morale e spirituale (1641)|Salve Regina III||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones; también en la Quarta raccolta de sacri canti (1629)|
+286|sacra-colecciones|Selva morale e spirituale (1641)|Jubilet tota civitas||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+287|sacra-colecciones|Selva morale e spirituale (1641)|Laudate dominum in sanctis eius||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+288|sacra-colecciones|Selva morale e spirituale (1641)|Pianto della Madonna||1641|colección para 1–5 voces, coros, continuo, violines y viole da braccio o trombones|
+289|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Adoramus te Christe||1620|1–5 voces y continuo; en el Libro primo de motetti|
+292|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Cantate domino canticum novum a 2||1615|2 S, 2 T y continuo; en Parnassus musicus Ferdinandeus|
+293|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Cantate domino canticum novum a 6||1620|1–5 voces y continuo; en el Libro primo de motetti|
+294|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Christe adoramus te||1620|1–5 voces y continuo; en el Libro primo de motetti|
+295|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Confitebor tibi domine a 4||1627|4 voces y continuo; en Psalmi de vespere a 4 voci|
+296|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Confitebor tibi domine a 1||||
+297|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Currite populi, psallite timpanis||1625|voz sola y continuo; en la Ghirlanda sacra|
+298|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Domine ne in furore tuo||1620|1–5 voces y continuo; en el Libro primo de motetti|
+299|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Ecce sacrum paratum convivium||1625|voz sola y continuo; en la Ghirlanda sacra|
+299a|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Ecce sacrum paratum convivium||||
+300|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Ego dormio et cor meum vigilat||1625|2–4 voces y continuo; en Sacri affetti|
+301|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Ego flos campi||1624|1–4 voces y continuo; en la Seconda raccolta de' sacri canti|
+302|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|En gratulemur hodie||1651|en la Raccolta di motetti de Gasparo Casati; publicación póstuma|
+303|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Exulta filia Sion||1629|1–5 voces, continuo y conjunto instrumental; en la Quarta raccolta de sacri canti|
+304|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Exultent caeli et gaudeant angeli||1629|1–5 voces, continuo y conjunto instrumental; en la Quarta raccolta de sacri canti|
+305|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Fuge anima mea mundum||1621|2–5 voces y continuo; en Symbolae diversorum musicorum|
+307|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Gloria a 8||||
+311|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Laudate pueri dominum a 6||||
+312|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|O beatae viae||1621|2–5 voces y continuo; en Symbolae diversorum musicorum|
+313|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|O bone Jesu, o piissime Jesu||1622|2 S y continuo; en Promptuarii musici concentus ecclesiasticos|
+317|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|O quam pulchra es amica mea||1625|voz sola y continuo; en la Ghirlanda sacra|
+326|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Salve o Regina||1624|1–4 voces y continuo; en la Seconda raccolta de' sacri canti|
+327|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Salve Regina||1625|voz sola y continuo; en la Ghirlanda sacra|
+328|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Sancta Maria succurre miseris||1618|2 S y continuo; en el Primo libro concerti ecclesiastici; texto de Andreini|
+335|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Venite sitientes ad aquas domini||1624|1–4 voces y continuo; en la Seconda raccolta de' sacri canti|
+336|sacra-sueltas|Motetes, salmos y piezas sacras sueltas|Venite videte martirem||1645|en Motetti a voci sole; publicación póstuma|
+s/n|sacra-sueltas|Obras sacras perdidas sin número SV|Dixit Dominus||1611|8 voces; obra perdida, citada en una carta de Monteverdi del 26 de marzo de 1611|P
+s/n|sacra-sueltas|Obras sacras perdidas sin número SV|Dos motetes||1611|2–5 voces; obras perdidas, citadas en una carta de Monteverdi del 26 de marzo de 1611|P
+s/n|sacra-sueltas|Obras sacras perdidas sin número SV|Réquiem||1621|por el gran duque Cosimo II de Toscana; interpretado en Venecia el 25 de mayo de 1621; música perdida|P

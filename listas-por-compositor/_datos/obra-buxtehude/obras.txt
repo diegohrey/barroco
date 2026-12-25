@@ -1,0 +1,288 @@
+1|cantatas||Accedite gentes accurrite populi|do mayor|c. 1661–67|Cantata sacra; coro, cuerdas|
+2|cantatas||Afferte Domino gloriam honorem|fa mayor|c. 1681|Cantata sacra; 3 voces, continuo|
+3|cantatas||All solch dein Güt wir preisen|do menor|c. 1668|Cantata sacra; coro, cuerdas|
+4|cantatas||Alles, was ihr tut mit Worten oder Werken|sol mayor|c. 1668|Cantata sacra; 2 voces, coro, cuerdas|
+5|cantatas||Also hat Gott die Welt geliebt|sol mayor||Cantata sacra; voz, cuerdas|
+6|cantatas||An filius non est Dei|si menor|c. 1690|Cantata sacra; coro, cuerdas|
+7|cantatas||Aperite mihi portas justitiae|fa mayor||Salmo; coro, cuerdas|
+8|cantatas||Att du, Jesu, will mig höra|do menor||Cantata sacra; voz, cuerdas|
+9|cantatas||Bedenke Mensch das Ende||1687|Cantata sacra; coro, cuerdas|
+10|cantatas||Befiehl dem Engel daß er komm'|la menor||Cantata sacra; coro, cuerdas|
+11|cantatas||Canite Jesu nostro||1683|Cantata sacra; coro, cuerdas|
+12|cantatas||Cantate Domino canticum novum|sol mayor|c. 1680|Salmo; 3 voces, continuo|
+13|cantatas||Das newgebohrne Kindelein|la menor||Cantata sacra; coro, cuerdas|
+14|cantatas||Dein edles Herz, der Liebe Thron||c. 1684–85|Cantata sacra; coro, cuerdas|
+15|cantatas||Der Herr ist mit mir||c. 1687|Coro sacro; coro, cuerdas|
+16|cantatas||Dies ist der Tag|||perdida|P
+17|cantatas||Dixit Dominus|do mayor|c. 1690|Salmo; 2 voces, cuerdas|
+18|cantatas||Domine salvum fac regem||c. 1687|Motete; coro, cuerdas|
+19|cantatas||Drei schöne Dinge sind|fa mayor|c. 1674|Cantata sacra; 2 voces, cuerdas|
+20|cantatas||Du Frieden-Fürst Herr Jesu Christ|si bemol mayor||Coro sacro; coro, cuerdas|
+21|cantatas||Du Frieden-Fürst Herr Jesu Christ|sol mayor|c. 1671–76|Cantata sacra; coro, cuerdas|
+22|cantatas||Du Lebensfürst Herr Jesu Christ|la mayor|c. 1690|Cantata sacra; coro, cuerdas|
+23|cantatas||Ecce nunc benedicite|sol mayor|c. 1670–72|Salmo; coro, cuerdas|
+24|cantatas||Eins bitte ich vom Herrn|do mayor|c. 1687|Cantata sacra; 3 voces, coro, cuerdas|
+25|cantatas||Entreißt euch meine Sinnen|re menor|c. 1690|Cantata sacra; voz, cuerdas|
+26|cantatas||Erfreue dich Erde du Himmel erschal||c. 1691|Cantata sacra; coro, orquesta|
+27|cantatas||Erhalt uns Herr bei deinem Wort||c. 1690|Cantata sacra; coro, cuerdas|
+28|cantatas||Fallax mundus ornat vultus||c. 1681|Cantata sacra; voz, cuerdas|
+29|cantatas||Frohlocket mit Händen||||
+30|cantatas||Fürchtet euch nicht||c. 1685|Cantata sacra; 2 voces, cuerdas|
+31|cantatas||Fürwahr er trug unsere Krankheit|do menor||Cantata sacra; coro, cuerdas|
+32|cantatas||Gen Himmel zu dem Vater mein||c. 1681|Cantata sacra; voz, cuerdas|
+33|cantatas||Gott fähret auf mit Jauchzen||c. 1683|Cantata sacra; coro, orquesta|
+34|cantatas||Gott hilf mir|do menor||Cantata sacra; 3 voces, coro, cuerdas|
+35|cantatas||Herr auf dich traue ich||c. 1684–85|Cantata sacra; voz, cuerdas|
+36|cantatas||Herr, ich lasse dich nicht|si bemol mayor|c. 1690–99|Cantata sacra; 2 voces, cuerdas|
+37|cantatas||Herr nun läßt du deinen Diener||1684|Cantata sacra; voz, cuerdas|
+38|cantatas||Herr, wenn ich nur Dich hab|sol mayor|1680|Cantata sacra; voz, cuerdas|
+39|cantatas||Herr, wenn ich nur dich habe|sol mayor||Cantata sacra; voz, cuerdas|
+40|cantatas||Herren vår Gud||1687|Cantata sacra; coro, cuerdas|
+41|cantatas||Herzlich lieb hab ich dich, o Herr|do mayor||Coral; coro, orquesta|
+42|cantatas||Herzlich tut mich verlangen|la menor||Cantata sacra; soprano, 2 violines, órgano|
+43|cantatas||Heut triumphieret Gottes Sohn|||Cantata sacra; 5 voces, coro, orquesta|
+44|cantatas||Ich bin die Auferstehung und das Leben|do mayor|c. 1683|Cantata sacra; voz, orquesta|
+45|cantatas||Ich bin eine Blume zu Saron|la mayor||Cantata sacra; voz, cuerdas|
+46|cantatas||Ich habe Lust abzuscheiden||c. 1681|Cantata sacra; coro, cuerdas|
+47|cantatas||Ich habe Lust abzuscheiden||||
+48|cantatas||Ich halte es dafür||1683|Cantata sacra; 2 voces, cuerdas|
+49|cantatas||Ich sprach in meinem Herzen|do mayor|c. 1683|Cantata sacra; voz, cuerdas|
+50|cantatas||Ich suchte des Nachts in meinem Bette|sol menor||Cantata sacra; 2 voces, orquesta|
+51|cantatas||Ihr lieben Christen, freut euch nun|re mayor||Cantata sacra; 2 voces, coro, orquesta|
+52|cantatas||In dulci jubilo|sol mayor|c. 1683|Villancico; coro, cuerdas|
+53|cantatas||In te Domine speravi||c. 1680–90|Cantata sacra; 3 voces, continuo|
+54|cantatas||Ist es recht daß man dem Kaiser Zinse gebe||c. 1680–90|Cantata sacra; coro, cuerdas|
+55|cantatas||Je höher du bist je mehr dich demütige||1684|Cantata sacra; coro, cuerdas|
+56|cantatas||Jesu dulcis memoria|mi menor|1676|Cantata sacra; 2 voces, cuerdas|
+57|cantatas||Jesu dulcis memoria|sol mayor|c. 1690–99|Cantata sacra; 3 voces, cuerdas|
+58|cantatas||Jesu komm mein Trost und Lachen|do menor|c. 1670|Cantata sacra; coro, cuerdas|
+59|cantatas||Jesu, meine Freud und Lust|la mayor||Cantata sacra; voz, cuerdas|
+60|cantatas||Jesu meine Freude|mi menor|c. 1680–90|Cantata sacra; coro, cuerdas|
+61|cantatas||Jesu, meiner Freuden Meister||||
+62|cantatas||Jesu, meines Lebens Leben|re menor|c. 1671–76|Cantata sacra; coro, cuerdas|
+63|cantatas||Jesulein du Tausendschön|do mayor|c. 1684|Cantata sacra; 3 voces, cuerdas|
+64|cantatas||Jubilate Domino|re mayor||Cantata sacra; voz, cuerdas|
+65|cantatas||Klinget mit Freuden ihr klaren Klarinen||c. 1680|Cantata sacra; 3 voces, orquesta|
+66|cantatas||Kommst du Licht der Heiden||c. 1681|Cantata sacra; 3 voces, cuerdas|
+67|cantatas||Lauda anima mea Dominum|do mayor||Ofertorio; voz, cuerdas|
+68|cantatas||Lauda Sion Salvatorem||||
+69|cantatas||Laudate, pueri Dominum|re menor||Chacona; 2 voces, cuerdas|
+70|cantatas||Liebster, meine Seele saget|do mayor||Motete; 2 voces, cuerdas|
+71|cantatas||Lobe den Herrn meine Seele|la mayor|c. 1684|Motete; voz, cuerdas|
+72|cantatas||Mein Gemüt erfreuet sich||||
+73|cantatas||Mein Herz ist bereit|fa mayor|c. 1690|Cantata sacra; voz, cuerdas|
+74|cantatas||Meine Seele willtu ruhn|sol mayor||Cantata sacra; 3 voces, cuerdas|
+75|cantatas||Membra Jesu Nostri||c. 1680|Cantata sacra; coro, cuerdas; ciclo de 7 cantatas|
+76|cantatas||Mit Fried und Freud|re dórico|1671|Cantata sacra; 2 voces, cuerdas|
+77|cantatas||Nichts soll uns scheiden von der Liebe Gottes|re menor|c. 1700|Cantata sacra; 3 voces, cuerdas|
+78|cantatas||Nimm von uns, Herr, du treuer Gott|mi menor||Cantata sacra; 4 voces, orquesta|
+79|cantatas||Nun danket alle Gott||||
+80|cantatas||Nun freut euch, ihr Frommen, mit nir|sol mayor||Cantata sacra; 2 voces, cuerdas|
+81|cantatas||Nun lasst uns Gott dem Herren Dank sagen|do mayor||Cantata sacra; coro, cuerdas|
+82|cantatas||O clemens, o mitis, o coelestis Pater|do menor||Motete; voz, cuerdas|
+83|cantatas||O dulcis Jesu, o amor cordis mei|mi menor|1681|Cantata sacra; voz, cuerdas|
+84|cantatas||O fröhliche Stunden, o fröhliche Zeit|la mayor||Motete; voz, cuerdas|
+85|cantatas||O fröhliche Stunden, o herrliche Zeit||||
+86|cantatas||O Gott, wir danken deiner Güt'||||
+87|cantatas||O Gottes Stadt|do menor||Motete; voz, cuerdas|
+88|cantatas||O Jesu mi dulcissime||||
+89|cantatas||O lux beata Trinitas et principalis unitas|la menor||Cantata sacra; 2 voces, orquesta|
+90|cantatas||O wie selig sind, die zu dem Abendmahl des Lammes berufen sind|la menor||Cantata sacra; 2 voces, cuerdas|
+91|cantatas||Pange lingua gloriosi, corporis mysterium||||
+92|cantatas||Quemadmodum desiderat cervus|re menor|c. 1690|Motete; voz, cuerdas|
+93|cantatas||Salve desiderium, salve clamor gentium||||
+94|cantatas||Salve Jesu|re mayor|c. 1680–90|Canción sacra; 2 voces, cuerdas|
+95|cantatas||Schaffe in mir, Gott, ein rein Herz|si bemol mayor||Salmo; voz, cuerdas|
+96|cantatas||Schwinget euch himmelan, Herzen und Sinnen||||
+97|cantatas||Sicut Mose|re mayor|c. 1681|Motete; voz, cuerdas|
+98|cantatas||Singet dem Herrn ein neues Lied|do mayor||Cantata sacra; voz, cuerdas|
+99|cantatas||Surrexit Christus hodie||||
+100|cantatas||Wachet auf, ruft uns die Stimme|re mayor||Cantata sacra; coro, cuerdas|
+101|cantatas||Wachet auf, ruft uns die Stimme|do mayor||Cantata sacra; 3 voces, cuerdas|
+102|cantatas||Wär Gott nicht mit uns diese Zeit||||
+103|cantatas||Walts Gott, mein Werk ich lasse||||
+104|cantatas||Was frag ich nach der Welt und allen ihren Schätzen||||
+105|cantatas||Was mich auf dieser Welt betrübt|sol mayor||Cantata sacra; voz, cuerdas|
+106|cantatas||Welt packe dich, ich sehne mich nur nach dem Himmel||||
+107|cantatas||Wenn ich, Herr Jesu, habe dich|mi menor||Canción sacra; voz, cuerdas|
+108|cantatas||Wie schmekt es so lieblich und wohl||||
+109|cantatas||Wie soll ich dich empfangen|la menor||Cantata sacra; 3 voces, cuerdas|
+110|cantatas||Wie wird erneuet, wie wird erfreuet||||
+111|cantatas||Wo ist doch mein Freund gelieben?|si bemol mayor||Cantata sacra; 2 voces, orquesta|
+112|cantatas||Wo soll ich fliehen hin?|sol menor||Cantata sacra; 4 voces, cuerdas|
+113|vocal-varia||Benedicam Dominum|do mayor|c. 1666|Motete; doble coro, orquesta|
+114|vocal-varia||Missa brevis|la menor|c. 1690|Misa; coro, continuo|
+115|vocal-varia||Aria «Auf, Saiten, auf! Lasst euren Schall erklingen!»|||Aria|
+116|vocal-varia||Auf stimmet die Saiten|re mayor|1672|Aria; coro, vientos, continuo|
+117|vocal-varia||Aria «Deh credete il vostro vanto»|||Aria|
+118|vocal-varia||Gestreuet mit Blumen|mi mayor|c. 1675|Aria; voz, cuerdas|
+119|vocal-varia||Klinget für Freuden ihr lärmen Klarinen||1680|Aria; 3 voces, orquesta|
+120|vocal-varia||Aria «O frohliche Stunden, o herrlicher Tag»|||Aria|
+121|vocal-varia||Aria «Opachi boschetti»|||Aria; fragmento|P
+122|vocal-varia||Aria «Schlagt, Kunstler, die Pauken und Saiten»|||Aria|
+123|vocal-varia||Canon duplex per Augmentationem|||Canon|
+124|vocal-varia||Canon à 3 in Epidiapente et Epidiapason|||Canon|
+125|vocal-varia||Motete «Christum lieb haben ist viel besser»|||Motete; perdida|P
+126|vocal-varia||Musik zur Einweihung des Fredenhagen-Altars||||
+127|vocal-varia||Motete «Pallidi salvete»|||Motete; perdida|P
+128|vocal-varia||Die Hochzeit des Lammes|||perdida|P
+129|vocal-varia||Wacht! Euch zum Streit gefasset macht|||Oratorio sacro; coro, cuerdas|
+130|vocal-varia||Himmlische Seelenlust auf Erden|||perdida|P
+131|vocal-varia||Der verlorene Sohn|||perdida|P
+132|vocal-varia||Hundertjahriges Gedichte|||perdida|P
+133|vocal-varia||Die Abendmusiken des Jahres 1700||||
+134|vocal-varia||Castrum Doloris|||perdida|P
+135|vocal-varia||Templum Honoris|||perdida|P
+136|organo-libre|Preludios (BuxWV 136–154)|Preludio en do mayor|do mayor||órgano|
+137|organo-libre|Preludios (BuxWV 136–154)|Preludio en do mayor|do mayor||órgano|
+138|organo-libre|Preludios (BuxWV 136–154)|Preludio en do mayor|do mayor||órgano|
+139|organo-libre|Preludios (BuxWV 136–154)|Preludio en re mayor|re mayor||órgano|
+140|organo-libre|Preludios (BuxWV 136–154)|Preludio en re menor|re menor||órgano|
+141|organo-libre|Preludios (BuxWV 136–154)|Preludio en mi mayor|mi mayor||órgano|
+142|organo-libre|Preludios (BuxWV 136–154)|Preludio en mi menor|mi menor|c. 1685|órgano|
+143|organo-libre|Preludios (BuxWV 136–154)|Preludio en mi menor|mi menor||órgano|
+144|organo-libre|Preludios (BuxWV 136–154)|Preludio en fa mayor|fa mayor||órgano|
+145|organo-libre|Preludios (BuxWV 136–154)|Preludio en fa mayor|fa mayor||órgano|
+146|organo-libre|Preludios (BuxWV 136–154)|Preludio en fa sostenido menor|fa sostenido menor||órgano|
+147|organo-libre|Preludios (BuxWV 136–154)|Preludio en sol mayor|sol mayor||órgano|
+148|organo-libre|Preludios (BuxWV 136–154)|Preludio en sol menor|sol menor||órgano|
+149|organo-libre|Preludios (BuxWV 136–154)|Preludio en sol menor|sol menor||órgano|
+150|organo-libre|Preludios (BuxWV 136–154)|Preludio en sol menor|sol menor||órgano|
+151|organo-libre|Preludios (BuxWV 136–154)|Preludio en la mayor|la mayor||órgano|
+152|organo-libre|Preludios (BuxWV 136–154)|Preludio en mi menor|mi frigio||órgano|
+153|organo-libre|Preludios (BuxWV 136–154)|Preludio en la menor|la menor||órgano|
+154|organo-libre|Preludios (BuxWV 136–154)|Preludio en si bemol mayor|si bemol mayor||órgano|
+155|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Tocata en re menor|re menor|c. 1685|órgano|
+156|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Tocata en fa mayor|fa mayor||órgano|
+157|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Tocata en fa mayor|fa mayor||órgano|
+158|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Preludio en la menor|la menor||órgano|
+159|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Chacona en do menor|do menor||órgano|
+160|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Chacona en mi menor|mi menor||órgano|
+161|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Passacaglia en re menor|re menor||órgano|
+162|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Preludio en sol mayor|sol mayor||órgano|
+163|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Preludio en sol menor|sol menor||órgano|
+164|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Tocata en sol mayor|sol mayor||órgano|
+165|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Tocata en sol mayor|sol mayor||órgano|
+166|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Canzona en do mayor|do mayor||órgano|
+167|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Canzonetta en do mayor|do mayor||órgano|
+168|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Canzonetta en re menor|re menor||órgano|
+169|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Canzonetta en mi menor|mi menor||órgano|
+170|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Canzona en sol mayor|sol mayor||órgano|
+171|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Canzonetta en sol mayor|sol mayor||órgano|
+172|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Canzonetta en sol mayor|sol mayor||órgano|
+173|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Canzonetta en sol menor|sol menor||órgano|
+174|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Fuga en do mayor|do mayor||órgano|
+175|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Fuga en sol mayor|sol mayor||órgano|
+176|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Fuga en si bemol mayor|si bemol mayor||órgano|
+225|organo-libre|Tocatas, chaconas, passacaglia, canzonas y fugas (BuxWV 155–176, 225)|Canzonetta en la menor|la menor||órgano|
+177|organo-coral||Ach Gott und Herr|re dórico||órgano|
+178|organo-coral||Ach Herr, mich armen Sünder|mi frigio||órgano|
+179|organo-coral||Auf meinen lieben Gott|mi menor||órgano|
+180|organo-coral||Christ unser Herr zum Jordan kam|la menor||órgano|
+181|organo-coral||Danket dem Herren, denn er ist sehr freundlich|sol menor||órgano|
+182|organo-coral||Der Tag, der ist so freudenreich|sol mayor||órgano|
+183|organo-coral||Durch Adams Fall ist ganz verderbt|la menor||órgano|
+184|organo-coral||Ein feste Burg ist unser Gott|do mayor||órgano|
+185|organo-coral||Erhalt uns, Herr, bei deinem Wort|sol menor||órgano|
+186|organo-coral||Es ist das Heil uns kommen her|do mayor||órgano|
+187|organo-coral||Es spricht der Unweisen Mund wohl|sol mayor||órgano|
+188|organo-coral||Gelobet seist du, Jesu Christ|sol mayor||órgano|
+189|organo-coral||Gelobet seist du, Jesu Christ|sol mayor||órgano|
+190|organo-coral||Gott der Vater wohn uns bei|do mayor||órgano|
+191|organo-coral||Herr Christ, der einig Gottes Sohn|sol mayor||órgano|
+192|organo-coral||Herr Christ, der einig Gottes Sohn|sol mayor||órgano|
+193|organo-coral||Herr Jesu Christ, ich weiss gar wohl|la menor||órgano|
+194|organo-coral||Ich dank dir, lieber Herre|fa mayor||órgano|
+195|organo-coral||Ich dank dir schon durch deinen Sohn|fa mayor||órgano|
+196|organo-coral||Ich ruf zu dir, Herr Jesu Christ|re menor||órgano|
+197|organo-coral||In dulci jubilo|sol mayor||órgano|
+198|organo-coral||Jesus Christus, unser Heiland|sol menor||órgano|
+199|organo-coral||Komm, heiliger Geist, Herre Gott|fa mayor||órgano|
+200|organo-coral||Komm, heiliger Geist, Herre Gott|fa mayor||órgano|
+201|organo-coral||Kommt her zu mir, spricht Gottes Sohn|sol menor||órgano|
+202|organo-coral||Lobt Gott, ihr Christen, allzugleich|sol mayor||órgano|
+203|organo-coral||Magnificat primi toni|re menor||órgano|
+204|organo-coral||Magnificat primi toni|la frigio||órgano|
+205|organo-coral||Magnificat noni toni|re menor||órgano|
+206|organo-coral||Mensch, willst du leben seliglich|mi menor||órgano|
+207|organo-coral||Nimm von uns, Herr|re menor||órgano; también conocido como «Vater unser im Himmelreich»|
+208|organo-coral||Nun bitten wir den heiligen Geist|sol mayor||órgano|
+209|organo-coral||Nun bitten wir den heiligen Geist|sol mayor||órgano|
+210|organo-coral||Nun freut euch, lieben Christen g'mein|sol mayor||órgano|
+211|organo-coral||Nun komm, der Heiden Heiland|sol menor||órgano|
+212|organo-coral||Nun lob mein Seel' den Herren|do mayor||órgano|
+213|organo-coral||Nun lob mein Seel' den Herren|sol mayor||órgano|
+214|organo-coral||Nun lob mein Seel' den Herren|sol mayor||órgano|
+215|organo-coral||Nun lob mein Seel' den Herren|sol mayor||órgano; en la mayoría de las ediciones aparece unido a BuxWV 214|
+216|organo-coral||O Lux beata, Trinitas|la menor||órgano; fragmento|P
+217|organo-coral||Puer natus in Bethlehem|la menor||órgano|
+218|organo-coral||Te Deum laudamus|mi menor||órgano|
+219|organo-coral||Vater unser im Himmelreich|re menor||órgano|
+220|organo-coral||Von Gott will ich nicht lassen|la menor||órgano|
+221|organo-coral||Von Gott will ich nicht lassen|la menor||órgano|
+222|organo-coral||Wär Gott nicht mit uns diese Zeit|la menor||órgano|
+223|organo-coral||Wie schön leuchtet der Morgenstern|sol mayor||órgano|
+224|organo-coral||Wir danken dir, Herr Jesu Christ|re menor||órgano|
+226|teclado|Suites (BuxWV 226–244)|Suite en do mayor|do mayor||teclado|
+227|teclado|Suites (BuxWV 226–244)|Suite en do mayor|do mayor||teclado|
+228|teclado|Suites (BuxWV 226–244)|Suite en do mayor|do mayor||teclado|
+229|teclado|Suites (BuxWV 226–244)|Suite en do mayor|do mayor||teclado|
+230|teclado|Suites (BuxWV 226–244)|Suite en do mayor|do mayor||teclado|
+231|teclado|Suites (BuxWV 226–244)|Suite en do mayor|do mayor||teclado|
+232|teclado|Suites (BuxWV 226–244)|Suite en re mayor|re mayor||teclado|
+233|teclado|Suites (BuxWV 226–244)|Suite en re menor|re menor||teclado|
+234|teclado|Suites (BuxWV 226–244)|Suite en re menor|re menor||teclado|
+235|teclado|Suites (BuxWV 226–244)|Suite en mi menor|mi menor||teclado|
+236|teclado|Suites (BuxWV 226–244)|Suite en mi menor|mi menor||teclado|
+237|teclado|Suites (BuxWV 226–244)|Suite en mi menor|mi menor||teclado|
+238|teclado|Suites (BuxWV 226–244)|Suite en fa mayor|fa mayor||teclado|
+239|teclado|Suites (BuxWV 226–244)|Suite en fa mayor|fa mayor||teclado|
+240|teclado|Suites (BuxWV 226–244)|Suite en sol mayor|sol mayor||teclado|
+241|teclado|Suites (BuxWV 226–244)|Suite en sol menor|sol menor||teclado|
+242|teclado|Suites (BuxWV 226–244)|Suite en sol menor|sol menor||teclado|
+243|teclado|Suites (BuxWV 226–244)|Suite en la mayor|la mayor||teclado|
+244|teclado|Suites (BuxWV 226–244)|Suite en la menor|la menor||teclado|
+245|teclado|Variaciones y otras piezas (BuxWV 245–251)|Courante Simble|la menor||teclado|
+246|teclado|Variaciones y otras piezas (BuxWV 245–251)|Aria con variaciones en do mayor|do mayor||teclado|
+247|teclado|Variaciones y otras piezas (BuxWV 245–251)|Aria «More Palatino» con variaciones en do mayor|do mayor||teclado; sobre el tema «More Palatino»|
+248|teclado|Variaciones y otras piezas (BuxWV 245–251)|Aria con variaciones en re menor|re menor||teclado; sobre el tema «Rofilis» de Jean-Baptiste Lully|
+249|teclado|Variaciones y otras piezas (BuxWV 245–251)|Aria con variaciones en la menor|la menor||teclado|
+250|teclado|Variaciones y otras piezas (BuxWV 245–251)|Aria «La Capriciosa» con variaciones en sol mayor|sol mayor||teclado; 32 variaciones sobre el tema «La Capricciosa»|
+251|teclado|Variaciones y otras piezas (BuxWV 245–251)|Siete suites para teclado|||teclado; perdida|P
+252|camara|Siete sonatas op. 1 (BuxWV 252–258)|Sonata en trío en fa mayor|fa mayor||violín, viola da gamba, clave|
+253|camara|Siete sonatas op. 1 (BuxWV 252–258)|Sonata en trío en sol mayor|sol mayor||violín, viola da gamba, clave|
+254|camara|Siete sonatas op. 1 (BuxWV 252–258)|Sonata en trío en la menor|la menor||violín, viola da gamba, clave|
+255|camara|Siete sonatas op. 1 (BuxWV 252–258)|Sonata en trío en si bemol mayor|si bemol mayor||violín, viola da gamba, clave|
+256|camara|Siete sonatas op. 1 (BuxWV 252–258)|Sonata en trío en do mayor|do mayor||violín, viola da gamba, clave|
+257|camara|Siete sonatas op. 1 (BuxWV 252–258)|Sonata en trío en re menor|re menor||violín, viola da gamba, clave|
+258|camara|Siete sonatas op. 1 (BuxWV 252–258)|Sonata en trío en mi menor|mi menor||violín, viola da gamba, clave|
+259|camara|Siete sonatas op. 2 (BuxWV 259–265)|Sonata en trío en si bemol mayor|si bemol mayor||violín, viola da gamba, clave|
+260|camara|Siete sonatas op. 2 (BuxWV 259–265)|Sonata en trío en re mayor|re mayor||violín, viola da gamba, clave|
+261|camara|Siete sonatas op. 2 (BuxWV 259–265)|Sonata en trío en sol menor|sol menor||violín, viola da gamba, clave|
+262|camara|Siete sonatas op. 2 (BuxWV 259–265)|Sonata en trío en do menor|do menor||violín, viola da gamba, clave|
+263|camara|Siete sonatas op. 2 (BuxWV 259–265)|Sonata en trío en la mayor|la mayor||violín, viola da gamba, clave|
+264|camara|Siete sonatas op. 2 (BuxWV 259–265)|Sonata en trío en mi mayor|mi mayor||violín, viola da gamba, clave|
+265|camara|Siete sonatas op. 2 (BuxWV 259–265)|Sonata en trío en fa mayor|fa mayor||violín, viola da gamba, clave|
+266|camara|Otras sonatas (BuxWV 266–275)|Sonata en trío en do mayor|do mayor||2 violines, viola da gamba, continuo|
+267|camara|Otras sonatas (BuxWV 266–275)|Sonata en trío en re mayor|re mayor||viola da gamba, violone, continuo|
+268|camara|Otras sonatas (BuxWV 266–275)|Sonata para viola da gamba|re mayor||viola da gamba, continuo|
+269|camara|Otras sonatas (BuxWV 266–275)|Sonata en trío en fa mayor|fa mayor||2 violines, viola da gamba, continuo|
+270|camara|Otras sonatas (BuxWV 266–275)|Sonata en trío en fa mayor|fa mayor||2 violines, continuo; fragmento|P
+271|camara|Otras sonatas (BuxWV 266–275)|Sonata en trío en sol mayor|sol mayor||2 violines, viola da gamba, continuo|
+272|camara|Otras sonatas (BuxWV 266–275)|Sonata en trío en la menor|la menor||violín, viola da gamba, continuo|
+273|camara|Otras sonatas (BuxWV 266–275)|Sonata en trío en si bemol mayor|si bemol mayor||violín, viola da gamba, continuo|
+274|camara|Otras sonatas (BuxWV 266–275)|Sonata|||perdida|P
+275|camara|Otras sonatas (BuxWV 266–275)|Sonata|||perdida|P
+Anh. 1|apendice|Obras dudosas (Anh. 1–8)|Magnificat anima mea Domine|re mayor||Magníficat; coro, cuerdas|D
+Anh. 2|apendice|Obras dudosas (Anh. 1–8)|Man singet mit Freuden vom Seig|do mayor|c. 1689|Cantata sacra; 5 voces, coro, orquesta|D
+Anh. 3|apendice|Obras dudosas (Anh. 1–8)|Das jungste Gericht|||Oratorio|D
+Anh. 4|apendice|Obras dudosas (Anh. 1–8)|Natalia Sacra|||perdida|D
+Anh. 5|apendice|Obras dudosas (Anh. 1–8)|Sonata para órgano en re menor|re menor||Sonata; órgano|D
+Anh. 6|apendice|Obras dudosas (Anh. 1–8)|Courante en re menor|re menor||Courante; teclado|D
+Anh. 7|apendice|Obras dudosas (Anh. 1–8)|Courante en sol mayor|sol mayor||Courante; teclado|D
+Anh. 8|apendice|Obras dudosas (Anh. 1–8)|Simphonia en sol mayor|sol mayor||Sinfonía; orquesta|D
+Anh. 9|apendice|Obras de otros autores (Anh. 9–13)|Erbam dich mein, o Herre Gott|||Cantata; obra de Lovies Busbetzky|D
+Anh. 10|apendice|Obras de otros autores (Anh. 9–13)|Laudate Dominum omnes gentes|||Salmo; obra de Lovies Busbetzky|D
+Anh. 11|apendice|Obras de otros autores (Anh. 9–13)|Erhalt uns, Herr, bei deinem Wort|||Preludio coral; órgano; autor desconocido, posiblemente Georg Böhm|D
+Anh. 12|apendice|Obras de otros autores (Anh. 9–13)|Suite en re menor|re menor||Suite; teclado; obra de Nicolas Lebègue|D
+Anh. 13|apendice|Obras de otros autores (Anh. 9–13)|Suite en sol menor|sol menor||Suite; teclado; obra de Nicolas Lebègue|D

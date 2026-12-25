@@ -1,0 +1,88 @@
+{
+ "slug": "heinrich-schutz",
+ "carpeta": "schutz-obra-completa",
+ "nombre": "Schütz",
+ "nombre_completo": "Heinrich Schütz",
+ "busqueda": "Schütz",
+ "prefijo": "SWV",
+ "sin_numero": "sin SWV",
+ "catalogo": "Schütz-Werke-Verzeichnis (SWV)",
+ "fuente": "Artículo «List of compositions by Heinrich Schütz» de la Wikipedia en inglés, ordenado por número SWV y por opus; consultado en diciembre de 2026.",
+ "fuente_url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Heinrich_Sch%C3%BCtz",
+ "incompleto": "La fuente dice recoger «la mayoría» de las obras: trae SWV 1–501 sin huecos, el apéndice Anh. 1–11 y tres obras escénicas sin número, pero no detalla otras posibles entradas del catálogo.",
+ "intro": "Catálogo de Schütz según el SWV, agrupado por sus grandes colecciones: del primer libro de madrigales italianos a los salmos alemanes, las Cantiones sacrae, las tres Symphoniae sacrae, los Pequeños conciertos espirituales, la Geistliche Chormusik, las Historias y Pasiones y el Schwanengesang. Las obras sueltas, el apéndice de obras dudosas y la música escénica perdida o sin número van al final.",
+ "categorias": [
+  {
+   "id": "madrigales",
+   "titulo": "Madrigales italianos",
+   "corto": "Madrigales",
+   "desc": "SWV 1–19: Il primo libro de madrigali, op. 1, escrito en Venecia como alumno de Giovanni Gabrieli."
+  },
+  {
+   "id": "salmos",
+   "titulo": "Salmos alemanes",
+   "corto": "Salmos",
+   "desc": "Los Psalmen Davids policorales de 1619 (SWV 22–48) y el salterio de Cornelius Becker (SWV 97–255)."
+  },
+  {
+   "id": "cantiones",
+   "titulo": "Cantiones sacrae",
+   "corto": "Cantiones sacrae",
+   "desc": "SWV 53–93: motetes latinos a cuatro voces, op. 4 (1625)."
+  },
+  {
+   "id": "symphoniae",
+   "titulo": "Symphoniae sacrae I, II y III",
+   "corto": "Symphoniae sacrae",
+   "desc": "SWV 256–278, 341–367 y 398–418: conciertos sacros con voces e instrumentos, en latín (I) y en alemán (II y III)."
+  },
+  {
+   "id": "exequien",
+   "titulo": "Musikalische Exequien",
+   "corto": "Exequien",
+   "desc": "SWV 279–281: la música fúnebre para Heinrich II de Reuss-Gera, op. 7."
+  },
+  {
+   "id": "kleine",
+   "titulo": "Kleine geistliche Konzerte",
+   "corto": "Pequeños conciertos",
+   "desc": "SWV 282–337: pequeños conciertos espirituales para pocas voces y continuo, op. 8 y op. 9."
+  },
+  {
+   "id": "chormusik",
+   "titulo": "Geistliche Chormusik",
+   "corto": "Chormusik",
+   "desc": "SWV 369–397: motetes alemanes a cinco, seis y siete voces, op. 11 (1648)."
+  },
+  {
+   "id": "tardias",
+   "titulo": "Cantos espirituales tardíos y Schwanengesang",
+   "corto": "Obras tardías",
+   "desc": "Los Zwölf geistliche Gesänge, op. 13 (SWV 420–431), y el Schwanengesang, «Opus ultimum» de 1671 (SWV 482–494)."
+  },
+  {
+   "id": "historias",
+   "titulo": "Historias y Pasiones",
+   "corto": "Historias",
+   "desc": "Las Historias de la Resurrección y de la Navidad, las Siete Palabras y las tres Pasiones (Mateo, Lucas y Juan)."
+  },
+  {
+   "id": "sueltas",
+   "titulo": "Obras sueltas y de circunstancia",
+   "corto": "Sueltas",
+   "desc": "Piezas de boda, obras fúnebres y ceremoniales, conciertos, motetes y madrigales que no forman parte de las colecciones."
+  },
+  {
+   "id": "apendice",
+   "titulo": "Apéndice: obras dudosas",
+   "corto": "Apéndice",
+   "desc": "SWV Anh. 1–11: obras del apéndice del catálogo; la fuente marca Anh. 2–11 como dudosas."
+  },
+  {
+   "id": "escena",
+   "titulo": "Música escénica",
+   "corto": "Escena",
+   "desc": "Dafne, Orpheus und Eurydike y Paris und Helena, obras escénicas sin número SWV."
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+#570|Abdelazer, or The Moor's Revenge|1695
+1|Overture
+2|Rondeau
+3|Air
+4|Air
+5|Minuet
+6|Air
+7|Jig
+8|Hornpipe
+9|Air
+10|Song, "Lucinda is bewitching fair"
+#571|A Fool's Preferment, or The Three Dukes of Dunstable|1688
+1|Song, "I sigh'd, and I pin'd"
+2|Song, "There's nothing so fatal as woman"
+3|Song, "Fled is my love"
+4|Song, "'Tis death alone"
+5|Song, "I'll mount to yon blue Coelum"
+6|Song, "I'll sail upon the Dog-star"
+7|Song, "Jenny, 'gin you can love"
+8|Song, "If thou wilt give me back my love"
+#572|Amphitryon, or The Two Sosias|1690
+1|Overture
+2|Saraband
+3|Song, "Celia, that I once was blest"
+4|Hornpipe
+5|Scotch tune
+6|Song, "For Iris I sigh"
+7|Air
+8|Minuet
+9|Hornpipe
+11|Song, "Fair Iris and her swain"
+12|Bourrée
+#573|Aureng-Zebe, or The Great Mogul|1692
+1|Song, "I see, she flies me"
+#574|Bonduca, or The British Heroine|1695
+1|Overture
+2|Air
+3|Hornpipe
+4|Air
+5|Hornpipe
+6|Air
+7|Minuet
+10|Catch, "Jack, thou'rt a toper"
+11|Prelude and Song, "Hear us great Rugwith"
+12|Song, "Hear, ye Gods of Britain"
+13|Song, "Sing, sing, ye Druids"
+14|Song, "Divine Andate, president of war"
+15|Symphony and Song, "To arms"
+16|Prelude and Song, "Britons, strike home!"
+17|Prelude and Song, "O lead me to some peaceful gloom"
+#575|Circe|1690
+1|Prelude and Song, "We must assemble by a sacrifice"
+2|Song, "Their necessary aid you use"
+3|Song, "Come every demon"
+4|Song, "Lovers, who to their first embraces go"
+5|Magician's Dance
+6|Song, "Pluto arise!"
+#576|Cleomenes, the Spartan Hero|1692
+1|Song, "No, no, poor suff'ring heart"
+#577|Distressed Innocence, or The Princess of Persia|1694
+1|Overture
+2|Air
+3|Slow Air
+4|Air
+5|Hornpipe
+#578|The Comical History of Don Quixote|1694–95
+1|Song, "Sing all ye Muses"
+2|Song, "When the world first knew creation"
+3|Song, "Let the dreadful engines"
+4|Prelude
+5|Song, "With this sacred charming wand"
+6|Song, "Since times are so bad"
+7|Prelude and Song, "Genius of England"
+8|Song, "Lads and Lasses, blith and gay"
+9|Song, "From rosie bow'rs"
+#579|Epsom Wells|1693
+1|Song, "Leave these useless arts"
+#580|Henry the Second, King of England|1692
+1|Song, "In vain, 'gainst Love, in vain I strove"
+#581|The History of King Richard the Second, or The Sicilian Usurper|1681
+1|Song, "Retir'd from any mortal's sight"
+#582|Love Triumphant, or Nature Will Prevail|1693
+1|Song, "How happy's the husband"
+#583|Oedipus|1692
+1|Prelude and Song, "Hear, ye sullen powers below"
+2|Song, "Music for a while"
+3|Song, "Come away, do not stay"
+4|Song, "Laius! Hear, hear"
+#584|Oroonoko|1695
+1|Song, "Celemene, pray tell me"
+#585|Pausanias, the Betrayer of his Country|1695
+1|Song, "Sweeter than roses"
+2|Song, "My dearest, my fairest"
+#586|Regulus, or The Faction of Carthage|1692
+1|Song, "Ah me! to many deaths"
+#587|Rule a Wife and Have a Wife|1693
+1|Song, "There's not a swain"
+#588|Sir Anthony Love, or The Rambling Lady|1692
+1|Overture
+2|Prelude and Song, "Pursuing Beauty"
+3|Song, "No more, Sir, no more"
+4|Song, "In vain Clemene"
+5|Ground
+#589|Sir Barnaby Whigg, or No Wit Like a Woman's|1681
+1|Song, "Blow, blow, Boreas, blow"
+#590|Sophonisba, or Hannibal's Overthrow|1685
+1|Song, "Beneath the poplar's shadow"
+#591|The Canterbury Guests, or A Bargain Broken|1694
+1|Song, "Good neighbour why?"
+#592|The Double Dealer|1693
+1|Overture
+2|Hornpipe
+3|Minuet
+4|Air
+5|Hornpipe
+6|Minuet
+7|Minuet
+8|Air
+9|Air
+10|Song, "Cynthia frowns"
+#594|The English Lawyer|1685
+1|Catch, "My wife has a tongue"
+#595|The Fatal Marriage, or The Innocent Adultery|1694
+1|Song, "The danger is over"
+2|Song, "I sigh'd and owned my love"
+#596|The Female Virtuosos|1693
+1|Song, "Love, thou art best"
+#597|The Gordian Knot Unty'd|1691
+1|Overture
+2|Air
+3|Rondeau Minuet
+4|Air
+5|Jig
+6|Chaconne
+7|Air
+8|Minuet
+#598|The Indian Emperor, or The Conquest of Mexico|1691
+1|Song, "I look'd and saw within"
+#599|The Knight of Malta|1691
+1|Catch, "At the close of the ev'ning"
+#600|The Libertine, or The Libertine Destroyed|1692
+1|Song, "Nymphs and Shepherds"
+2|Prelude and Song, "Prepare, prepare, new guests draw near"
+3|Prelude and Song, "To arms, heroic prince"
+#601|The Maid's Last Prayer, or Any Rather Than Fail|1693
+1|Song, "Though you make no return"
+2|Song, "No, resistance is but vain"
+3|Song, "Tell me no more"
+#602|The Marriage-hater Match'd|1693
+1|Song, "As soon as the chaos"
+2|Song, "How vile are the sordid intrigues"
+#603|The Married Beau, or The Curious Impertinent|1694
+1|Overture
+2|Slow Air
+3|Hornpipe
+4|Air
+5|Hornpipe
+6|Jig
+7|Trumpet Air
+8|March
+9|Hornpipe on a ground
+10|Song, "See! where repenting Celia lyes"
+#604|The Massacre of Paris|1693
+1|Song, "Thy genius, lo"
+#605|The Mock Marriage|1695
+1|Song, "Oh! how you protest"
+2|Song, "'Twas within a furlong"
+3|Song, "Man is for the woman made"
+#606|Theodosius, or The Force of Love|1680
+1|Song, "Prepare, prepare, the rites begin"
+2|Song, "Can'st thou, Marina"
+3|Song, "The gate to bliss"
+4|Prelude and Song, "Hark! Hark! behold the heav'nly choir"
+5|Song, "Now the fight's done"
+6|Song, "Sad as death at dead of night"
+7|Song, "Dream no more of pleasures past"
+8|Song, "Hail to the myrtle shade"
+9|Song, "Ah cruel, bloody fate"
+#607|The Old Bachelor|1691
+1|Overture
+2|Hornpipe
+3|Slow Air
+4|Hornpipe
+5|Rondeau
+6|Minuet
+7|Bourrée
+8|March
+9|Jig
+10|Song, "Thus to a ripe, consenting maid"
+11|Song, "As Amoret and Thyrsis lay"
+#608|The Richmond Heiress, or A Woman Once in the Right|1691
+1|Song, "Behold the man"
+#609|The Rival Sisters, or The Violence of Love|1695
+1|Overture
+10|Song, "Celia has a thousand charms"
+11|Song, "Take not a woman's anger ill"
+12|Song, "How happy, how happy is she"
+#610|The Spanish Friar, or The Double Discovery|1694–95
+1|Song, "Whilst I with grief"
+#611|The Virtuous Wife, or Good Luck at Last|1694
+1|Overture
+2|Song tune
+3|Slow Air
+4|Air
+5|Preludio
+6|Hornpipe
+7|Minuet
+8|Minuet
+#612|The Wives' Excuse, or Cuckolds Make Themselves|1691
+1|Song, "Ingrateful love!"
+2|Song, "Hang this whining way of wooing"
+3|Song, "Say, cruel Amoret"
+4|Song, "Corinna, I excuse thy face"
+#613|Tyrannic Love, or The Royal Martyr|1694
+1|Song, "Hark! my Damilcar!"
+2|Song, "Ah! how sweet it is to love"

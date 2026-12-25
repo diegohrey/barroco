@@ -1,0 +1,126 @@
+1/1|op1||Sonetto proemio dell'opera||1644||
+1/2|op1||Canto di bella bocca||1644||
+1/3|op1||Consiglio amoroso||1644||
+1/4|op1||Le tre grazie a Venere||1644||
+1/5|op1||L'usignolo||1644||
+1/6|op1||Silenzio nocivo||1644||
+1/7|op1||L'affetto umano||1644||
+1/8|op1||Dialogo in partenza||1644||
+1/9|op1||Godere e tacere||1644||
+1/10|op1||Libertà||1644||
+1/11|op1||Con le belle non ci vuol fretta||1644||
+1/12|op1||Godere in gioventù||1644||
+1/13|op1||L'amante modesto||1644||
+1/14|op1||Il contrasto de' cinque sensi||1644||
+1/15|op1||Priego ad Amore||1644||
+1/16|op1||Gli amanti falliti||1644||
+1/17|op1||La Quaglia: sonetto burlesco||1644||
+1/18|op1||Al battitor di bronzo della sua crudelissima dama||1644||
+1/19|op1||Pace arrabbiata||1644||
+1/20|op1||Vecchio amante che rende la piazza||1644|3 voces (ATB), 2 violines y continuo|
+1/21|op1||Dal pianto de gli amanti scherniti||1644||
+1/22|op1||Il ritorno||1644||
+1/23|op1||La vittoria||1644||
+1/24|op1||L'amante timido eccitato||1644||
+1/25|op1||Conclusione dell'opera||1644||
+2/1|op2||Donna di maestà||1651||
+2/2|op2||Begl'occhi, bel seno||1651||
+2/3|op2||Il romeo||1651||
+2/4|op2||Costume de grandi||1651||
+2/5|op2||La fanciulletta semplice||1651||
+2/6|op2||L'amante consolato||1651||
+2/7|op2||Chiamata à nuovi amori||1651||
+2/8|op2||La crudele, che non sente, non vede, non parla||1651||
+2/9|op2||La vendetta||1651||
+2/10|op2||L'amante bugiardo||1651||
+2/11|op2||La travagliata||1651||
+2/12|op2||Lilla crudele ad onta d'amore||1651||
+2/13|op2||Noiosa lontananza||1651||
+2/14|op2||L'Eraclito amoroso||1651||
+2/15|op2||Tra le speranze e'l timore||1651||
+2/16|op2||L'amante segreto||1651||
+2/17|op2||Il lamento||1651||
+2/18|op2||La riamata da chi amava||1651||
+2/19|op2||Morso, e bacio dati in un tempo||1651||
+2/20|op2||Gl'occhi superbi||1651||
+2/21|op2||Gite, o giorni dolenti||1651||
+2/22|op2||Amor dormiglione||1651||
+2/23|op2||I baci||1651||
+2/24|op2||Grand'allegrezza di cuore||1651||
+2/25|op2||La, sol, fa, mi, re, do||1651||
+2/26|op2||Giusta negativa||1651||
+3/1|op3||Cuore che reprime alla lingua di manifestare il nome della sua cara||1654||
+3/2|op3||Moralità amorosa||1654||
+3/3|op3||Il lamento||1654||
+3/4|op3||A donna bella e crudele||1654||
+3/5|op3||Con male nuove, non si può cantare||1654||
+3/6|op3||Amor non si fugge||1654||
+3/7|op3||Donna non sà che dice, non dice che sa||1654||
+3/8|op3||Mentita||1654||
+3/9|op3||Begli occhi||1654||
+3/10|op3||Cor donato, cor rubato||1654|contrasto entre Filindo, Dori y Tirsi|
+3/11|op3||Desideri vani||1654||
+5/1|op5||Mater Anna||1655||
+5/2|op5||In medio maris||1655||
+5/3|op5||Gaude Virgo||1655||
+5/4|op5||Salve, sancta caro||1655||
+5/5|op5||Hodie oritur||1655||
+5/6|op5||Erumpebat||1655||
+5/7|op5||O Maria||1655||
+5/8|op5||Parasti in dulcedine||1655||
+5/9|op5||Erat Petrus||1655||
+5/10|op5||Surgite, surgite||1655||
+5/11|op5||Salve Regina||1655||
+5/12|op5||Nascente Maria||1655||
+5/13|op5||Oleum effusum||1655||
+5/14|op5||Iubilemus||1655||
+6/1|op6||Pensiero troppo audace||1657||
+6/2|op6||Amante fedele||1657||
+6/3|op6||Amante segreto||1657||
+6/4|op6||Soliloquio alli suoi pensieri||1657||
+6/5|op6||Parla alli suoi pensieri||1657||
+6/6|op6||Bella donna che dice al'amante, speranze vane||1657||
+6/7|op6||Bando d'amore||1657||
+6/8|op6||Non vuole amar più||1657||
+6/9|op6||Lilla crudele||1657||
+6/10|op6||Bella donna che batte il focile||1657||
+6/11|op6||Val esser costante||1657||
+6/12|op6||A Lilla che si dole ch'io non l'amo||1657||
+6/13|op6||Barbara crudeltà||1657||
+6/14|op6||Amante ravveduto||1657||
+6/15|op6||Instabilità di Filli||1657||
+6/16|op6||Amante loquace||1657||
+6/17|op6||Sospira, respira||1657|soprano, mezzosoprano y continuo|
+6/18|op6||Se volete così me ne contento||1657||
+7/1|op7||Sino alla morte||1659||
+7/2|op7||Appresso ai molli argenti||1659||
+7/3|op7||Fin che tu spiri||1659||
+7/4|op7||Lagrime mie||1659||
+7/5|op7||Non volete ch'io mi dolga||1659||
+7/6|op7||Così non la voglio||1659||
+7/7|op7||Pensaci ben mio core||1659||
+7/8|op7||Per un bacio||1659||
+7/9|op7||Tradimento||1659||
+7/10|op7||Mi fa rider la speranza||1659||
+7/11|op7||Basta così v'ho inteso||1659||
+7/12|op7||Sete pur fastidioso||1659||
+7/13|op7||A pena il sol||1659||
+7/14|op7||Che v'ho fato||1659||
+7/15|op7||Non occorre||1659||
+8/1|op8||Cieli, stelle||1664||
+8/2|op8||E giungerà pur mai||1664||
+8/3|op8||Hor che Apollo||1664|voz, 2 violines y continuo|
+8/4|op8||Voglio sì vò cantar||1664||
+8/5|op8||Aure già che non posso||1664||
+8/6|op8||Che si può fare||1664||
+8/7|op8||Luci belle||1664||
+8/8|op8||Non c'è più fede||1664||
+8/9|op8||È pazzo il mio core||1664||
+8/10|op8||Tu me ne puoi ben dire||1664||
+8/11|op8||Ferma il piede||1664||
+8/12|op8||Donne belle||1664||
+4|otras|Opus perdido|Opus 4||1654–55|colección de existencia o paradero desconocidos; se supone perdida o mal numerada; posible dedicatoria a Carlos II, duque de Mantua|P
+s/n|otras|Obras sin número de opus|Quis dabit mihi||1656|motete; 3 voces (ATB) y continuo|
+s/n|otras|Obras sin número de opus|Presso un ruscello algente|||voz y continuo|
+s/n|otras|Obras sin número de opus|Havete torto a fè|||voz y continuo|
+s/n|otras|Obras sin número de opus|Un amante doglioso|||voz y continuo|
