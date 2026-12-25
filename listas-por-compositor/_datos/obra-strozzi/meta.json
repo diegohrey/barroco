@@ -1,0 +1,64 @@
+{
+ "slug": "barbara-strozzi",
+ "carpeta": "strozzi-obra-completa",
+ "nombre": "Strozzi",
+ "nombre_completo": "Barbara Strozzi",
+ "busqueda": "Barbara Strozzi",
+ "prefijo": "Op.",
+ "sin_numero": "sin opus",
+ "catalogo": "Números de opus de sus ocho libros impresos (opus/número)",
+ "fuente": "Índices de contenido de los tomos de The Complete Works de Barbara Strozzi (ed. Richard Kolb, Cor Donato Editions) en el catálogo CiNii Books, completados con IMSLP, Wikipedia en inglés y barbarastrozzi.com (sobre el Opus 4); consultados en diciembre de 2026.",
+ "fuente_url": "https://ci.nii.ac.jp/ncid/BB21636922",
+ "incompleto": "",
+ "intro": "Barbara Strozzi publicó en Venecia ocho libros de música vocal entre 1644 y 1664, algo excepcional para una mujer de su tiempo. Aquí está cada pieza, libro por libro, en el orden de la edición: madrigales, cantatas, arias y ariettas profanas y un libro de motetes latinos; al final, el Opus 4 desaparecido y unas pocas obras sueltas.",
+ "categorias": [
+  {
+   "id": "op1",
+   "titulo": "Opus 1: Il primo libro de madrigali (1644)",
+   "corto": "Op. 1 Madrigales",
+   "desc": "Madrigales para 2 a 5 voces y continuo, dedicados a Vittoria della Rovere, gran duquesa de Toscana."
+  },
+  {
+   "id": "op2",
+   "titulo": "Opus 2: Cantate, ariette e duetti (1651)",
+   "corto": "Op. 2 Cantatas",
+   "desc": "Cantatas, ariettas y dúos para una y dos voces con continuo."
+  },
+  {
+   "id": "op3",
+   "titulo": "Opus 3: Cantate, ariete a una, due e tre voci (1654)",
+   "corto": "Op. 3 Cantatas",
+   "desc": "Cantatas y ariettas para una a tres voces con continuo."
+  },
+  {
+   "id": "op5",
+   "titulo": "Opus 5: Sacri musicali affetti, libro I (1655)",
+   "corto": "Op. 5 Motetes",
+   "desc": "Motetes latinos para voz y continuo, dedicados a Ana de Médici, archiduquesa de Innsbruck."
+  },
+  {
+   "id": "op6",
+   "titulo": "Opus 6: Ariette a voce sola (1657)",
+   "corto": "Op. 6 Ariettas",
+   "desc": "Ariettas para voz sola (soprano) y continuo."
+  },
+  {
+   "id": "op7",
+   "titulo": "Opus 7: Diporti di Euterpe, overo Cantate e ariette a voce sola (1659)",
+   "corto": "Op. 7 Diporti di Euterpe",
+   "desc": "Cantatas y ariettas para soprano y continuo, dedicadas a Nicolò Sagredo."
+  },
+  {
+   "id": "op8",
+   "titulo": "Opus 8: Arie a voce sola (1664)",
+   "corto": "Op. 8 Arie",
+   "desc": "Cantatas, arias y una serenata para soprano y continuo, dedicadas a Sofía, duquesa de Brunswick-Luneburgo."
+  },
+  {
+   "id": "otras",
+   "titulo": "Opus 4 perdido y obras sin opus",
+   "corto": "Otras obras",
+   "desc": "El Opus 4, del que no se conoce ningún ejemplar, y las obras conservadas fuera de los libros numerados."
+  }
+ ]
+}

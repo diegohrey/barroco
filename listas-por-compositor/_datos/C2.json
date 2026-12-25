@@ -1,0 +1,1257 @@
+{
+ "group": "C2",
+ "composers": [
+  {
+   "name": "Adam Václav Michna z Otradovic",
+   "dates": "c. 1600–1676",
+   "where": "Jindřichův Hradec",
+   "school": "Europa central y del este",
+   "sub": "Bohemia y Moravia",
+   "intro": "Poeta y compositor de Jindřichův Hradec, creó el gran repertorio de canciones espirituales en checo del siglo XVII: melodías sencillas y pegadizas que el pueblo aún canta, junto a misas de corte italiano.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Vánoční noc (Chtíc, aby spal)",
+       "cat": "",
+       "y": "1661",
+       "why": "Canción de cuna para el Niño Jesús, de su Svatoroční muzika: es el villancico checo antiguo más querido, tierno y fácil de recordar.",
+       "q": "Michna Chtíc aby spal"
+      },
+      {
+       "t": "Loutna česká (El laúd checo)",
+       "cat": "",
+       "y": "1653",
+       "why": "Ciclo de canciones sobre las bodas místicas del alma con Cristo: voces solistas, violines y ritornelos (pasajes instrumentales que vuelven). Hay versión de Ensemble Inégal.",
+       "q": "Michna Loutna česká"
+      },
+      {
+       "t": "Česká mariánská muzika (Música mariana checa)",
+       "cat": "",
+       "y": "1647",
+       "why": "Su primera colección de cantos a la Virgen en checo, a varias voces con instrumentos: devoción popular con oficio de músico culto.",
+       "q": "Michna Česká mariánská muzika"
+      },
+      {
+       "t": "Svatoroční muzika (Música del año santo)",
+       "cat": "",
+       "y": "1661",
+       "why": "Cantos para las fiestas de todo el año litúrgico; de aquí salen varias canciones que siguen en los cantorales checos.",
+       "q": "Michna Svatoroční muzika"
+      },
+      {
+       "t": "Missa Sancti Wenceslai (Misa de san Wenceslao)",
+       "cat": "",
+       "y": "1654",
+       "why": "Misa festiva con trompetas y coro, publicada en Sacra et litaniae: el Michna solemne y brillante, en estilo italiano.",
+       "q": "Michna Missa Sancti Wenceslai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pavel Josef Vejvanovský",
+   "dates": "c. 1635–1693",
+   "where": "Kroměříž (corte del obispo de Olomouc)",
+   "school": "Europa central y del este",
+   "sub": "Bohemia y Moravia",
+   "intro": "Trompetista y maestro de capilla del obispo Liechtenstein-Castelcorno en Kroměříž, donde reunió un archivo enorme. Su música es luminosa, con trompetas agudas y danzas para la corte.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Serenada en do mayor",
+       "cat": "",
+       "y": "",
+       "why": "Suite festiva con trompetas: entrada solemne y danzas (sarabanda, gavota, minueto, giga). La mejor puerta a su sonido brillante.",
+       "q": "Vejvanovský Serenada"
+      },
+      {
+       "t": "Sonata vespertina a 8",
+       "cat": "",
+       "y": "",
+       "why": "Sonata para la oración de la tarde, a ocho partes: trompetas y cuerdas dialogan con gran pompa.",
+       "q": "Vejvanovský Sonata vespertina"
+      },
+      {
+       "t": "Sonata venatoria en re mayor",
+       "cat": "",
+       "y": "",
+       "why": "«Sonata de caza»: las trompetas imitan llamadas de cacería, alegre y muy rítmica.",
+       "q": "Vejvanovský Sonata venatoria"
+      },
+      {
+       "t": "Sonata a 4",
+       "cat": "",
+       "y": "",
+       "why": "Pieza de cámara más íntima, para escuchar su escritura fuera del ceremonial de trompetas.",
+       "q": "Vejvanovský Sonata a 4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bohuslav Matěj Černohorský",
+   "dates": "1684–1742",
+   "where": "Praga, Padua, Asís",
+   "school": "Europa central y del este",
+   "sub": "Bohemia y Moravia",
+   "intro": "Fraile franciscano y organista, trabajó en Italia (Padua, Asís) y en Praga. Muy poco de su obra sobrevivió, pero sus fugas para órgano lo convirtieron en el gran contrapuntista del barroco checo.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Toccata en do mayor",
+       "cat": "",
+       "y": "",
+       "why": "Pieza de órgano brillante, de pasajes rápidos y acordes grandes: la entrada más directa a su estilo.",
+       "q": "Černohorský Toccata C dur varhany"
+      },
+      {
+       "t": "Fuga en la menor",
+       "cat": "",
+       "y": "",
+       "why": "Fuga para órgano (un tema que entra por turnos en cada voz) de construcción clara y sólida, su obra más tocada.",
+       "q": "Černohorský Fuga a moll"
+      },
+      {
+       "t": "Laudetur Jesus Christus",
+       "cat": "",
+       "y": "",
+       "why": "Motete para coro e instrumentos de alegría contenida, uno de sus pocos ejemplos vocales conservados.",
+       "q": "Černohorský Laudetur Jesus Christus"
+      },
+      {
+       "t": "Quare Domine irasceris",
+       "cat": "",
+       "y": "",
+       "why": "Motete penitencial (súplica ante la ira divina), más oscuro y expresivo.",
+       "q": "Černohorský Quare Domine irasceris"
+      },
+      {
+       "t": "Fuga en sol sostenido menor",
+       "cat": "",
+       "y": "",
+       "why": "Fuga en una tonalidad rara para la época, de color extraño y melancólico.",
+       "q": "Černohorský Fuga gis moll"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jan Josef Ignác Brentner",
+   "dates": "1689–1742",
+   "where": "Praga",
+   "school": "Europa central y del este",
+   "sub": "Bohemia y Moravia",
+   "intro": "Compositor praguense que publicó colecciones de arias sacras y conciertos de cámara de aire vivaldiano. Recuperado en grabaciones recientes de Collegium Marianum.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Horae pomeridianae, Concierto I en sol menor",
+       "cat": "op. 4",
+       "y": "1720",
+       "why": "De sus «Horas de la tarde», seis conciertos de cámara: energía italiana con un toque melancólico.",
+       "q": "Brentner Horae pomeridianae Concerto I"
+      },
+      {
+       "t": "Horae pomeridianae, Concierto V en fa mayor",
+       "cat": "op. 4",
+       "y": "1720",
+       "why": "Concierto en tono mayor, luminoso y desenfadado, de movimientos breves y ágiles.",
+       "q": "Brentner Horae pomeridianae Concerto V"
+      },
+      {
+       "t": "Horae pomeridianae, Concierto II en re menor",
+       "cat": "op. 4",
+       "y": "1720",
+       "why": "Concierto en modo menor, de carácter más grave y apasionado.",
+       "q": "Brentner Horae pomeridianae Concerto II"
+      },
+      {
+       "t": "Cor meum tibi dedo (Te doy mi corazón)",
+       "cat": "op. 1",
+       "y": "1716",
+       "why": "Aria sacra para voz e instrumentos de su Harmonica duodecatometria ecclesiastica: canto amable y sencillo.",
+       "q": "Brentner Cor meum tibi dedo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "František Tůma",
+   "dates": "1704–1774",
+   "where": "Viena, Praga",
+   "school": "Europa central y del este",
+   "sub": "Bohemia y Moravia",
+   "intro": "Alumno de Fux en Viena, sirvió a la emperatriz viuda Isabel Cristina. Une el contrapunto severo de la vieja escuela con la gracia del estilo galante.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Stabat Mater en sol menor",
+       "cat": "",
+       "y": "",
+       "why": "Su obra más conocida: un lamento de la Virgen al pie de la cruz, sobrio y profundamente conmovedor.",
+       "q": "Tůma Stabat Mater"
+      },
+      {
+       "t": "Partita en do menor",
+       "cat": "",
+       "y": "",
+       "why": "Obra para cuerdas de tono grave y contrapunto apretado, típica de su escritura instrumental.",
+       "q": "Tůma Partita c moll"
+      },
+      {
+       "t": "Sinfonía en re menor",
+       "cat": "",
+       "y": "",
+       "why": "Sinfonía breve para cuerdas, entre el barroco y el clasicismo, nerviosa y elegante.",
+       "q": "Tůma Sinfonia d moll"
+      },
+      {
+       "t": "Vesperae de confessore",
+       "cat": "",
+       "y": "1753",
+       "why": "Vísperas para coro y orquesta: salmos festivos que muestran su oficio de maestro de capilla.",
+       "q": "Tůma Vesperae de confessore"
+      },
+      {
+       "t": "Litaniae Lauretanae",
+       "cat": "",
+       "y": "",
+       "why": "Letanías a la Virgen con estribillos que vuelven una y otra vez, serenas y de canto fluido.",
+       "q": "Tůma Lytaniae Lauretanae"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mikołaj Zieleński",
+   "dates": "fl. 1611",
+   "where": "Polonia (al servicio del arzobispo de Gniezno)",
+   "school": "Europa central y del este",
+   "sub": "Polonia",
+   "intro": "Organista del primado de Polonia; su única obra conocida es un gran ciclo publicado en Venecia en 1611, que trae a Polonia el estilo veneciano a varios coros y las piezas con órgano acompañante.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Vox in Rama",
+       "cat": "",
+       "y": "1611",
+       "why": "Comunión breve y desgarrada sobre el llanto de Raquel por sus hijos: la pieza más famosa de Zieleński.",
+       "q": "Zieleński Vox in Rama"
+      },
+      {
+       "t": "Magnificat",
+       "cat": "",
+       "y": "1611",
+       "why": "Gran canto de María para varios coros que se responden en el espacio, al modo de San Marcos de Venecia.",
+       "q": "Zieleński Magnificat"
+      },
+      {
+       "t": "Viderunt omnes fines terrae",
+       "cat": "",
+       "y": "1611",
+       "why": "Comunión de Navidad, alegre y luminosa, con voces y órgano.",
+       "q": "Zieleński Viderunt omnes"
+      },
+      {
+       "t": "Mitte manum tuam",
+       "cat": "",
+       "y": "1611",
+       "why": "Comunión sobre el apóstol Tomás («mete aquí tu mano»): breve, íntima y expresiva.",
+       "q": "Zieleński Mitte manum tuam"
+      },
+      {
+       "t": "Fantasia a tre",
+       "cat": "",
+       "y": "1611",
+       "why": "Una de las piezas instrumentales del ciclo, para escuchar su contrapunto sin palabras.",
+       "q": "Zieleński Fantasia a tre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Adam Jarzębski",
+   "dates": "c. 1590–c. 1648",
+   "where": "Varsovia, Berlín",
+   "school": "Europa central y del este",
+   "sub": "Polonia",
+   "intro": "Violinista de la corte real polaca, compositor y poeta (escribió una descripción en verso de Varsovia). Sus Canzoni e concerti son de lo más vivo de la música instrumental polaca temprana.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Tamburetta",
+       "cat": "",
+       "y": "1627",
+       "why": "Pieza que imita un tamborileo rítmico: alegre, juguetona y muy contagiosa.",
+       "q": "Jarzębski Tamburetta"
+      },
+      {
+       "t": "Nova casa",
+       "cat": "",
+       "y": "1627",
+       "why": "Canzona de ritmo bailable y melodías que pasan de un instrumento a otro.",
+       "q": "Jarzębski Nova casa"
+      },
+      {
+       "t": "Chromatica",
+       "cat": "",
+       "y": "1627",
+       "why": "Concierto a tres con pasajes cromáticos (notas que suben por semitonos), de color inquietante.",
+       "q": "Jarzębski Chromatica"
+      },
+      {
+       "t": "Bentrovata",
+       "cat": "",
+       "y": "1627",
+       "why": "Concierto a tres lleno de contrastes y diálogos virtuosos entre violines y bajo.",
+       "q": "Jarzębski Bentrovata"
+      },
+      {
+       "t": "Sentinella",
+       "cat": "",
+       "y": "1627",
+       "why": "«El centinela»: otro concierto a tres, de aire vigilante y enérgico.",
+       "q": "Jarzębski Sentinella"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marcin Mielczewski",
+   "dates": "c. 1600–1651",
+   "where": "Varsovia",
+   "school": "Europa central y del este",
+   "sub": "Polonia",
+   "intro": "Músico de la capilla real de Varsovia y luego maestro de capilla del obispo Carlos Fernando Vasa. Mezcla el brillo concertato italiano con colores polacos.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Canzona prima",
+       "cat": "",
+       "y": "",
+       "why": "Canzona instrumental breve y chispeante, su pieza más grabada; ideal para empezar.",
+       "q": "Mielczewski Canzona prima"
+      },
+      {
+       "t": "Deus in nomine tuo",
+       "cat": "",
+       "y": "",
+       "why": "Concierto vocal sobre un salmo, con voces e instrumentos en diálogo animado.",
+       "q": "Mielczewski Deus in nomine tuo"
+      },
+      {
+       "t": "Benedictio et claritas",
+       "cat": "",
+       "y": "",
+       "why": "Motete festivo de sonoridad amplia y brillante.",
+       "q": "Mielczewski Benedictio et claritas"
+      },
+      {
+       "t": "Missa O gloriosa Domina",
+       "cat": "",
+       "y": "",
+       "why": "Misa basada en un canto mariano, solemne y de escritura polifónica rica.",
+       "q": "Mielczewski Missa O gloriosa Domina"
+      },
+      {
+       "t": "Vesperae dominicales",
+       "cat": "",
+       "y": "",
+       "why": "Vísperas de domingo: salmos con voces e instrumentos, su obra sacra de mayor aliento.",
+       "q": "Mielczewski Vesperae dominicales"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bartłomiej Pękiel",
+   "dates": "?–c. 1670",
+   "where": "Varsovia, Cracovia",
+   "school": "Europa central y del este",
+   "sub": "Polonia",
+   "intro": "Maestro de la capilla real de Varsovia y luego de la catedral del Wawel en Cracovia. Escribió tanto en estilo antiguo, a la manera de Palestrina, como en estilo concertato moderno.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Audite mortales",
+       "cat": "",
+       "y": "",
+       "why": "Diálogo sacro dramático sobre el Juicio Final, con voces que hacen de personajes: su obra más impactante.",
+       "q": "Pękiel Audite mortales"
+      },
+      {
+       "t": "Missa pulcherrima",
+       "cat": "",
+       "y": "",
+       "why": "«La misa más bella», a cuatro voces sin instrumentos en la estela de Palestrina: serena y transparente.",
+       "q": "Pękiel Missa pulcherrima"
+      },
+      {
+       "t": "Magnum nomen Domini",
+       "cat": "",
+       "y": "",
+       "why": "Villancico latino breve y festivo, perfecto para Navidad.",
+       "q": "Pękiel Magnum nomen Domini"
+      },
+      {
+       "t": "Resonet in laudibus",
+       "cat": "",
+       "y": "",
+       "why": "Otro canto navideño breve, sobre una melodía tradicional muy alegre.",
+       "q": "Pękiel Resonet in laudibus"
+      },
+      {
+       "t": "Missa concertata «La Lombardesca»",
+       "cat": "",
+       "y": "",
+       "why": "Misa con instrumentos en el estilo italiano moderno: más teatral y colorida.",
+       "q": "Pękiel Missa La Lombardesca"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grzegorz Gerwazy Gorczycki",
+   "dates": "c. 1666–1734",
+   "where": "Cracovia",
+   "school": "Europa central y del este",
+   "sub": "Polonia",
+   "intro": "Sacerdote y maestro de capilla de la catedral del Wawel en Cracovia, el compositor polaco más destacado del barroco tardío: mezcla del estilo antiguo con orquesta moderna.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Completorium",
+       "cat": "",
+       "y": "1732",
+       "why": "Completas (oración de la noche) para coro y orquesta: música recogida y luminosa, su obra cumbre.",
+       "q": "Gorczycki Completorium"
+      },
+      {
+       "t": "Illuxit sol",
+       "cat": "",
+       "y": "",
+       "why": "Motete de Pascua radiante, con trompetas y voces que celebran «el sol que brilló».",
+       "q": "Gorczycki Illuxit sol"
+      },
+      {
+       "t": "Laetatus sum",
+       "cat": "",
+       "y": "",
+       "why": "Salmo festivo con orquesta, lleno de energía y alegría.",
+       "q": "Gorczycki Laetatus sum"
+      },
+      {
+       "t": "Missa paschalis",
+       "cat": "",
+       "y": "",
+       "why": "Misa de Pascua en estilo antiguo, de voces entrelazadas y sobrias.",
+       "q": "Gorczycki Missa paschalis"
+      },
+      {
+       "t": "Conductus funebris",
+       "cat": "",
+       "y": "",
+       "why": "Música fúnebre de tono grave y emotivo.",
+       "q": "Gorczycki Conductus funebris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stanisław Sylwester Szarzyński",
+   "dates": "fl. 1692–1713",
+   "where": "Polonia (monje cisterciense)",
+   "school": "Europa central y del este",
+   "sub": "Polonia",
+   "intro": "Monje cisterciense de quien se sabe muy poco; sus conciertos sacros y su sonata en trío, de melodía cálida, se cuentan entre las joyas del barroco polaco.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Jesu spes mea (Jesús, mi esperanza)",
+       "cat": "",
+       "y": "",
+       "why": "Concierto para voz y cuerdas de lirismo íntimo: su pieza más querida.",
+       "q": "Szarzyński Jesu spes mea"
+      },
+      {
+       "t": "Sonata a 2 violini con basso (Sonata en trío en re mayor)",
+       "cat": "",
+       "y": "1706",
+       "why": "Sonata para dos violines y bajo, fresca y cantabile: la obra instrumental polaca barroca más conocida.",
+       "q": "Szarzyński Sonata trio D major"
+      },
+      {
+       "t": "Ad hymnos ad cantus",
+       "cat": "",
+       "y": "",
+       "why": "Concierto vocal alegre y brillante, una invitación a cantar.",
+       "q": "Szarzyński Ad hymnos ad cantus"
+      },
+      {
+       "t": "Pariendo non gravaris",
+       "cat": "",
+       "y": "",
+       "why": "Concierto mariano para voz e instrumentos, dulce y meditativo.",
+       "q": "Szarzyński Pariendo non gravaris"
+      },
+      {
+       "t": "Veni Sancte Spiritus",
+       "cat": "",
+       "y": "",
+       "why": "Invocación al Espíritu Santo con voces e instrumentos, de impulso festivo.",
+       "q": "Szarzyński Veni Sancte Spiritus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pál Esterházy",
+   "dates": "1635–1713",
+   "where": "Kismarton (Eisenstadt), Hungría",
+   "school": "Europa central y del este",
+   "sub": "Hungría y Eslovaquia",
+   "intro": "Príncipe y palatino de Hungría, aficionado culto que compuso y publicó Harmonia caelestis, una colección de 55 cantatas sacras breves para la devoción de su corte.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Harmonia caelestis: Cur fles, Jesu",
+       "cat": "",
+       "y": "1711",
+       "why": "Cantata n.º 7, de Navidad: pregunta tierna al Niño que llora. Breve y muy cantable.",
+       "q": "Esterházy Harmonia caelestis Cur fles Jesu"
+      },
+      {
+       "t": "Harmonia caelestis: Sol recedit igneus",
+       "cat": "",
+       "y": "1711",
+       "why": "Cantata n.º 1 de la colección, canto de la tarde con voz e instrumentos.",
+       "q": "Esterházy Harmonia caelestis Sol recedit igneus"
+      },
+      {
+       "t": "Harmonia caelestis: Ave maris stella",
+       "cat": "",
+       "y": "1711",
+       "why": "Himno mariano en versión de cantata, de melodía sencilla y luminosa.",
+       "q": "Esterházy Harmonia caelestis Ave maris stella"
+      },
+      {
+       "t": "Harmonia caelestis: O quam dulcis",
+       "cat": "",
+       "y": "1711",
+       "why": "Cantata breve de tono amoroso y devoto.",
+       "q": "Esterházy Harmonia caelestis O quam dulcis"
+      },
+      {
+       "t": "Harmonia caelestis (selección)",
+       "cat": "",
+       "y": "1711",
+       "why": "Para oír el conjunto: la grabación de Capella Savaria y Pál Németh (Hungaroton) recoge la colección.",
+       "q": "Esterházy Harmonia caelestis Capella Savaria"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johann Sigismund Kusser",
+   "dates": "1660–1727",
+   "where": "Pozsony (Bratislava), Stuttgart, Hamburgo, Dublín",
+   "school": "Europa central y del este",
+   "sub": "Hungría y Eslovaquia",
+   "intro": "Nacido en Pozsony, estudió con Lully en París y llevó el estilo francés de orquesta a Alemania; dirigió la ópera de Hamburgo y terminó su carrera en Dublín.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Composition de musique suivant la méthode françoise (6 oberturas-suite)",
+       "cat": "",
+       "y": "1682",
+       "why": "Seis suites a la francesa: obertura solemne seguida de danzas. Grabadas por Musica Aeterna Bratislava como «Six French Overtures».",
+       "q": "Kusser Six French Overtures"
+      },
+      {
+       "t": "Ouverture I en la menor",
+       "cat": "",
+       "y": "1682",
+       "why": "La primera suite: obertura majestuosa de ritmo con puntillo y danzas elegantes al estilo de Lully.",
+       "q": "Kusser Ouverture I a minor"
+      },
+      {
+       "t": "Ouverture V en fa mayor",
+       "cat": "",
+       "y": "1682",
+       "why": "Suite más luminosa, de danzas cortesanas ligeras.",
+       "q": "Kusser Ouverture V F major"
+      },
+      {
+       "t": "Ouverture VI en sol menor",
+       "cat": "",
+       "y": "1682",
+       "why": "Cierra la colección con un color más grave y expresivo.",
+       "q": "Kusser Ouverture VI G minor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nikolai Diletsky",
+   "dates": "c. 1630–después de 1680",
+   "where": "Vilna, Moscú",
+   "school": "Europa central y del este",
+   "sub": "Rusia y Ucrania",
+   "intro": "Teórico y compositor ucraniano que llevó a Moscú el canto coral a varias voces de estilo occidental. Su Gramática musical (1677, un tratado) enseñó a toda una generación; de su música coral se conservan obras grabadas.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Canon de la Resurrección (Voskresenskiy kanon)",
+       "cat": "",
+       "y": "",
+       "why": "Gran ciclo coral a ocho voces para la Pascua, sin instrumentos: júbilo y sonoridad plena de coro ortodoxo.",
+       "q": "Diletsky Canon of the Resurrection"
+      },
+      {
+       "t": "Liturgia de difuntos (Requiem Liturgy)",
+       "cat": "",
+       "y": "",
+       "why": "Liturgia ortodoxa para los difuntos, recogida y de armonías suaves; grabada por Wrocław Baroque Ensemble.",
+       "q": "Dyletsky Requiem Liturgy"
+      },
+      {
+       "t": "Khristos voskrese (Cristo ha resucitado)",
+       "cat": "",
+       "y": "",
+       "why": "Breve himno pascual, festivo y directo.",
+       "q": "Dyletsky Christ is risen"
+      },
+      {
+       "t": "Khvalite imya Gospodne (Alabad el nombre del Señor)",
+       "cat": "",
+       "y": "",
+       "why": "Pieza coral breve y brillante, grabada por el Coro de Cámara Filarmónico de Estonia y Paul Hillier.",
+       "q": "Diletsky Praise the Name of the Lord"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vasily Titov",
+   "dates": "c. 1650–c. 1715",
+   "where": "Moscú",
+   "school": "Europa central y del este",
+   "sub": "Rusia y Ucrania",
+   "intro": "Cantor de la corte del zar y principal compositor ruso de conciertos corales a muchas voces (estilo partes), con bloques sonoros enormes y sin instrumentos.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Mnogaya leta (Muchos años)",
+       "cat": "",
+       "y": "",
+       "why": "Aclamación festiva para desear larga vida: breve, potente y de gran efecto coral.",
+       "q": "Titov Mnogaya leta"
+      },
+      {
+       "t": "Vsekh skorbyashchikh Radoste (Alegría de todos los afligidos)",
+       "cat": "",
+       "y": "",
+       "why": "Concierto a doce voces dedicado a la Virgen: masas de coro que se responden, luminosas y solemnes.",
+       "q": "Titov Joy of All Who Sorrow"
+      },
+      {
+       "t": "Slava... Edinorodnyi Syne (Gloria... Hijo unigénito)",
+       "cat": "",
+       "y": "",
+       "why": "De su Liturgia en sol menor; grabado por el Coro de Cámara Filarmónico de Estonia y Paul Hillier.",
+       "q": "Titov Only Begotten Son"
+      },
+      {
+       "t": "Beznevestnaya Devo (Virgen sin esposo)",
+       "cat": "",
+       "y": "",
+       "why": "Himno mariano de armonías cálidas, para coro mixto.",
+       "q": "Titov Beznevestnaya Devo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mogens Pedersøn",
+   "dates": "c. 1583–1623",
+   "where": "Copenhague",
+   "school": "Otras escuelas y cruces",
+   "sub": "Escandinavia",
+   "intro": "Músico de la corte de Cristián IV de Dinamarca, se formó en Venecia con Giovanni Gabrieli. Escribió madrigales italianos y música sacra para la iglesia luterana danesa.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Pratum spirituale: Victimae paschali laudes",
+       "cat": "",
+       "y": "1620",
+       "why": "Secuencia de Pascua de su «Prado espiritual»: polifonía clara y gozosa.",
+       "q": "Pedersøn Pratum spirituale Victimae paschali"
+      },
+      {
+       "t": "Pratum spirituale: Missa quinque vocum",
+       "cat": "",
+       "y": "1620",
+       "why": "Misa a cinco voces de la misma colección, serena y equilibrada.",
+       "q": "Pedersøn Pratum spirituale Missa"
+      },
+      {
+       "t": "Pratum spirituale: Nu bede vi den Helligaand",
+       "cat": "",
+       "y": "1620",
+       "why": "Himno luterano en danés armonizado a varias voces, sencillo y conmovedor.",
+       "q": "Pedersøn Nu bede vi den Helligaand"
+      },
+      {
+       "t": "Madrigali a cinque voci, libro primo",
+       "cat": "",
+       "y": "1608",
+       "why": "Madrigales italianos de su etapa veneciana: cantos de amor expresivos al estilo de Gabrieli.",
+       "q": "Pedersøn madrigals"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Melchior Schildt",
+   "dates": "1592–1667",
+   "where": "Copenhague, Hannover",
+   "school": "Otras escuelas y cruces",
+   "sub": "Escandinavia",
+   "intro": "Organista formado con Sweelinck en Ámsterdam; trabajó en Wolfenbüttel, Copenhague y Hannover. Se conserva poco, pero de gran calidad, sobre todo para órgano.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Paduana Lagrima",
+       "cat": "",
+       "y": "",
+       "why": "Variaciones para órgano sobre la célebre «Lachrimae» de Dowland: melancolía inglesa con ornamentos nórdicos.",
+       "q": "Schildt Paduana Lagrima"
+      },
+      {
+       "t": "Herr Christ, der einig Gottes Sohn",
+       "cat": "",
+       "y": "",
+       "why": "Variaciones sobre un coral luterano: cada vuelta viste la melodía de manera distinta.",
+       "q": "Schildt Herr Christ der einig Gottes Sohn"
+      },
+      {
+       "t": "Magnificat primi modi",
+       "cat": "",
+       "y": "",
+       "why": "Versos para órgano sobre el canto de María, de contrapunto rico y solemne.",
+       "q": "Schildt Magnificat primi modi"
+      },
+      {
+       "t": "Praeambulum en sol",
+       "cat": "",
+       "y": "",
+       "why": "Preludio libre y brillante, en la estela de Sweelinck.",
+       "q": "Schildt Praeambulum G"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Andreas Düben",
+   "dates": "c. 1597–1662",
+   "where": "Estocolmo",
+   "school": "Otras escuelas y cruces",
+   "sub": "Escandinavia",
+   "intro": "Alumno de Sweelinck, organista y maestro de la capilla real sueca, y padre de Gustaf Düben. Su obra conservada es escasa: unas piezas de órgano, danzas y dos obras corales.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Praeludium pedaliter",
+       "cat": "",
+       "y": "",
+       "why": "Preludio para órgano con pedal, grabado por Hans-Ola Ericsson en un disco dedicado a la familia Düben.",
+       "q": "Andreas Düben Praeludium pedaliter"
+      },
+      {
+       "t": "Wo Gott der Herr nicht bei uns hält",
+       "cat": "",
+       "y": "",
+       "why": "Pieza para órgano sobre un coral luterano, grave y bien construida.",
+       "q": "Düben Wo Gott der Herr nicht bei uns hält organ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gustaf Düben",
+   "dates": "1628–1690",
+   "where": "Estocolmo",
+   "school": "Otras escuelas y cruces",
+   "sub": "Escandinavia",
+   "intro": "Maestro de la capilla real sueca y gran coleccionista: la Colección Düben (Uppsala) guarda unas 2000 obras y es la fuente principal de la música vocal de Buxtehude. Escuchar su colección es escuchar su legado.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Buxtehude: Membra Jesu nostri (Los miembros de nuestro Jesús)",
+       "cat": "BuxWV 75",
+       "y": "1680",
+       "why": "Ciclo de siete cantatas a las heridas de Cristo, dedicado a Düben y conservado en su colección: la joya del archivo.",
+       "q": "Buxtehude Membra Jesu nostri BuxWV 75"
+      },
+      {
+       "t": "Buxtehude: Klinget für Freuden ihr lärmen Klarinen",
+       "cat": "BuxWV 119",
+       "y": "",
+       "why": "Cantata festiva con trompetas, de la Colección Düben; grabada por Göteborg Baroque en «Ach Swea Trohn».",
+       "q": "Buxtehude Klinget für Freuden BuxWV 119"
+      },
+      {
+       "t": "Anónimo: Ach Swea Trohn",
+       "cat": "",
+       "y": "",
+       "why": "Música festiva para la corona sueca conservada en la colección, que da título a esa misma grabación.",
+       "q": "Ach Swea Trohn Düben collection"
+      },
+      {
+       "t": "Suite en re menor",
+       "cat": "",
+       "y": "",
+       "why": "Una obra del propio Gustaf, para teclado, grabada por Hans-Ola Ericsson junto a piezas de su familia.",
+       "q": "Gustaf Düben Suite d minor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Christian Geist",
+   "dates": "c. 1650–1711",
+   "where": "Estocolmo, Gotemburgo, Copenhague",
+   "school": "Otras escuelas y cruces",
+   "sub": "Escandinavia",
+   "intro": "Organista nacido en Güstrow que sirvió en la capilla de Estocolmo bajo Gustaf Düben. Sus cantatas sacras, casi todas conservadas en la Colección Düben, son intensas y muy expresivas.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Die mit Tränen säen (Los que siembran con lágrimas)",
+       "cat": "",
+       "y": "1673",
+       "why": "Música fúnebre para voces y violas da gamba, de belleza dolorosa y consoladora.",
+       "q": "Geist Die mit Tränen säen"
+      },
+      {
+       "t": "Vater unser, der du bist im Himmel",
+       "cat": "",
+       "y": "",
+       "why": "El padrenuestro en alemán como concierto sacro, recogido y fervoroso.",
+       "q": "Geist Vater unser"
+      },
+      {
+       "t": "Quis hostis in coelis",
+       "cat": "",
+       "y": "",
+       "why": "Concierto latino dramático y festivo, grabado por Göteborg Baroque.",
+       "q": "Geist Quis hostis in coelis"
+      },
+      {
+       "t": "Pastores dicite quidnam vidistis",
+       "cat": "",
+       "y": "",
+       "why": "Diálogo navideño con los pastores: vivo y luminoso.",
+       "q": "Geist Pastores dicite"
+      },
+      {
+       "t": "Alleluia, Surrexit pastor bonus",
+       "cat": "",
+       "y": "",
+       "why": "Concierto pascual de alegría desbordante.",
+       "q": "Geist Surrexit pastor bonus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Johan Helmich Roman",
+   "dates": "1694–1758",
+   "where": "Estocolmo",
+   "school": "Otras escuelas y cruces",
+   "sub": "Escandinavia",
+   "intro": "Llamado «padre de la música sueca»: estudió en Londres en tiempos de Händel y dirigió la capilla real de Estocolmo. Escribió en sueco cuando casi nadie lo hacía.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Drottningholmsmusiken (Música de Drottningholm)",
+       "cat": "BeRI 2",
+       "y": "1744",
+       "why": "Suite de danzas para las bodas del príncipe heredero: alegre, fresca y llena de melodías.",
+       "q": "Roman Drottningholmsmusiken"
+      },
+      {
+       "t": "Golovinmusiken (Música de Golovin)",
+       "cat": "BeRI 1",
+       "y": "",
+       "why": "Serie de piezas orquestales para una fiesta del embajador ruso en Estocolmo, de espíritu händeliano.",
+       "q": "Roman Golovinmusiken"
+      },
+      {
+       "t": "Svenska mässan (Misa sueca)",
+       "cat": "",
+       "y": "",
+       "why": "Misa con texto en sueco, de sonoridad noble y clara.",
+       "q": "Roman Svenska mässan"
+      },
+      {
+       "t": "Assaggi a violino solo",
+       "cat": "",
+       "y": "",
+       "why": "Piezas para violín solo, sin acompañamiento: íntimas, improvisatorias y virtuosas.",
+       "q": "Roman Assaggi violin"
+      },
+      {
+       "t": "Sinfonías",
+       "cat": "",
+       "y": "",
+       "why": "Breves sinfonías para cuerdas, entre el barroco y el estilo galante.",
+       "q": "Roman sinfonia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tomaso Cecchini",
+   "dates": "c. 1580–1644",
+   "where": "Split, Hvar",
+   "school": "Otras escuelas y cruces",
+   "sub": "Dalmacia (actual Croacia)",
+   "intro": "Veronés que pasó casi toda su vida en Dalmacia como maestro de capilla en Split y Hvar, llevando allí el estilo veneciano moderno. En grabaciones suele aparecer como Cecchino.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Surge propera, amica mea",
+       "cat": "",
+       "y": "",
+       "why": "Madrigal sacro sobre el Cantar de los cantares, de Amorosi concetti: voz y continuo (bajo acompañante) con mucha ternura.",
+       "q": "Cecchino Surge propera"
+      },
+      {
+       "t": "Sonata VIII",
+       "cat": "",
+       "y": "",
+       "why": "Sonata para dos instrumentos y continuo, ágil y llena de diálogos.",
+       "q": "Cecchino Sonata 8"
+      },
+      {
+       "t": "Missa",
+       "cat": "",
+       "y": "1619",
+       "why": "Misa de Psalmi, missa, et alia cantica, grabada por el Coro de la Radiotelevisión Croata y Concerto dei venti.",
+       "q": "Cecchini Missa Psalmi missa et alia cantica"
+      },
+      {
+       "t": "Al vivo sol",
+       "cat": "",
+       "y": "",
+       "why": "Madrigal breve y luminoso, en estilo veneciano.",
+       "q": "Cecchino Al vivo sol"
+      },
+      {
+       "t": "Mori mi dite",
+       "cat": "",
+       "y": "",
+       "why": "Madrigal de amor y pena, expresivo y dramático.",
+       "q": "Cecchini Mori mi dite"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ivan Lukačić",
+   "dates": "c. 1587–1648",
+   "where": "Šibenik, Split",
+   "school": "Otras escuelas y cruces",
+   "sub": "Dalmacia (actual Croacia)",
+   "intro": "Franciscano de Šibenik formado en Italia, maestro de capilla de la catedral de Split. Su única colección conservada, Sacrae cantiones (Venecia, 1620), es una de las cumbres del barroco croata.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Panis angelicus",
+       "cat": "",
+       "y": "1620",
+       "why": "Motete eucarístico para pocas voces y continuo, de melodía delicada.",
+       "q": "Lukačić Panis angelicus"
+      },
+      {
+       "t": "Quam pulchra es",
+       "cat": "",
+       "y": "1620",
+       "why": "Texto del Cantar de los cantares en estilo moderno italiano: sensual y muy expresivo.",
+       "q": "Lukačić Quam pulchra es"
+      },
+      {
+       "t": "Sicut cedrus",
+       "cat": "",
+       "y": "1620",
+       "why": "Motete mariano que compara a la Virgen con el cedro del Líbano, amplio y sereno.",
+       "q": "Lukačić Sicut cedrus"
+      },
+      {
+       "t": "Cantate Domino",
+       "cat": "",
+       "y": "1620",
+       "why": "Invitación a cantar, rítmica y alegre.",
+       "q": "Lukačić Cantate Domino"
+      },
+      {
+       "t": "Canite et psallite",
+       "cat": "",
+       "y": "1620",
+       "why": "Motete festivo de voces en diálogo ágil.",
+       "q": "Lukačić Canite et psallite"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vinko Jelić",
+   "dates": "1596–c. 1636",
+   "where": "Rijeka, Saverne",
+   "school": "Otras escuelas y cruces",
+   "sub": "Dalmacia (actual Croacia)",
+   "intro": "Nacido en Rijeka, se formó en Graz y sirvió al archiduque Leopoldo en Saverne (Alsacia). Publicó Parnassia militia (Estrasburgo, 1622), con motetes y ricercares instrumentales.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Bone Jesu",
+       "cat": "",
+       "y": "",
+       "why": "Motete breve y fervoroso para voces y continuo.",
+       "q": "Jelić Bone Jesu"
+      },
+      {
+       "t": "Exultate Deo",
+       "cat": "",
+       "y": "",
+       "why": "Motete jubiloso de ritmo vivo.",
+       "q": "Jelić Exultate Deo"
+      },
+      {
+       "t": "Ricercar 3",
+       "cat": "",
+       "y": "",
+       "why": "Pieza instrumental de imitación entre voces, grabada por The Illyria Consort.",
+       "q": "Jelić Ricercar"
+      },
+      {
+       "t": "Audivi vocem",
+       "cat": "",
+       "y": "1622",
+       "why": "De Parnassia militia: motete de tono místico y recogido.",
+       "q": "Jelić Audivi vocem"
+      },
+      {
+       "t": "Domine Dominus noster",
+       "cat": "",
+       "y": "1622",
+       "why": "De Parnassia militia: salmo de alabanza, claro y luminoso.",
+       "q": "Jelić Domine Dominus noster"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ali Ufkî (Wojciech Bobowski)",
+   "dates": "1610–1675",
+   "where": "Estambul",
+   "school": "Otras escuelas y cruces",
+   "sub": "Cruces con Oriente",
+   "intro": "Polaco cautivo que se hizo músico del palacio otomano y dragomán (intérprete). Anotó en pentagrama occidental cientos de piezas de la corte y tradujo al turco salmos con melodías de Ginebra.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Mezmurlar (Salmos en turco)",
+       "cat": "",
+       "y": "1665",
+       "why": "Salmos de Ginebra cantados en turco con instrumentos otomanos; los salmos 5, 6 y 9 están en «Sacred Bridges» (King's Singers y Sarband).",
+       "q": "Ali Ufki psalms Sacred Bridges"
+      },
+      {
+       "t": "Mecmûa-i Sâz ü Söz: Saz ve Söz",
+       "cat": "",
+       "y": "",
+       "why": "Música de corte de su cancionero (peşrev, preludios instrumentales, y canciones) por el Ensemble Bezmârâ.",
+       "q": "Bezmara Saz ve Soz Ali Ufki"
+      },
+      {
+       "t": "Sounds from the Saray: Young Bobowski at the Ottoman Court",
+       "cat": "",
+       "y": "",
+       "why": "Selección del manuscrito de París por el Ensemble Marâghî: ney, kanun y percusiones.",
+       "q": "Ensemble Maraghi Sounds from the Saray"
+      },
+      {
+       "t": "Gel benim nazlı yârim",
+       "cat": "",
+       "y": "",
+       "why": "Canción amorosa (murabba) del manuscrito, sencilla y pegadiza.",
+       "q": "Gel benim nazlı yarim Ali Ufki"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dimitrie Cantemir",
+   "dates": "1673–1723",
+   "where": "Estambul, Moscú",
+   "school": "Otras escuelas y cruces",
+   "sub": "Cruces con Oriente",
+   "intro": "Príncipe de Moldavia, sabio y músico en Estambul. Su Libro de la ciencia de la música (c. 1700) explica la música otomana y anota unas 350 piezas instrumentales, algunas suyas.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Istanbul: Dimitrie Cantemir, The Book of the Science of Music",
+       "cat": "",
+       "y": "",
+       "why": "Disco de Jordi Savall y Hespèrion XXI que alterna piezas de su colección con música sefardí y armenia: la mejor entrada.",
+       "q": "Savall Istanbul Cantemir"
+      },
+      {
+       "t": "Peşrev en makam Muhayyer, usul Muhammes",
+       "cat": "Cantemir 285",
+       "y": "",
+       "why": "Preludio instrumental compuesto por el propio Cantemir: largo ciclo rítmico y melodía ondulante.",
+       "q": "Cantemir Muhayyer Muhammes"
+      },
+      {
+       "t": "Peşrev en makam Uzzâl, usul Devr-i kebir",
+       "cat": "Cantemir 118",
+       "y": "",
+       "why": "Pieza anónima de su colección, de color modal muy característico.",
+       "q": "Cantemir Uzzal Devr-i kebir"
+      },
+      {
+       "t": "Semâ'î en makam Hüseynî (Baba Mest)",
+       "cat": "Cantemir 268",
+       "y": "",
+       "why": "Pieza de otro autor anotada por Cantemir, ágil y bailable.",
+       "q": "Cantemir Hüseyni Semai Baba Mest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teodorico Pedrini",
+   "dates": "1671–1746",
+   "where": "Pekín",
+   "school": "Otras escuelas y cruces",
+   "sub": "Cruces con Oriente",
+   "intro": "Sacerdote y músico italiano en la corte del emperador Kangxi, a cuyos hijos enseñó música. Sus 12 sonatas para violín, al estilo de Corelli, se conservan en manuscrito en Pekín bajo el anagrama «Nepridi».",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "12 Sonate a violino solo col basso (integral)",
+       "cat": "op. 3",
+       "y": "",
+       "why": "Grabación completa por Nancy Wilson (violín) y Joyce Lindorff (clave): melodía italiana elegante, nacida en la Ciudad Prohibida.",
+       "q": "Pedrini violin sonatas op. 3"
+      },
+      {
+       "t": "Concert baroque à la Cité interdite",
+       "cat": "",
+       "y": "",
+       "why": "Disco de XVIII-21 Musique des Lumières que alterna sonatas de Pedrini con melodías chinas transcritas por Amiot.",
+       "q": "Pedrini Concert baroque Cité interdite"
+      },
+      {
+       "t": "Sonata n.º 12",
+       "cat": "op. 3",
+       "y": "",
+       "why": "Termina con una pastoral, el movimiento tranquilo y campestre que cierra la colección.",
+       "q": "Pedrini sonata op. 3 no. 12"
+      },
+      {
+       "t": "Sonata n.º 1 en la mayor",
+       "cat": "op. 3",
+       "y": "",
+       "why": "Abre la colección con aire luminoso, muy cercano a Corelli.",
+       "q": "Pedrini sonata op. 3 no. 1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

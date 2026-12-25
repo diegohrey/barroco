@@ -1,0 +1,1301 @@
+{
+ "group": "T2",
+ "composers": [
+  {
+   "name": "Antonio Vivaldi",
+   "dates": "1678–1741",
+   "where": "Venecia (Ospedale della Pietà), Mantua, Viena",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Violinista y sacerdote veneciano, apodado «il Prete rosso» por su pelo, que enseñó y compuso durante décadas para las huérfanas músicas de la Pietà. Escribió cientos de conciertos con un molde claro (rápido, lento, rápido) que imitó media Europa, Bach incluido, y además óperas y música sacra de gran brillo.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Le quattro stagioni (Las cuatro estaciones)",
+       "cat": "RV 269, 315, 293, 297",
+       "y": "1725",
+       "why": "Cuatro conciertos para violín que pintan cada estación con sonidos: pájaros, tormentas, un perro que ladra, hielo que cruje. La puerta de entrada perfecta.",
+       "q": "Vivaldi Las cuatro estaciones"
+      },
+      {
+       "t": "Gloria",
+       "cat": "RV 589",
+       "y": "c. 1715",
+       "why": "Su obra sacra más famosa: el coro inicial, radiante, con trompeta y oboe, y arias íntimas en medio. Alegría pura en latín.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para mandolina en do mayor",
+       "cat": "RV 425",
+       "y": "",
+       "why": "La mandolina, con su sonido punteado y chispeante, canta sobre las cuerdas en pizzicato. Breve, luminoso y fácil de querer.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para dos mandolinas en sol mayor",
+       "cat": "RV 532",
+       "y": "",
+       "why": "Dos mandolinas que dialogan y se responden como en un juego de eco; el movimiento lento es de una delicadeza casi de caja de música.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para dos trompetas en do mayor",
+       "cat": "RV 537",
+       "y": "",
+       "why": "Fanfarrias brillantes y diálogos entre dos trompetas naturales (sin pistones), con un breve interludio lento muy expresivo.",
+       "q": ""
+      },
+      {
+       "t": "Concerto «alla rustica» en sol mayor",
+       "cat": "RV 151",
+       "y": "",
+       "why": "Concierto para cuerdas sin solista, apenas cinco minutos, con aire de danza campesina. Una muestra condensada de su energía rítmica.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Conciertos para violín",
+     "works": [
+      {
+       "t": "L'estro armonico (La inspiración armónica)",
+       "cat": "op. 3",
+       "y": "1711",
+       "why": "Doce conciertos publicados en Ámsterdam que se volvieron un modelo en toda Europa; Bach transcribió varios para teclado y órgano.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para cuatro violines en si menor",
+       "cat": "RV 580",
+       "y": "1711",
+       "why": "Del op. 3 (n.º 10): cuatro violines que se pasan la melodía y se entrelazan. Bach lo convirtió en concierto para cuatro claves (BWV 1065).",
+       "q": ""
+      },
+      {
+       "t": "La stravaganza (La extravagancia)",
+       "cat": "op. 4",
+       "y": "c. 1714",
+       "why": "Doce conciertos para violín más audaces y caprichosos que los del op. 3, con giros armónicos y pasajes de virtuoso inesperados.",
+       "q": ""
+      },
+      {
+       "t": "Concierto «La tempesta di mare» en mi bemol mayor",
+       "cat": "RV 253",
+       "y": "1725",
+       "why": "Del op. 8 (n.º 5): escalas veloces y trémolos que imitan olas y viento. Vivaldi en modo descriptivo, como en Las cuatro estaciones.",
+       "q": ""
+      },
+      {
+       "t": "Concierto «La caccia» en si bemol mayor",
+       "cat": "RV 362",
+       "y": "1725",
+       "why": "Del op. 8 (n.º 10): el violín imita los cuernos y el galope de una cacería; un movimiento lento sereno sirve de pausa.",
+       "q": ""
+      },
+      {
+       "t": "Concierto «L'amoroso» en mi mayor",
+       "cat": "RV 271",
+       "y": "",
+       "why": "Un concierto para violín tierno y galante, de melodías suaves y sin dramatismo: muestra el lado más amable de Vivaldi.",
+       "q": ""
+      },
+      {
+       "t": "Concierto «Grosso Mogul» en re mayor",
+       "cat": "RV 208",
+       "y": "",
+       "why": "Uno de sus conciertos más virtuosos, con largas cadencias escritas para el solista; Bach lo transcribió para órgano (BWV 594).",
+       "q": ""
+      },
+      {
+       "t": "Concierto per la solennità di San Lorenzo en do mayor",
+       "cat": "RV 556",
+       "y": "",
+       "why": "Concierto festivo para muchos instrumentos (flautas, oboes, clarinetes, fagot, violines), escrito para una fiesta religiosa. Color orquestal a raudales.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Conciertos para otros instrumentos",
+     "works": [
+      {
+       "t": "Concierto para flauta «Il gardellino» (El jilguero) en re mayor",
+       "cat": "RV 428",
+       "y": "c. 1728",
+       "why": "Del op. 10 (n.º 3): la flauta imita los trinos de un jilguero. Encantador y muy descriptivo.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para flauta «La notte» (La noche) en sol menor",
+       "cat": "RV 439",
+       "y": "c. 1728",
+       "why": "Del op. 10 (n.º 2): una noche inquieta, con sueños y fantasmas; misterioso y teatral, distinto del Vivaldi soleado.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para flautín en do mayor",
+       "cat": "RV 443",
+       "y": "",
+       "why": "Escrito para flauta pequeña muy aguda (hoy suele tocarse en flautín o flauta dulce sopranino): agilidad deslumbrante y un lento cantable.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para fagot en mi menor",
+       "cat": "RV 484",
+       "y": "",
+       "why": "Vivaldi escribió más de treinta conciertos para fagot; este, en tono menor, saca del instrumento grave un canto melancólico y saltos ágiles.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para violonchelo en si menor",
+       "cat": "RV 424",
+       "y": "",
+       "why": "El violonchelo como solista, algo nuevo entonces: líneas intensas y oscuras, con un movimiento lento de gran recogimiento.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para dos violonchelos en sol menor",
+       "cat": "RV 531",
+       "y": "",
+       "why": "Dos violonchelos que se imitan y se persiguen con mucha energía; uno de sus conciertos dobles más grabados.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para laúd en re mayor",
+       "cat": "RV 93",
+       "y": "",
+       "why": "Íntimo y de cámara, con el laúd (o la guitarra en muchas grabaciones) cantando un Largo célebre sobre cuerdas suaves.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para viola d'amore y laúd en re menor",
+       "cat": "RV 540",
+       "y": "",
+       "why": "Mezcla rara de dos instrumentos de sonido velado: la viola d'amore tiene cuerdas extra que vibran solas y dan un halo al sonido.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Música sacra y oratorio",
+     "works": [
+      {
+       "t": "Stabat Mater",
+       "cat": "RV 621",
+       "y": "1712",
+       "why": "Para una sola voz grave (contralto) y cuerdas: la Virgen al pie de la cruz en música lenta, desnuda y dolorosa. Muy distinta del Vivaldi brillante.",
+       "q": ""
+      },
+      {
+       "t": "Nisi Dominus",
+       "cat": "RV 608",
+       "y": "",
+       "why": "Salmo para contralto y orquesta, con números muy variados; el «Cum dederit» es uno de los momentos más hipnóticos y lentos de todo Vivaldi.",
+       "q": ""
+      },
+      {
+       "t": "Magnificat",
+       "cat": "RV 610",
+       "y": "",
+       "why": "El cántico de María en versión breve para coro y solistas: contrastes rápidos entre coros solemnes y dúos luminosos.",
+       "q": ""
+      },
+      {
+       "t": "Beatus vir",
+       "cat": "RV 597",
+       "y": "",
+       "why": "Salmo para dos coros y dos orquestas enfrentados, con un estribillo que vuelve una y otra vez. Grandioso y muy veneciano.",
+       "q": ""
+      },
+      {
+       "t": "In furore iustissimae irae",
+       "cat": "RV 626",
+       "y": "",
+       "why": "Motete para soprano: furia divina en una primera aria vertiginosa y, después, una plegaria lenta de gran ternura.",
+       "q": ""
+      },
+      {
+       "t": "Nulla in mundo pax sincera",
+       "cat": "RV 630",
+       "y": "",
+       "why": "Motete para soprano de aire pastoral y sereno; la primera aria, suave y mecida, se ha vuelto célebre en el cine.",
+       "q": ""
+      },
+      {
+       "t": "Juditha triumphans",
+       "cat": "RV 644",
+       "y": "1716",
+       "why": "Su único oratorio conservado (drama sacro sin escenografía), cantado solo por voces femeninas de la Pietà, con instrumentos poco comunes como la mandolina y el chalumeau.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Ópera",
+     "works": [
+      {
+       "t": "Ottone in villa",
+       "cat": "RV 729",
+       "y": "1713",
+       "why": "Su primera ópera conocida, ligera y pastoral, ya con arias de violín brillante y melodías pegadizas.",
+       "q": ""
+      },
+      {
+       "t": "Orlando furioso",
+       "cat": "RV 728",
+       "y": "1727",
+       "why": "Locura, hechizos y amor según Ariosto: arias de gran virtuosismo y una famosa escena de la locura de Orlando.",
+       "q": ""
+      },
+      {
+       "t": "Farnace",
+       "cat": "RV 711",
+       "y": "1727",
+       "why": "Tragedia de un rey derrotado, con arias de enorme intensidad dramática; una de sus óperas más grabadas en tiempos recientes.",
+       "q": ""
+      },
+      {
+       "t": "L'Olimpiade",
+       "cat": "RV 725",
+       "y": "1734",
+       "why": "Sobre un libreto de Metastasio que pusieron en música decenas de compositores; tiene coros y arias muy vivaces.",
+       "q": ""
+      },
+      {
+       "t": "Griselda",
+       "cat": "RV 718",
+       "y": "1735",
+       "why": "La paciente Griselda puesta a prueba; incluye «Agitata da due venti», un aria tempestuosa de virtuosismo extremo.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Para ir más lejos: música de cámara",
+     "works": [
+      {
+       "t": "Sonata en trío «La Follia» en re menor",
+       "cat": "RV 63",
+       "y": "1705",
+       "why": "Del op. 1 (n.º 12): variaciones sobre la Follia, un tema de baile ibérico que todos los barrocos variaron. Para dos violines y bajo continuo (clave y violonchelo).",
+       "q": ""
+      },
+      {
+       "t": "Sonata para violonchelo en mi menor",
+       "cat": "RV 40",
+       "y": "c. 1740",
+       "why": "Una de sus sonatas para violonchelo publicadas en París: melancólica, cantable y perfecta para escuchar de cerca el instrumento.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Georg Friedrich Händel",
+   "dates": "1685–1759",
+   "where": "Halle, Hamburgo, Roma, Florencia, Venecia, Hannover, Londres",
+   "school": "Escuela inglesa",
+   "sub": "Tardío (1700–1760): el Londres de Händel",
+   "intro": "Nació en Halle, se formó en Italia y triunfó en Londres, donde fue empresario de ópera italiana y luego creó el oratorio inglés. Su música combina melodía italiana, contrapunto alemán y grandeza ceremonial inglesa: de las arias de ópera al Mesías, sigue sonando en coronaciones y conciertos.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Water Music (Música acuática)",
+       "cat": "HWV 348–350",
+       "y": "1717",
+       "why": "Tres suites para un paseo del rey Jorge I en barcaza por el Támesis: trompas, trompetas y danzas al aire libre. Alegre de principio a fin.",
+       "q": ""
+      },
+      {
+       "t": "Music for the Royal Fireworks (Música para los reales fuegos de artificio)",
+       "cat": "HWV 351",
+       "y": "1749",
+       "why": "Escrita para celebrar una paz con fuegos artificiales en Londres: obertura majestuosa, «La Réjouissance» festiva y minuetos solemnes.",
+       "q": ""
+      },
+      {
+       "t": "Zadok the Priest",
+       "cat": "HWV 258",
+       "y": "1727",
+       "why": "Himno de coronación: una larga introducción de cuerdas que crece y crece hasta que el coro estalla. Se canta en cada coronación británica desde 1727.",
+       "q": ""
+      },
+      {
+       "t": "«Lascia ch'io pianga» (de la ópera Rinaldo)",
+       "cat": "HWV 7",
+       "y": "1711",
+       "why": "Una de las arias más bellas del barroco: una cautiva pide que la dejen llorar, sobre un ritmo lento de zarabanda.",
+       "q": "Handel Lascia ch'io pianga Rinaldo"
+      },
+      {
+       "t": "«Ombra mai fu» (de la ópera Serse)",
+       "cat": "HWV 40",
+       "y": "1738",
+       "why": "El rey Jerjes canta a la sombra de un árbol: una melodía amplia y serena, conocida durante mucho tiempo como el «Largo de Händel».",
+       "q": "Handel Ombra mai fu Serse"
+      },
+      {
+       "t": "«The Arrival of the Queen of Sheba» (del oratorio Solomon)",
+       "cat": "HWV 67",
+       "y": "1749",
+       "why": "Tres minutos de cuerdas y oboes alegres que anuncian la llegada de la reina de Saba. Una joya instrumental muy popular.",
+       "q": "Handel Arrival of the Queen of Sheba"
+      },
+      {
+       "t": "Zarabanda de la Suite para clave en re menor",
+       "cat": "HWV 437",
+       "y": "1733",
+       "why": "Una danza lenta y grave con variaciones, hoy famosísima en versión orquestal por la película Barry Lyndon.",
+       "q": "Handel Sarabande HWV 437"
+      }
+     ]
+    },
+    {
+     "title": "Oratorios",
+     "works": [
+      {
+       "t": "Messiah (El Mesías)",
+       "cat": "HWV 56",
+       "y": "1742",
+       "why": "Su oratorio más célebre, estrenado en Dublín: del recitativo «Comfort ye» al coro del «Hallelujah», una historia de esperanza contada en música.",
+       "q": ""
+      },
+      {
+       "t": "Israel in Egypt",
+       "cat": "HWV 54",
+       "y": "1739",
+       "why": "Un oratorio de coros: las plagas de Egipto pintadas con sonido (ranas saltarinas, granizo, tinieblas) y el paso del mar Rojo.",
+       "q": ""
+      },
+      {
+       "t": "Saul",
+       "cat": "HWV 53",
+       "y": "1739",
+       "why": "Drama bíblico de celos y locura del rey Saúl frente al joven David, con una célebre marcha fúnebre y un uso teatral de la orquesta.",
+       "q": ""
+      },
+      {
+       "t": "Judas Maccabaeus",
+       "cat": "HWV 63",
+       "y": "1747",
+       "why": "Oratorio de victoria; contiene el coro «See, the conqu'ring hero comes», cuya melodía se canta hoy en muchas iglesias con otra letra.",
+       "q": ""
+      },
+      {
+       "t": "Theodora",
+       "cat": "HWV 68",
+       "y": "1750",
+       "why": "Una mártir cristiana en Antioquía: oratorio íntimo y conmovedor, que Händel consideraba entre sus mejores aunque fracasó en su estreno.",
+       "q": ""
+      },
+      {
+       "t": "Jephtha",
+       "cat": "HWV 70",
+       "y": "1752",
+       "why": "Su último oratorio, sobre un padre obligado a sacrificar a su hija por una promesa; música de una gravedad muy humana.",
+       "q": ""
+      },
+      {
+       "t": "Semele",
+       "cat": "HWV 58",
+       "y": "1744",
+       "why": "Mito de amor y vanidad entre una mortal y Júpiter, cantado en inglés como una ópera; incluye el aria «Where'er you walk».",
+       "q": ""
+      },
+      {
+       "t": "Acis and Galatea",
+       "cat": "HWV 49",
+       "y": "1718",
+       "why": "Pequeña obra pastoral (una «masque») sobre un pastor y una ninfa, con el gigante Polifemo como villano cómico y amenazante.",
+       "q": ""
+      },
+      {
+       "t": "Il trionfo del Tempo e del Disinganno",
+       "cat": "HWV 46a",
+       "y": "1707",
+       "why": "Oratorio alegórico de su etapa romana, con veintipocos años; de aquí sale la melodía de «Lascia ch'io pianga», aquí como «Lascia la spina».",
+       "q": ""
+      },
+      {
+       "t": "La resurrezione",
+       "cat": "HWV 47",
+       "y": "1708",
+       "why": "Oratorio de Pascua estrenado en Roma con gran orquesta, en la que tocó Corelli; brillante y teatral, casi una ópera sin escena.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Óperas",
+     "works": [
+      {
+       "t": "Agrippina",
+       "cat": "HWV 6",
+       "y": "1709",
+       "why": "Comedia política y cínica estrenada en Venecia, con la que se hizo famoso en Italia; intrigas palaciegas con mucho humor.",
+       "q": ""
+      },
+      {
+       "t": "Giulio Cesare in Egitto",
+       "cat": "HWV 17",
+       "y": "1724",
+       "why": "Su ópera más representada: César y Cleopatra, con arias como «V'adoro, pupille» y «Piangerò la sorte mia». Sus arias son da capo: la primera parte vuelve adornada.",
+       "q": ""
+      },
+      {
+       "t": "Tamerlano",
+       "cat": "HWV 18",
+       "y": "1724",
+       "why": "Tragedia sombría sobre el conquistador Tamerlán y el sultán Bayaceto, cuya muerte en escena es de un dramatismo poco común.",
+       "q": ""
+      },
+      {
+       "t": "Rodelinda",
+       "cat": "HWV 19",
+       "y": "1725",
+       "why": "Una reina fiel a su esposo al que cree muerto; arias de gran ternura como «Dove sei», y un final feliz bien ganado.",
+       "q": ""
+      },
+      {
+       "t": "Ariodante",
+       "cat": "HWV 33",
+       "y": "1735",
+       "why": "Amor, celos y engaño en Escocia; el aria de desesperación «Scherza infida» es uno de los momentos más hondos de toda su ópera.",
+       "q": ""
+      },
+      {
+       "t": "Alcina",
+       "cat": "HWV 34",
+       "y": "1735",
+       "why": "Una hechicera en su isla mágica que convierte a sus amantes en piedras y animales; arias como «Verdi prati» y danzas de ballet.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Música sacra y de ceremonia",
+     "works": [
+      {
+       "t": "Dixit Dominus",
+       "cat": "HWV 232",
+       "y": "1707",
+       "why": "Salmo que escribió en Roma con 22 años: coros vertiginosos, de una energía casi salvaje, y un final arrollador.",
+       "q": ""
+      },
+      {
+       "t": "Coronation Anthems (Himnos de coronación)",
+       "cat": "HWV 258–261",
+       "y": "1727",
+       "why": "Los cuatro himnos para la coronación de Jorge II, entre ellos Zadok the Priest: coro, trompetas y timbales a lo grande.",
+       "q": ""
+      },
+      {
+       "t": "Utrecht Te Deum",
+       "cat": "HWV 278",
+       "y": "1713",
+       "why": "Himno de acción de gracias por la paz de Utrecht, festivo y solemne, en el estilo ceremonial inglés de Purcell.",
+       "q": ""
+      },
+      {
+       "t": "Ode for the Birthday of Queen Anne «Eternal source of light divine»",
+       "cat": "HWV 74",
+       "y": "1713",
+       "why": "Abre con un dúo de contratenor y trompeta de una pureza inolvidable; música cortesana en su versión más luminosa.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Conciertos",
+     "works": [
+      {
+       "t": "Concerti grossi op. 6",
+       "cat": "HWV 319–330",
+       "y": "1739",
+       "why": "Doce conciertos en los que un pequeño grupo de solistas dialoga con la orquesta (eso es un concerto grosso), siguiendo el modelo de Corelli. Variedad infinita.",
+       "q": ""
+      },
+      {
+       "t": "Conciertos para órgano op. 4",
+       "cat": "HWV 289–294",
+       "y": "1738",
+       "why": "Los tocaba él mismo en los entreactos de sus oratorios, improvisando; un órgano pequeño y ágil en diálogo con la orquesta.",
+       "q": ""
+      },
+      {
+       "t": "Concierto para arpa en si bemol mayor",
+       "cat": "HWV 294",
+       "y": "1736",
+       "why": "El último del op. 4, también tocado al órgano: delicado, con el arpa punteando sobre cuerdas en sordina.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Clave, cámara y cantatas",
+     "works": [
+      {
+       "t": "Suite para clave n.º 5 en mi mayor «The Harmonious Blacksmith»",
+       "cat": "HWV 430",
+       "y": "1720",
+       "why": "Termina con un aire con variaciones apodado «El herrero armonioso», cada vez más rápido y brillante. Un clásico del teclado.",
+       "q": ""
+      },
+      {
+       "t": "Suites de pièces pour le clavecin (Ocho grandes suites)",
+       "cat": "HWV 426–433",
+       "y": "1720",
+       "why": "Su colección de suites para clave: preludios improvisados, fugas y danzas, con la fuerza de un gran improvisador.",
+       "q": ""
+      },
+      {
+       "t": "Sonata para flauta de pico en fa mayor",
+       "cat": "HWV 369",
+       "y": "",
+       "why": "Sonata breve y cantable para flauta dulce y continuo, muy apreciada por intérpretes y aficionados.",
+       "q": ""
+      },
+      {
+       "t": "Il delirio amoroso",
+       "cat": "HWV 99",
+       "y": "1707",
+       "why": "Cantata romana para soprano: una ninfa enloquecida de amor desciende al inframundo, con un violín solista que la acompaña.",
+       "q": ""
+      },
+      {
+       "t": "Apollo e Dafne",
+       "cat": "HWV 122",
+       "y": "c. 1710",
+       "why": "Cantata dramática para dos voces: Apolo persigue a Dafne hasta que ella se convierte en laurel. Una mini ópera llena de color.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Arcangelo Corelli",
+   "dates": "1653–1713",
+   "where": "Bolonia, Roma",
+   "school": "Escuela italiana",
+   "sub": "Roma (temprano a tardío, 1600–1720)",
+   "intro": "Violinista formado en Bolonia que reinó en la vida musical de Roma bajo la protección de cardenales y de la reina Cristina de Suecia. Publicó solo seis colecciones, pero tan pulidas que fijaron el modelo de la sonata y del concerto grosso para toda Europa durante décadas.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Concerto grosso en sol menor «Fatto per la notte di Natale»",
+       "cat": "op. 6 n.º 8",
+       "y": "1714",
+       "why": "El «Concierto de Navidad»: termina con una pastoral suave y mecida que evoca a los pastores de Belén. Su obra más querida.",
+       "q": ""
+      },
+      {
+       "t": "Sonata para violín en re menor «La Follia»",
+       "cat": "op. 5 n.º 12",
+       "y": "1700",
+       "why": "Veintitrés variaciones sobre la Follia, un tema de danza ibérica: del lamento a la danza vertiginosa, un festival del violín.",
+       "q": ""
+      },
+      {
+       "t": "Concerto grosso en re mayor",
+       "cat": "op. 6 n.º 4",
+       "y": "1714",
+       "why": "Luminoso y enérgico: buen ejemplo de cómo dos violines y un violonchelo solistas dialogan con la orquesta completa.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Concerti grossi",
+     "works": [
+      {
+       "t": "Concerti grossi op. 6 (colección completa)",
+       "cat": "op. 6",
+       "y": "1714",
+       "why": "Doce conciertos publicados tras su muerte: ocho «de iglesia», más graves, y cuatro «de cámara», hechos de danzas. El modelo que siguió Händel.",
+       "q": ""
+      },
+      {
+       "t": "Concerto grosso en re mayor",
+       "cat": "op. 6 n.º 1",
+       "y": "1714",
+       "why": "Abre la colección con contrastes súbitos entre pasajes lentos y rápidos, típicos de su estilo noble y equilibrado.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Sonatas para violín",
+     "works": [
+      {
+       "t": "Sonatas para violín y bajo continuo op. 5 (colección completa)",
+       "cat": "op. 5",
+       "y": "1700",
+       "why": "Doce sonatas para violín acompañado por el bajo continuo (clave u órgano con violonchelo). Se reeditaron y adornaron durante todo el siglo XVIII.",
+       "q": ""
+      },
+      {
+       "t": "Sonata para violín en re mayor",
+       "cat": "op. 5 n.º 1",
+       "y": "1700",
+       "why": "Abre con pasajes libres, como improvisados, y luego una fuga: muestra el violín como voz que canta y como instrumento de virtuoso.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Sonatas en trío",
+     "works": [
+      {
+       "t": "Sonate da chiesa a tre op. 1",
+       "cat": "op. 1",
+       "y": "1681",
+       "why": "Sonatas «de iglesia» para dos violines y continuo, con movimientos lentos y fugas. Su primera publicación, ya muy pulida.",
+       "q": ""
+      },
+      {
+       "t": "Sonate da camera a tre op. 2",
+       "cat": "op. 2",
+       "y": "1685",
+       "why": "Sonatas «de cámara», hechas de danzas (allemanda, corrente, giga): música elegante para salones aristocráticos.",
+       "q": ""
+      },
+      {
+       "t": "Ciaccona en sol mayor",
+       "cat": "op. 2 n.º 12",
+       "y": "1685",
+       "why": "Una chacona: variaciones continuas sobre un bajo que se repite. Hipnótica y bailable a la vez.",
+       "q": ""
+      },
+      {
+       "t": "Sonate da chiesa a tre op. 3",
+       "cat": "op. 3",
+       "y": "1689",
+       "why": "Segunda colección «de iglesia», con fugas más elaboradas y movimientos lentos de gran expresividad.",
+       "q": ""
+      },
+      {
+       "t": "Sonate da camera a tre op. 4",
+       "cat": "op. 4",
+       "y": "1694",
+       "why": "Cierra el ciclo de sonatas en trío con danzas aún más refinadas; ideal para escuchar de fondo con atención.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Claudio Monteverdi",
+   "dates": "1567–1643",
+   "where": "Cremona, Mantua, Venecia (San Marcos)",
+   "school": "Escuela italiana",
+   "sub": "Florencia y Mantua (temprano, 1590–1640)",
+   "intro": "Nacido en Cremona, sirvió a los Gonzaga en Mantua y fue maestro de capilla de San Marcos de Venecia durante treinta años. Es el puente entre el Renacimiento y el barroco: llevó el madrigal a su cumbre, escribió una de las primeras grandes óperas (L'Orfeo) y puso la expresión del texto por encima de las reglas.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Zefiro torna e di soavi accenti",
+       "cat": "SV 251",
+       "y": "1632",
+       "why": "Dos tenores cantan la primavera sobre un bajo que se repite (una ciaccona) mientras la guitarra y el clave bailan. Irresistible.",
+       "q": ""
+      },
+      {
+       "t": "Lamento della ninfa",
+       "cat": "SV 163",
+       "y": "1638",
+       "why": "Una ninfa abandonada se lamenta sobre un bajo de cuatro notas que desciende una y otra vez, mientras tres hombres comentan. Desgarrador.",
+       "q": ""
+      },
+      {
+       "t": "Lamento d'Arianna «Lasciatemi morire»",
+       "cat": "SV 22",
+       "y": "1608",
+       "why": "Lo único que sobrevive de su ópera Arianna: Ariadna abandonada en Naxos. Un canto solista que hizo llorar al público de su tiempo.",
+       "q": ""
+      },
+      {
+       "t": "L'Orfeo",
+       "cat": "SV 318",
+       "y": "1607",
+       "why": "Una de las primeras óperas: Orfeo baja al infierno por Eurídice. Empieza con una tocata de trompetas y tiene el aria mágica «Possente spirto».",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Madrigales, canciones y escenas",
+     "works": [
+      {
+       "t": "«Ecco mormorar l'onde» (Il secondo libro de madrigali)",
+       "cat": "SV 51",
+       "y": "1590",
+       "why": "Cinco voces que pintan el amanecer junto al mar: olas que murmuran, brisa, luz. Madrigal renacentista en estado de gracia.",
+       "q": ""
+      },
+      {
+       "t": "Il quarto libro de madrigali",
+       "cat": "",
+       "y": "1603",
+       "why": "Madrigales a cinco voces sin acompañamiento, cada vez más audaces en disonancias para expresar el dolor del poema.",
+       "q": ""
+      },
+      {
+       "t": "«Cruda Amarilli» (Il quinto libro de madrigali)",
+       "cat": "SV 94",
+       "y": "1605",
+       "why": "El madrigal de la polémica: sus disonancias libres provocaron la crítica del teórico Artusi y la defensa de la «seconda pratica», donde manda el texto.",
+       "q": ""
+      },
+      {
+       "t": "Il sesto libro de madrigali",
+       "cat": "",
+       "y": "1614",
+       "why": "Libro de luto y lamentos, con la versión a cinco voces del Lamento de Arianna y la sestina «Lagrime d'amante al sepolcro dell'amata».",
+       "q": ""
+      },
+      {
+       "t": "Concerto: settimo libro de madrigali",
+       "cat": "",
+       "y": "1619",
+       "why": "Madrigales ya con instrumentos y bajo continuo (acompañamiento de clave, laúd o tiorba): dúos, cartas de amor cantadas y mucha variedad.",
+       "q": ""
+      },
+      {
+       "t": "«Hor ch'el ciel e la terra» (Madrigali guerrieri et amorosi, libro ottavo)",
+       "cat": "SV 147",
+       "y": "1638",
+       "why": "Noche en calma y un amante sin paz: un madrigal amplio para seis voces e instrumentos, del sosiego al tumulto.",
+       "q": ""
+      },
+      {
+       "t": "Il combattimento di Tancredi e Clorinda",
+       "cat": "SV 153",
+       "y": "1624",
+       "why": "Escena narrada del combate de un cruzado con una guerrera que resulta su amada. Aquí estrenó el stile concitato: trémolos y pizzicatos para imitar la lucha.",
+       "q": ""
+      },
+      {
+       "t": "Si dolce è 'l tormento",
+       "cat": "SV 332",
+       "y": "1624",
+       "why": "Canción para voz sola y continuo, de melodía sencilla y dulcísima; muy grabada por cantantes de todo tipo.",
+       "q": ""
+      },
+      {
+       "t": "Il ballo delle ingrate",
+       "cat": "SV 167",
+       "y": "1608",
+       "why": "Ballet cantado de Mantua: Venus y Amor castigan en el infierno a las damas que rechazan el amor; el lamento final es conmovedor.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Música sacra",
+     "works": [
+      {
+       "t": "Vespro della Beata Vergine (Vísperas de la Virgen)",
+       "cat": "SV 206",
+       "y": "1610",
+       "why": "Monumento de la música sacra: salmos, motetes y un Magnificat donde conviven el canto llano antiguo, voces virtuosas y cornetas y sacabuches.",
+       "q": ""
+      },
+      {
+       "t": "«Beatus vir» (Selva morale e spirituale)",
+       "cat": "SV 268",
+       "y": "1641",
+       "why": "Salmo alegre para seis voces y violines sobre un bajo que se repite; de su gran colección sacra de Venecia.",
+       "q": ""
+      },
+      {
+       "t": "«Gloria a 7» (Selva morale e spirituale)",
+       "cat": "SV 258",
+       "y": "1641",
+       "why": "Gloria festivo para siete voces con violines: el estilo grandioso de San Marcos, con ecos y voces que brillan por turnos.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Ópera veneciana",
+     "works": [
+      {
+       "t": "Il ritorno d'Ulisse in patria",
+       "cat": "SV 325",
+       "y": "1640",
+       "why": "El regreso de Ulises a Ítaca y la fidelidad de Penélope, escrita para los teatros públicos de Venecia. Humana, cómica y emotiva.",
+       "q": ""
+      },
+      {
+       "t": "L'incoronazione di Poppea",
+       "cat": "SV 308",
+       "y": "1643",
+       "why": "Nerón y Popea: ambición y deseo sin castigo moral. Su dúo final «Pur ti miro» es célebre, aunque quizá no sea de Monteverdi sino de un colaborador.",
+       "q": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giovanni Battista Pergolesi",
+   "dates": "1710–1736",
+   "where": "Jesi, Nápoles, Pozzuoli",
+   "school": "Escuela italiana",
+   "sub": "Nápoles (medio y tardío, 1650–1750)",
+   "intro": "Murió de tuberculosis a los 26 años en Pozzuoli, y su fama póstuma fue tan grande que se le atribuyeron cientos de obras ajenas. Lo seguro bastó para cambiar la historia: el Stabat Mater y el intermezzo cómico La serva padrona, que en París encendió la «querella de los bufones».",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Stabat Mater",
+       "cat": "",
+       "y": "1736",
+       "why": "Para soprano, contralto y cuerdas, escrito al final de su vida: dúos de disonancias dulcísimas que se volvieron la obra sacra más copiada del siglo XVIII.",
+       "q": ""
+      },
+      {
+       "t": "La serva padrona (La criada patrona)",
+       "cat": "",
+       "y": "1733",
+       "why": "Intermezzo cómico de dos cantantes y un mimo: una criada lista que se casa con su amo. Breve, ágil y muy divertido.",
+       "q": ""
+      },
+      {
+       "t": "Salve Regina en do menor",
+       "cat": "",
+       "y": "1736",
+       "why": "Plegaria a la Virgen para soprano y cuerdas, de sus últimos meses: recogida, intensa y con el mismo aire del Stabat Mater.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Ópera y comedia",
+     "works": [
+      {
+       "t": "Livietta e Tracollo",
+       "cat": "",
+       "y": "1734",
+       "why": "Otro intermezzo cómico, estrenado entre los actos de Adriano in Siria: disfraces, enredos y un ladrón ridículo.",
+       "q": ""
+      },
+      {
+       "t": "Lo frate 'nnamorato (El hermano enamorado)",
+       "cat": "",
+       "y": "1732",
+       "why": "Comedia musical en dialecto napolitano, con personajes populares; muestra la raíz de la ópera cómica napolitana.",
+       "q": ""
+      },
+      {
+       "t": "Il prigionier superbo",
+       "cat": "",
+       "y": "1733",
+       "why": "Ópera seria (de tema heroico) entre cuyos actos se estrenó La serva padrona; se escucha poco, pero hay grabaciones.",
+       "q": ""
+      },
+      {
+       "t": "Adriano in Siria",
+       "cat": "",
+       "y": "1734",
+       "why": "Ópera seria sobre libreto de Metastasio, con arias de gran virtuosismo escritas para el castrado Caffarelli.",
+       "q": ""
+      },
+      {
+       "t": "L'Olimpiade",
+       "cat": "",
+       "y": "1735",
+       "why": "Ópera seria estrenada en Roma sobre libreto de Metastasio; su aria «Se cerca, se dice» fue famosa en toda Europa.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Atribuciones falsas o dudosas",
+     "works": [
+      {
+       "t": "«Se tu m'ami»",
+       "cat": "",
+       "y": "",
+       "why": "Canción famosa que circula como de Pergolesi, pero la escribió Alessandro Parisotti en el siglo XIX imitando el estilo antiguo.",
+       "q": "Se tu m'ami Parisotti"
+      },
+      {
+       "t": "Concerti armonici",
+       "cat": "",
+       "y": "1740",
+       "why": "Seis conciertos para cuerdas publicados mucho tiempo como de Pergolesi; hoy se sabe que son del holandés Unico Wilhelm van Wassenaer.",
+       "q": "Wassenaer Concerti armonici"
+      },
+      {
+       "t": "Pulcinella (ballet de Ígor Stravinski)",
+       "cat": "",
+       "y": "1920",
+       "why": "Stravinski arregló música que se creía de Pergolesi; buena parte es de otros autores (Gallo, Monza, Wassenaer). Curiosidad del siglo XX.",
+       "q": "Stravinsky Pulcinella"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Scarlatti",
+   "dates": "1660–1725",
+   "where": "Palermo, Roma, Nápoles",
+   "school": "Escuela italiana",
+   "sub": "Nápoles (medio y tardío, 1650–1750)",
+   "intro": "Siciliano que trabajó entre Roma y Nápoles, padre de Domenico Scarlatti y figura central de la ópera napolitana. Escribió decenas de óperas, oratorios y cientos de cantatas de cámara, y fijó formas como el aria da capo (la primera parte vuelve adornada) y la obertura italiana.",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Stabat Mater",
+       "cat": "",
+       "y": "1724",
+       "why": "Para soprano, contralto y cuerdas, escrito en Nápoles; según la tradición, la misma cofradía encargó después el de Pergolesi. Íntimo y noble.",
+       "q": ""
+      },
+      {
+       "t": "Su le sponde del Tebro",
+       "cat": "",
+       "y": "",
+       "why": "Cantata para soprano, trompeta y cuerdas: arias de lamento junto al río Tíber y fanfarrias brillantes de trompeta.",
+       "q": ""
+      },
+      {
+       "t": "Sinfonie di concerto grosso",
+       "cat": "",
+       "y": "1715",
+       "why": "Doce piezas para flauta y cuerdas, breves y variadas, que muestran su lado instrumental, menos conocido.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Oratorios y música sacra",
+     "works": [
+      {
+       "t": "Cain overo Il primo omicidio (El primer homicidio)",
+       "cat": "",
+       "y": "1707",
+       "why": "Oratorio sobre Caín y Abel estrenado en Venecia: arias de gran dramatismo y la voz de Dios cantada por un contralto.",
+       "q": ""
+      },
+      {
+       "t": "La Giuditta",
+       "cat": "",
+       "y": "1693",
+       "why": "Oratorio sobre Judit y Holofernes, tenso y teatral; existe también una segunda versión más breve, llamada «de Cambridge» (1697).",
+       "q": ""
+      },
+      {
+       "t": "Messa di Santa Cecilia",
+       "cat": "",
+       "y": "1720",
+       "why": "Misa festiva para solistas, coro y orquesta, escrita en Roma; conjuga el estilo antiguo con arias modernas.",
+       "q": ""
+      },
+      {
+       "t": "Cantata pastorale per la Natività «O di Betlemme altera povertà»",
+       "cat": "",
+       "y": "",
+       "why": "Cantata de Navidad para soprano y cuerdas, con aire de pastoral de zampoñas. Íntima y luminosa.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Ópera",
+     "works": [
+      {
+       "t": "Gli equivoci nel sembiante",
+       "cat": "",
+       "y": "1679",
+       "why": "Su primera ópera, una comedia pastoral escrita en Roma con 18 años, que le dio fama inmediata.",
+       "q": ""
+      },
+      {
+       "t": "Il Mitridate Eupatore",
+       "cat": "",
+       "y": "1707",
+       "why": "Tragedia escrita para Venecia, sin personajes cómicos: él mismo la consideraba de sus mejores obras.",
+       "q": ""
+      },
+      {
+       "t": "Il Tigrane",
+       "cat": "",
+       "y": "1715",
+       "why": "Ópera de Nápoles con una orquesta más rica de lo usual, incluidas trompas; gran ejemplo de la ópera napolitana madura.",
+       "q": ""
+      },
+      {
+       "t": "Il trionfo dell'onore",
+       "cat": "",
+       "y": "1718",
+       "why": "Su única comedia en tres actos para Nápoles: enredos amorosos de tono ligero, antecedente de la ópera cómica.",
+       "q": ""
+      },
+      {
+       "t": "Griselda",
+       "cat": "",
+       "y": "1721",
+       "why": "Su última ópera conservada, estrenada en Roma: la esposa sometida a pruebas crueles, con arias de gran hondura.",
+       "q": ""
+      }
+     ]
+    },
+    {
+     "title": "Para ir más lejos",
+     "works": [
+      {
+       "t": "Variazioni sulla Follia di Spagna",
+       "cat": "",
+       "y": "",
+       "why": "Variaciones para clave sobre la Follia, el tema de danza que también variaron Corelli y Vivaldi: muy imaginativas.",
+       "q": "Alessandro Scarlatti Follia clavicembalo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Domenico Scarlatti",
+   "dates": "1685–1757",
+   "where": "Nápoles, Roma, Lisboa, Sevilla, Madrid",
+   "school": "Escuela ibérica (España y Portugal)",
+   "sub": "España: tardío (1700–1760)",
+   "intro": "Hijo de Alessandro, pasó de Italia a Lisboa como maestro de la infanta María Bárbara y la siguió a España, donde vivió casi treinta años. Allí escribió 555 sonatas para clave, casi todas en un solo movimiento, llenas de guitarras, danzas y saltos de mano. Se catalogan con la letra K (Kirkpatrick).",
+   "sections": [
+    {
+     "title": "Para empezar",
+     "works": [
+      {
+       "t": "Sonata en mi mayor",
+       "cat": "K 380",
+       "y": "",
+       "why": "Lenta y majestuosa, como una procesión con fanfarrias lejanas; una de las más tocadas por pianistas y clavecinistas.",
+       "q": "Domenico Scarlatti sonata K 380"
+      },
+      {
+       "t": "Sonata en re menor",
+       "cat": "K 9",
+       "y": "1738",
+       "why": "Melodía melancólica y fluida, conocida como «Pastoral» por un arreglo del siglo XIX; está en los Essercizi.",
+       "q": "Domenico Scarlatti sonata K 9"
+      },
+      {
+       "t": "Sonata en re menor",
+       "cat": "K 141",
+       "y": "",
+       "why": "Notas repetidas a toda velocidad que imitan una guitarra rasgueada: un desafío técnico eléctrico.",
+       "q": "Domenico Scarlatti sonata K 141"
+      },
+      {
+       "t": "Sonata en la mayor",
+       "cat": "K 208",
+       "y": "",
+       "why": "Un adagio cantable y tranquilo, de belleza sencilla; prueba de que Scarlatti no es solo velocidad.",
+       "q": "Domenico Scarlatti sonata K 208"
+      },
+      {
+       "t": "Sonata en fa menor",
+       "cat": "K 466",
+       "y": "",
+       "why": "Andante íntimo y dolido, de una ternura casi romántica; muy querida por los pianistas.",
+       "q": "Domenico Scarlatti sonata K 466"
+      },
+      {
+       "t": "Sonata en do mayor «La caccia»",
+       "cat": "K 159",
+       "y": "",
+       "why": "Llamadas de trompa de caza y ritmo de galope en dos minutos de alegría pura.",
+       "q": "Domenico Scarlatti sonata K 159"
+      }
+     ]
+    },
+    {
+     "title": "Essercizi per gravicembalo (1738)",
+     "works": [
+      {
+       "t": "Sonata en re menor",
+       "cat": "K 1",
+       "y": "1738",
+       "why": "Abre los Essercizi, su única colección publicada en vida: escalas y mano cruzada en un minuto y medio.",
+       "q": "Domenico Scarlatti sonata K 1"
+      },
+      {
+       "t": "Sonata en do menor",
+       "cat": "K 11",
+       "y": "1738",
+       "why": "Breve y pensativa, con un tono de confidencia; muy tocada en piano.",
+       "q": "Domenico Scarlatti sonata K 11"
+      },
+      {
+       "t": "Sonata en fa sostenido menor",
+       "cat": "K 25",
+       "y": "1738",
+       "why": "Una tonalidad rara para la época; sonata ágil y algo inquieta.",
+       "q": "Domenico Scarlatti sonata K 25"
+      },
+      {
+       "t": "Sonata en si menor",
+       "cat": "K 27",
+       "y": "1738",
+       "why": "Melancólica y fluida, con manos que se cruzan sin cesar sobre el teclado.",
+       "q": "Domenico Scarlatti sonata K 27"
+      },
+      {
+       "t": "Sonata en sol menor «Fuga del gato»",
+       "cat": "K 30",
+       "y": "1738",
+       "why": "Una fuga con un tema de saltos extraños, como un gato caminando sobre el teclado.",
+       "q": "Domenico Scarlatti sonata K 30"
+      }
+     ]
+    },
+    {
+     "title": "Sonatas de la madurez",
+     "works": [
+      {
+       "t": "Sonata en re menor «Aria»",
+       "cat": "K 32",
+       "y": "",
+       "why": "Un aria brevísima y triste, de apenas dos minutos; perfecta para descubrir su lado lírico.",
+       "q": "Domenico Scarlatti sonata K 32"
+      },
+      {
+       "t": "Sonata en si menor",
+       "cat": "K 87",
+       "y": "",
+       "why": "Una de sus sonatas más hondas: polifonía lenta y cromática, casi como una meditación.",
+       "q": "Domenico Scarlatti sonata K 87"
+      },
+      {
+       "t": "Sonata en re mayor",
+       "cat": "K 96",
+       "y": "",
+       "why": "Brillante y festiva, con llamadas de caza y notas repetidas; ideal para oír el clave en todo su esplendor.",
+       "q": "Domenico Scarlatti sonata K 96"
+      },
+      {
+       "t": "Sonata en la mayor",
+       "cat": "K 113",
+       "y": "",
+       "why": "Saltos de mano cruzada vertiginosos: el intérprete cruza la mano izquierda sobre la derecha una y otra vez.",
+       "q": "Domenico Scarlatti sonata K 113"
+      },
+      {
+       "t": "Sonata en re mayor",
+       "cat": "K 119",
+       "y": "",
+       "why": "Acordes disonantes golpeados como rasgueos de guitarra española: Scarlatti en su versión más ibérica.",
+       "q": "Domenico Scarlatti sonata K 119"
+      },
+      {
+       "t": "Sonata en re menor",
+       "cat": "K 213",
+       "y": "",
+       "why": "Andante lento y nostálgico, con largas frases que suspiran.",
+       "q": "Domenico Scarlatti sonata K 213"
+      },
+      {
+       "t": "Sonata en fa menor",
+       "cat": "K 239",
+       "y": "",
+       "why": "Con ritmos que recuerdan danzas populares españolas; enérgica y algo sombría.",
+       "q": "Domenico Scarlatti sonata K 239"
+      },
+      {
+       "t": "Sonata en la mayor",
+       "cat": "K 322",
+       "y": "",
+       "why": "Ligera y graciosa, de carácter galante; muy grabada en piano.",
+       "q": "Domenico Scarlatti sonata K 322"
+      },
+      {
+       "t": "Sonata en si menor",
+       "cat": "K 377",
+       "y": "",
+       "why": "Rápida y nerviosa, con un motor rítmico que no se detiene.",
+       "q": "Domenico Scarlatti sonata K 377"
+      },
+      {
+       "t": "Sonata en re mayor",
+       "cat": "K 430",
+       "y": "",
+       "why": "Juguetona, con aire de danza ligera; uno de sus bises favoritos en los recitales.",
+       "q": "Domenico Scarlatti sonata K 430"
+      },
+      {
+       "t": "Sonata en sol mayor",
+       "cat": "K 455",
+       "y": "",
+       "why": "Brillante y llena de trinos y notas repetidas; alegre de principio a fin.",
+       "q": "Domenico Scarlatti sonata K 455"
+      },
+      {
+       "t": "Sonata en re mayor",
+       "cat": "K 492",
+       "y": "",
+       "why": "Virtuosa y exuberante, con saltos y escalas que parecen castañuelas y guitarras.",
+       "q": "Domenico Scarlatti sonata K 492"
+      },
+      {
+       "t": "Sonata en do mayor «Pastorale»",
+       "cat": "K 513",
+       "y": "",
+       "why": "Empieza como una pastoral navideña con gaitas y zampoñas, y luego acelera en danza.",
+       "q": "Domenico Scarlatti sonata K 513"
+      },
+      {
+       "t": "Sonata en mi mayor",
+       "cat": "K 531",
+       "y": "",
+       "why": "Alegre y desenfadada, con fanfarrias y ecos; cierra bien cualquier selección.",
+       "q": "Domenico Scarlatti sonata K 531"
+      }
+     ]
+    },
+    {
+     "title": "Música vocal",
+     "works": [
+      {
+       "t": "Stabat Mater a 10",
+       "cat": "",
+       "y": "c. 1715",
+       "why": "Para diez voces y continuo, de su etapa en Roma: polifonía densa y expresiva, muy lejos de sus sonatas. Su gran obra sacra.",
+       "q": "Domenico Scarlatti Stabat Mater"
+      },
+      {
+       "t": "Salve Regina en la mayor",
+       "cat": "",
+       "y": "c. 1756",
+       "why": "Para voz y cuerdas, considerada su última obra: serena y cantable, una despedida en voz baja.",
+       "q": "Domenico Scarlatti Salve Regina"
+      },
+      {
+       "t": "Tetide in Sciro",
+       "cat": "",
+       "y": "1712",
+       "why": "Ópera escrita en Roma para la reina viuda de Polonia, María Casimira; hay muy pocas grabaciones, pero existe al menos una.",
+       "q": "Domenico Scarlatti Tetide in Sciro"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

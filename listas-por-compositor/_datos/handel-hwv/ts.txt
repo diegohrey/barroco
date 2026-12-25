@@ -1,0 +1,39 @@
+380|TS|Trio sonata|B♭ major||Authenticity uncertain
+381|TS|Trio sonata|D minor||Authenticity uncertain
+382|TS|Trio sonata|E♭ major||Authenticity uncertain
+383|TS|Trio sonata|F major||Authenticity uncertain
+384|TS|Trio sonata|G major||Authenticity uncertain
+385|TS|Trio sonata|D major||Authenticity uncertain
+386a|TS|Trio sonata, Op. 2 no. 1a|C minor|c. 1717-19|Variant of Op. 2 no. 1
+386b|TS|Trio sonata, Op. 2 no. 1|B minor|before 1727|
+387|TS|Trio sonata, Op. 2 no. 2|G minor|c. 1699|Handel's earliest datable composition
+388|TS|Trio sonata, Op. 2 no. 3|B♭ major|c. 1717-18|
+389|TS|Trio sonata, Op. 2 no. 4|F major|c. 1718-22|
+390a|TS|Trio sonata, Op. 2 no. 5|G minor|c. 1717-22|
+390b|TS|Trio sonata|G minor||Unlikely to be Handel's work
+391|TS|Trio sonata, Op. 2 no. 6|G minor|c. 1707|
+392|TS|Trio sonata (Dresden)|F major|c. 1706-07|No autograph
+393|TS|Trio sonata|G minor|c. 1719|Authenticity uncertain
+394|TS|Trio sonata|E major||Authenticity uncertain
+395|TS|Trio sonata|E minor||Authenticity uncertain; probably by Johann Adolph Hasse
+396|TS|Trio sonata, Op. 5 no. 1|A major|1739|
+397|TS|Trio sonata, Op. 5 no. 2|D major|1739|
+398|TS|Trio sonata, Op. 5 no. 3|E minor|1739|
+399|TS|Trio sonata, Op. 5 no. 4|G major|1739|
+400|TS|Trio sonata, Op. 5 no. 5|G minor|1739|
+401|TS|Trio sonata, Op. 5 no. 6|F major|1739|
+402|TS|Trio sonata, Op. 5 no. 7|B♭ major|1739|
+403|TS|Trio sonata|C major|c. 1738|
+404|TS|Trio sonata|G minor||No autograph
+405|TS|Trio sonata|F major|c. 1707-10|
+346|WI|March|F major|before 1729|
+410|WI|Aria|F major|c. 1725|
+411|WI|Aria|F major|c. 1725|
+414|WI|March for fife|C major|c. 1747|
+415|WI|March for fife|D major|c. 1747|
+416|WI|March|D major|c. 1734|
+417|WI|March|D major|c. 1746-47|
+418|WI|March|G major|c. 1741|
+422|WI|Minuet|G major|c. 1746-47|
+423|WI|Minuet|G major|c. 1746-47|
+424|WI|Overture (Fitzwilliam)|D major|c. 1741|

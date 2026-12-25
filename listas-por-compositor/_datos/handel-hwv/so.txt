@@ -1,0 +1,40 @@
+357|SS|Oboe sonata|B♭ major|c. 1707-10|One of Handel's earliest surviving works
+358|SS|Sonata (Fitzwilliam), instrument unspecified|G major|c. 1707-10|
+359a|SS|Violin sonata|D minor|c. 1724|
+359b|SS|Flute sonata, Op. 1 no. 1b|E minor|c. 1724|
+360|SS|Recorder sonata, Op. 1 no. 2|G minor|c. 1712|
+361|SS|Violin sonata, Op. 1 no. 3|A major|c. 1725-26|
+362|SS|Recorder sonata, Op. 1 no. 4|A minor|c. 1712|
+363a|SS|Oboe sonata|F major|c. 1711-16|
+363b|SS|Flute sonata, Op. 1 no. 5|G major|c. 1711-16|
+364a|SS|Violin sonata, Op. 1 no. 6|G minor|c. 1722-24|Published as an oboe sonata
+364b|SS|Viola da gamba sonata|G minor|c. 1724|Transcription of HWV 364a
+365|SS|Recorder sonata, Op. 1 no. 7|C major|c. 1712|
+366|SS|Oboe sonata, Op. 1 no. 8|C minor|c. 1711-12|
+367a|SS|Recorder sonata, Op. 1 no. 9a|D minor|c. 1712|
+367b|SS|Flute sonata, Op. 1 no. 9b|B minor|c. 1725-26|
+368|SS|Violin sonata, Op. 1 no. 10|G minor|1732|Probably spurious
+369|SS|Recorder sonata, Op. 1 no. 11|F major|c. 1712|
+370|SS|Violin sonata, Op. 1 no. 12|F major|1732|Probably spurious
+371|SS|Violin sonata, Op. 1 no. 13|D major|c. 1749-50|Handel's last chamber work
+372|SS|Violin sonata, Op. 1 no. 14|A major|1732|Probably spurious
+373|SS|Violin sonata, Op. 1 no. 15|E major|1732|Probably spurious
+374|SS|Flute sonata (Halle 1)|A minor|1730|Authenticity uncertain
+375|SS|Flute sonata (Halle 2)|E minor|1730|Authenticity uncertain
+376|SS|Flute sonata (Halle 3)|B minor|1730|Authenticity uncertain
+377|SS|Recorder sonata|B♭ major|c. 1712|
+378|SS|Flute sonata|D major|c. 1707|Now considered authentic
+379|SS|Flute sonata, Op. 1 no. 1a|E minor|c. 1727-28|
+406|SS|Adagio and Allegro for violin|A major|c. 1751|
+407|SS|Allegro for violin|G major|c. 1738|
+408|SS|Allegro for violin|C minor|c. 1725-29|
+409|SS|Andante for recorder|D minor|c. 1712|
+412|SS|Andante for violin|A minor|c. 1725-26|
+419-1|SS|March|G major|c. 1710-20|Six marches, instruments unspecified
+419-2|SS|March|G major|c. 1710-20|
+419-3|SS|March|G major|c. 1710-20|
+419-4|SS|March|F major|c. 1710-20|
+419-5|SS|March|C major|c. 1710-20|
+419-6|SS|March|C major|c. 1710-20|
+420|SS|Minuet|D major|c. 1743-44|
+421|SS|Minuet|D major|c. 1743-44|

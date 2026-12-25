@@ -1,0 +1,84 @@
+s/n|escena|Óperas e intermezzos|Salustia||1732|opera seria en 3 actos; libreto de S. Morelli (?) sobre Alessandro Severo de A. Zeno; Nápoles, enero de 1732|
+s/n|escena|Óperas e intermezzos|Nibbio e Nerina||1732|intermezzo en 2 partes para Salustia; libreto de D. Caracajus; Nápoles, enero de 1732|P
+s/n|escena|Óperas e intermezzos|Lo frate 'nnamorato||1732|commedia musicale en 3 actos en napolitano; libreto de G. Federico; Nápoles, 27 de septiembre de 1732; segunda versión, carnaval de 1734|
+s/n|escena|Óperas e intermezzos|Capetà Cola, Spaviento e Giulietta||1732|introducción y bailes para Lo frate 'nnamorato; Nápoles, 27 de septiembre de 1732|P
+s/n|escena|Óperas e intermezzos|Il prigionier superbo||1733|opera seria en 3 actos; libreto sobre La fede tradita e vendicata de F. Silvani; Nápoles, 5 de septiembre de 1733|
+s/n|escena|Óperas e intermezzos|La serva padrona||1733|intermezzo en 2 partes para Il prigionier superbo; libreto de G. Federico; Nápoles, 5 de septiembre de 1733|
+140|escena|Óperas e intermezzos|Adriano in Siria||1734|opera seria en 3 actos; libreto de P. Metastasio; Nápoles, 25 de octubre de 1734|
+s/n|escena|Óperas e intermezzos|La contadina astuta (Livietta e Tracollo)||1734|intermezzo en 2 partes para Adriano in Siria; libreto de T. Mariani; Nápoles, 25 de octubre de 1734|
+145|escena|Óperas e intermezzos|L'Olimpiade||1735|opera seria en 3 actos; libreto de P. Metastasio; Roma, enero de 1735|
+s/n|escena|Óperas e intermezzos|Il Flaminio||1735|commedia musicale en 3 actos en napolitano; libreto de G. Federico; Nápoles, otoño de 1735|
+s/n|escena|Drama sacro y oratorio|Li prodigi della divina grazia nella conversione e morte di san Guglielmo duca d'Aquitania||1731|dramma sacro en 3 actos; libreto de I. Mancini; Nápoles, verano de 1731|
+s/n|escena|Drama sacro y oratorio|La fenice sul rogo, o vero La morte di San Giuseppe||1731|oratorio en 2 partes; ¿Nápoles?, 1731|
+46|sacra|Misas|Misa en re mayor|re mayor|1732|soprano, contralto, coro a 5 y orquesta; ¿Nápoles, 31 de diciembre de 1732?; versiones posteriores, una para 2 coros y 2 orquestas|
+s/n|sacra|Misas|Misa en fa mayor «San Emidio» (Missa romana)|fa mayor|1732|soprano, contralto, coro a 5; versiones posteriores para 2 y 4 coros con 2 orquestas; Wikipedia la fecha en 1732 y la otra fuente en ¿1734?|
+66|sacra|Salmos|Confitebor tibi Domine|do mayor|1732|salmo 111; soprano, contralto, coro a 5 y orquesta|
+67|sacra|Salmos|Dixit Dominus|re mayor|1732|salmo 110; soprano, contralto, dos coros a 5 y orquesta|
+65|sacra|Salmos|Laudate pueri Dominum|re mayor|1734|salmo 113; soprano, coro a 5 y orquesta|
+s/n|sacra|Antífonas, motetes y secuencia|In coelestibus regnis||1731|antífona; contralto, cuerdas y órgano|
+s/n|sacra|Antífonas, motetes y secuencia|Domine ad adjuvandum||1732|introito; soprano, coro a 5 y orquesta; ¿Nápoles, 1732?|
+75|sacra|Antífonas, motetes y secuencia|Salve Regina|la menor|1731|soprano, cuerdas y órgano|
+79|sacra|Antífonas, motetes y secuencia|Salve Regina|do menor|1736|soprano, cuerdas y órgano|
+78|sacra|Antífonas, motetes y secuencia|Salve Regina|fa menor|1736|contralto, cuerdas y continuo; adaptación de la Salve Regina en do menor (según Wikipedia)|
+s/n|sacra|Antífonas, motetes y secuencia|In hac die quam decora|||motete; soprano, contralto, tenor, bajo, dos coros y dos orquestas|
+77|sacra|Antífonas, motetes y secuencia|Stabat Mater|fa menor|1736|secuencia; soprano, contralto, cuerdas y órgano; compuesto en 1735-36, publicado en Londres en 1748|
+s/n|cantatas|Cantatas de cámara|Ritorno («Questo è il piano, questo è il rio»)||1731|contralto, cuerdas y continuo|
+s/n|cantatas|Cantatas de cámara|Della città vicino|||soprano, cuerdas y continuo|
+114|cantatas|Cantatas de cámara|Lontananza («Dalsigre, ahi mia Dalsigre»)|||soprano y continuo|
+110|cantatas|Cantatas de cámara|L'addio («Luce degli occhi miei»)|||soprano, cuerdas y continuo|
+117|cantatas|Cantatas de cámara|Segreto tormento («Chi non ode e chi non vede»)|||soprano, cuerdas y continuo|
+115|cantatas|Cantatas de cámara|Orfeo («Nel chiuso centro»)|||soprano, cuerdas y continuo|
+s/n|varios|Solfeos y piezas vocales|42 solfeos a dos voces||||
+s/n|varios|Solfeos y piezas vocales|64 solfeos a tres voces||||
+s/n|varios|Solfeos y piezas vocales|Solfeo con acompañamiento de clave||||
+s/n|varios|Solfeos y piezas vocales|Venerabilis barba capucinorum||1735|scherzo para los capuchinos de Pozzuoli; tenor y bajo|
+s/n|instrumental|Obras de la lista principal|Concierto para violín en si bemol mayor|si bemol mayor||violín solista, 2 violines, viola y continuo|
+s/n|instrumental|Obras de la lista principal|Sonata para órgano en fa mayor|fa mayor|||
+s/n|instrumental|Obras de la lista principal|Sinfonia en fa mayor para violonchelo y continuo|fa mayor|||
+s/n|instrumental|Obras de la lista principal|Sonata para violín en sol mayor|sol mayor||violín y continuo; su segunda parte circula también como sonata para clave en la mayor|
+s/n|instrumental|Otras obras instrumentales|Sinfonia en si bemol mayor|si bemol mayor||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+s/n|instrumental|Otras obras instrumentales|Sinfonia en re mayor|re mayor||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+s/n|instrumental|Otras obras instrumentales|Sinfonia en fa mayor|fa mayor||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+35|instrumental|Otras obras instrumentales|Sinfonia en sol mayor|sol mayor||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+24c|instrumental|Otras obras instrumentales|Sinfonia en sol menor|sol menor||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+s/n|instrumental|Otras obras instrumentales|Concierto para flauta y dos violines en re mayor|re mayor||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+s/n|instrumental|Otras obras instrumentales|Concierto para flauta y dos violines en sol mayor|sol mayor||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+s/n|instrumental|Otras obras instrumentales|Concierto para dos claves y orquesta|||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+s/n|instrumental|Otras obras instrumentales|Sonata para clave en re mayor|re mayor||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+s/n|instrumental|Otras obras instrumentales|Sonata para órgano en sol mayor|sol mayor||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+s/n|instrumental|Otras obras instrumentales|Sonata n.º 1 para dos violines en sol mayor|sol mayor||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+s/n|instrumental|Otras obras instrumentales|Andantino para violín y piano|||figura en Wikipedia; no aparece en la lista de obras de la Polska Biblioteka Muzyczna|
+s/n|atribuidas|Obras escénicas|Il maestro di musica|||intermezzo; mal atribuido a Pergolesi (IMSLP lo trata como colaboración con Pietro Auletta)|D
+s/n|atribuidas|Obras escénicas|Il Temistocle|||ópera; mal atribuida|D
+s/n|atribuidas|Obras escénicas|Il geloso schernito|||atribución (Classic Cat); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Obras escénicas|Catone in Utica|||atribución (Classic Cat); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Obras escénicas|Artaserse|||atribución (IMSLP); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|Missa Pergolesiana|||mal atribuida|D
+s/n|atribuidas|Música sacra|Missa solemnis|||mal atribuida|D
+s/n|atribuidas|Música sacra|Requiem|||mal atribuido|D
+s/n|atribuidas|Música sacra|Misa en sol mayor|sol mayor||atribución (Classic Cat); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|Magnificat en si bemol mayor|si bemol mayor||atribución (Classic Cat); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|Magnificat en do mayor|do mayor||atribución (Classic Cat); no figura en la lista de obras auténticas|D
+71|atribuidas|Música sacra|Miserere|do menor||atribución (IMSLP); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|Miserere mei|si bemol mayor||atribución (IMSLP); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|Miserere mei|do mayor||atribución (IMSLP); no figura en la lista de obras auténticas|D
+344|atribuidas|Música sacra|Miserere|||atribución (IMSLP); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|Laetatus sum|||atribución (IMSLP); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|Ave verum|||atribución (IMSLP); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|O sacrum convivium|||atribución (IMSLP y Classic Cat); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|Salve Regina|mi menor||atribución (IMSLP); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|Verbum Christi di croce|||atribución (IMSLP); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música sacra|Vexilla Regis prodeunt|||atribución (IMSLP); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Canciones y arias|Tre giorni son che Nina|||canción; mal atribuida|D
+s/n|atribuidas|Canciones y arias|Se tu m'ami, se sospiri|||canción; atribución (Classic Cat); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Canciones y arias|Ogni pena più spietata|||aria; atribución (Classic Cat); no figura en la lista de obras auténticas|D
+s/n|atribuidas|Música instrumental|Concerto armonico n.º 1|sol mayor||de los seis Concerti armonici para 4 violines, viola y continuo; según Wikipedia son de Unico Wilhelm van Wassenaer|D
+s/n|atribuidas|Música instrumental|Concerto armonico n.º 2|sol mayor||de los seis Concerti armonici para 4 violines, viola y continuo; según Wikipedia son de Unico Wilhelm van Wassenaer|D
+s/n|atribuidas|Música instrumental|Concerto armonico n.º 3|la mayor||de los seis Concerti armonici para 4 violines, viola y continuo; según Wikipedia son de Unico Wilhelm van Wassenaer|D
+s/n|atribuidas|Música instrumental|Concerto armonico n.º 4|fa menor||de los seis Concerti armonici para 4 violines, viola y continuo; según Wikipedia son de Unico Wilhelm van Wassenaer|D
+s/n|atribuidas|Música instrumental|Concerto armonico n.º 5|si bemol mayor||de los seis Concerti armonici para 4 violines, viola y continuo; según Wikipedia son de Unico Wilhelm van Wassenaer|D
+s/n|atribuidas|Música instrumental|Concerto armonico n.º 6|mi bemol mayor||de los seis Concerti armonici para 4 violines, viola y continuo; según Wikipedia son de Unico Wilhelm van Wassenaer|D
+33|atribuidas|Música instrumental|Concierto para flauta en sol mayor|sol mayor||muy dudoso según Wikipedia|D
+34|atribuidas|Música instrumental|Concierto para flauta en re mayor|re mayor||la fuente considera mal atribuidos dos conciertos para flauta|D
+12|atribuidas|Música instrumental|Sonata a trío en sol mayor|sol mayor||la fuente considera mal atribuidas las colecciones de sonatas a trío|D
+s/n|atribuidas|Música instrumental|Sonata a trío en sol menor|sol menor||la fuente considera mal atribuidas las colecciones de sonatas a trío|D

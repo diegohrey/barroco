@@ -1,0 +1,24 @@
+{
+ "slug": "heinrich-ignaz-franz-biber",
+ "carpeta": "biber-obra-completa",
+ "nombre": "Biber",
+ "nombre_completo": "Heinrich Ignaz Franz Biber",
+ "busqueda": "Biber",
+ "prefijo": "C.",
+ "sin_numero": "sin número C.",
+ "catalogo": "Catálogo de Eric Thomas Chafe (C.)",
+ "fuente": "Lista de obras del artículo «Heinrich Ignaz Franz Biber» de la Wikipedia en inglés (números C. y títulos) completada con la lista de obras de Biber en IMSLP (fechas, plantillas y estado); ambas consultadas en diciembre de 2026.",
+ "fuente_url": "https://en.wikipedia.org/wiki/Heinrich_Biber",
+ "incompleto": "La lista recoge los números C. 1–147 y diez números del apéndice (C App.); la fuente indica que se conocen unas cien obras perdidas que no se detallan una por una, y del apéndice solo aparecen las entradas que la fuente nombra.",
+ "intro": "Catálogo de Biber según la numeración de Chafe (C.). Empieza por la música sacra (misas, réquiems, vísperas y motetes) y la escénica, y sigue con la música instrumental: danzas, las grandes colecciones impresas, sonatas sueltas y fanfarrias, y la obra para violín, con las Sonatas del Rosario. Al final, las obras del apéndice de atribución dudosa.",
+ "categorias": [
+  {"id": "misas", "titulo": "Misas y réquiems", "corto": "Misas", "desc": "C. 1–8: misas policorales y a capella y los dos réquiems."},
+  {"id": "sacra", "titulo": "Salmos, vísperas, letanías y motetes", "corto": "Música sacra", "desc": "C. 9–50: salmos sueltos, las dos colecciones de vísperas, letanías, ofertorios, el Salve regina y el Stabat mater."},
+  {"id": "escena", "titulo": "Óperas, cantatas y dramas escolares", "corto": "Escena", "desc": "La ópera Arminio (C. 51) y las obras escénicas y cantatas de las que solo queda el libreto o nada."},
+  {"id": "danzas", "titulo": "Arias, balletti y la Battalia", "corto": "Danzas", "desc": "C. 52–61: arias y balletti para conjunto de cuerda y la Battalia de 1673."},
+  {"id": "colecciones", "titulo": "Colecciones instrumentales impresas", "corto": "Colecciones", "desc": "Harmonia artificioso-ariosa, Mensa sonora, Fidicinium sacro-profanum y Sonatae tam aris quam aulis servientes."},
+  {"id": "conjunto", "titulo": "Serenata, sonatas sueltas y fanfarrias", "corto": "Conjunto", "desc": "C. 75–76 y 109–113: serenata, música de mesa y sonatas para conjunto; C. 126–137: fanfarrias para dos trompetas."},
+  {"id": "violin", "titulo": "Obras para violín", "corto": "Violín", "desc": "C. 77, 90–108 y 138–147: las Sonatas del Rosario con la Passacaglia, las Sonatae violino solo de 1681 y otras sonatas."},
+  {"id": "apendice", "titulo": "Apéndice: obras dudosas", "corto": "Dudosas", "desc": "Obras del apéndice del catálogo (C App.) y otras de atribución dudosa, entre ellas la Missa Salisburgensis."}
+ ]
+}

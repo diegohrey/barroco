@@ -1,0 +1,1841 @@
+{
+ "group": "A",
+ "composers": [
+  {
+   "name": "Emilio de’ Cavalieri",
+   "dates": "c. 1550–1602",
+   "where": "Roma, Florencia",
+   "school": "Escuela italiana",
+   "sub": "Florencia y Mantua (temprano, 1590–1640)",
+   "intro": "Noble romano al servicio de los Medici en Florencia. Su Rappresentatione, estrenada en Roma en 1600, es la primera obra escénica sacra cantada de principio a fin y una de las cunas de la ópera y el oratorio.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "O che nuovo miracolo",
+       "cat": "",
+       "y": "1589",
+       "why": "Ballo final de los intermedios de La Pellegrina para una boda Medici: un baile alegre y luminoso que se volvió una de las melodías más difundidas de su tiempo.",
+       "q": "Cavalieri O che nuovo miracolo"
+      },
+      {
+       "t": "Rappresentatione di Anima et di Corpo (Representación del Alma y del Cuerpo)",
+       "cat": "",
+       "y": "1600",
+       "why": "El Alma y el Cuerpo discuten en escena sobre placeres y eternidad: canto solista sobre bajo continuo (un acompañamiento de clave, laúd o órgano), coros y danzas.",
+       "q": ""
+      },
+      {
+       "t": "Lamentationes Hieremiae Prophetae",
+       "cat": "",
+       "y": "c. 1599",
+       "why": "Música para la Semana Santa en el nuevo estilo de voz sola y continuo: recitación dolida, íntima, pensada para conmover más que para impresionar.",
+       "q": "Cavalieri Lamentationes Hieremiae"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giulio Caccini",
+   "dates": "1551–1618",
+   "where": "Florencia",
+   "school": "Escuela italiana",
+   "sub": "Florencia y Mantua (temprano, 1590–1640)",
+   "intro": "Cantante y compositor de la corte Medici. Con Le nuove musiche (1602) impuso la monodia: una sola voz que dice el texto con expresión sobre un acompañamiento sencillo, la base del canto barroco.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Amarilli, mia bella",
+       "cat": "",
+       "y": "1602",
+       "why": "La canción más famosa del primer barroco: una melodía tierna y flexible que imita el habla enamorada. Perfecta para empezar.",
+       "q": "Caccini Amarilli mia bella"
+      },
+      {
+       "t": "Dovrò dunque morire",
+       "cat": "",
+       "y": "1602",
+       "why": "Lamento breve de Le nuove musiche: oye cómo la voz se detiene, suspira y adorna las palabras clave para hacerlas doler.",
+       "q": "Caccini Dovrò dunque morire"
+      },
+      {
+       "t": "Belle rose porporine",
+       "cat": "",
+       "y": "1602",
+       "why": "Aria estrófica ligera y danzante, el lado amable de Le nuove musiche frente a los madrigales más dramáticos.",
+       "q": "Caccini Belle rose porporine"
+      },
+      {
+       "t": "Le nuove musiche (selección)",
+       "cat": "",
+       "y": "1602",
+       "why": "La colección completa: madrigales y arias que fueron el manifiesto del nuevo canto, con un prólogo célebre sobre cómo adornar la voz.",
+       "q": "Caccini Le nuove musiche"
+      },
+      {
+       "t": "L’Euridice",
+       "cat": "",
+       "y": "1600",
+       "why": "Su propia versión del mito de Orfeo, publicada el mismo año que la de Peri: una rivalidad que nos dejó dos de las primeras óperas.",
+       "q": "Caccini L'Euridice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jacopo Peri",
+   "dates": "1561–1633",
+   "where": "Florencia",
+   "school": "Escuela italiana",
+   "sub": "Florencia y Mantua (temprano, 1590–1640)",
+   "intro": "Cantante y compositor florentino, miembro del círculo que buscaba revivir el teatro griego cantado. Su Euridice (1600) es la ópera completa más antigua que se conserva.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Euridice",
+       "cat": "",
+       "y": "1600",
+       "why": "La ópera completa más antigua conservada: el mito de Orfeo contado en recitar cantando, un canto a medio camino entre hablar y cantar.",
+       "q": "Peri Euridice opera"
+      },
+      {
+       "t": "Funeste piante ombrose (de Euridice)",
+       "cat": "",
+       "y": "1600",
+       "why": "El lamento de Orfeo al saber que Euridice ha muerto: el nuevo estilo llevado al máximo de expresión con muy pocos medios.",
+       "q": "Peri Funeste piante ombrose"
+      },
+      {
+       "t": "Le varie musiche",
+       "cat": "",
+       "y": "1609",
+       "why": "Colección de canciones a una, dos y tres voces: un Peri más íntimo, de salón, junto a sus experimentos teatrales.",
+       "q": "Peri Le varie musiche"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Salamone Rossi",
+   "dates": "c. 1570–c. 1630",
+   "where": "Mantua",
+   "school": "Escuela italiana",
+   "sub": "Florencia y Mantua (temprano, 1590–1640)",
+   "intro": "Violinista judío de la corte Gonzaga en Mantua. Fue pionero de la sonata en trío para violines y escribió la primera gran colección polifónica en hebreo para la sinagoga.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Hashirim asher liShlomo (Los cantos de Salomón)",
+       "cat": "",
+       "y": "1623",
+       "why": "Salmos e himnos en hebreo a varias voces, en el estilo de los madrigales italianos: música sinagogal única en su época, serena y radiante.",
+       "q": "Salamone Rossi Hashirim asher liShlomo"
+      },
+      {
+       "t": "Elohim hashivenu (de Hashirim asher liShlomo)",
+       "cat": "",
+       "y": "1623",
+       "why": "Uno de los salmos más grabados de la colección: un coro sereno que muestra la fusión de liturgia hebrea y polifonía italiana.",
+       "q": "Salamone Rossi Elohim hashivenu"
+      },
+      {
+       "t": "Il primo libro delle sinfonie et gagliarde",
+       "cat": "",
+       "y": "1607",
+       "why": "Piezas instrumentales breves y bailables (gallardas) para violines y continuo: frescura y ritmo de corte renacentista que mira al barroco.",
+       "q": "Salamone Rossi sinfonie e gagliarde"
+      },
+      {
+       "t": "Sonata sopra l’aria di Ruggiero (Il terzo libro de varie sonate)",
+       "cat": "",
+       "y": "1613",
+       "why": "Variaciones para violines sobre un bajo famoso de la época: aquí nace la sonata en trío, con dos violines que dialogan sobre el continuo.",
+       "q": "Salamone Rossi sonata Ruggiero"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Marco da Gagliano",
+   "dates": "1582–1643",
+   "where": "Florencia, Mantua",
+   "school": "Escuela italiana",
+   "sub": "Florencia y Mantua (temprano, 1590–1640)",
+   "intro": "Maestro de capilla de la catedral de Florencia y de los Medici. Su Dafne, estrenada en Mantua en 1608, es una de las primeras óperas, con un prólogo que explica cómo debía cantarse.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "La Dafne",
+       "cat": "",
+       "y": "1608",
+       "why": "Apolo persigue a Dafne, que se convierte en laurel: una ópera temprana breve, clara y lírica, con coros que comentan la acción.",
+       "q": "Gagliano La Dafne"
+      },
+      {
+       "t": "La Flora",
+       "cat": "",
+       "y": "1628",
+       "why": "Ópera para una boda Medici, escrita con Peri: más variada y festiva que Dafne, muestra cómo creció el género en veinte años.",
+       "q": "Gagliano La Flora 1628"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sigismondo d’India",
+   "dates": "c. 1582–1629",
+   "where": "Turín, Módena, Roma",
+   "school": "Escuela italiana",
+   "sub": "Florencia y Mantua (temprano, 1590–1640)",
+   "intro": "Noble siciliano que trabajó en la corte de Saboya en Turín. Llevó la monodia a su punto más audaz, con armonías atrevidas y lamentos de gran dramatismo.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Le musiche a una e due voci",
+       "cat": "",
+       "y": "1609",
+       "why": "Su primer libro de canto solista: melodías apasionadas y disonancias atrevidas que superan en expresión a Caccini.",
+       "q": "Sigismondo d'India Le musiche 1609"
+      },
+      {
+       "t": "Infelice Didone (Lamento di Didone)",
+       "cat": "",
+       "y": "",
+       "why": "Gran lamento de la reina abandonada por Eneas: una escena dramática para voz sola, de las cimas del primer barroco.",
+       "q": "Sigismondo d'India Infelice Didone"
+      },
+      {
+       "t": "Madrigali e canzonette (selección)",
+       "cat": "",
+       "y": "",
+       "why": "Madrigales y canciones para voz y continuo que alternan la tragedia con la ligereza; hay buenas antologías grabadas.",
+       "q": "Sigismondo d'India madrigali e canzonette"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giovanni Gabrieli",
+   "dates": "c. 1554/57–1612",
+   "where": "Venecia",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Organista de San Marcos de Venecia. Aprovechó la arquitectura de la basílica para escribir música a varios coros e instrumentos repartidos por el espacio, un sonido grandioso que asombró a Europa.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Sonata pian’ e forte (Sacrae symphoniae)",
+       "cat": "",
+       "y": "1597",
+       "why": "Dos grupos de metales y cuerdas que se responden: es de las primeras piezas en indicar por escrito fuerte y piano. Brillo puro.",
+       "q": "Gabrieli Sonata pian e forte"
+      },
+      {
+       "t": "Canzon septimi toni a 8 (Sacrae symphoniae)",
+       "cat": "",
+       "y": "1597",
+       "why": "Dos coros de instrumentos que se lanzan frases de un lado a otro: el famoso efecto estéreo de San Marcos.",
+       "q": "Gabrieli Canzon septimi toni a 8"
+      },
+      {
+       "t": "In ecclesiis (Symphoniae sacrae II)",
+       "cat": "",
+       "y": "1615",
+       "why": "Motete monumental para coros, solistas, metales y órgano: el aleluya que vuelve una y otra vez es inolvidable.",
+       "q": "Gabrieli In ecclesiis"
+      },
+      {
+       "t": "Jubilate Deo",
+       "cat": "",
+       "y": "",
+       "why": "Motete jubiloso a varios coros, uno de los más cantados del repertorio veneciano.",
+       "q": "Giovanni Gabrieli Jubilate Deo"
+      },
+      {
+       "t": "Canzoni e sonate",
+       "cat": "",
+       "y": "1615",
+       "why": "Colección póstuma para conjuntos de metales y cuerdas de distintos tamaños, con piezas hasta para 22 instrumentos.",
+       "q": "Gabrieli Canzoni e sonate 1615"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Biagio Marini",
+   "dates": "1594–1663",
+   "where": "Venecia, Brescia, Neuburg",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Violinista de San Marcos bajo Monteverdi y viajero incansable. Fue de los primeros en escribir para el violín como solista, con efectos nuevos como las dobles cuerdas.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "La Foscarina (Affetti musicali)",
+       "cat": "Op. 1",
+       "y": "1617",
+       "why": "Sonata breve y vivaz para dos violines o cornetas y continuo: el violín empieza a hablar con voz propia.",
+       "q": "Marini La Foscarina"
+      },
+      {
+       "t": "Romanesca per violino solo e basso se piace",
+       "cat": "Op. 8",
+       "y": "1629",
+       "why": "Variaciones sobre un bajo popular de la época: el violín canta, adorna y juega con libertad.",
+       "q": "Marini Romanesca violino"
+      },
+      {
+       "t": "Sonata quarta per sonar con due corde",
+       "cat": "Op. 8",
+       "y": "1629",
+       "why": "Una de las primeras piezas que pide tocar dos cuerdas a la vez: escucha cómo un solo violín suena como dos.",
+       "q": "Marini sonata per sonar con due corde"
+      },
+      {
+       "t": "Passacaglio a 4",
+       "cat": "Op. 22",
+       "y": "1655",
+       "why": "Pasacalle (variaciones sobre un bajo que se repite) melancólico y hipnótico, de sus últimas obras.",
+       "q": "Marini Passacaglio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dario Castello",
+   "dates": "fl. 1620–1630",
+   "where": "Venecia",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Músico de San Marcos de quien casi no se sabe nada fuera de sus dos libros de sonatas. Su “estilo moderno” es teatral: cambios bruscos de tempo y carácter, virtuosismo y diálogo entre instrumentos.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Sonata seconda a sopran solo (Sonate concertate, libro II)",
+       "cat": "",
+       "y": "1629",
+       "why": "Para violín o corneta solo y continuo: una pieza llena de contrastes, muy grabada, la mejor puerta a su mundo.",
+       "q": "Castello Sonata seconda sopran solo"
+      },
+      {
+       "t": "Sonate concertate in stil moderno, libro primo",
+       "cat": "",
+       "y": "1621",
+       "why": "Sonatas para dos y tres instrumentos que cambian de humor cada pocos compases, como una escena de ópera sin palabras.",
+       "q": "Castello Sonate concertate in stil moderno libro primo"
+      },
+      {
+       "t": "Sonate concertate in stil moderno, libro secondo",
+       "cat": "",
+       "y": "1629",
+       "why": "El segundo libro, aún más virtuoso, con partes para violín, corneta, fagot y trombón.",
+       "q": "Castello Sonate concertate libro secondo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Francesco Cavalli",
+   "dates": "1602–1676",
+   "where": "Venecia",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Discípulo de Monteverdi y el gran operista de la Venecia de los primeros teatros públicos. Sus óperas mezclan amor, comedia y lamento con una vitalidad irresistible.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "La Calisto",
+       "cat": "",
+       "y": "1651",
+       "why": "Júpiter se disfraza de Diana para seducir a una ninfa: comedia mitológica, sensual y divertida, hoy la más representada de Cavalli.",
+       "q": "Cavalli La Calisto"
+      },
+      {
+       "t": "Il Giasone",
+       "cat": "",
+       "y": "1649",
+       "why": "La ópera más exitosa del siglo XVII en Italia: Jasón, Medea y muchos enredos, con arias pegadizas y momentos cómicos.",
+       "q": "Cavalli Giasone"
+      },
+      {
+       "t": "L’Ormindo",
+       "cat": "",
+       "y": "1644",
+       "why": "Comedia de amores cruzados en un reino africano imaginario: fresca, ágil y llena de lamentos hermosos.",
+       "q": "Cavalli L'Ormindo"
+      },
+      {
+       "t": "Ercole amante",
+       "cat": "",
+       "y": "1662",
+       "why": "Ópera escrita para París y la boda de Luis XIV: gran espectáculo con coros y ballet entre los actos.",
+       "q": "Cavalli Ercole amante"
+      },
+      {
+       "t": "Messa concertata (Musiche sacre)",
+       "cat": "",
+       "y": "1656",
+       "why": "Misa con voces e instrumentos en el estilo brillante de San Marcos: el lado sacro de un compositor de teatro.",
+       "q": "Cavalli Messa concertata"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Antonio Cesti",
+   "dates": "1623–1669",
+   "where": "Venecia, Innsbruck, Viena",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Fraile franciscano y cantante que triunfó en la ópera de Venecia, Innsbruck y Viena. Sus melodías son más líricas y redondeadas que las de Cavalli.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Intorno all’idol mio (de Orontea)",
+       "cat": "",
+       "y": "1656",
+       "why": "Una de las arias más bellas del siglo: la reina Orontea canta a su amado dormido, con una línea suave y envolvente.",
+       "q": "Cesti Intorno all'idol mio"
+      },
+      {
+       "t": "Orontea",
+       "cat": "",
+       "y": "1656",
+       "why": "Una reina enamorada de un pintor de origen humilde: ópera ligera y elegante, de las más repuestas del siglo XVII.",
+       "q": "Cesti Orontea"
+      },
+      {
+       "t": "Il pomo d’oro",
+       "cat": "",
+       "y": "1668",
+       "why": "Gigantesca fiesta teatral para la boda del emperador Leopoldo I en Viena; parte de la música se perdió y hay pocas grabaciones.",
+       "q": "Cesti Il pomo d'oro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giovanni Legrenzi",
+   "dates": "1626–1690",
+   "where": "Bérgamo, Ferrara, Venecia",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Maestro de capilla de San Marcos y maestro de una generación de venecianos. Sus sonatas para cuerda influyeron en Corelli y Vivaldi, y Bach usó temas suyos.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "La cetra",
+       "cat": "Op. 10",
+       "y": "1673",
+       "why": "Sonatas para dos, tres y cuatro instrumentos de cuerda: elegantes, contrapuntísticas y llenas de energía.",
+       "q": "Legrenzi La cetra op. 10"
+      },
+      {
+       "t": "Sonate a due e tre",
+       "cat": "Op. 2",
+       "y": "1655",
+       "why": "Su primer libro de sonatas en trío, cada una con nombre de un mecenas: ágiles, con ecos del estilo de iglesia.",
+       "q": "Legrenzi sonate a due e tre op. 2"
+      },
+      {
+       "t": "Harmonia d’affetti devoti",
+       "cat": "Op. 3",
+       "y": "1655",
+       "why": "Motetes para pocas voces y continuo: devoción íntima y expresiva, con melodías de gran encanto.",
+       "q": "Legrenzi Harmonia d'affetti devoti"
+      },
+      {
+       "t": "Il Giustino",
+       "cat": "",
+       "y": "1683",
+       "why": "Ópera de aventuras de un campesino que llega a emperador; hay pocas grabaciones, más fácil de oír en arias sueltas.",
+       "q": "Legrenzi Il Giustino"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Antonio Lotti",
+   "dates": "1667–1740",
+   "where": "Venecia, Dresde",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Organista y maestro de capilla de San Marcos. Su música sacra une la polifonía antigua con armonías barrocas muy expresivas; Bach y Zelenka copiaron obras suyas.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Crucifixus a 8",
+       "cat": "",
+       "y": "",
+       "why": "Ocho voces que entran una tras otra y se aprietan en disonancias dolorosas que se resuelven despacio. Breve y sobrecogedor.",
+       "q": "Lotti Crucifixus a 8"
+      },
+      {
+       "t": "Crucifixus a 10",
+       "cat": "",
+       "y": "",
+       "why": "Versión aún más rica, a diez voces: el mismo texto convertido en una gran nube de armonías.",
+       "q": "Lotti Crucifixus a 10"
+      },
+      {
+       "t": "Missa Sapientiae",
+       "cat": "",
+       "y": "",
+       "why": "Misa sobria y luminosa que Bach copió para Leipzig; mezcla el estilo antiguo con toques modernos.",
+       "q": "Lotti Missa Sapientiae"
+      },
+      {
+       "t": "Requiem en fa mayor",
+       "cat": "",
+       "y": "",
+       "why": "Misa de difuntos de gran serenidad, con momentos de intensidad coral.",
+       "q": "Lotti Requiem F major"
+      },
+      {
+       "t": "Miserere en re menor",
+       "cat": "",
+       "y": "",
+       "why": "Salmo penitencial de recogimiento, escrito para la Semana Santa en San Marcos.",
+       "q": "Lotti Miserere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tomaso Albinoni",
+   "dates": "1671–1751",
+   "where": "Venecia",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Veneciano rico que componía por gusto. Fue de los primeros en escribir conciertos para oboe solista. El famoso “Adagio en sol menor” no es suyo: lo compuso Remo Giazotto en 1958.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Concerto a cinque para oboe en re menor",
+       "cat": "Op. 9 n.º 2",
+       "y": "1722",
+       "why": "Su obra más bella: el oboe canta un adagio lento y emotivo sobre las cuerdas, entre dos movimientos rápidos y elegantes.",
+       "q": "Albinoni oboe concerto op. 9 no. 2"
+      },
+      {
+       "t": "Concerti a cinque",
+       "cat": "Op. 9",
+       "y": "1722",
+       "why": "La colección completa: conciertos para uno y dos oboes, y para violín, de melodía fluida y equilibrio perfecto.",
+       "q": "Albinoni Concerti a cinque op. 9"
+      },
+      {
+       "t": "Concerti a cinque",
+       "cat": "Op. 7",
+       "y": "1715",
+       "why": "Primera colección suya con conciertos para oboe solista, alternados con conciertos para cuerdas.",
+       "q": "Albinoni Concerti a cinque op. 7"
+      },
+      {
+       "t": "Sinfonie e concerti a cinque",
+       "cat": "Op. 2",
+       "y": "1700",
+       "why": "Obras de juventud para cuerdas: sinfonías y conciertos de estilo corelliano, frescos y bien construidos.",
+       "q": "Albinoni Sinfonie e concerti op. 2"
+      },
+      {
+       "t": "Il nascimento dell’Aurora",
+       "cat": "",
+       "y": "c. 1710",
+       "why": "Serenata (obra cantada de celebración) para voces y orquesta, de las pocas obras vocales suyas que se conservan y graban.",
+       "q": "Albinoni Il nascimento dell'Aurora"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Marcello",
+   "dates": "1673–1747",
+   "where": "Venecia",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Noble veneciano, filósofo y músico aficionado, hermano mayor de Benedetto. Es famoso por un solo concierto para oboe que Bach transcribió para teclado.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Concerto para oboe en re menor",
+       "cat": "",
+       "y": "c. 1717",
+       "why": "Su obra maestra: un adagio central de los más bellos del barroco, una melodía larga y doliente del oboe sobre cuerdas en pizzicato.",
+       "q": "Alessandro Marcello oboe concerto D minor"
+      },
+      {
+       "t": "Concerto en re menor (arreglo para clave de J. S. Bach)",
+       "cat": "BWV 974",
+       "y": "",
+       "why": "El mismo concierto convertido por Bach en pieza para teclado solo: compara cómo traduce la orquesta al clave.",
+       "q": "Bach BWV 974 Marcello"
+      },
+      {
+       "t": "La cetra (6 concerti)",
+       "cat": "",
+       "y": "c. 1738",
+       "why": "Seis conciertos con flautas y oboes, de color instrumental variado y elegante.",
+       "q": "Alessandro Marcello La cetra concerti"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Benedetto Marcello",
+   "dates": "1686–1739",
+   "where": "Venecia",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Noble veneciano, abogado y compositor, hermano menor de Alessandro. Musicó los salmos en italiano y escribió Il teatro alla moda (1720), una sátira en libro, no música, contra la ópera de su tiempo.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "I cieli immensi narrano (Salmo 18, Estro poetico-armonico)",
+       "cat": "",
+       "y": "1724",
+       "why": "El salmo más famoso de su colección: un canto solemne y majestuoso sobre la gloria del cielo.",
+       "q": "Benedetto Marcello I cieli immensi narrano"
+      },
+      {
+       "t": "Estro poetico-armonico (salmos)",
+       "cat": "",
+       "y": "1724–1726",
+       "why": "Cincuenta salmos en italiano para una a cuatro voces; algunos citan melodías judías que oyó en las sinagogas de Venecia.",
+       "q": "Benedetto Marcello Estro poetico-armonico"
+      },
+      {
+       "t": "Sonate a flauto solo",
+       "cat": "Op. 2",
+       "y": "1712",
+       "why": "Sonatas para flauta de pico y continuo, muy queridas por los flautistas: melodiosas y nada pretenciosas.",
+       "q": "Benedetto Marcello sonate flauto op. 2"
+      },
+      {
+       "t": "Sonatas para violonchelo y continuo",
+       "cat": "",
+       "y": "",
+       "why": "Seis sonatas breves y cantabile, básicas en el repertorio de estudiantes de violonchelo y muy agradables de oír.",
+       "q": "Benedetto Marcello cello sonatas"
+      },
+      {
+       "t": "Concerti a cinque",
+       "cat": "Op. 1",
+       "y": "1708",
+       "why": "Conciertos para cuerdas de juventud, con violín solista, en la línea de Albinoni y Vivaldi.",
+       "q": "Benedetto Marcello Concerti a cinque op. 1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Baldassare Galuppi",
+   "dates": "1706–1785",
+   "where": "Venecia, Londres, San Petersburgo",
+   "school": "Escuela italiana",
+   "sub": "Venecia (temprano a tardío, 1590–1750)",
+   "intro": "Apodado “il Buranello” por su isla natal, Burano. Con el libretista Goldoni creó la ópera cómica veneciana y sus sonatas de teclado anuncian ya el estilo clásico.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Il filosofo di campagna",
+       "cat": "",
+       "y": "1754",
+       "why": "Ópera cómica con libreto de Goldoni, un éxito en toda Europa: enredos de campo, música chispeante y personajes vivos.",
+       "q": "Galuppi Il filosofo di campagna"
+      },
+      {
+       "t": "Sonata para teclado n.º 5 en do mayor",
+       "cat": "",
+       "y": "",
+       "why": "Su sonata más grabada: un andante delicado y melancólico que ya suena a primer clasicismo.",
+       "q": "Galuppi Sonata No. 5 C major"
+      },
+      {
+       "t": "Concerti a quattro",
+       "cat": "",
+       "y": "",
+       "why": "Conciertos para cuarteto de cuerdas, a medio camino entre el concierto barroco y el cuarteto clásico.",
+       "q": "Galuppi concerti a quattro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gregorio Allegri",
+   "dates": "1582–1652",
+   "where": "Roma",
+   "school": "Escuela italiana",
+   "sub": "Roma (temprano a tardío, 1600–1720)",
+   "intro": "Cantante de la Capilla Sixtina y compositor en el estilo de Palestrina. Su Miserere, cantado cada Semana Santa en el Vaticano, es una de las obras corales más famosas de la historia.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Miserere mei, Deus",
+       "cat": "",
+       "y": "c. 1638",
+       "why": "Dos coros alternan con el canto llano y un soprano sube hasta un do agudo luminoso. Ese adorno se añadió después, pero hoy es parte de su magia.",
+       "q": "Allegri Miserere"
+      },
+      {
+       "t": "Missa Vidi turbam magnam",
+       "cat": "",
+       "y": "",
+       "why": "Misa a seis voces en el estilo antiguo de la Sixtina: polifonía serena y continua.",
+       "q": "Allegri Missa Vidi turbam magnam"
+      },
+      {
+       "t": "Missa Christus resurgens",
+       "cat": "",
+       "y": "",
+       "why": "Otra de sus misas en estilo palestriniano, grabada junto al Miserere; luminosa y bien equilibrada.",
+       "q": "Allegri Missa Christus resurgens"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Girolamo Frescobaldi",
+   "dates": "1583–1643",
+   "where": "Roma, Florencia",
+   "school": "Escuela italiana",
+   "sub": "Roma (temprano a tardío, 1600–1720)",
+   "intro": "Organista de San Pedro en Roma y el gran maestro del teclado del primer barroco. Sus tocatas, libres y cambiantes, fueron estudiadas por Froberger y por Bach.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Aria detta la Frescobalda (Il secondo libro di toccate)",
+       "cat": "",
+       "y": "1627",
+       "why": "Variaciones sobre una melodía propia, sencilla y encantadora: la puerta más amable a su teclado.",
+       "q": "Frescobaldi Aria detta la Frescobalda"
+      },
+      {
+       "t": "Cento partite sopra passacagli",
+       "cat": "",
+       "y": "1637",
+       "why": "Cien variaciones encadenadas sobre bajos de pasacalle y chacona que pasan de un modo a otro: hipnótica y sorprendente.",
+       "q": "Frescobaldi Cento partite sopra passacagli"
+      },
+      {
+       "t": "Toccate e partite d’intavolatura di cimbalo, libro primo",
+       "cat": "",
+       "y": "1615",
+       "why": "Tocatas que avanzan por secciones contrastantes, con libertad de tempo pedida por él mismo, y variaciones como la de la Romanesca.",
+       "q": "Frescobaldi Toccate libro primo"
+      },
+      {
+       "t": "Il secondo libro di toccate",
+       "cat": "",
+       "y": "1627",
+       "why": "Tocatas para clave y órgano aún más audaces, incluidas las de elevación con disonancias lentas para la misa.",
+       "q": "Frescobaldi secondo libro di toccate"
+      },
+      {
+       "t": "Fiori musicali",
+       "cat": "",
+       "y": "1635",
+       "why": "Tres misas para órgano con tocatas, ricercares (piezas de imitación entre voces) y canzonas; Bach copió el libro a mano.",
+       "q": "Frescobaldi Fiori musicali"
+      },
+      {
+       "t": "Se l’aura spira (Arie musicali)",
+       "cat": "",
+       "y": "1630",
+       "why": "Una de sus pocas canciones: aria ligera y graciosa que muestra al Frescobaldi vocal.",
+       "q": "Frescobaldi Se l'aura spira"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stefano Landi",
+   "dates": "1587–1639",
+   "where": "Roma",
+   "school": "Escuela italiana",
+   "sub": "Roma (temprano a tardío, 1600–1720)",
+   "intro": "Cantante de la Capilla Sixtina y compositor al servicio de la familia Barberini. Su Sant’Alessio fue la primera ópera sobre un tema histórico, con escenas cómicas que anuncian la ópera bufa.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Passacaglia della vita (Homo fugit velut umbra)",
+       "cat": "",
+       "y": "",
+       "why": "Canción sobre lo breve de la vida con un ritmo alegre y obsesivo; se le atribuye a Landi, aunque la autoría no es segura.",
+       "q": "Landi Passacaglia della vita"
+      },
+      {
+       "t": "Il Sant’Alessio",
+       "cat": "",
+       "y": "1632",
+       "why": "Ópera sacra sobre un santo romano, con coros, criados cómicos y una música variadísima; hay grabación moderna de referencia.",
+       "q": "Landi Il Sant'Alessio"
+      },
+      {
+       "t": "La morte d’Orfeo",
+       "cat": "",
+       "y": "1619",
+       "why": "Su primera ópera, sobre el final del mito de Orfeo: coros y canto solista en la estela de Monteverdi.",
+       "q": "Landi La morte d'Orfeo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Luigi Rossi",
+   "dates": "c. 1597–1653",
+   "where": "Roma, París",
+   "school": "Escuela italiana",
+   "sub": "Roma (temprano a tardío, 1600–1720)",
+   "intro": "Maestro romano de la cantata de cámara, con cientos de obras. Invitado por Mazarino, estrenó en París su Orfeo (1647), una de las primeras óperas italianas oídas en Francia.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Un ferito cavaliero (Lamento della regina di Svezia)",
+       "cat": "",
+       "y": "",
+       "why": "Cantata dramática: la reina de Suecia llora a su esposo muerto en batalla. Un lamento de los más intensos del siglo.",
+       "q": "Luigi Rossi Un ferito cavaliero"
+      },
+      {
+       "t": "Orfeo",
+       "cat": "",
+       "y": "1647",
+       "why": "Gran ópera estrenada en París: el mito de Orfeo con coros, magia y momentos de enorme ternura.",
+       "q": "Luigi Rossi Orfeo"
+      },
+      {
+       "t": "Il palazzo incantato",
+       "cat": "",
+       "y": "1642",
+       "why": "Ópera de caballeros y hechizos basada en Orlando furioso, escrita para los Barberini; recuperada en grabación reciente.",
+       "q": "Luigi Rossi Il palazzo incantato"
+      },
+      {
+       "t": "Oratorio per la Settimana Santa",
+       "cat": "",
+       "y": "",
+       "why": "Oratorio de Pasión de gran concentración expresiva, con coros y recitados de una sobriedad conmovedora.",
+       "q": "Luigi Rossi Oratorio per la Settimana Santa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giacomo Carissimi",
+   "dates": "1605–1674",
+   "where": "Roma",
+   "school": "Escuela italiana",
+   "sub": "Roma (temprano a tardío, 1600–1720)",
+   "intro": "Maestro de capilla del Colegio Germánico de Roma y el gran creador del oratorio latino: historias bíblicas cantadas, con narrador, solistas y coro. Su alumno Charpentier llevó el género a Francia.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Jephte",
+       "cat": "",
+       "y": "c. 1648",
+       "why": "Jefté promete sacrificar a quien salga primero a recibirlo, y es su hija. El lamento final de ella y el coro “Plorate filii Israel” son conmovedores.",
+       "q": "Carissimi Jephte"
+      },
+      {
+       "t": "Jonas",
+       "cat": "",
+       "y": "",
+       "why": "La historia de Jonás y la ballena, con una tempestad en el mar descrita por el coro: vivo y teatral.",
+       "q": "Carissimi Jonas"
+      },
+      {
+       "t": "Historia di Abraham et Isaac",
+       "cat": "",
+       "y": "",
+       "why": "El sacrificio de Isaac contado con sobriedad y tensión: oratorio breve y muy humano.",
+       "q": "Carissimi Abraham et Isaac"
+      },
+      {
+       "t": "Baltazar",
+       "cat": "",
+       "y": "",
+       "why": "El festín del rey Baltasar y la escritura misteriosa en la pared: oratorio dramático y colorido.",
+       "q": "Carissimi Baltazar"
+      },
+      {
+       "t": "Lamento in morte di Maria Stuarda (Ferma, lascia ch’io parli)",
+       "cat": "",
+       "y": "",
+       "why": "Cantata en la que María Estuardo habla antes de su ejecución: recitado y aria de gran fuerza.",
+       "q": "Carissimi Ferma lascia ch'io parli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bernardo Pasquini",
+   "dates": "1637–1710",
+   "where": "Roma",
+   "school": "Escuela italiana",
+   "sub": "Roma (temprano a tardío, 1600–1720)",
+   "intro": "Organista y clavecinista, el teclista más admirado de Roma en tiempos de Corelli. Fue maestro de muchos músicos y puente entre Frescobaldi y Domenico Scarlatti.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Toccata con lo scherzo del cuccò",
+       "cat": "",
+       "y": "",
+       "why": "Tocata para clave que imita el canto del cuco una y otra vez: juguetona, ideal para empezar.",
+       "q": "Pasquini Toccata scherzo del cucco"
+      },
+      {
+       "t": "Partite diverse di Follia",
+       "cat": "",
+       "y": "",
+       "why": "Variaciones sobre la Folía, el bajo más famoso del barroco: ingenio y brillo de teclado romano.",
+       "q": "Pasquini Follia partite"
+      },
+      {
+       "t": "Sonatas para dos claves",
+       "cat": "",
+       "y": "1704",
+       "why": "Sonatas escritas solo como bajos cifrados que los intérpretes deben completar: cada grabación es distinta, casi improvisada.",
+       "q": "Pasquini sonate per due cembali"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Stradella",
+   "dates": "1639–1682",
+   "where": "Roma, Venecia, Génova",
+   "school": "Escuela italiana",
+   "sub": "Roma (temprano a tardío, 1600–1720)",
+   "intro": "Compositor de vida novelesca, asesinado en Génova. Fue de los primeros en contraponer un grupo pequeño de solistas y la orquesta completa, idea que Corelli convirtió en el concerto grosso.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "San Giovanni Battista",
+       "cat": "",
+       "y": "1675",
+       "why": "Oratorio sobre Juan el Bautista y Salomé: arias deslumbrantes y un final dramático en dúo. Su obra maestra.",
+       "q": "Stradella San Giovanni Battista"
+      },
+      {
+       "t": "Qual prodigio è ch’io miri (serenata)",
+       "cat": "",
+       "y": "",
+       "why": "Serenata con dos grupos instrumentales, grande y pequeño, que se responden: un antecedente directo del concerto grosso.",
+       "q": "Stradella Qual prodigio è ch'io miri"
+      },
+      {
+       "t": "Ah! troppo è ver (cantata per il Santissimo Natale)",
+       "cat": "",
+       "y": "",
+       "why": "Cantata de Navidad en la que el demonio se lamenta por el nacimiento de Cristo: contraste de furia y dulzura.",
+       "q": "Stradella Ah troppo è ver"
+      },
+      {
+       "t": "Sinfonie a più instrumenti",
+       "cat": "",
+       "y": "",
+       "why": "Sonatas para violín, violines y continuo, vivas y llenas de invención.",
+       "q": "Stradella sinfonie"
+      },
+      {
+       "t": "Il Trespolo tutore",
+       "cat": "",
+       "y": "",
+       "why": "Ópera cómica sobre un tutor torpe y enamorado: una de las primeras comedias musicales, chispeante.",
+       "q": "Stradella Il Trespolo tutore"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Francesco Provenzale",
+   "dates": "1624–1704",
+   "where": "Nápoles",
+   "school": "Escuela italiana",
+   "sub": "Nápoles (medio y tardío, 1650–1750)",
+   "intro": "Fundador de la escuela napolitana: maestro en los conservatorios de la ciudad y autor de las primeras óperas compuestas en Nápoles, con personajes cómicos que hablan dialecto.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Lo schiavo di sua moglie",
+       "cat": "",
+       "y": "1671",
+       "why": "Ópera de enredos donde lo serio y lo cómico se mezclan, con arias de sabor popular napolitano.",
+       "q": "Provenzale Lo schiavo di sua moglie"
+      },
+      {
+       "t": "La Stellidaura vendicante",
+       "cat": "",
+       "y": "1674",
+       "why": "Su ópera más conocida hoy: venganza, amor y un criado cómico, con melodías muy cantables.",
+       "q": "Provenzale La Stellidaura vendicante"
+      },
+      {
+       "t": "La colomba ferita",
+       "cat": "",
+       "y": "1670",
+       "why": "Drama sacro sobre santa Rosalía de Palermo, recuperado en grabación por la Cappella della Pietà de’ Turchini.",
+       "q": "Provenzale La colomba ferita"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Francesco Mancini",
+   "dates": "1672–1737",
+   "where": "Nápoles",
+   "school": "Escuela italiana",
+   "sub": "Nápoles (medio y tardío, 1650–1750)",
+   "intro": "Maestro de la capilla real de Nápoles y del conservatorio de Santa Maria di Loreto. Hoy se le recuerda sobre todo por su música para flauta de pico, cantable y de sabor napolitano.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "XII Solos para flauta de pico y continuo",
+       "cat": "",
+       "y": "1724",
+       "why": "Doce sonatas publicadas en Londres: lentos expresivos y rápidos llenos de ingenio, joyas del repertorio de flauta.",
+       "q": "Mancini recorder sonatas"
+      },
+      {
+       "t": "Concerti e sinfonie para flauta",
+       "cat": "",
+       "y": "",
+       "why": "Conciertos para flauta de pico y cuerdas de un manuscrito napolitano: vitalidad y melodía del sur de Italia.",
+       "q": "Mancini concerto flauto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Francesco Durante",
+   "dates": "1684–1755",
+   "where": "Nápoles",
+   "school": "Escuela italiana",
+   "sub": "Nápoles (medio y tardío, 1650–1750)",
+   "intro": "Gran maestro de los conservatorios napolitanos, profesor de Pergolesi, Jommelli y Paisiello. Se dedicó a la música sacra y a la instrumental, no a la ópera.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Concerto per quartetto n.º 8 en la mayor “La Pazzia”",
+       "cat": "",
+       "y": "",
+       "why": "“La locura”: concierto para cuerdas con cambios bruscos de humor y de tempo, sorprendente y divertido.",
+       "q": "Durante La Pazzia concerto"
+      },
+      {
+       "t": "Concerti per quartetto",
+       "cat": "",
+       "y": "",
+       "why": "Ocho conciertos para cuarteto de cuerdas, intensos y contrapuntísticos, con un lado sombrío muy personal.",
+       "q": "Durante concerti per quartetto"
+      },
+      {
+       "t": "Magnificat en si bemol mayor",
+       "cat": "",
+       "y": "",
+       "why": "Durante siglos atribuido a Pergolesi, hoy se considera de Durante: alegre, luminoso, muy cantado por coros.",
+       "q": "Durante Magnificat B flat"
+      },
+      {
+       "t": "Requiem en do menor (Messa per i morti)",
+       "cat": "",
+       "y": "",
+       "why": "Misa de difuntos de gran dramatismo coral, cumbre de su música sacra.",
+       "q": "Durante Requiem C minor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nicola Porpora",
+   "dates": "1686–1768",
+   "where": "Nápoles, Venecia, Londres, Dresde, Viena",
+   "school": "Escuela italiana",
+   "sub": "Nápoles (medio y tardío, 1650–1750)",
+   "intro": "Compositor de ópera y el maestro de canto más célebre del siglo XVIII: enseñó a Farinelli y a Caffarelli, y en Viena dio lecciones al joven Haydn. En Londres compitió con Händel.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Alto Giove (de Polifemo)",
+       "cat": "",
+       "y": "1735",
+       "why": "Aria lenta y extática escrita para Farinelli: notas largas que parecen no terminar nunca. Su página más famosa.",
+       "q": "Porpora Alto Giove"
+      },
+      {
+       "t": "Polifemo",
+       "cat": "",
+       "y": "1735",
+       "why": "Ópera para Londres sobre el cíclope Polifemo, Acis y Galatea, llena de arias virtuosas; hay grabaciones completas recientes.",
+       "q": "Porpora Polifemo"
+      },
+      {
+       "t": "Germanico in Germania",
+       "cat": "",
+       "y": "1732",
+       "why": "Ópera heroica romana, con arias de bravura para castrados hoy cantadas por contratenores.",
+       "q": "Porpora Germanico in Germania"
+      },
+      {
+       "t": "Arianna in Nasso",
+       "cat": "",
+       "y": "1733",
+       "why": "Ariadna abandonada en Naxos: su primera ópera para Londres, de melodía amplia y elegante.",
+       "q": "Porpora Arianna in Nasso"
+      },
+      {
+       "t": "Concerto para violonchelo en sol mayor",
+       "cat": "",
+       "y": "",
+       "why": "Concierto lírico y virtuoso que muestra al Porpora instrumental.",
+       "q": "Porpora cello concerto G major"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leonardo Vinci",
+   "dates": "c. 1690–1730",
+   "where": "Nápoles, Roma, Venecia",
+   "school": "Escuela italiana",
+   "sub": "Nápoles (medio y tardío, 1650–1750)",
+   "intro": "Figura clave de la ópera seria napolitana: melodía clara y orquesta ligera que fijaron el estilo que dominaría Europa. También brilló en la comedia en dialecto napolitano.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Artaserse",
+       "cat": "",
+       "y": "1730",
+       "why": "Su última ópera, con libreto de Metastasio: arias deslumbrantes para cinco contratenores en la grabación moderna de referencia.",
+       "q": "Vinci Artaserse"
+      },
+      {
+       "t": "Catone in Utica",
+       "cat": "",
+       "y": "1728",
+       "why": "Drama de Metastasio sobre Catón y Julio César: arias heroicas y despedidas conmovedoras.",
+       "q": "Vinci Catone in Utica"
+      },
+      {
+       "t": "Gismondo, re di Polonia",
+       "cat": "",
+       "y": "1727",
+       "why": "Ópera de intrigas en la corte polaca, recuperada en grabación reciente.",
+       "q": "Vinci Gismondo re di Polonia"
+      },
+      {
+       "t": "Li zite ’ngalera",
+       "cat": "",
+       "y": "1722",
+       "why": "Comedia en dialecto napolitano, la más antigua de su tipo con música completa: amores, disfraces y canciones populares.",
+       "q": "Vinci Li zite 'ngalera"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leonardo Leo",
+   "dates": "1694–1744",
+   "where": "Nápoles",
+   "school": "Escuela italiana",
+   "sub": "Nápoles (medio y tardío, 1650–1750)",
+   "intro": "Maestro de la capilla real y de los conservatorios de Nápoles, autor de ópera seria, comedia y mucha música sacra. Su estilo combina rigor contrapuntístico y emoción.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Miserere mei, Deus",
+       "cat": "",
+       "y": "1739",
+       "why": "Miserere a dos coros en estilo antiguo, sin instrumentos: severo, profundo y de una gran belleza armónica.",
+       "q": "Leonardo Leo Miserere"
+      },
+      {
+       "t": "Conciertos para violonchelo",
+       "cat": "",
+       "y": "1737–1738",
+       "why": "Seis conciertos escritos para un duque aficionado al violonchelo: lirismo napolitano y diálogos con la orquesta.",
+       "q": "Leonardo Leo cello concertos"
+      },
+      {
+       "t": "Música sacra (Dixit Dominus y otras obras)",
+       "cat": "",
+       "y": "",
+       "why": "Salmos con coro y orquesta de estilo brillante y festivo, recogidos en antologías grabadas.",
+       "q": "Leonardo Leo sacred music Dixit Dominus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Maurizio Cazzati",
+   "dates": "1616–1678",
+   "where": "Bolonia",
+   "school": "Escuela italiana",
+   "sub": "Bolonia y Módena (medio, 1650–1710)",
+   "intro": "Maestro de capilla de San Petronio de Bolonia. Su enorme producción instrumental fundó la escuela boloñesa de violín y trompeta que luego seguirían Vitali y Torelli.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Sonata “La Caprara” para trompeta y cuerdas",
+       "cat": "Op. 35 n.º 10",
+       "y": "1665",
+       "why": "Una de las primeras sonatas con trompeta solista: fanfarrias brillantes que resonaban en la gran basílica de San Petronio.",
+       "q": "Cazzati La Caprara"
+      },
+      {
+       "t": "Sonata “La Bianchina”",
+       "cat": "Op. 35 n.º 11",
+       "y": "1665",
+       "why": "Otra sonata del mismo libro, de festiva luminosidad, con trompeta y cuerdas que dialogan.",
+       "q": "Cazzati La Bianchina"
+      },
+      {
+       "t": "Sonate a 2, 3, 4 e 5 con alcune per tromba",
+       "cat": "Op. 35",
+       "y": "1665",
+       "why": "La colección completa: sonatas para cuerdas y para trompeta, base de toda la tradición boloñesa.",
+       "q": "Cazzati sonate op. 35"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giovanni Battista Vitali",
+   "dates": "1632–1692",
+   "where": "Bolonia, Módena",
+   "school": "Escuela italiana",
+   "sub": "Bolonia y Módena (medio, 1650–1710)",
+   "intro": "Violonchelista en San Petronio y luego maestro en Módena. Escribió sonatas y danzas de construcción ingeniosa. No confundir con su hijo Tomaso Antonio, a quien se atribuye la célebre Chacona.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Artificii musicali",
+       "cat": "Op. 13",
+       "y": "1689",
+       "why": "Cánones, contrapuntos y curiosidades técnicas que suenan mucho más amables de lo que su título sugiere.",
+       "q": "Vitali Artificii musicali op. 13"
+      },
+      {
+       "t": "Partite sopra diverse sonate per il violone",
+       "cat": "",
+       "y": "",
+       "why": "Variaciones para violonchelo solo de las primeras escritas para el instrumento, de sonido íntimo y grave.",
+       "q": "Vitali Partite sopra diverse sonate violone"
+      },
+      {
+       "t": "Sonate a due, tre, quattro e cinque stromenti",
+       "cat": "Op. 5",
+       "y": "1669",
+       "why": "Sonatas de iglesia para conjunto de cuerdas, sólidas y expresivas, en el camino hacia Corelli.",
+       "q": "Giovanni Battista Vitali sonate op. 5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giovanni Paolo Colonna",
+   "dates": "1637–1695",
+   "where": "Bolonia",
+   "school": "Escuela italiana",
+   "sub": "Bolonia y Módena (medio, 1650–1710)",
+   "intro": "Maestro de capilla de San Petronio de Bolonia y figura central de su vida musical. Escribió salmos, misas y motetes con voces, trompetas y cuerdas para la gran basílica.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Caro ardore, sacro amore (salmos concertados a dos coros)",
+       "cat": "",
+       "y": "",
+       "why": "Salmos para dos coros y orquesta pensados para el espacio de San Petronio: grandiosos y festivos.",
+       "q": "Colonna Caro ardore sacro amore"
+      },
+      {
+       "t": "O splendida dies (motetes)",
+       "cat": "",
+       "y": "",
+       "why": "Motetes para voz solista e instrumentos, brillantes y devotos.",
+       "q": "Colonna O splendida dies"
+      },
+      {
+       "t": "Lamentazioni della Settimana Santa",
+       "cat": "",
+       "y": "",
+       "why": "Lamentaciones para el oficio de Semana Santa, recogidas y dolientes.",
+       "q": "Colonna Lamentazioni Settimana Santa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Domenico Gabrielli",
+   "dates": "1651–1690",
+   "where": "Bolonia, Módena",
+   "school": "Escuela italiana",
+   "sub": "Bolonia y Módena (medio, 1650–1710)",
+   "intro": "Violonchelista virtuoso de San Petronio, apodado “Mingain dal viulunzel”. Escribió de las primeras obras para violonchelo solo, cuando el instrumento empezaba a desplazar al bajo de viola.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Ricercari per violoncello solo",
+       "cat": "",
+       "y": "1689",
+       "why": "Siete piezas para violonchelo sin acompañamiento, entre las primeras de la historia: el instrumento explora su propia voz.",
+       "q": "Domenico Gabrielli Ricercari violoncello"
+      },
+      {
+       "t": "Canone a due violoncelli",
+       "cat": "",
+       "y": "",
+       "why": "Dos violonchelos que se imitan en canon: un juego breve y encantador.",
+       "q": "Domenico Gabrielli canone due violoncelli"
+      },
+      {
+       "t": "Sonata en sol mayor para violonchelo y continuo",
+       "cat": "",
+       "y": "",
+       "why": "Sonata lírica y ágil, de las primeras escritas para el violonchelo como solista acompañado.",
+       "q": "Domenico Gabrielli cello sonata G major"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giuseppe Torelli",
+   "dates": "1658–1709",
+   "where": "Bolonia, Ansbach, Viena",
+   "school": "Escuela italiana",
+   "sub": "Bolonia y Módena (medio, 1650–1710)",
+   "intro": "Violinista de San Petronio y uno de los creadores del concierto para solista. También escribió para la trompeta, que en Bolonia tenía una tradición brillante.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Concerto grosso “fatto per la notte di Natale”",
+       "cat": "Op. 8 n.º 6",
+       "y": "1709",
+       "why": "Concierto de Navidad que termina con una pastoral tranquila, como una nana: perfecto en diciembre.",
+       "q": "Torelli Christmas concerto op. 8 no. 6"
+      },
+      {
+       "t": "Sonatas y conciertos para trompeta en re mayor",
+       "cat": "",
+       "y": "",
+       "why": "Piezas festivas para trompeta y cuerdas escritas para San Petronio: brillo y ceremonia.",
+       "q": "Torelli trumpet concerto D major"
+      },
+      {
+       "t": "Concerto para violín en do menor",
+       "cat": "Op. 8 n.º 8",
+       "y": "1709",
+       "why": "Concierto para violín solista intenso, de los primeros del género, con una energía casi vivaldiana.",
+       "q": "Torelli violin concerto op. 8 no. 8"
+      },
+      {
+       "t": "Concerti musicali",
+       "cat": "Op. 6",
+       "y": "1698",
+       "why": "Conciertos para cuerdas donde el violín solista empieza a destacarse sobre el grupo.",
+       "q": "Torelli Concerti musicali op. 6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giacomo Antonio Perti",
+   "dates": "1661–1756",
+   "where": "Bolonia",
+   "school": "Escuela italiana",
+   "sub": "Bolonia y Módena (medio, 1650–1710)",
+   "intro": "Maestro de capilla de San Petronio durante sesenta años y profesor del padre Martini. Su música sacra une el contrapunto boloñés con la brillantez de voces y trompetas.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Messa a 8 voci",
+       "cat": "",
+       "y": "",
+       "why": "Misa para dos coros, solistas e instrumentos, pensada para la gran nave de San Petronio.",
+       "q": "Perti Messa a 8 voci"
+      },
+      {
+       "t": "Grands motets para Ferdinando de’ Medici",
+       "cat": "",
+       "y": "",
+       "why": "Motetes con orquesta escritos para el príncipe de Toscana, festivos y variados.",
+       "q": "Perti motets Ferdinando de' Medici"
+      },
+      {
+       "t": "Il Mosè conduttor del popolo ebreo",
+       "cat": "",
+       "y": "",
+       "why": "Oratorio sobre Moisés y el éxodo, con arias expresivas y coros solemnes.",
+       "q": "Perti Il Mosè conduttor del popolo ebreo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Agostino Steffani",
+   "dates": "1654–1728",
+   "where": "Múnich, Hannover, Düsseldorf",
+   "school": "Escuela italiana",
+   "sub": "Norte de Italia e italianos en el extranjero (medio y tardío)",
+   "intro": "Compositor, sacerdote y diplomático italiano en cortes alemanas. Sus óperas y dúos de cámara influyeron mucho en Händel, que lo trató en Hannover.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Stabat Mater",
+       "cat": "",
+       "y": "c. 1727",
+       "why": "Su última gran obra, para seis voces y cuerdas: meditación dolorosa de enorme belleza. Gran punto de partida.",
+       "q": "Steffani Stabat Mater"
+      },
+      {
+       "t": "Niobe, regina di Tebe",
+       "cat": "",
+       "y": "1688",
+       "why": "Ópera sobre la reina castigada por los dioses: arias refinadas y escenas espectaculares; hay grabación completa moderna.",
+       "q": "Steffani Niobe regina di Tebe"
+      },
+      {
+       "t": "Duetti da camera",
+       "cat": "",
+       "y": "",
+       "why": "Dúos para dos voces y continuo, el género en que más brilló: diálogos amorosos de gran finura.",
+       "q": "Steffani duetti da camera"
+      },
+      {
+       "t": "Arias de óperas para Hannover y Múnich (antología)",
+       "cat": "",
+       "y": "",
+       "why": "Arias de varias óperas recogidas en antologías modernas: melodía generosa y orquesta colorida.",
+       "q": "Steffani opera arias"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giovanni Bononcini",
+   "dates": "1670–1747",
+   "where": "Bolonia, Roma, Viena, Londres",
+   "school": "Escuela italiana",
+   "sub": "Norte de Italia e italianos en el extranjero (medio y tardío)",
+   "intro": "Hijo de músico boloñés, triunfó en Viena y luego en Londres, donde fue rival de Händel en la Royal Academy of Music. Sus melodías eran famosas por su dulzura.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Per la gloria d’adorarvi (de Griselda)",
+       "cat": "",
+       "y": "1722",
+       "why": "Aria breve y tierna, de las más cantadas en recitales: una melodía sencilla y perfecta.",
+       "q": "Bononcini Per la gloria d'adorarvi"
+      },
+      {
+       "t": "Griselda",
+       "cat": "",
+       "y": "1722",
+       "why": "Ópera de Londres sobre la paciente Griselda, uno de sus mayores éxitos frente a Händel.",
+       "q": "Bononcini Griselda"
+      },
+      {
+       "t": "Astarto",
+       "cat": "",
+       "y": "1720",
+       "why": "La ópera con la que debutó en Londres con gran éxito.",
+       "q": "Bononcini Astarto"
+      },
+      {
+       "t": "Stabat Mater",
+       "cat": "",
+       "y": "",
+       "why": "Obra sacra de lirismo dulce y contenido, uno de sus títulos más grabados.",
+       "q": "Bononcini Stabat Mater"
+      },
+      {
+       "t": "Divertimenti da camera",
+       "cat": "",
+       "y": "",
+       "why": "Piezas para violín o flauta y continuo, elegantes y ligeras, publicadas en Londres.",
+       "q": "Bononcini divertimenti da camera"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Evaristo Felice Dall’Abaco",
+   "dates": "1675–1742",
+   "where": "Verona, Módena, Múnich, Bruselas",
+   "school": "Escuela italiana",
+   "sub": "Norte de Italia e italianos en el extranjero (medio y tardío)",
+   "intro": "Violinista y violonchelista veronés al servicio del elector de Baviera. Llevó a Múnich el estilo de Corelli y Vivaldi con una voz propia, sobria y elegante.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Concerti a quattro da chiesa",
+       "cat": "Op. 2",
+       "y": "",
+       "why": "Conciertos para cuerdas de estilo de iglesia, serios y contrapuntísticos, con lentos muy expresivos.",
+       "q": "Dall'Abaco Concerti a quattro da chiesa op. 2"
+      },
+      {
+       "t": "Concerti a più istrumenti",
+       "cat": "Op. 5",
+       "y": "1719",
+       "why": "Conciertos con más colores instrumentales, en la línea de Vivaldi.",
+       "q": "Dall'Abaco concerti op. 5"
+      },
+      {
+       "t": "Capricci para violonchelo solo",
+       "cat": "",
+       "y": "",
+       "why": "Piezas de estudio para violonchelo sin acompañamiento, conservadas en manuscrito, muy agradables de oír.",
+       "q": "Dall'Abaco capricci violoncello"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Francesco Geminiani",
+   "dates": "1687–1762",
+   "where": "Lucca, Roma, Londres, Dublín",
+   "school": "Escuela italiana",
+   "sub": "Norte de Italia e italianos en el extranjero (medio y tardío)",
+   "intro": "Violinista alumno de Corelli que hizo carrera en Londres y Dublín. Arregló sonatas de su maestro como conciertos y escribió el tratado The Art of Playing on the Violin (1751), un libro, no música.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Concerto grosso “La Follia” (según Corelli op. 5 n.º 12)",
+       "cat": "",
+       "y": "1729",
+       "why": "Las variaciones de Corelli sobre la Folía convertidas en concierto para orquesta: dramáticas, virtuosas, irresistibles.",
+       "q": "Geminiani La Follia concerto grosso"
+      },
+      {
+       "t": "Concerti grossi",
+       "cat": "Op. 3",
+       "y": "1732",
+       "why": "Su colección más famosa: conciertos de rica armonía, con un cuarteto de solistas en lugar de un trío.",
+       "q": "Geminiani concerti grossi op. 3"
+      },
+      {
+       "t": "Concerti grossi según las sonatas op. 5 de Corelli",
+       "cat": "",
+       "y": "1726–1729",
+       "why": "Doce sonatas de Corelli para violín vestidas de orquesta: un homenaje lleno de color.",
+       "q": "Geminiani concerti grossi Corelli op. 5"
+      },
+      {
+       "t": "Concerti grossi",
+       "cat": "Op. 7",
+       "y": "1746",
+       "why": "Conciertos tardíos más audaces y experimentales en textura y armonía.",
+       "q": "Geminiani concerti grossi op. 7"
+      },
+      {
+       "t": "La foresta incantata (The Enchanted Forest)",
+       "cat": "",
+       "y": "1754",
+       "why": "Música para un espectáculo de escenografía en París basado en Tasso: descriptiva y teatral.",
+       "q": "Geminiani La foresta incantata"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Francesco Maria Veracini",
+   "dates": "1690–1768",
+   "where": "Florencia, Venecia, Dresde, Londres",
+   "school": "Escuela italiana",
+   "sub": "Norte de Italia e italianos en el extranjero (medio y tardío)",
+   "intro": "Violinista florentino de enorme virtuosismo y carácter excéntrico, que trabajó en Dresde y Londres. Sus sonatas son de las más audaces y originales del barroco tardío.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Sonate accademiche",
+       "cat": "Op. 2",
+       "y": "1744",
+       "why": "Doce sonatas para violín y continuo de forma libre y a veces extravagante, con danzas y melodías populares.",
+       "q": "Veracini Sonate accademiche op. 2"
+      },
+      {
+       "t": "Sonate a violino solo e basso",
+       "cat": "Op. 1",
+       "y": "1721",
+       "why": "Sonatas dedicadas al príncipe de Sajonia en Dresde, elegantes y virtuosas.",
+       "q": "Veracini sonate op. 1"
+      },
+      {
+       "t": "Ouvertures para orquesta",
+       "cat": "",
+       "y": "",
+       "why": "Suites orquestales al estilo francés escritas para Dresde, brillantes y llenas de danzas.",
+       "q": "Veracini overtures"
+      },
+      {
+       "t": "Adriano in Siria",
+       "cat": "",
+       "y": "1735",
+       "why": "Ópera para Londres, rival de la de Händel, recuperada en grabación moderna.",
+       "q": "Veracini Adriano in Siria"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giuseppe Tartini",
+   "dates": "1692–1770",
+   "where": "Padua",
+   "school": "Escuela italiana",
+   "sub": "Norte de Italia e italianos en el extranjero (medio y tardío)",
+   "intro": "Violinista, maestro de una escuela en Padua y teórico del sonido. Su técnica de arco y sus sonatas marcaron a generaciones de violinistas en toda Europa.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Sonata para violín en sol menor “Il trillo del diavolo”",
+       "cat": "B.g5",
+       "y": "",
+       "why": "Según contó, la soñó tras oír al diablo tocar el violín: el último movimiento exige un trino endiablado. Su obra más famosa.",
+       "q": "Tartini Devil's Trill sonata"
+      },
+      {
+       "t": "Sonata para violín en sol menor “Didone abbandonata”",
+       "cat": "B.g10",
+       "y": "",
+       "why": "Sonata inspirada en la reina Dido abandonada por Eneas: melancólica y expresiva.",
+       "q": "Tartini Didone abbandonata sonata"
+      },
+      {
+       "t": "Concerto para violín en re menor",
+       "cat": "D.45",
+       "y": "",
+       "why": "Uno de sus conciertos más grabados, con un lento cantabile de gran belleza.",
+       "q": "Tartini violin concerto D minor D.45"
+      },
+      {
+       "t": "Concierto para violonchelo en la mayor",
+       "cat": "",
+       "y": "",
+       "why": "Concierto lírico y luminoso, muy querido por los violonchelistas.",
+       "q": "Tartini cello concerto A major"
+      },
+      {
+       "t": "L’arte dell’arco",
+       "cat": "",
+       "y": "",
+       "why": "Cincuenta variaciones sobre una gavota de Corelli para enseñar el manejo del arco: un catálogo de colores del violín.",
+       "q": "Tartini L'arte dell'arco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pietro Locatelli",
+   "dates": "1695–1764",
+   "where": "Roma, Ámsterdam",
+   "school": "Escuela italiana",
+   "sub": "Norte de Italia e italianos en el extranjero (medio y tardío)",
+   "intro": "Violinista de Bérgamo, alumno en el entorno de Corelli, que se estableció en Ámsterdam. Llevó el virtuosismo del violín a extremos nunca vistos, anticipando a Paganini.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Concerto grosso en fa menor “de Navidad”",
+       "cat": "Op. 1 n.º 8",
+       "y": "1721",
+       "why": "Concierto que termina con una pastoral tranquila para la Nochebuena, en la tradición de Corelli.",
+       "q": "Locatelli Christmas concerto op. 1 no. 8"
+      },
+      {
+       "t": "L’arte del violino",
+       "cat": "Op. 3",
+       "y": "1733",
+       "why": "Doce conciertos para violín con caprichos solistas de dificultad endiablada en cada uno.",
+       "q": "Locatelli L'arte del violino op. 3"
+      },
+      {
+       "t": "Capriccio “Il labirinto armonico” (de L’arte del violino)",
+       "cat": "Op. 3 n.º 12",
+       "y": "1733",
+       "why": "Un laberinto de acrobacias del violín con el lema: fácil la entrada, difícil la salida.",
+       "q": "Locatelli labirinto armonico"
+      },
+      {
+       "t": "Concerto “Il pianto d’Arianna”",
+       "cat": "Op. 7 n.º 6",
+       "y": "1741",
+       "why": "Concierto teatral que cuenta el llanto de Ariadna abandonada, con recitativos para violín.",
+       "q": "Locatelli Il pianto d'Arianna"
+      },
+      {
+       "t": "Sonatas para flauta",
+       "cat": "Op. 2",
+       "y": "1732",
+       "why": "Doce sonatas para flauta travesera y continuo, elegantes y melódicas.",
+       "q": "Locatelli flute sonatas op. 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giovanni Battista Sammartini",
+   "dates": "c. 1700–1775",
+   "where": "Milán",
+   "school": "Escuela italiana",
+   "sub": "Norte de Italia e italianos en el extranjero (medio y tardío)",
+   "intro": "Organista y maestro de capilla en Milán, profesor de Gluck. Sus sinfonías fueron de las primeras del género y hacen de puente entre el barroco y el clasicismo de Haydn. No confundir con su hermano Giuseppe, oboísta.",
+   "sections": [
+    {
+     "title": "Lista de escucha",
+     "works": [
+      {
+       "t": "Sinfonía en la mayor",
+       "cat": "J-C 62",
+       "y": "",
+       "why": "Sinfonía breve y alegre en tres movimientos: escucha cómo el estilo barroco se vuelve ligero y clásico.",
+       "q": "Sammartini Symphony A major J-C 62"
+      },
+      {
+       "t": "Sinfonías tempranas",
+       "cat": "",
+       "y": "",
+       "why": "Sus primeras sinfonías para cuerdas, de las más antiguas del género, con energía todavía barroca.",
+       "q": "Sammartini early symphonies"
+      },
+      {
+       "t": "Sinfonías tardías",
+       "cat": "",
+       "y": "",
+       "why": "Sinfonías de madurez con trompas y oboes, ya muy cerca de Haydn.",
+       "q": "Sammartini late symphonies"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

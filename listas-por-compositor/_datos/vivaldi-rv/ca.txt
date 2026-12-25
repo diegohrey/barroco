@@ -1,0 +1,41 @@
+670|CA|Alla caccia, alla caccia|alto solo
+678|CA|All'ombra di sospetto|soprano solo, flute
+649|CA|All'ombra d'un bel faggio|soprano solo
+650|CA|All'or che lo sguardo|soprano solo
+651|CA|Amor, hai vinto|soprano solo
+683|CA|Amor, hai vinto|alto solo, 2 violins, viola
+652|CA|Aure voi più non siete|soprano solo
+747|CA|Candida Lylia|soprano solo
+671|CA|Care selve amici prati|alto solo
+684|CA|Cessate, omai cessate|alto solo, 2 violins, viola
+684a|CA|Cessate, omai cessate|alto solo, 2 violins, viola
+679|CA|Che giova il sospirar|soprano solo, 2 violins, viola
+653|CA|Del suo natio rigore|soprano solo
+654|CA|Elvira, Elvira anima mea|soprano solo
+655|CA|Era la notte|soprano solo
+672|CA|Filli di gioia|alto solo
+656|CA|Fonti di pianto piangete|soprano solo
+657|CA|Geme l'onda che parte|soprano solo
+658|CA|Il povero mio cor|soprano solo
+659|CA|Indarno cerca la tortorella|soprano solo
+673|CA|Ingrata, Lidia, hai vinto|alto solo
+660|CA|La farfalletta s'aggira|soprano solo
+680|CA|Lungi dal vago volto|soprano solo, violin
+661|CA|Nel partir da te mio caro|soprano solo
+685|CA|O mie porpore più belle|alto solo, 2 violins, viola
+662|CA|Par che tardo|soprano solo
+681|CA|Perché son molli|soprano solo, 2 violins
+674|CA|Perfidissimo cor!|alto solo
+675|CA|Piango, gemo, sospiro|alto solo
+676|CA|Pianti, sospiri|alto solo
+753|CA|Prendea con man di latte|soprano solo
+686|CA|Qual in pioggia dorata|alto solo, 2 horns, 2 violins, viola
+677|CA|Qual per ignoto|alto solo
+663|CA|Scherza di fronda|soprano solo
+664|CA|Seben vivono senz'alma|soprano solo
+665|CA|Si levi dal pensier|soprano solo
+666|CA|Sì, sì luce adorata|soprano solo
+667|CA|Sorge vermiglia in ciel|soprano solo
+668|CA|T'intendo sì mio cor|soprano solo
+669|CA|Tra l'erbe, i zeffiri|soprano solo
+682|CA|Vengo a voi luci adorate|soprano solo, 2 violins, viola

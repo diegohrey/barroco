@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escuela italiana: listas por compositor · Barroco</title>
+<meta name="claude:search" content="Listas de escucha de música barroca por compositor, en español: 232 compositores y compositoras de 1600 a 1750, de Bach, Vivaldi y Händel a los maestros de capilla de los virreinatos, con unas 1.300 obras en orden de escucha, número de catálogo y una línea de por qué escuchar cada una, y enlaces a YouTube, Spotify y YouTube Music.">
+<style>
+:root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#d8c8ad;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b;--teal:#245e63;--hl:#ffe08a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#4d4339;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--hl:#7a5c00}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#4d4339;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--hl:#7a5c00}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--wine)}
+.w{max-width:880px;margin:0 auto;padding:18px 18px 40px}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 8px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(26px,5vw,36px);margin:0 0 4px;color:var(--wine)}
+h2{font-family:Georgia,serif;font-weight:600;color:var(--gold);font-size:21px;margin:26px 0 8px}
+h3{font-family:Georgia,serif;font-weight:600;font-size:19px;margin:0;color:var(--teal)}
+.meta{color:var(--muted);font-size:13.5px;margin:0 0 10px}
+.intro{margin:8px 0 14px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:6px}
+.bar input{font:inherit;width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px;padding:0;list-style:none}
+.toc a{font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--card)}
+ol.l{list-style:none;counter-reset:o;margin:0;padding:0}
+ol.l>li{counter-increment:o;position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;margin:6px 0;padding:8px 40px 8px 44px;cursor:pointer}
+ol.l>li::before{content:counter(o);position:absolute;left:12px;top:9px;width:22px;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+ol.l>li::after{content:"▶";position:absolute;right:14px;top:10px;font-size:11px;color:var(--teal)}
+ol.l>li.open::after{content:"✕"}
+ol.l>li:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.t{font-weight:600}
+.c{font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:4px;padding:0 4px;font-size:13px;white-space:nowrap;margin-left:6px}
+.y{color:var(--muted);font-size:13px;margin-left:6px}
+.why{display:block;color:var(--muted);font-size:14px;margin-top:2px}
+.ls{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.ls a{font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--ink);background:var(--bg)}
+.ls a:hover{border-color:var(--wine)}
+.sec{font-size:14px;font-weight:600;color:var(--gold);margin:16px 0 2px;text-transform:uppercase;letter-spacing:.04em}
+.comp{border-top:2px solid var(--line);padding-top:16px;margin-top:22px}
+.comp .meta{margin:2px 0 4px}
+.own{display:block;background:var(--card);border:1.5px solid var(--teal);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink);margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.card{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px}
+.card:hover,.own:hover{border-color:var(--wine)}
+.card b{font-family:Georgia,serif;color:var(--wine);font-size:16.5px}
+.card span{font-size:13px;color:var(--muted)}
+ul.all{columns:2 260px;padding-left:18px;margin:4px 0}
+ul.all li{break-inside:avoid;margin:2px 0}
+ul.all small{color:var(--muted)}
+.hide{display:none!important}
+footer{color:var(--muted);font-size:13px;margin-top:30px;border-top:1px solid var(--line);padding-top:10px}
+</style></head>
+<body><div class="w"><p class="crumb"><a href="index.html">← Todos los compositores</a></p><h1>Escuela italiana</h1><p class="meta">Florencia, Venecia, Roma, Nápoles, Bolonia y los italianos de fuera · 4 compositores · 17 obras · parte 3 de 3</p><ul class="toc"><li><a href="italiana.html">Parte 1: Cavalieri a Frescobaldi</a></li><li><a href="italiana-2.html">Parte 2: Landi a Geminiani</a></li><li><a href="italiana-3.html">Parte 3: Veracini a Sammartini</a></li></ul><ul class="toc"><li><a href="#francesco-maria-veracini">Francesco Maria Veracini</a></li><li><a href="#giuseppe-tartini">Giuseppe Tartini</a></li><li><a href="#pietro-locatelli">Pietro Locatelli</a></li><li><a href="#giovanni-battista-sammartini">Giovanni Battista Sammartini</a></li></ul><div class="bar"><input id="f" type="search" placeholder="Filtrar compositores u obras…" aria-label="Filtrar"></div><h2>Norte de Italia e italianos en el extranjero (medio y tardío)</h2><div class="comp" id="francesco-maria-veracini"><h3 data-s>Francesco Maria Veracini</h3><p class="meta">1690–1768 · Florencia, Venecia, Dresde, Londres</p><p class="intro">Violinista florentino de enorme virtuosismo y carácter excéntrico, que trabajó en Dresde y Londres. Sus sonatas son de las más audaces y originales del barroco tardío.</p><ol class="l"><li tabindex="0" data-s data-q="Veracini Sonate accademiche op. 2" title="Toca para escuchar"><span class="t">Sonate accademiche</span><span class="c">Op. 2</span><span class="y">1744</span><span class="why">Doce sonatas para violín y continuo de forma libre y a veces extravagante, con danzas y melodías populares.</span></li><li tabindex="0" data-s data-q="Veracini sonate op. 1" title="Toca para escuchar"><span class="t">Sonate a violino solo e basso</span><span class="c">Op. 1</span><span class="y">1721</span><span class="why">Sonatas dedicadas al príncipe de Sajonia en Dresde, elegantes y virtuosas.</span></li><li tabindex="0" data-s data-q="Veracini overtures" title="Toca para escuchar"><span class="t">Ouvertures para orquesta</span><span class="why">Suites orquestales al estilo francés escritas para Dresde, brillantes y llenas de danzas.</span></li><li tabindex="0" data-s data-q="Veracini Adriano in Siria" title="Toca para escuchar"><span class="t">Adriano in Siria</span><span class="y">1735</span><span class="why">Ópera para Londres, rival de la de Händel, recuperada en grabación moderna.</span></li></ol></div><div class="comp" id="giuseppe-tartini"><h3 data-s>Giuseppe Tartini</h3><p class="meta">1692–1770 · Padua</p><p class="intro">Violinista, maestro de una escuela en Padua y teórico del sonido. Su técnica de arco y sus sonatas marcaron a generaciones de violinistas en toda Europa.</p><ol class="l"><li tabindex="0" data-s data-q="Tartini Devil&#x27;s Trill sonata" title="Toca para escuchar"><span class="t">Sonata para violín en sol menor “Il trillo del diavolo”</span><span class="c">B.g5</span><span class="why">Según contó, la soñó tras oír al diablo tocar el violín: el último movimiento exige un trino endiablado. Su obra más famosa.</span></li><li tabindex="0" data-s data-q="Tartini Didone abbandonata sonata" title="Toca para escuchar"><span class="t">Sonata para violín en sol menor “Didone abbandonata”</span><span class="c">B.g10</span><span class="why">Sonata inspirada en la reina Dido abandonada por Eneas: melancólica y expresiva.</span></li><li tabindex="0" data-s data-q="Tartini violin concerto D minor D.45" title="Toca para escuchar"><span class="t">Concerto para violín en re menor</span><span class="c">D.45</span><span class="why">Uno de sus conciertos más grabados, con un lento cantabile de gran belleza.</span></li><li tabindex="0" data-s data-q="Tartini cello concerto A major" title="Toca para escuchar"><span class="t">Concierto para violonchelo en la mayor</span><span class="why">Concierto lírico y luminoso, muy querido por los violonchelistas.</span></li><li tabindex="0" data-s data-q="Tartini L&#x27;arte dell&#x27;arco" title="Toca para escuchar"><span class="t">L’arte dell’arco</span><span class="why">Cincuenta variaciones sobre una gavota de Corelli para enseñar el manejo del arco: un catálogo de colores del violín.</span></li></ol></div><div class="comp" id="pietro-locatelli"><h3 data-s>Pietro Locatelli</h3><p class="meta">1695–1764 · Roma, Ámsterdam</p><p class="intro">Violinista de Bérgamo, alumno en el entorno de Corelli, que se estableció en Ámsterdam. Llevó el virtuosismo del violín a extremos nunca vistos, anticipando a Paganini.</p><ol class="l"><li tabindex="0" data-s data-q="Locatelli Christmas concerto op. 1 no. 8" title="Toca para escuchar"><span class="t">Concerto grosso en fa menor “de Navidad”</span><span class="c">Op. 1 n.º 8</span><span class="y">1721</span><span class="why">Concierto que termina con una pastoral tranquila para la Nochebuena, en la tradición de Corelli.</span></li><li tabindex="0" data-s data-q="Locatelli L&#x27;arte del violino op. 3" title="Toca para escuchar"><span class="t">L’arte del violino</span><span class="c">Op. 3</span><span class="y">1733</span><span class="why">Doce conciertos para violín con caprichos solistas de dificultad endiablada en cada uno.</span></li><li tabindex="0" data-s data-q="Locatelli labirinto armonico" title="Toca para escuchar"><span class="t">Capriccio “Il labirinto armonico” (de L’arte del violino)</span><span class="c">Op. 3 n.º 12</span><span class="y">1733</span><span class="why">Un laberinto de acrobacias del violín con el lema: fácil la entrada, difícil la salida.</span></li><li tabindex="0" data-s data-q="Locatelli Il pianto d&#x27;Arianna" title="Toca para escuchar"><span class="t">Concerto “Il pianto d’Arianna”</span><span class="c">Op. 7 n.º 6</span><span class="y">1741</span><span class="why">Concierto teatral que cuenta el llanto de Ariadna abandonada, con recitativos para violín.</span></li><li tabindex="0" data-s data-q="Locatelli flute sonatas op. 2" title="Toca para escuchar"><span class="t">Sonatas para flauta</span><span class="c">Op. 2</span><span class="y">1732</span><span class="why">Doce sonatas para flauta travesera y continuo, elegantes y melódicas.</span></li></ol></div><div class="comp" id="giovanni-battista-sammartini"><h3 data-s>Giovanni Battista Sammartini</h3><p class="meta">c. 1700–1775 · Milán</p><p class="intro">Organista y maestro de capilla en Milán, profesor de Gluck. Sus sinfonías fueron de las primeras del género y hacen de puente entre el barroco y el clasicismo de Haydn. No confundir con su hermano Giuseppe, oboísta.</p><ol class="l"><li tabindex="0" data-s data-q="Sammartini Symphony A major J-C 62" title="Toca para escuchar"><span class="t">Sinfonía en la mayor</span><span class="c">J-C 62</span><span class="why">Sinfonía breve y alegre en tres movimientos: escucha cómo el estilo barroco se vuelve ligero y clásico.</span></li><li tabindex="0" data-s data-q="Sammartini early symphonies" title="Toca para escuchar"><span class="t">Sinfonías tempranas</span><span class="why">Sus primeras sinfonías para cuerdas, de las más antiguas del género, con energía todavía barroca.</span></li><li tabindex="0" data-s data-q="Sammartini late symphonies" title="Toca para escuchar"><span class="t">Sinfonías tardías</span><span class="why">Sinfonías de madurez con trompas y oboes, ya muy cerca de Haydn.</span></li></ol></div>
+<footer>Listas basadas en el “Mapa del barroco por escuelas” y ampliadas obra por obra (24 de diciembre de 2026). Toca una obra (▶) para buscarla en YouTube, Spotify o YouTube Music: los enlaces abren la búsqueda con el compositor y la obra ya escritos. Los números de catálogo van resaltados; donde no hay uno fiable se deja en blanco.</footer>
+</div><script>(function(){
+function q(li){return li.getAttribute('data-q');}
+function open(li){var b=li.querySelector('.ls');
+ if(b){b.hidden=!b.hidden;li.classList.toggle('open',!b.hidden);return;}
+ var s=encodeURIComponent(q(li));b=document.createElement('span');b.className='ls';
+ [['YouTube','https://www.youtube.com/results?search_query='],['Spotify','https://open.spotify.com/search/'],['YouTube Music','https://music.youtube.com/search?q=']].forEach(function(x){
+  var a=document.createElement('a');a.href=x[1]+s;a.target='_blank';a.rel='noopener';a.textContent='▶ '+x[0];b.appendChild(a);});
+ li.appendChild(b);li.classList.add('open');}
+document.addEventListener('click',function(e){if(e.target.closest('a'))return;var li=e.target.closest('ol.l>li');if(li)open(li);});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.matches('ol.l>li')){e.preventDefault();open(e.target);}});
+var f=document.getElementById('f');if(!f)return;
+function n(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+f.addEventListener('input',function(){var t=n(f.value.trim());
+ document.querySelectorAll('[data-s]').forEach(function(el){var hit=!t||n(el.textContent).indexOf(t)>=0;el.classList.toggle('hide',!hit);});
+ document.querySelectorAll('.comp').forEach(function(c){var h=c.querySelector('[data-s]');if(t&&h&&h.tagName!=='LI'&&!h.classList.contains('hide'))c.querySelectorAll('[data-s]').forEach(function(x){x.classList.remove('hide');});});
+ document.querySelectorAll('.comp,.grp').forEach(function(c){var any=!t||c.querySelector('[data-s]:not(.hide)');c.classList.toggle('hide',!any);});});
+})();</script></body></html>

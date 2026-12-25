@@ -1,0 +1,256 @@
+1|AN|V|Awake, put on thy strength|c. 1682–85|
+2|AN|V|Behold, I bring you glad tidings|1687|
+3|AN|V|Behold now, praise the Lord|c. 1680|
+4|AN|V|Be merciful unto me|1683 or before|
+5|AN|V|Blessed are they that fear the Lord|1688|
+6|AN|V|Blessed be the Lord my strength|before 1679|
+7|AN|V|Blessed is he that considereth the poor|c. 1688|
+8|AN|V|Blessed is he whose unrighteousness is forgiven|c. 1680–92|
+9|AN|V|Blessed is the man that feareth the Lord|c. 1688|
+10|AN|F|Blow up the trumpet in Sion|before 1679|
+11|AN|V|Bow down thine ear, O Lord|c. 1680–82|
+12|AN|V|Give sentence with me, O Lord|before 1681|
+13|AN|V|Hear me, O Lord, and that soon|c. 1680–82|two
+14|AN|V|Hear my prayer, O God|before 1683|
+15|AN|F|Hear my prayer, O Lord|before 1683|C minor
+16|AN|V|In thee, O Lord, do I put my trust|c. 1682|
+17|AN|F|In the midst of life|before 1682|two
+18|AN|V|It is a good thing to give thanks|c. 1682–85|
+19|AN|V|I was glad when they said unto me|c. 1682–83|G major
+20|AN|V|I will give thanks unto Thee, O Lord|c. 1682–85|
+21|AN|V|I will give thanks unto the Lord|c. 1680–82|
+22|AN|F|I will sing unto the Lord|before 1679|
+23|AN|V|Let God arise|before 1679|
+24|AN|V|Let mine eyes run down with tears|c. 1682|
+25|AN|F|Lord, how long wilt Thou be angry?|c. 1680–82|
+26|AN|V|Lord, who can tell how oft he offendeth?|c. 1677|
+27|AN|F|Man that is born of woman|c. 1680–82|
+28|AN|V|My beloved spake|before 1677|F major
+29|AN|V|My heart is fixed, O God|c. 1682–85|
+30|AN|V|My heart is inditing|1685|
+31|AN|V|My song shall be always|1690|
+32|AN|V|O consider my adversity||
+33|AN|V|O give thanks unto the Lord|1693|
+34|AN|F|O God, the king of glory|before 1679|B minor
+35|AN|F|O God, thou art my god|c. 1680–82|
+36|AN|F|O God, thou hast cast us out|c. 1680–82|
+37|AN|F|O Lord God of hosts|c. 1680–82|
+38|AN|V|O Lord, grant the King a long life|1685|
+39|AN|V|O Lord, our governor|before 1679|C minor
+40|AN|V|O Lord, rebuke me not||
+41|AN|V|O Lord, Thou art my God|c. 1680–82|
+42|AN|V|O praise God in his holiness|c. 1682–85|
+43|AN|V|O praise the Lord, all ye heathen|before 1681|
+44|AN|V|O sing unto the Lord|1688|
+45|AN|V|Out of the deep have I called|c. 1680|
+46|AN|V|Praise the Lord, O Jerusalem|1689|
+46a|AN|V|Praise the Lord, ye Servants|1698|frag46
+47|AN|V|Praise the Lord, O my soul, and all that is within me|c. 1682–85|
+48|AN|V|Praise the Lord, O my soul, O Lord my God|1687|
+49|AN|V|Rejoice in the Lord alway|c. 1682–85|C major
+50|AN|F|Remember not, Lord, our offences|c. 1679–82|A minor
+51|AN|F|Save me, O God|before 1681|
+52|AN|V|Sing unto God|1687|
+53|AN|V|The Lord is king, be the people never so impatient||
+54|AN|V|The Lord is King, the earth may be glad thereof|1688|
+55|AN|V|The Lord is my light|c. 1682–85|
+56|AN|V|The way of God is an undefiled way|1694|
+57|AN|V|They that go down to the sea in ships|1685|
+58|AN|V|Thou knowest, Lord, the secrets of our hearts|1687|two58
+59|AN|F|Thy righteousness, O God, is very high||
+60|AN|V|Thy way, O God, is holy|1687|
+61|AN|V|Thy word is a lantern unto my feet||
+62|AN|V|Turn thou us, O good Lord||
+63|AN|V|Unto Thee will I cry|c. 1682–85|
+64|AN|V|Who hath believed our report?|c. 1679–80|
+65|AN|V|Why do the heathen so furiously rage together?|c. 1682–85|
+101|HY|catch|Joy, mirth, triumphs I do defy||
+103|HY|gloria|Gloria Patri et Filio|c. 1680|
+104|HY|gloria|Gloria Patri et Filio|c. 1680|canon 3 in 1
+105|HY|gloria|Gloria Patri et Filio|c. 1680|canon 4 in 1, D minor
+106|HY|gloria|Gloria Patri et Filio|c. 1680|canon 4 in 1
+107|HY|gloria|Gloria Patri et Filio||canon 7 in 1
+108|HY|sacred|Laudate Dominum||canon 3 in 1
+109|HY|sacred|Miserere mei|1687|canon 4 in 2
+120|HY|chant|Salmodia anglicana en la menor||dudosa
+121|HY|chant|Salmodia anglicana en sol mayor||dudosa
+122|HY|chant|Salmodia anglicana en sol mayor||dudosa
+123|HY|chant|Salmodia anglicana en re menor||dudosa
+124|HY|chant|Salmodia anglicana en sol mayor||dudosa
+125|HY|tune|Burford, melodía de salmo en sol menor||dudosa
+130|HY|sacred|Ah! few and full of sorrow|c. 1680|
+131|HY|sacred|Beati omnes qui timent Dominum|c. 1680|G minor
+132|HY|sacred|Early, O Lord, my fainting soul|c. 1680|
+133|HY|sacred|Hear me, O Lord, the great support|1680–82|
+134|HY|hymn|In guilty night|1693|
+135|HY|psalm|Jehova, quam multi sunt hostes|c. 1680|A minor
+136|HY|sacred|Lord, I can suffer thy rebukes|c. 1680|G minor
+137|HY|sacred|Lord, not to us, but to thy name|c. 1680|
+138|HY|sacred|O all ye people, clap your hands|c. 1680|
+139|HY|sacred|O happy man that fears the Lord||
+140|HY|sacred|O, I'm sick of life|c. 1680|
+141|HY|sacred|O Lord our governor|c. 1680|
+142|HY|sacred|Plung'd in the confines of despair|c. 1680|
+143|HY|sacred|Since God, so tender a regard|c. 1680|
+144|HY|sacred|When on my sickbed I languish|c. 1680|
+181|HY|hymn|Awake, and with attention hear|1681|
+182|HY|hymn|Awake, ye dead|1693|
+183|HY|hymn|Begin the song, and strike the living lyre|1681|
+184|HY|hymn|Close thine eyes and sleep secure|1688|
+185|HY|hymn|Full of wrath his threatening breath||
+186|HY|hymn|Great God and just|1688|
+187|HY|hymn|Hosanna to the highest||
+188|HY|hymn|How have I strayed|1688|
+189|HY|hymn|How long, great God?|1688|
+190|HY|hymn|In the black dismal dungeon of despair|1688|
+191|HY|hymn|Let the night perish|1688|
+192|HY|hymn|Lord, what is man?|1693|
+193|HY|hymn|Now that the sun hath veiled his light|1688|evening
+195|HY|hymn|Sleep, Adam, sleep and take thy rest|1688|
+196|HY|hymn|Tell me, some pitying angel|1693|
+197|HY|hymn|The earth trembled|1688|
+198|HY|hymn|Thou wakeful shepherd|1688|
+199|HY|hymn|We sing to him, whose wisdom form'd the ear|1688|
+200|HY|hymn|With sick and famish'd eyes|1688|
+230/1|SE|svc|Te Deum laudamus en si bemol mayor|before 1682|Servicio de la mañana
+230/2|SE|svc|Benedictus en si bemol mayor|before 1682|Servicio de la mañana
+230/3|SE|svc|Benedicite omnia opera en si bemol mayor|before 1682|Servicio de la mañana
+230/4|SE|svc|Jubilate Deo en si bemol mayor|before 1682|Servicio de la mañana
+230/5|SE|svc|Kyrie eleison en si bemol mayor|before 1682|Servicio de comunión
+230/6|SE|svc|Credo niceno en si bemol mayor|before 1682|Servicio de comunión
+230/7|SE|svc|Magnificat en si bemol mayor|before 1682|Servicio de la tarde
+230/8|SE|svc|Nunc dimittis en si bemol mayor|before 1682|Servicio de la tarde
+230/9|SE|svc|Cantate Domino en si bemol mayor|before 1682|Servicio de la tarde
+230/10|SE|svc|Deus misereatur en si bemol mayor|before 1682|Servicio de la tarde
+231|SE|svc|Servicio de la tarde en sol menor||
+232|SE|svc|Te Deum y Jubilate Deo en re mayor|1694|
+240|CT|catch|A health to the nut-brown lass|1685|
+241|CT|catch|An ape, a lion, a fox and an ass|1686|
+242|CT|catch|As Roger last night to Jenny lay close||
+243|CT|catch|Bring the bowl and cool Nantz|1693–94|
+244|CT|catch|Call for the reckoning||
+245|CT|catch|Come let us drink||
+246|CT|catch|Come my hearts, play your parts|1685|
+247|CT|catch|Down, down with Bacchus|1693|
+248|CT|catch|Drink on till night be spent|1686|
+249|CT|catch|Full bags, a brisk bottle|1686|
+250|CT|catch|God save our sovereign Charles|1685|
+251|CT|catch|Great Apollo and Bacchus||
+252|CT|catch|Here's a health, pray let it pass||
+253|CT|catch|Here's that will challenge all the fair|1680|
+254|CT|catch|He that drinks is immortal|1686|
+255|CT|catch|If all be true that I do think|1689|
+256|CT|catch|I gave her cakes and I gave her ale|1690|
+257|CT|catch|Is Charleroy's siege come too?|1693|
+258|CT|catch|Let the grave folks go preach|1685|
+259|CT|catch|Let us drink to the blades|1691|
+260|CT|catch|My lady's coachman, John|1688|
+261|CT|catch|Now England's great council's assembled|1685|
+262|CT|catch|Now, now we are met and humours agree|1688|
+263|CT|catch|Of all the instruments that are|1693|
+264|CT|catch|Once in our lives let us drink to our wives|1686|
+265|CT|catch|Once, twice, thrice, I Julia tried||
+266|CT|catch|One industrious insect||
+267|CT|catch|Pale faces, stand by|1688|
+268|CT|catch|Pox on you for a fop||
+269|CT|catch|Prithee be n't so sad and serious||
+270|CT|catch|Room for th'express|1694|
+271|CT|catch|Since the duke is return'd|1685|
+272|CT|catch|Since time so kind to us does prove||
+273|CT|catch|Sir Walter enjoying his damsel||
+274|CT|catch|Soldier, soldier, take off thy wine||
+275|CT|catch|Sum up all the delights|1688|
+276|CT|catch|The Macedon youth|1686|
+277|CT|catch|The miller's daughter riding|1686|
+278|CT|catch|The surrender of Limerick|1691|
+279|CT|catch|'Tis easy to force|1685|
+280|CT|catch|'Tis too late for a coach|1686|
+281|CT|catch|'Tis women makes us love|1685|
+282|CT|catch|To all lovers of music|1687|
+283|CT|catch|To thee, to thee and to a maid|1685|
+284|CT|catch|True Englishmen drink a good health|c. 1689|
+285|CT|catch|Under a green elm lies Luke Shepherd's helm|1686|
+286|CT|catch|Under this stone lies Gabriel John|1686|
+287|CT|catch|When V and I together meet|1686|
+288|CT|catch|Who comes there?|1685|
+289|CT|catch|Wine in a morning makes us frolic and gay|1686|
+290|CT|catch|Would you know how we meet|1685|
+291|CT|catch|Young Colin cleaving of a beam|1691|
+292|CT|catch|Young John the gard'ner|1683|
+320|OD|ode|Arise my Muse|1690|
+321|OD|ode|Celebrate this festival|1693|
+322|OD|ode|Celestial music did the gods inspire|1689|
+323|OD|ode|Come ye sons of art|1694|D major
+324|OD|ode|Fly, bold rebellion|1683|
+325|OD|ode|From hardy climes and dangerous toils of war|1683|
+326|OD|ode|From those serene and rapturous joys|1684|
+327|OD|ode|Great parent, hail!|1694|
+328|OD|ode|Hail, bright Cecilia!|1692|D major; cecilia
+329|OD|ode|Laudate Ceciliam|1683|
+331|OD|ode|Love's goddess sure was blind|1692|
+332|OD|ode|Now does the glorious day appear|1689|
+333|OD|ode|Of old when heroes thought it base|1690|yorkshire
+334|OD|ode|Raise, raise the voice|c. 1685|
+335|OD|ode|Sound the trumpet, beat the drum|1687|james
+336|OD|ode|Swifter, Isis, swifter flow|1681|
+337|OD|ode|The summer's absence unconcerned we bear|1682|
+338|OD|ode|Welcome, welcome glorious morn|1691|
+339|OD|ode|Welcome to all the pleasures|1683|
+340|OD|ode|Welcome, vicegerent of the mighty king|1680|
+341|OD|ode|What, what shall be done in behalf of the man?|1682|
+342|OD|ode|Who can from joy refrain?|1695|C major; gloucester
+343|OD|ode|Why, why are all the Muses mute?|1685|
+344|OD|ode|Ye tuneful Muses|1686|
+351|SO|song|Aaron thus propos'd to Moses|1688|dudosa
+352|SO|song|Ah! Cruel nymph, you give despair||
+353|SO|song|Ah! how pleasant 'tis to love|1688|
+354|SO|song|Ah! Cruel nymph, you give despair||
+355|SO|song|Amidst the shades and cool refreshing streams|1687|
+356|SO|song|Amintas, to my grief I see|1679|
+357|SO|song|Amintor, heedless of his flocks|1681|
+358|SO|song|Ask me to love no more|1694|
+359|SO|song|A thousand sev'ral ways I tried|1684|
+360|SO|song|Bacchus is a power divine||
+361|SO|song|Beware, poor Shepherds|1684|
+362|SO|song|Cease, anxious world|1687|
+363|SO|song|Cease, O my sad soul|1678|
+364|SO|song|Celia's fond, too long I've loved her|1694|
+365|SO|song|Corinna is divinely fair|1692|
+367|SO|song|Cupid, the slyest rogue alive|1685|
+368|SO|song|Farewell, all joys|1685|
+369|SO|song|Fly swift, ye hours|1692|
+370|SO|song|From silent shades and the Elysian groves|1683|
+371|SO|song|Hears not my Phyllis (The Knotting Song)|1695|
+372|SO|song|He himself courts his own ruin|1684|
+373|SO|song|How delightful's the life of an innocent swain||
+374|SO|song|How I sigh when I think of the charms|1681|
+375|SO|song|I came, I saw, and was undone||
+376|SO|song|I envy not a monarch's fate|1693|
+377|SO|song|I fain would be free||
+378|SO|song|If grief has any power to kill|1685|
+379|SO|song|If music be the food of love|1692–95|
+380|SO|song|If prayers and tears||
+381|SO|song|I lov'd fair Celia|1694|
+382|SO|song|I love and I must||
+383|SO|song|Incassum Lesbia, incassum rogas|1695|
+384|SO|song|In Cloris all soft charms|1684|
+385|SO|song|In vain we dissemble|1685|
+386|SO|song|I resolve against cringing|1679|
+387|SO|song|I saw that you were grown so high|1678|
+388|SO|song|I take no pleasure in the sun's bright beams|1681|
+389|SO|song|Leave these useless arts in loving||
+390|SO|song|Let each gallant heart|1683|
+391|SO|song|Let formal lovers still pursue|1687|
+392|SO|song|Love arms himself in Celia's eyes||
+393|SO|song|Love is now become a trade|1685|
+394|SO|song|Lovely Albina's come ashore||
+395|SO|song|Love's power in my heart shall find no compliance|1688|
+396|SO|song|Love, thou canst hear, tho' thou art blind|1695|
+397|SO|song|More love or more disdain I crave|1678|
+399|SO|song|My heart, wherever you appear|1685|
+400|SO|song|Not all my torments can your pity move||
+401|SO|song|No watch, dear Celia, just is found|1693|
+402|SO|song|O! fair Cedaria, hide those eyes||
+403|SO|song|O! how happy's he|1690|
+404|SO|song|Olinda in the shades unseen||
+405|SO|song|On the brow of Richmond Hill|1692|

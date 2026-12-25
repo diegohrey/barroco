@@ -1,0 +1,23 @@
+{
+ "slug": "dieterich-buxtehude",
+ "carpeta": "buxtehude-obra-completa",
+ "nombre": "Buxtehude",
+ "nombre_completo": "Dieterich Buxtehude",
+ "busqueda": "Buxtehude",
+ "prefijo": "BuxWV",
+ "sin_numero": "sin BuxWV",
+ "catalogo": "Buxtehude-Werke-Verzeichnis (BuxWV) de Georg Karstädt",
+ "fuente": "Lista de obras de Dietrich Buxtehude en IMSLP (Petrucci Music Library), ordenada por número BuxWV, con tonalidad, fecha y plantilla; consultada en diciembre de 2026.",
+ "fuente_url": "https://imslp.org/wiki/List_of_works_by_Dietrich_Buxtehude",
+ "incompleto": "",
+ "intro": "Catálogo completo de Buxtehude según el BuxWV: las 275 obras numeradas y las 13 del apéndice. Empieza por la música vocal (cantatas y otras obras vocales), sigue con el órgano (obras libres y sobre corales), el teclado y la música de cámara, y termina con las obras dudosas o de otros autores.",
+ "categorias": [
+  {"id": "cantatas", "titulo": "Cantatas y obras vocales sacras", "corto": "Cantatas", "desc": "BuxWV 1–112: cantatas, salmos, motetes y conciertos sacros, en orden alfabético por título como en el catálogo."},
+  {"id": "vocal-varia", "titulo": "Otras obras vocales: misas, arias, cánones y Abendmusiken", "corto": "Otras vocales", "desc": "BuxWV 113–135: misa, motetes, arias de circunstancia, cánones y oratorios de las Abendmusiken de Lübeck, muchos perdidos."},
+  {"id": "organo-libre", "titulo": "Órgano: preludios, tocatas y otras obras libres", "corto": "Órgano libre", "desc": "BuxWV 136–176 y 225: preludios, tocatas, chaconas, passacaglia, canzonas y fugas."},
+  {"id": "organo-coral", "titulo": "Órgano: preludios corales y magníficats", "corto": "Órgano coral", "desc": "BuxWV 177–224: obras para órgano sobre corales luteranos y magníficats."},
+  {"id": "teclado", "titulo": "Teclado: suites y variaciones", "corto": "Teclado", "desc": "BuxWV 226–251: suites y variaciones para clave u otro teclado."},
+  {"id": "camara", "titulo": "Música de cámara", "corto": "Cámara", "desc": "BuxWV 252–275: sonatas para violín, viola da gamba y continuo, incluidas las dos colecciones impresas."},
+  {"id": "apendice", "titulo": "Apéndice: obras dudosas y de otros autores", "corto": "Apéndice", "desc": "BuxWV Anh. 1–13: obras de atribución dudosa (Anh. 1–8) y obras que el catálogo asigna a otros compositores (Anh. 9–13)."}
+ ]
+}

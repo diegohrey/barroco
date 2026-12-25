@@ -1,0 +1,76 @@
+{
+ "slug": "henry-purcell",
+ "carpeta": "purcell-obra-completa",
+ "nombre": "Purcell",
+ "nombre_completo": "Henry Purcell",
+ "busqueda": "Purcell",
+ "prefijo": "Z",
+ "sin_numero": "sin Z",
+ "catalogo": "catálogo de Franklin B. Zimmerman (Z)",
+ "fuente": "Catálogo de Franklin B. Zimmerman, tomado del artículo «List of compositions by Henry Purcell» de la Wikipedia en inglés (diciembre de 2026). Los títulos son los primeros versos en inglés o latín; las piezas de las óperas y de la música de escena llevan el número de la obra y el de la pieza.",
+ "fuente_url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Henry_Purcell",
+ "incompleto": "La lista de la fuente salta algunos números del catálogo (por ejemplo Z 102, 194, 366, 398, 419, 439, 593, 643, 664) y no detalla las piezas de algunas suites perdidas.",
+ "intro": "Todo el catálogo Z de Purcell: anthems para la Capilla Real, himnos y servicios, catches, odas de bienvenida y para santa Cecilia, más de doscientas canciones, la música para el teatro con cada canción y danza, Dido and Aeneas y las semióperas pieza por pieza, y su música para teclado, violas y sonatas en trío.",
+ "categorias": [
+  {
+   "id": "anthems",
+   "titulo": "Anthems",
+   "corto": "Anthems",
+   "desc": "Z 1–65: anthems para el servicio anglicano, con solistas (verse anthems) o solo para coro (full anthems), y la música para el funeral de la reina María."
+  },
+  {
+   "id": "himnos",
+   "titulo": "Himnos, canciones sacras y servicios",
+   "corto": "Himnos y servicios",
+   "desc": "Z 101–232: glorias y cánones, himnos y salmos a varias voces, canciones sacras para una o dos voces y los servicios en si bemol, sol menor y re mayor."
+  },
+  {
+   "id": "catches",
+   "titulo": "Catches",
+   "corto": "Catches",
+   "desc": "Z 240–292: cánones cómicos para cantar entre amigos, muchos de taberna y de actualidad."
+  },
+  {
+   "id": "odas",
+   "titulo": "Odas y canciones de bienvenida",
+   "corto": "Odas",
+   "desc": "Z 320–344: odas para la corte, para santa Cecilia y para cumpleaños reales, como Come ye sons of art y Hail, bright Cecilia."
+  },
+  {
+   "id": "canciones",
+   "titulo": "Canciones",
+   "corto": "Canciones",
+   "desc": "Z 351–547: canciones profanas para una, dos y tres voces con continuo."
+  },
+  {
+   "id": "teatro",
+   "titulo": "Música de escena",
+   "corto": "Teatro",
+   "desc": "Z 570–613: oberturas, danzas y canciones para obras de teatro, entre ellas Abdelazer, Oedipus (Music for a while) y Bonduca."
+  },
+  {
+   "id": "operas",
+   "titulo": "Dido and Aeneas y las semióperas",
+   "corto": "Óperas",
+   "desc": "Z 626–632: Dido and Aeneas, Dioclesian, King Arthur, The Fairy-Queen, The Indian Queen, The Tempest y Timon of Athens, pieza por pieza."
+  },
+  {
+   "id": "teclado",
+   "titulo": "Teclado y órgano",
+   "corto": "Teclado",
+   "desc": "Z 641–721: piezas sueltas y suites para clave y voluntarios para órgano."
+  },
+  {
+   "id": "camara",
+   "titulo": "Música de cámara: violas, pavanas y sonatas",
+   "corto": "Cámara",
+   "desc": "Z 730–850: fantasías e In nomine para violas, pavanas, oberturas y las sonatas en trío."
+  },
+  {
+   "id": "otras",
+   "titulo": "Obras con número Z especial o sin número",
+   "corto": "Otras",
+   "desc": "Obras del apéndice del catálogo (ZD, ZN, ZS), arreglos para teclado (ZT) y obras sin número Z."
+  }
+ ]
+}

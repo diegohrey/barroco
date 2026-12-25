@@ -1,0 +1,22 @@
+{
+ "slug": "jean-philippe-rameau",
+ "carpeta": "rameau-obra-completa",
+ "nombre": "Rameau",
+ "nombre_completo": "Jean-Philippe Rameau",
+ "busqueda": "Rameau",
+ "prefijo": "RCT",
+ "sin_numero": "sin RCT",
+ "catalogo": "Rameau Catalogue Thématique (RCT), de Sylvie Bouissou",
+ "fuente": "Lista de obras por número RCT de IMSLP («List of works by Jean-Philippe Rameau»); piezas de cada colección de clave según las páginas de IMSLP de cada colección y el artículo «Pièces de Clavecin» de la Wikipedia en inglés; consulta de diciembre de 2026.",
+ "fuente_url": "https://imslp.org/wiki/List_of_works_by_Jean-Philippe_Rameau",
+ "incompleto": "Las piezas sueltas de clave llevan el número RCT de su suite porque la fuente no da subnúmeros; la lista no detalla los números de cada ópera ni otras piezas sueltas o arreglos que el RCT pueda incluir.",
+ "intro": "La obra de Jean-Philippe Rameau según el catálogo temático RCT: las suites de clave pieza por pieza, las Pièces de clavecin en concerts, los grandes motetes, los cánones, las canciones y cantatas, y todas sus obras para la escena, de Hippolyte et Aricie a Les Boréades. Las obras escénicas siguen el orden alfabético del propio catálogo.",
+ "categorias": [
+  {"id": "clave", "titulo": "Música para clave", "corto": "Clave", "desc": "Los tres libros de piezas de clave (1706, 1724, 1726/27), pieza por pieza, y las piezas sueltas."},
+  {"id": "conciertos", "titulo": "Pièces de clavecin en concerts", "corto": "Conciertos", "desc": "Los cinco conciertos de 1741 para clave con violín o flauta y viola da gamba."},
+  {"id": "motetes", "titulo": "Motetes", "corto": "Motetes", "desc": "Los grandes motetes latinos (RCT 13–16)."},
+  {"id": "canones", "titulo": "Cánones", "corto": "Cánones", "desc": "Cánones vocales a tres, cuatro, cinco y seis voces (RCT 17–20 bis)."},
+  {"id": "cantatas", "titulo": "Canciones y cantatas", "corto": "Cantatas", "desc": "Canciones con continuo y cantatas francesas (RCT 21–28)."},
+  {"id": "escena", "titulo": "Óperas y obras escénicas", "corto": "Escena", "desc": "Tragedias en música, óperas-ballet, comedias líricas, pastorales, actos de ballet y música para la Opéra-Comique (RCT 29–62)."}
+ ]
+}

@@ -1,0 +1,351 @@
+109|C|Strings|C major|
+110|C|Strings|C major|
+111|C|Strings|C major|Related to the sinfonia for the opera Giustino, RV 717
+113|C|Strings|C major|
+114|C|Strings|C major|
+115|C|Strings|C major|Ripieno
+117|C|Strings|C major|Related to the serenata La Senna festeggiante, RV 693
+118|C|Strings|C minor|
+119|C|Strings|C minor|
+120|C|Strings|C minor|
+121|C|Strings|D major|
+123|C|Strings|D major|Final movement related to RV 579
+124|C|Strings|D major|Op. 12 No. 3
+126|C|Strings|D major|
+786|C|Strings|D major|Incomplete
+127|C|Strings|D minor|
+128|C|Strings|D minor|
+129|C|Strings|D minor|Madrigalesco
+133|C|Strings|E minor|
+134|C|Strings|E minor|Also listed as a sinfonia by Ryom
+136|C|Strings|F major|
+138|C|Strings|F major|
+139|C|Strings|F major|Related to RV 543
+141|C|Strings|F major|
+142|C|Strings|F major|
+143|C|Strings|F minor|
+144|C|Strings|G major|Inauthentic. Introdutione by Giuseppe Tartini
+145|C|Strings|G major|
+150|C|Strings|G major|
+151|C|Strings|G major|Alla rustica
+152|C|Strings|G minor|Ripieno
+153|C|Strings|G minor|Originale
+154|C|Strings|G minor|
+155|C|Strings|G minor|
+156|C|Strings|G minor|Related to RV 103
+157|C|Strings|G minor|
+158|C|Strings|A major|Ripieno
+159|C|Strings|A major|Related to 2 arias from the opera La verità in cimento, RV 739
+160|C|Strings|A major|
+161|C|Strings|A minor|
+163|C|Strings|B♭ major|Conca
+164|C|Strings|B♭ major|Concerto di Parigi
+165|C|Strings|B♭ major|
+166|C|Strings|B♭ major|
+167|C|Strings|B♭ major|
+466|C|Bassoon, strings|C major|
+467|C|Bassoon, strings|C major|
+468|C|Bassoon, strings|C major|Incomplete
+469|C|Bassoon, strings|C major|
+470|C|Bassoon, strings|C major|Related to RV 447 and RV 448
+471|C|Bassoon, strings|C major|Closely related to RV 450
+472|C|Bassoon, strings|C major|
+473|C|Bassoon, strings|C major|
+474|C|Bassoon, strings|C major|
+475|C|Bassoon, strings|C major|
+476|C|Bassoon, strings|C major|
+477|C|Bassoon, strings|C major|
+478|C|Bassoon, strings|C major|
+479|C|Bassoon, strings|C major|
+480|C|Bassoon, strings|C minor|
+481|C|Bassoon, strings|D minor|1st movement related to RV 406
+482|C|Bassoon, strings|D minor|Incomplete
+483|C|Bassoon, strings|E♭ major|
+484|C|Bassoon, strings|E minor|
+485|C|Bassoon, strings|F major|Related to RV 457
+486|C|Bassoon, strings|F major|
+487|C|Bassoon, strings|F major|
+488|C|Bassoon, strings|F major|
+489|C|Bassoon, strings|F major|
+490|C|Bassoon, strings|F major|
+491|C|Bassoon, strings|F major|
+492|C|Bassoon, strings|G major|
+493|C|Bassoon, strings|G major|
+494|C|Bassoon, strings|G major|
+495|C|Bassoon, strings|G minor|
+496|C|Bassoon, strings|G minor|Dedicated to the Marquis of Morzin
+497|C|Bassoon, strings|A minor|
+498|C|Bassoon, strings|A minor|
+499|C|Bassoon, strings|A minor|
+500|C|Bassoon, strings|A minor|
+501|C|Bassoon, strings|B♭ major|La notte
+502|C|Bassoon, strings|B♭ major|
+503|C|Bassoon, strings|B♭ major|
+504|C|Bassoon, strings|B♭ major|
+398|C|Cello, strings|C major|
+399|C|Cello, strings|C major|
+400|C|Cello, strings|C major|
+401|C|Cello, strings|C minor|
+402|C|Cello, strings|C minor|
+403|C|Cello, strings|D major|
+404|C|Cello, strings|D major|Inauthentic; withdrawn and moved to Anh. 145
+405|C|Cello, strings|D minor|
+406|C|Cello, strings|D minor|1st movement related to RV 481
+407|C|Cello, strings|D minor|
+408|C|Cello, strings|E♭ major|
+787|C|Cello, strings|E minor|Incomplete
+410|C|Cello, strings|F major|
+411|C|Cello, strings|F major|
+412|C|Cello, strings|F major|
+413|C|Cello, strings|G major|
+414|C|Cello, strings|G major|Related to RV 438
+415|C|Cello, strings|G major|Inauthentic; withdrawn and moved to Anh. 146
+416|C|Cello, strings|G minor|
+417|C|Cello, strings|G minor|
+418|C|Cello, strings|A minor|
+419|C|Cello, strings|A minor|
+420|C|Cello, strings|A minor|
+421|C|Cello, strings|A minor|
+422|C|Cello, strings|A minor|
+423|C|Cello, strings|B♭ major|
+788|C|Cello, strings|B♭ major|Incomplete
+424|C|Cello, strings|B minor|
+409|C|Cello, bassoon, strings|E minor|
+531|C|2 cellos, strings|G minor|
+559|C|2 clarinets, 2 oboes, strings|C major|
+560|C|2 clarinets, 2 oboes, strings|C major|
+443|C|Flautino, strings|C major|
+444|C|Flautino, strings|C major|
+445|C|Flautino, strings|A minor|
+426|C|Flute, strings|D major|
+427|C|Flute, strings|D major|
+428|C|Flute, strings|D major|Op. 10 No. 3: Il gardellino. Closely related to RV 90
+429|C|Flute, strings|D major|
+430|C|Flute, strings|E minor|Closely related to RV 275a
+431|C|Flute, strings|E minor|Incomplete
+431a|C|Flute, strings|D minor|Il Gran Mogol
+432|C|Flute, strings|E minor|Incomplete
+433|C|Flute, strings|F major|Op. 10 No. 1: La tempesta di mare; closely related to RV 98 and RV 570
+434|C|Flute, strings|F major|Op. 10 No. 5. Closely related to RV 442
+435|C|Flute, strings|G major|Op. 10 No. 4
+436|C|Flute, strings|G major|
+437|C|Flute, strings|G major|Op. 10 No. 6. Closely related to RV 101
+438|C|Flute, strings|G major|Related to RV 414
+439|C|Flute, strings|G minor|Op. 10 No. 2: La notte. Closely related to RV 104
+440|C|Flute, strings|A minor|
+750|C|Flute, strings||Former number for the national concertos, now RV 821 to 826; lost
+783|C|Flute, strings|D major|Composed in 1740, discovered in 1990 in Schwerin
+784|C|Flute, strings|G major|Lost
+805|C|Flute, strings|G major|Lost
+821|C|Flute, strings||La Francia. Lost
+822|C|Flute, strings||L'Inghilterra. Lost
+823|C|Flute, strings||L'Olanda. Lost
+824|C|Flute, strings||La Germania. Lost
+825|C|Flute, strings||La Spania. Lost
+826|C|Flute, strings||L'Italia. Lost
+89|C|Flute, 2 violins|D major|
+102|C|Flute, 2 violins|G major|
+88|C|Flute, oboe, violin, bassoon, strings|C major|
+98|C|Flute, oboe, violin, bassoon, strings|F major|La tempesta di mare. Related to RV 433 and RV 570
+99|C|Flute, oboe, violin, bassoon, strings|F major|Related to RV 571
+107|C|Flute, oboe, violin, bassoon, strings|G minor|
+570|C|Flute, oboe, violin, bassoon, strings|F major|La tempesta di mare. Related to RV 98 and RV 433
+106|C|Flute, violin, bassoon|G minor|
+91|C|Flute, violin, bassoon, strings|D major|
+96|C|Flute, violin, bassoon, strings|D minor|
+100|C|Flute, violin, bassoon, strings|F major|
+104|C|Flute, 2 violins, bassoon|G minor|La notte. Closely related to RV 439
+533|C|2 flutes, strings|C major|
+572|C|2 flutes, 2 oboes, violin, cello, harpsichord, strings|F major|Il Proteo, o il mondo al rovescio. Related to RV 544
+751|C|2 flutes, 2 violins, 2 bassoons, strings|D major|Lost
+780|C|Harpsichord, strings|A major|Related to RV 546
+538|C|2 horns, strings|F major|
+539|C|2 horns, strings|F major|
+93|C|Lute, 2 violins|D major|
+425|C|Mandolin, strings|C major|
+532|C|2 mandolins, strings|G major|
+446|C|Oboe, strings|C major|
+447|C|Oboe, strings|C major|Related to RV 448 and RV 470
+448|C|Oboe, strings|C major|Related to RV 447 and RV 470
+449|C|Oboe, strings|C major|Oboe version of RV 178 (Op. 8 No. 12)
+450|C|Oboe, strings|C major|Closely related to RV 471
+451|C|Oboe, strings|C major|
+452|C|Oboe, strings|C major|
+453|C|Oboe, strings|D major|
+454|C|Oboe, strings|D minor|Oboe version of RV 236 (Op. 8 No. 9)
+455|C|Oboe, strings|F major|
+456|C|Oboe, strings|F major|
+457|C|Oboe, strings|F major|Closely related to RV 485
+458|C|Oboe, strings|F major|Inauthentic. Withdrawn and moved to Anh. 152
+459|C|Oboe, strings|G minor|Incomplete
+460|C|Oboe, strings|G minor|Op. 11 No. 6. Closely related to RV 334
+461|C|Oboe, strings|A minor|
+462|C|Oboe, strings|A minor|
+463|C|Oboe, strings|A minor|Related to RV 500
+464|C|Oboe, strings|B♭ major|Inauthentic; withdrawn and moved to Anh. 141
+465|C|Oboe, strings|B♭ major|Inauthentic; withdrawn and moved to Anh. 142
+545|C|Oboe, bassoon, strings|G major|
+812|C|Oboe, cello, strings|G minor|
+534|C|2 oboes, strings|C major|
+535|C|2 oboes, strings|D minor|
+536|C|2 oboes, strings|A minor|
+573|C|2 oboes, 2 horns, 2 bassoons, strings|F major|Lost
+441|C|Recorder, strings|C minor|
+442|C|Recorder, strings|F major|Closely related to RV 434
+103|C|Recorder, oboe, bassoon|G minor|Related to RV 156 and RV 328
+94|C|Recorder, oboe, violin, bassoon|D major|
+101|C|Recorder, oboe, violin, bassoon|G major|Related to RV 437
+105|C|Recorder, oboe, violin, bassoon|G minor|
+95|C|Recorder, oboe, violin, bassoon|D major|La pastorella
+87|C|Recorder, oboe, 2 violins|C major|
+92|C|Recorder, violin, bassoon|D major|
+108|C|Recorder, 2 violins|A minor|
+537|C|2 trumpets, strings|C major|
+781|C|2 trumpets, strings|D major|Related to RV 563
+392|C|Viola d'amore, strings|D major|
+393|C|Viola d'amore, strings|D minor|
+394|C|Viola d'amore, strings|D minor|
+395|C|Viola d'amore, strings|D minor|
+395a|C|Viola d'amore, strings|D minor|
+396|C|Viola d'amore, strings|A major|Related to RV 744
+397|C|Viola d'amore, strings|A minor|
+540|C|Viola d'amore, lute, strings|D minor|
+97|C|Viola d'amore, 2 horns, 2 oboes, bassoon, strings|F major|
+170|C|Violin, strings|C major|Dresden concerto
+171|C|Violin, strings|C major|Per Sua Maestà Cesarea Cattolica
+172|C|Violin, strings|C major|Dedicated to Pisendel
+173|C|Violin, strings|C major|Op. 12 No. 4
+174|C|Violin, strings|C major|Lost
+175|C|Violin, strings|C major|
+176|C|Violin, strings|C major|
+177|C|Violin, strings|C major|
+178|C|Violin, strings|C major|Il cimento dell'armonia e dell'inventione, Op. 8 No. 12
+179|C|Violin, strings|C major|
+179a|C|Violin, strings|C major|Different 3rd movement from RV 179; per Anna Maria
+180|C|Violin, strings|C major|Il piacere, Op. 8 No. 6
+181|C|Violin, strings|C major|
+181a|C|Violin, strings|C major|La cetra, Op. 9 No. 1
+182|C|Violin, strings|C major|
+183|C|Violin, strings|C major|
+184|C|Violin, strings|C major|Dresden concerto
+185|C|Violin, strings|C major|La stravaganza, Op. 4 No. 7
+186|C|Violin, strings|C major|
+187|C|Violin, strings|C major|
+188|C|Violin, strings|C major|Op. 7 No. 2
+189|C|Violin, strings|C major|
+190|C|Violin, strings|C major|
+191|C|Violin, strings|C major|
+193|C|Violin, strings|C major|Lost
+194|C|Violin, strings|C major|
+195|C|Violin, strings|C major|Amsterdam concerto
+196|C|Violin, strings|C minor|La stravaganza, Op. 4 No. 10
+197|C|Violin, strings|C minor|
+198|C|Violin, strings|C minor|
+198a|C|Violin, strings|C minor|La cetra, Op. 9 No. 11
+199|C|Violin, strings|C minor|Il sospetto
+200|C|Violin, strings|C minor|Lost
+201|C|Violin, strings|C minor|
+202|C|Violin, strings|C minor|Op. 11 No. 5
+203|C|Violin, strings|D major|Incomplete
+204|C|Violin, strings|D major|La stravaganza, Op. 4 No. 11
+205|C|Violin, strings|D major|Dedicated to Pisendel
+206|C|Violin, strings|D major|
+207|C|Violin, strings|D major|Op. 11 No. 1
+208|C|Violin, strings|D major|Grosso Mogul (Bach BWV 594)
+208a|C|Violin, strings|D major|Op. 7 No. 11
+209|C|Violin, strings|D major|
+210|C|Violin, strings|D major|Il cimento dell'armonia e dell'inventione, Op. 8 No. 11
+211|C|Violin, strings|D major|
+212|C|Violin, strings|D major|Per la solennità della Santa Lingua di Sant'Antonio in Padova
+212a|C|Violin, strings|D major|
+213|C|Violin, strings|D major|Dresden concerto
+213a|C|Violin, strings|D major|Different 3rd movement from RV 213; incomplete
+214|C|Violin, strings|D major|Op. 7 No. 12
+215|C|Violin, strings|D major|
+216|C|Violin, strings|D major|Op. 6 No. 4
+217|C|Violin, strings|D major|
+218|C|Violin, strings|D major|
+219|C|Violin, strings|D major|Dresden concerto
+220|C|Violin, strings|D major|Amsterdam concerto
+221|C|Violin in tromba marina, strings|D major|
+222|C|Violin, strings|D major|
+223|C|Violin, strings|D major|Closely related to RV 263a and RV 762
+224|C|Violin, strings|D major|Dresden concerto
+224a|C|Violin, strings|D major|Different 2nd movement from RV 224
+225|C|Violin, strings|D major|
+226|C|Violin, strings|D major|
+227|C|Violin, strings|D major|
+228|C|Violin, strings|D major|Dresden concerto
+229|C|Violin, strings|D major|
+230|C|Violin, strings|D major|L'estro armonico, Op. 3 No. 9 (Bach BWV 972)
+231|C|Violin, strings|D major|
+232|C|Violin, strings|D major|
+233|C|Violin, strings|D major|
+234|C|Violin, strings|D major|L'inquietudine
+235|C|Violin, strings|D minor|
+236|C|Violin, strings|D minor|Il cimento dell'armonia e dell'inventione, Op. 8 No. 9. Closely related to RV 454
+237|C|Violin, strings|D minor|Dedicated to Pisendel
+238|C|Violin, strings|D minor|La cetra, Op. 9 No. 8
+239|C|Violin, strings|D minor|Op. 6 No. 6
+240|C|Violin, strings|D minor|Dresden concerto
+241|C|Violin, strings|D minor|Dresden concerto
+242|C|Violin, strings|D minor|Il cimento dell'armonia e dell'inventione, Op. 8 No. 7; dedicated to Pisendel
+243|C|Violin, strings|D minor|Con violino senza cantin, with scordatura
+244|C|Violin, strings|D minor|Op. 12 No. 2
+245|C|Violin, strings|D minor|Dresden concerto
+246|C|Violin, strings|D minor|
+247|C|Violin, strings|D minor|
+248|C|Violin, strings|D minor|Per Anna Maria della Pietà
+249|C|Violin, strings|D minor|La stravaganza, Op. 4 No. 8
+250|C|Violin, strings|E♭ major|
+251|C|Violin, strings|E♭ major|
+252|C|Violin, strings|E♭ major|
+253|C|Violin, strings|E♭ major|La tempesta di mare, Op. 8 No. 5
+254|C|Violin, strings|E♭ major|
+255|C|Violin, strings|E♭ major|Lost
+256|C|Violin, strings|E♭ major|Il ritiro
+257|C|Violin, strings|E♭ major|
+258|C|Violin, strings|E♭ major|
+259|C|Violin, strings|E♭ major|Op. 6 No. 2
+260|C|Violin, strings|E♭ major|Dresden concerto
+261|C|Violin, strings|E♭ major|
+262|C|Violin, strings|E♭ major|Dresden concerto
+263|C|Violin, strings|E major|
+263a|C|Violin, strings|E major|La cetra, Op. 9 No. 4
+264|C|Violin, strings|E major|
+265|C|Violin, strings|E major|L'estro armonico, Op. 3 No. 12 (Bach BWV 976)
+266|C|Violin, strings|E major|
+267|C|Violin, strings|E major|Dresden concerto
+267a|C|Violin, strings|E major|
+268|C|Violin, strings|E major|
+269|C|Violin, strings|E major|La primavera, Op. 8 No. 1, Le quattro stagioni
+270|C|Violin, strings|E major|Il riposo, per il Santissimo Natale
+270a|C|Violin, strings|E major|Different 2nd movement from RV 270; incomplete
+271|C|Violin, strings|E major|L'amoroso
+272|C|Violin, strings|E minor|By Johann Adolph Hasse; withdrawn and moved to Anh. 64
+273|C|Violin, strings|E minor|
+274|C|Violin, strings|E minor|
+275|C|Violin, strings|E minor|
+275a|C|Violin, strings|E minor|Related to RV 430
+276|C|Violin, strings|E minor|
+277|C|Violin, strings|E minor|Op. 11 No. 2: Il favorito
+278|C|Violin, strings|E minor|
+279|C|Violin, strings|E minor|La stravaganza, Op. 4 No. 2
+280|C|Violin, strings|E minor|Op. 6 No. 5
+281|C|Violin, strings|E minor|
+282|C|Violin, strings|F major|
+283|C|Violin, strings|F major|
+284|C|Violin, strings|F major|La stravaganza, Op. 4 No. 9
+285|C|Violin, strings|F major|Dresden concerto
+285a|C|Violin, strings|F major|Op. 7 No. 5
+286|C|Violin, strings|F major|Per la solennità di San Lorenzo
+287|C|Violin, strings|F major|
+288|C|Violin, strings|F major|
+289|C|Violin, strings|F major|
+290|C|Violin, strings|F major|Lost
+291|C|Violin, strings|F major|
+292|C|Violin, strings|F major|Dresden concerto
+293|C|Violin, strings|F major|L'autunno, Op. 8 No. 3, Le quattro stagioni
+294|C|Violin, strings|F major|Il ritiro
+294a|C|Violin, strings|F major|
+295|C|Violin, strings|F major|

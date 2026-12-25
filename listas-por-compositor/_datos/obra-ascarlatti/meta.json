@@ -1,0 +1,64 @@
+{
+ "slug": "alessandro-scarlatti",
+ "carpeta": "ascarlatti-obra-completa",
+ "nombre": "A. Scarlatti",
+ "nombre_completo": "Alessandro Scarlatti",
+ "busqueda": "Alessandro Scarlatti",
+ "prefijo": "H.",
+ "sin_numero": "s/n",
+ "catalogo": "Catálogo de cantatas de Edwin Hanley (H.); las demás obras no tienen número",
+ "fuente": "Wikipedia en inglés («List of operas by Alessandro Scarlatti») para las óperas; Wikipedia en francés («Liste des œuvres d'Alessandro Scarlatti») para serenatas, oratorios, misas, música sacra, madrigales e instrumental; y la categoría de Alessandro Scarlatti en IMSLP para las cantatas con número de Hanley; consultadas en diciembre de 2026.",
+ "fuente_url": "https://fr.wikipedia.org/wiki/Liste_des_%C5%93uvres_d%27Alessandro_Scarlatti",
+ "incompleto": "Lista parcial. Cantatas: se le atribuyen unas 820 (Hanley catalogó 783 y dio por seguras 553), pero aquí solo figuran las 154 con número de Hanley que IMSLP muestra en la primera página de su categoría, con títulos de la A a «Filli». Motetes: la fuente habla de 116 y nombra solo una parte. Óperas: se habla de unas 115 y la fuente lista 65, sin los intermezzos.",
+ "intro": "Alessandro Scarlatti, padre de Domenico, fue la gran figura de la música napolitana y romana hacia 1700. Aquí están sus óperas en orden cronológico, serenatas, oratorios, una selección amplia de sus cantatas de cámara (ordenadas por el número de Hanley), misas, música sacra, madrigales y su música instrumental.",
+ "categorias": [
+  {
+   "id": "operas",
+   "titulo": "Óperas",
+   "corto": "Óperas",
+   "desc": "Las óperas que lista la fuente, por fecha de estreno, de Gli equivoci nel sembiante (1679) a Griselda (1721)."
+  },
+  {
+   "id": "serenatas",
+   "titulo": "Serenatas",
+   "corto": "Serenatas",
+   "desc": "Obras festivas para voces e instrumentos escritas para celebraciones en Nápoles y Roma."
+  },
+  {
+   "id": "oratorios",
+   "titulo": "Oratorios",
+   "corto": "Oratorios",
+   "desc": "Oratorios en latín e italiano; la fuente dice que compuso al menos 38 y que se conservan unos 30."
+  },
+  {
+   "id": "cantatas",
+   "titulo": "Cantatas de cámara",
+   "corto": "Cantatas",
+   "desc": "Cantatas para voz y continuo (a veces con instrumentos), con el número del catálogo de Hanley tal como lo da IMSLP, asteriscos incluidos."
+  },
+  {
+   "id": "misas",
+   "titulo": "Misas",
+   "corto": "Misas",
+   "desc": "Las diez misas que recoge la fuente."
+  },
+  {
+   "id": "sacra",
+   "titulo": "Motetes, salmos y otra música sacra",
+   "corto": "Música sacra",
+   "desc": "Motetes, salmos de vísperas, Magnificat, Stabat Mater, Salve Regina y otras piezas litúrgicas."
+  },
+  {
+   "id": "madrigales",
+   "titulo": "Madrigales y arias",
+   "corto": "Madrigales",
+   "desc": "Madrigales a cinco voces y arias sueltas con teclado."
+  },
+  {
+   "id": "instrumental",
+   "titulo": "Música instrumental",
+   "corto": "Instrumental",
+   "desc": "Tocatas para teclado, sonatas, las doce Sinfonie di concerto grosso y los seis Concerti grossi."
+  }
+ ]
+}

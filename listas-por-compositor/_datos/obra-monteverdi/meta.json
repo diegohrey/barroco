@@ -1,0 +1,22 @@
+{
+ "slug": "claudio-monteverdi",
+ "carpeta": "monteverdi-obra-completa",
+ "nombre": "Monteverdi",
+ "nombre_completo": "Claudio Monteverdi",
+ "busqueda": "Monteverdi",
+ "prefijo": "SV",
+ "sin_numero": "sin SV",
+ "catalogo": "Stattkus-Verzeichnis (SV)",
+ "fuente": "Artículo «Stattkus-Verzeichnis» de la Wikipedia en inglés (números SV y títulos) y artículo «List of compositions by Claudio Monteverdi» de la misma Wikipedia (fechas, plantillas, publicaciones y obras perdidas); ambos consultados en diciembre de 2026.",
+ "fuente_url": "https://en.wikipedia.org/wiki/Stattkus-Verzeichnis",
+ "incompleto": "La lista SV de la fuente solo recoge las obras conservadas: faltan los números SV 306 y 330, de los que no se da título; SV 319, 323 y 329 se toman de la lista de composiciones, igual que las obras perdidas sin número.",
+ "intro": "Catálogo de Monteverdi según el Stattkus-Verzeichnis (SV). Empieza por los nueve libros de madrigales y las canzonette y scherzi, sigue con los madrigales sueltos y la música escénica, de L'Orfeo a L'incoronazione di Poppea, y termina con las grandes colecciones sacras (Vísperas de 1610, Selva morale) y los motetes sueltos. Se incluyen también las obras perdidas que conocemos por documentos.",
+ "categorias": [
+  {"id": "madrigales", "titulo": "Libros de madrigales I–IX", "corto": "Madrigales", "desc": "SV 23–178: los nueve libros de madrigales, del primero (1587) al noveno, póstumo (1651), con el Combattimento y el Lamento della Ninfa."},
+  {"id": "canzonette", "titulo": "Canzonette y scherzi musicali", "corto": "Canzonette", "desc": "Las canzonette a tres voces de 1584 y 1594 y las dos colecciones de Scherzi musicali (1607 y 1632)."},
+  {"id": "sueltas", "titulo": "Madrigales, arias y lamentos sueltos", "corto": "Profanas sueltas", "desc": "Obras profanas publicadas fuera de las colecciones propias, entre ellas el Lamento d'Arianna."},
+  {"id": "escena", "titulo": "Óperas, ballets y música escénica", "corto": "Escena", "desc": "L'Orfeo, L'Arianna, Il ritorno d'Ulisse in patria, L'incoronazione di Poppea y las obras escénicas perdidas."},
+  {"id": "sacra-colecciones", "titulo": "Colecciones sacras", "corto": "Colecciones sacras", "desc": "Sacrae cantiunculae (1582), Madrigali spirituali (1583), la Misa y Vísperas de 1610, la Selva morale e spirituale (1641) y Messa et salmi (1650)."},
+  {"id": "sacra-sueltas", "titulo": "Motetes y salmos sueltos", "corto": "Sacras sueltas", "desc": "SV 289–336: obras sacras publicadas en antologías, y obras sacras perdidas."}
+ ]
+}

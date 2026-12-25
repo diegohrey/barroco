@@ -1,0 +1,299 @@
+s/n|libro1|Primer orden (sol menor)|Allemande L'Auguste|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|Première courante|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|Seconde courante|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|Sarabande La majestueuse|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|Gavotte|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|La Milordine, gigue|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|Menuet (et double)|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|Les silvains|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|Les abeilles|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|La Nanète|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|Les sentimens, sarabande|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|La pastorelle|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|Les nonètes (Les blondes, Les brunes)|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|La bourbonnoise, gavotte|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|La Manon|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|L'enchanteresse|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|La fleurie, ou La tendre Nanette|sol menor|1713||
+s/n|libro1|Primer orden (sol menor)|Les plaisirs de St Germain en Laÿe|sol menor|1713||
+s/n|libro1|Segundo orden (re menor)|Allemande La laborieuse|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Premiere courante|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Seconde courante|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Sarabande La prude|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|L'Antonine|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Gavote|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Menuet|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Canaries (avec double)|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Passe-pied|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Rigaudon|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|La Charoloise|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|La Diane|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Fanfare pour la suite de la Diane|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|La Terpsicore|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|La Florentine|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|La Garnier|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|La Babet|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Les idées heureuses|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|La Mimi|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|La diligente|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|La flateuse|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|La voluptueuse|re menor|1713||
+s/n|libro1|Segundo orden (re menor)|Les papillons|re menor|1713||
+s/n|libro1|Tercer orden (do menor)|La ténébreuse, allemande|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|Premiere courante|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|Seconde courante|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|La lugubre, sarabande|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|Gavotte|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|Menuet|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|Les pélerines|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|Les laurentines|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|L'Espagnolète|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|Les regrets|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|Les matelotes provençales|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|La favorite, chaconne|do menor|1713||
+s/n|libro1|Tercer orden (do menor)|La lutine|do menor|1713||
+s/n|libro1|Cuarto orden (fa mayor)|La marche des gris-vêtus|fa mayor|1713||
+s/n|libro1|Cuarto orden (fa mayor)|Les baccanales|fa mayor|1713||
+s/n|libro1|Cuarto orden (fa mayor)|La pateline|fa mayor|1713||
+s/n|libro1|Cuarto orden (fa mayor)|Le réveil-matin|fa mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|La logiviére, allemande|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|Premier courante|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|Seconde courante|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|La dangereuse, sarabande|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|Gigue|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|La tendre Fanchon|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|La badine|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|La bandoline|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|La Flore|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|L'Angélique|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|La Villers|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|Les vendangeuses|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|Les agrémens|la mayor|1713||
+s/n|libro1|Quinto orden (la mayor)|Les ondes|la mayor|1713||
+s/n|libro2|Sexto orden (si bemol mayor)|Les moissoneurs|si bemol mayor|1717||
+s/n|libro2|Sexto orden (si bemol mayor)|Les langueurs-tendres|si bemol mayor|1717||
+s/n|libro2|Sexto orden (si bemol mayor)|Le gazoüillement|si bemol mayor|1717||
+s/n|libro2|Sexto orden (si bemol mayor)|La Bersan|si bemol mayor|1717||
+s/n|libro2|Sexto orden (si bemol mayor)|Les baricades mistérieuses|si bemol mayor|1717||
+s/n|libro2|Sexto orden (si bemol mayor)|Les bergeries, rondeau|si bemol mayor|1717||
+s/n|libro2|Sexto orden (si bemol mayor)|La commére|si bemol mayor|1717||
+s/n|libro2|Sexto orden (si bemol mayor)|Le moucheron|si bemol mayor|1717||
+s/n|libro2|Séptimo orden (sol mayor)|La Ménetou|sol mayor|1717||
+s/n|libro2|Séptimo orden (sol mayor)|Les petits âges: La muse naissante, L'enfantine, L'adolescente, Les délices|sol mayor|1717||
+s/n|libro2|Séptimo orden (sol mayor)|La Basque|sol mayor|1717||
+s/n|libro2|Séptimo orden (sol mayor)|La Chazé|sol mayor|1717||
+s/n|libro2|Séptimo orden (sol mayor)|Les amusemens|sol mayor|1717||
+s/n|libro2|Octavo orden (si menor)|La Raphaéle|si menor|1717||
+s/n|libro2|Octavo orden (si menor)|Allemande L'Ausoniéne|si menor|1717||
+s/n|libro2|Octavo orden (si menor)|Premiere courante|si menor|1717||
+s/n|libro2|Octavo orden (si menor)|Seconde courante|si menor|1717||
+s/n|libro2|Octavo orden (si menor)|Sarabande L'unique|si menor|1717||
+s/n|libro2|Octavo orden (si menor)|Gavotte|si menor|1717||
+s/n|libro2|Octavo orden (si menor)|Rondeau|si menor|1717||
+s/n|libro2|Octavo orden (si menor)|Gigue|si menor|1717||
+s/n|libro2|Octavo orden (si menor)|Passacaille|si menor|1717||
+s/n|libro2|Octavo orden (si menor)|La Morinéte|si menor|1717||
+s/n|libro2|Noveno orden (la mayor)|Allemande à deux clavecins|la mayor|1717||
+s/n|libro2|Noveno orden (la mayor)|La rafraîchissante|la mayor|1717||
+s/n|libro2|Noveno orden (la mayor)|Les charmes|la mayor|1717||
+s/n|libro2|Noveno orden (la mayor)|La Princesse de Sens|la mayor|1717||
+s/n|libro2|Noveno orden (la mayor)|L'olimpique|la mayor|1717||
+s/n|libro2|Noveno orden (la mayor)|L'insinüante|la mayor|1717||
+s/n|libro2|Noveno orden (la mayor)|La séduisante|la mayor|1717||
+s/n|libro2|Noveno orden (la mayor)|Le bavolet-flotant|la mayor|1717||
+s/n|libro2|Noveno orden (la mayor)|Le petit-deüil, ou Les trois veuves|la mayor|1717||
+s/n|libro2|Noveno orden (la mayor)|Menuet|la mayor|1717||
+s/n|libro2|Décimo orden (re mayor)|La triomphante|re mayor|1717||
+s/n|libro2|Décimo orden (re mayor)|La Mézangére|re mayor|1717||
+s/n|libro2|Décimo orden (re mayor)|La Gabriéle|re mayor|1717||
+s/n|libro2|Décimo orden (re mayor)|La Nointéle|re mayor|1717||
+s/n|libro2|Décimo orden (re mayor)|La fringante|re mayor|1717||
+s/n|libro2|Décimo orden (re mayor)|L'amazône|re mayor|1717||
+s/n|libro2|Décimo orden (re mayor)|Les bagatelles|re mayor|1717||
+s/n|libro2|Undécimo orden (do mayor)|La castelane|do mayor|1717||
+s/n|libro2|Undécimo orden (do mayor)|L'etincelante, ou La bontems|do mayor|1717||
+s/n|libro2|Undécimo orden (do mayor)|Les graces-naturéles|do mayor|1717||
+s/n|libro2|Undécimo orden (do mayor)|La Zénobie|do mayor|1717||
+s/n|libro2|Undécimo orden (do mayor)|Les fastes de la grande et ancienne Ménestrandise|do mayor|1717||
+s/n|libro2|Duodécimo orden (mi mayor)|Les juméles|mi mayor|1717||
+s/n|libro2|Duodécimo orden (mi mayor)|L'intîme, mouvement de courante|mi mayor|1717||
+s/n|libro2|Duodécimo orden (mi mayor)|La galante|mi mayor|1717||
+s/n|libro2|Duodécimo orden (mi mayor)|La coribante|mi mayor|1717||
+s/n|libro2|Duodécimo orden (mi mayor)|La Vauvré|mi mayor|1717||
+s/n|libro2|Duodécimo orden (mi mayor)|La fileuse|mi mayor|1717||
+s/n|libro2|Duodécimo orden (mi mayor)|La boulonoise|mi mayor|1717||
+s/n|libro2|Duodécimo orden (mi mayor)|L'Atalante|mi mayor|1717||
+s/n|libro3|Decimotercer orden (si menor)|Les lis naissans|si menor|1722||
+s/n|libro3|Decimotercer orden (si menor)|Les rozeaux|si menor|1722||
+s/n|libro3|Decimotercer orden (si menor)|L'engageante|si menor|1722||
+s/n|libro3|Decimotercer orden (si menor)|Les folies françoises, ou Les dominos|si menor|1722||
+s/n|libro3|Decimotercer orden (si menor)|L'âme-en peine|si menor|1722||
+s/n|libro3|Decimocuarto orden (re mayor)|Le rossignol-en-amour|re mayor|1722||
+s/n|libro3|Decimocuarto orden (re mayor)|Double du rossignol|re mayor|1722||
+s/n|libro3|Decimocuarto orden (re mayor)|La linote-éfarouchée|re mayor|1722||
+s/n|libro3|Decimocuarto orden (re mayor)|Les fauvétes plaintives|re mayor|1722||
+s/n|libro3|Decimocuarto orden (re mayor)|Le rossignol-vainqueur|re mayor|1722||
+s/n|libro3|Decimocuarto orden (re mayor)|La Julliet|re mayor|1722||
+s/n|libro3|Decimocuarto orden (re mayor)|Le carillon de Cithére|re mayor|1722||
+s/n|libro3|Decimocuarto orden (re mayor)|Le petit-rien|re mayor|1722||
+s/n|libro3|Decimoquinto orden (la mayor)|La régente, ou La Minerve|la mayor|1722||
+s/n|libro3|Decimoquinto orden (la mayor)|Le dodo, ou L'amour au berceau|la mayor|1722||
+s/n|libro3|Decimoquinto orden (la mayor)|L'evaporée|la mayor|1722||
+s/n|libro3|Decimoquinto orden (la mayor)|Muséte de Choisi|la mayor|1722||
+s/n|libro3|Decimoquinto orden (la mayor)|Muséte de Taverni|la mayor|1722||
+s/n|libro3|Decimoquinto orden (la mayor)|La douce et piquante|la mayor|1722||
+s/n|libro3|Decimoquinto orden (la mayor)|Les vergers fleüris|la mayor|1722||
+s/n|libro3|Decimoquinto orden (la mayor)|La Princesse de Chabeüil, ou La muse de Monaco|la mayor|1722||
+s/n|libro3|Decimosexto orden (sol mayor)|Les graces incomparables, ou La Conti|sol mayor|1722||
+s/n|libro3|Decimosexto orden (sol mayor)|L'himen-amour|sol mayor|1722||
+s/n|libro3|Decimosexto orden (sol mayor)|Les vestales|sol mayor|1722||
+s/n|libro3|Decimosexto orden (sol mayor)|L'aimable Thérèse|sol mayor|1722||
+s/n|libro3|Decimosexto orden (sol mayor)|Le drôle de corps|sol mayor|1722||
+s/n|libro3|Decimosexto orden (sol mayor)|La distraite|sol mayor|1722||
+s/n|libro3|Decimosexto orden (sol mayor)|La Létiville|sol mayor|1722||
+s/n|libro3|Decimoséptimo orden (mi menor)|La superbe, ou La Forqueray|mi menor|1722||
+s/n|libro3|Decimoséptimo orden (mi menor)|Les petits moulins à vent|mi menor|1722||
+s/n|libro3|Decimoséptimo orden (mi menor)|Les timbres|mi menor|1722||
+s/n|libro3|Decimoséptimo orden (mi menor)|Courante|mi menor|1722||
+s/n|libro3|Decimoséptimo orden (mi menor)|Les petites chrémières de Bagnolet|mi menor|1722||
+s/n|libro3|Decimoctavo orden (fa mayor)|Allemande La Verneüil|fa mayor|1722||
+s/n|libro3|Decimoctavo orden (fa mayor)|La Verneüilléte|fa mayor|1722||
+s/n|libro3|Decimoctavo orden (fa mayor)|Sœur Monique|fa mayor|1722||
+s/n|libro3|Decimoctavo orden (fa mayor)|Le turbulent|fa mayor|1722||
+s/n|libro3|Decimoctavo orden (fa mayor)|L'atendrissante|fa mayor|1722||
+s/n|libro3|Decimoctavo orden (fa mayor)|Le tic-toc-choc, ou Les maillotins|fa mayor|1722||
+s/n|libro3|Decimoctavo orden (fa mayor)|Le gaillard-boiteux|fa mayor|1722||
+s/n|libro3|Decimonoveno orden (re mayor)|Les Calotins et les Calotines, ou La piéce à tretous|re mayor|1722||
+s/n|libro3|Decimonoveno orden (re mayor)|Les Calotines|re mayor|1722||
+s/n|libro3|Decimonoveno orden (re mayor)|L'ingénuë|re mayor|1722||
+s/n|libro3|Decimonoveno orden (re mayor)|L'artiste|re mayor|1722||
+s/n|libro3|Decimonoveno orden (re mayor)|Les culbutes Ixcxbxnxs|re mayor|1722||
+s/n|libro3|Decimonoveno orden (re mayor)|La muse-Palantine|re mayor|1722||
+s/n|libro3|Decimonoveno orden (re mayor)|L'enjouée|re mayor|1722||
+s/n|libro4|Vigésimo orden (sol mayor)|La Princesse Marie|sol mayor|1730||
+s/n|libro4|Vigésimo orden (sol mayor)|La boufonne|sol mayor|1730||
+s/n|libro4|Vigésimo orden (sol mayor)|Les chérubins, ou L'aimable Lazure|sol mayor|1730||
+s/n|libro4|Vigésimo orden (sol mayor)|La Croûilli, ou La Couperinéte|sol mayor|1730||
+s/n|libro4|Vigésimo orden (sol mayor)|La fine Madelon|sol mayor|1730||
+s/n|libro4|Vigésimo orden (sol mayor)|La douce Janneton|sol mayor|1730||
+s/n|libro4|Vigésimo orden (sol mayor)|La Sezile|sol mayor|1730||
+s/n|libro4|Vigésimo orden (sol mayor)|Les tambourins|sol mayor|1730||
+s/n|libro4|Vigesimoprimer orden (mi menor)|La reine des cœurs|mi menor|1730||
+s/n|libro4|Vigesimoprimer orden (mi menor)|La bondissante|mi menor|1730||
+s/n|libro4|Vigesimoprimer orden (mi menor)|La Couperin|mi menor|1730||
+s/n|libro4|Vigesimoprimer orden (mi menor)|La harpée|mi menor|1730||
+s/n|libro4|Vigesimoprimer orden (mi menor)|La petite Pince-sans-rire|mi menor|1730||
+s/n|libro4|Vigesimosegundo orden (re mayor)|Le trophée|re mayor|1730||
+s/n|libro4|Vigesimosegundo orden (re mayor)|Le point du jour, allemande|re mayor|1730||
+s/n|libro4|Vigesimosegundo orden (re mayor)|L'anguille|re mayor|1730||
+s/n|libro4|Vigesimosegundo orden (re mayor)|Le croc-en-jambe|re mayor|1730||
+s/n|libro4|Vigesimosegundo orden (re mayor)|Menuets croisés|re mayor|1730||
+s/n|libro4|Vigesimosegundo orden (re mayor)|Les tours de passe-passe|re mayor|1730||
+s/n|libro4|Vigesimotercer orden (fa mayor)|L'Audacieuse|fa mayor|1730||
+s/n|libro4|Vigesimotercer orden (fa mayor)|Les tricoteuses|fa mayor|1730||
+s/n|libro4|Vigesimotercer orden (fa mayor)|L'Arlequine|fa mayor|1730||
+s/n|libro4|Vigesimotercer orden (fa mayor)|Les Gondoles de Délos|fa mayor|1730||
+s/n|libro4|Vigesimotercer orden (fa mayor)|Les Satires, Chevre-Pieds|fa mayor|1730||
+s/n|libro4|Vigesimocuarto orden (la mayor)|Les vieux seigneurs, sarabande grave|la mayor|1730||
+s/n|libro4|Vigesimocuarto orden (la mayor)|Les jeunes seigneurs|la mayor|1730||
+s/n|libro4|Vigesimocuarto orden (la mayor)|Les dars-homicides|la mayor|1730||
+s/n|libro4|Vigesimocuarto orden (la mayor)|Les guilandes|la mayor|1730||
+s/n|libro4|Vigesimocuarto orden (la mayor)|Les brinborions|la mayor|1730||
+s/n|libro4|Vigesimocuarto orden (la mayor)|La divine-Babiche, ou Les amours badins|la mayor|1730||
+s/n|libro4|Vigesimocuarto orden (la mayor)|La belle Javotte, autre fois l'infante|la mayor|1730||
+s/n|libro4|Vigesimocuarto orden (la mayor)|L'amphibie, mouvement de passacaille|la mayor|1730||
+s/n|libro4|Vigesimoquinto orden (mi bemol mayor / do menor)|La visionnaire|mi bemol mayor / do menor|1730||
+s/n|libro4|Vigesimoquinto orden (mi bemol mayor / do menor)|La misterieuse|mi bemol mayor / do menor|1730||
+s/n|libro4|Vigesimoquinto orden (mi bemol mayor / do menor)|La Monflambert|mi bemol mayor / do menor|1730||
+s/n|libro4|Vigesimoquinto orden (mi bemol mayor / do menor)|La muse victorieuse|mi bemol mayor / do menor|1730||
+s/n|libro4|Vigesimoquinto orden (mi bemol mayor / do menor)|Les ombres errantes|mi bemol mayor / do menor|1730||
+s/n|libro4|Vigesimosexto orden (fa sostenido menor)|La convalescente|fa sostenido menor|1730||
+s/n|libro4|Vigesimosexto orden (fa sostenido menor)|Gavote|fa sostenido menor|1730||
+s/n|libro4|Vigesimosexto orden (fa sostenido menor)|La Sophie|fa sostenido menor|1730||
+s/n|libro4|Vigesimosexto orden (fa sostenido menor)|L'epineuse|fa sostenido menor|1730||
+s/n|libro4|Vigesimosexto orden (fa sostenido menor)|La pantomime|fa sostenido menor|1730||
+s/n|libro4|Vigesimoséptimo orden (si menor)|L'exquise, allemande|si menor|1730||
+s/n|libro4|Vigesimoséptimo orden (si menor)|Les pavots|si menor|1730||
+s/n|libro4|Vigesimoséptimo orden (si menor)|Les chinois|si menor|1730||
+s/n|libro4|Vigesimoséptimo orden (si menor)|Saillie|si menor|1730||
+s/n|arte||Prélude n.º 1||1716|Del tratado L'Art de toucher le clavecin|
+s/n|arte||Prélude n.º 2||1716|Del tratado L'Art de toucher le clavecin|
+s/n|arte||Prélude n.º 3||1716|Del tratado L'Art de toucher le clavecin|
+s/n|arte||Prélude n.º 4||1716|Del tratado L'Art de toucher le clavecin|
+s/n|arte||Prélude n.º 5||1716|Del tratado L'Art de toucher le clavecin|
+s/n|arte||Prélude n.º 6||1716|Del tratado L'Art de toucher le clavecin|
+s/n|arte||Prélude n.º 7||1716|Del tratado L'Art de toucher le clavecin|
+s/n|arte||Prélude n.º 8||1716|Del tratado L'Art de toucher le clavecin|
+s/n|arte||Allemande||1716|Del tratado L'Art de toucher le clavecin|
+s/n|organo||Messe pour les paroisses||1690|Misa para órgano (Pièces d'orgue)|
+s/n|organo||Messe pour les couvents||1690|Misa para órgano (Pièces d'orgue)|
+s/n|camara|Sonatas en trío y en cuarteto|L'astrée||c. 1690|Sonata en trío|
+s/n|camara|Sonatas en trío y en cuarteto|La convalescente||c. 1720|Sonata en trío; escrita más tarde|
+s/n|camara|Sonatas en trío y en cuarteto|La pucelle||c. 1690|Sonata en trío|
+s/n|camara|Sonatas en trío y en cuarteto|La Steinkerque|si bemol mayor|c. 1690|Sonata en trío|
+s/n|camara|Sonatas en trío y en cuarteto|La superbe|la mayor|c. 1690|Sonata en trío|
+s/n|camara|Sonatas en trío y en cuarteto|La visionnaire||c. 1690|Sonata en trío|
+s/n|camara|Sonatas en trío y en cuarteto|La sultanne|re menor|c. 1695|Sonata en cuarteto|
+s/n|camara|Les concerts royaux (1714)|Concierto real n.º 1|sol mayor|1714|Concerts royaux|
+s/n|camara|Les concerts royaux (1714)|Concierto real n.º 2|re mayor|1714|Concerts royaux|
+s/n|camara|Les concerts royaux (1714)|Concierto real n.º 3|la mayor|1714|Concerts royaux|
+s/n|camara|Les concerts royaux (1714)|Concierto real n.º 4|mi menor|1714|Concerts royaux|
+s/n|camara|Nouveaux concerts, ou Les goûts-réunis (1724)|Concierto n.º 5|fa mayor|1724|Les goûts-réunis|
+s/n|camara|Nouveaux concerts, ou Les goûts-réunis (1724)|Concierto n.º 6|si bemol mayor|1724|Les goûts-réunis|
+s/n|camara|Nouveaux concerts, ou Les goûts-réunis (1724)|Concierto n.º 7|sol menor|1724|Les goûts-réunis|
+s/n|camara|Nouveaux concerts, ou Les goûts-réunis (1724)|Concierto n.º 8 «Dans le goût théâtral»|sol mayor|1724|Les goûts-réunis|
+s/n|camara|Nouveaux concerts, ou Les goûts-réunis (1724)|Concierto n.º 9 «Il ritratto dell'amore»|mi mayor|1724|Les goûts-réunis|
+s/n|camara|Nouveaux concerts, ou Les goûts-réunis (1724)|Concierto n.º 10|la menor|1724|Les goûts-réunis|
+s/n|camara|Nouveaux concerts, ou Les goûts-réunis (1724)|Concierto n.º 11|do menor|1724|Les goûts-réunis|
+s/n|camara|Nouveaux concerts, ou Les goûts-réunis (1724)|Concierto n.º 12|la mayor|1724|Les goûts-réunis|
+s/n|camara|Nouveaux concerts, ou Les goûts-réunis (1724)|Concierto n.º 13|sol mayor|1724|Les goûts-réunis|
+s/n|camara|Nouveaux concerts, ou Les goûts-réunis (1724)|Concierto n.º 14|re menor|1724|Les goûts-réunis|
+s/n|camara|Les Nations (1726)|La françoise|mi menor|1726|Sonata en trío (empieza con La pucelle) seguida de una suite de danzas; dos instrumentos agudos y bajo continuo|
+s/n|camara|Les Nations (1726)|L'espagnole|do menor|1726|Sonata en trío (empieza con La visionnaire) seguida de una suite de danzas; dos instrumentos agudos y bajo continuo|
+s/n|camara|Les Nations (1726)|L'impériale|re menor|1726|Sonata en trío (empieza con La convalescente) seguida de una suite de danzas; dos instrumentos agudos y bajo continuo|
+s/n|camara|Les Nations (1726)|La piémontoise|sol menor|1726|Sonata en trío (empieza con L'astrée) seguida de una suite de danzas; dos instrumentos agudos y bajo continuo|
+s/n|camara|Apothéoses (1724–25)|Le Parnasse ou l'Apothéose de Corelli|si menor|1724–25|Sonata en trío|
+s/n|camara|Apothéoses (1724–25)|L'Apothéose de Lully|sol menor|1724–25|Sonata en trío|
+s/n|camara|Pièces de violes (1728)|Suite para violas da gamba n.º 1|mi menor|1728|Pièces de violes|
+s/n|camara|Pièces de violes (1728)|Suite para violas da gamba n.º 2|la mayor|1728|Pièces de violes|
+s/n|sacra|Leçons de ténèbres (1714)|Première leçon de ténèbres pour le Mercredi saint||1714|Couperin solo escribió las del Miércoles Santo|
+s/n|sacra|Leçons de ténèbres (1714)|Seconde leçon de ténèbres pour le Mercredi saint||1714|Couperin solo escribió las del Miércoles Santo|
+s/n|sacra|Leçons de ténèbres (1714)|Troisième leçon de ténèbres pour le Mercredi saint||1714|Couperin solo escribió las del Miércoles Santo|
+s/n|sacra|Antífonas, salmos y cánticos|Salve Regina||||
+s/n|sacra|Antífonas, salmos y cánticos|Regina coeli laetare||||
+s/n|sacra|Antífonas, salmos y cánticos|Tantum ergo sacramentum||||
+s/n|sacra|Antífonas, salmos y cánticos|Laudate pueri Dominum|la menor|||
+s/n|sacra|Antífonas, salmos y cánticos|Magnificat|la menor|||
+s/n|sacra|Elevaciones|Lauda Sion salvatorem||||
+s/n|sacra|Elevaciones|O amor O gaudium|re mayor|||
+s/n|sacra|Elevaciones|O Domine quia refugium|sol menor|||
+s/n|sacra|Elevaciones|O Jesu amantissime|sol menor|||
+s/n|sacra|Elevaciones|O misterium ineffabile|re mayor|||
+s/n|sacra|Elevaciones|Quid retribuam tibi Domine|mi menor|||
+s/n|sacra|Elevaciones|Respice in me||||
+s/n|sacra|Elevaciones|Usquequo Domine||||
+s/n|sacra|Elevaciones|Venite exultemus Domine|mi menor|||
+s/n|sacra|Motetes|4 versets d'un motet composé de l'ordre du Roy||||
+s/n|sacra|Motetes|7 versets d'un motet composé de l'ordre du Roy||1704||
+s/n|sacra|Motetes|7 versets d'un motet composé de l'ordre du Roy||1705||
+s/n|sacra|Motetes|Audite omnes et expanescite|sol menor|||
+s/n|sacra|Motetes|Dialogus inter Deum et hominem|re menor|||
+s/n|sacra|Motetes|Domine salvum fac regem||||
+s/n|sacra|Motetes|Motet de Saint Augustin|re mayor|||
+s/n|sacra|Motetes|Motet de Saint Barthélémy|do mayor|||
+s/n|sacra|Motetes|Motet de Sainte Anne|sol menor|||
+s/n|sacra|Motetes|Motet de Sainte Suzanne|re mayor|||
+s/n|sacra|Motetes|Motet pour le jour de Pâques|re mayor|||
+s/n|sacra|Motetes|Verset du motet de l'année dernière||||
+s/n|profana|Cánones|A moy! Tout est perdu!|||Canon|
+s/n|profana|Cánones|La femme entre deux draps|||Canon; IMSLP lo cataloga como canon de Rameau (RCT 18 bis, «L'épouse entre deux draps»), antes atribuido a Couperin|D
+s/n|profana|Aires|Brunette||||
+s/n|profana|Aires|Epitaphe d'un paresseux||||
+s/n|profana|Aires|La pastorelle||||
+s/n|profana|Aires|Les pèlerines||||
+s/n|profana|Aires|Les solitaires||||
+s/n|profana|Aires|Musette||||
+s/n|profana|Aires|Aire sentimental|re mayor||Aire para soprano y continuo|
+s/n|profana|Aires|Aire sentimental|mi menor||Aire para tenor y continuo|
+s/n|profana|Aires|Trois vestales champêtres et trois poliçons||||
+s/n|profana|Aires|Vaudeville||||

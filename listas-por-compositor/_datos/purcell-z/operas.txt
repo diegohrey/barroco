@@ -1,0 +1,260 @@
+#626|Dido and Aeneas|by 1688|Ópera
+1|Overture
+=Acto I
+2a|Aria, "Shake the cloud from off your brow"
+2b|Chorus, "Banish sorrow, banish care"
+3|Aria, "Ah! Belinda, I am prest with torment"
+4|Duet, "Grief increases by concealing"
+5|Chorus, "When monarchs unite"
+6|Trio, "Whence could so much virtue spring?"
+7|Duet and Chorus, "Fear no danger"
+8|Trio, "See, your royal guest appears"
+9|Chorus, "Cupid only throws the dart"
+10|Aria, "If not for mine"
+11|Prelude and Aria, "Pursue thy conquest, love"
+12|Chorus, "To the hills and the vales"
+13|Dance, The triumphing dance
+=Acto II
+14|Prelude and Aria, "Wayward sisters"
+15|Chorus, "Harm's our delight"
+16|Aria, "The queen of Carthage, whom we hate"
+17-20|Chorus, "Ho ho ho!"
+21|Chorus, "In our deep vaulted cell"
+22|Echo dance of the furies
+23|Ritornello
+24a-b|Aria and Chorus, "Thanks to these lonesome vales"
+24c|Dance, Gittar ground
+25a|Aria, "Oft she visits this lone mountain"
+25b|Ritornello, A Dance to entertain Aeneas by Dido's Women
+26|Aria, "Behold, upon my bended spear"
+27|Aria and Chorus, "Haste, haste to town"
+28|Duet, "Stay, Prince"
+=Acto III
+29|Prelude and Aria, "Come away, fellow sailors"
+30|Dance, The sailor's dance
+31|Trio, "See the flags and the streamers curling"
+32|Aria, "Our next motion"
+33|Chorus, "Destruction's our delight"
+34|Dance, The witches' dance
+35a|Aria, "Your counsel all is urg'd in vain"
+35b|Trio, "See, madam, where the Prince appears"
+36|Chorus, "Great minds against themselves conspire"
+37|Aria, "Thy hand, Belinda, darkness shades me"
+38|Aria, "When I am laid in earth" (Lamento de Dido)
+39|Chorus, "With drooping wings"
+40|Epilogue, "All that we know the angels do above"
+#627|Dioclesian (The Prophetess, or The History of Dioclesian)|1690|Semiópera
+1|1st Music
+2|2nd Music
+3|Overture
+4|1st Act Tune (Hornpipe)
+5|Prelude, Aria and Chorus, "Great Diocles the boar has killed"
+6|Prelude and Aria, "Charon, the peaceful shade invites"
+7|Symphony
+8|Duet and Chorus, "Let all mankind the pleasures share"
+9|Prelude, Aria and Chorus, "Let the soldiers rejoice"
+10|Ritornello
+11|Trio and Chorus, "To Mars let 'em raise"
+12|Ritornello
+13a|Prelude, A Symphony of flutes in the air
+13b-c|Aria and Chorus, "Since the toils and hazards of war"
+13d|Aria, "With dances and songs"
+13e|Quartet and Chorus, "Let the priests with processions"
+14|Dance of the Furies
+15|2nd Act Tune
+16|Chaconne (Two in one upon a Ground)
+16a|Aria, "When first I saw"
+17|Dance, The Chair Dance
+18|Prelude and Aria, "What shall I do"
+19|3rd Act Tune
+20|Dance, Butterfly Dance
+21|Trumpet Tune
+22-23|Aria and Chorus, "Sound Fame"
+24|4th Act Tune
+25|Dance, Country Dance
+26|Prelude and Masque, "Call the Nymphs and the fauns"
+27|Duet, "Come, come away"
+28|Prelude and Chorus, "Behold, O mightiest of gods"
+29|Paspe
+30|Duet, "O, the sweet delights of love"
+31|Aria and Chorus, "Let monarchs fight"
+31a|Aria, "Since from my dear Astrea's sight"
+32a|Prelude
+32b|Duet, "Make room for the great god of wine"
+32c|Chorus, "I'm here with my jolly crew"
+32d|Dance, Dance of the Bacchanals
+33|Aria, "Still I'm wishing"
+34|Canaries
+35|Duet, "Tell me why my charming fair"
+36|Dance
+37|Aria and Chorus, "All our days"
+37a|Aria, "Let us dance"
+38|Trio, "Triumph, victorious love"
+39|Chorus
+#628|King Arthur, or The British Worthy|1691|Semiópera
+1|1st Music
+2|2nd Music
+3|Air
+4|Overture
+5|Prelude and Aria, "Woden, first to thee"
+6|Aria, "The white horse"
+7-8|Prelude, Aria and Chorus, "Brave Souls"
+9|Aria, "I call ye all to Woden's hall"
+10|Symphony, Aria and Chorus, "Come if you dare"
+11|1st Act Tune
+12|Prelude and Aria, "Hither this way bend"
+13|Aria, "Let not a moon-born Elf"
+14|Dialogue and Chorus, "Come follow me"
+15|Dance, Aria and Chorus, "How blest are Shepherds"
+16|Symphony and Duet, "Shepherd, leave decoying"
+17|Chorus and Hornpipe, "Come Shepherds"
+18|2nd Act Tune
+19|Prelude and Aria, "What ho"
+20|Prelude and Aria, "What power art thou" (Escena del frío)
+21|Aria, "Thou doting fool forbear"
+22|Aria, "Great love"
+23|Aria, "No part"
+24|Prelude, Chorus and Dance, "See, see"
+25|Aria and Chorus, "'Tis I, that have warm'd ye"
+26|Prelude and Duet, "Sound a Parley"
+28|3rd Act Tune (Air)
+29|Duet, "Two Daughters"
+30a|Passacaglia
+30b-d|Aria and Chorus, "How happy the Lover"
+30e-i|Dialogue and Chorus, "No, no joy"
+31|4th Act Tune
+32a|Prelude (Trumpet Tune)
+32b-c|Aria, "Ye Blust'ring Brethren"
+33|Symphony
+34|Duet and Chorus, "Round thy coasts"
+35a|Aria, "You say 'tis love"
+35b-c|Aria and Chorus, "'Tis not my passion"
+35d-e|Aria and Chorus, "But one soft moment"
+36|Duet, "For folded flocks"
+37|Aria and Chorus, "Your hay is mown"
+38|Aria, "Fairest Isle"
+39|Chorus, "St George"
+40|5th Act Tune (Chaconne)
+#629|The Fairy-Queen|1692|Semiópera
+1|1st Music (Prelude and Hornpipe)
+2|2nd Music (Air and Rondeau)
+3|Overture
+4|Prelude and Aria, "Come, come, come, let us leave the town"
+5|Prelude, Aria and Chorus, "Fill up the bowl!"
+6|1st Act Tune (Jig)
+7|Prelude and Aria, "Come all ye songsters of the sky"
+8a|Prelude
+8b|Trio, "May the god of wit inspire"
+8c|Echo
+9|Chorus, "Now join your warbling voices all"
+10a-b|Aria and Chorus, "Sing while we trip it on the green"
+10c|A dance of the fairies
+11|Prelude and Aria, "See, even Night herself is here"
+12|Aria, "I am come to lock all fast"
+13|Prelude and Aria, "One charming night"
+14|Aria and Chorus, "Hush, no more, be silent all"
+15|Dance, A dance for the followers of the night
+16|2nd Act Tune (Air)
+17|Prelude, Aria and Chorus, "If love's a sweet passion"
+18|Symphony while the swans come forward
+19|Dance for the fairies
+20|Dance for the green men
+21|Aria, "Ye gentle spirits of the air appear"
+22|Aria, "Now the maids and the men"
+23|Aria, "When I have often heard"
+24a|A dance of haymakers
+24b|Dance for a clown
+25|Aria and Chorus, "A thousand thousand ways we'll find"
+26|3rd Act Tune (Hornpipe)
+27|Symphony, Sonata while the sun rises
+28|Aria and Chorus, "Now the night is chas'd away"
+29|Duet, "Let the fifes, and the clarions"
+30|Entry of Phoebus
+31|Prelude and Aria, "When a cruel long winter"
+32|Chorus, "Hail! Great parent of us all"
+33|Prelude and Aria, "Thus the ever grateful spring"
+34|Prelude and Aria, "Here's the summer, sprightly, gay"
+35|Prelude and Aria, "See my many colour'd fields"
+36|Prelude and Aria, "Next, winter comes slowly"
+37|Chorus, "Hail! Great parent of us all"
+38|4th Act Tune (Air)
+39a|Prelude to Juno's song
+39b-c|Aria, "Thrice happy lovers"
+40|Aria, "O let me weep" (The Plaint)
+41|Entry dance
+42|Symphony
+43|Aria, "Thus the gloomy world at first began to shine"
+44|Prelude, Aria and Chorus, "Thus happy and free"
+45|Aria, "Yes, Daphne, in your looks I find"
+46|Monkeys' dance
+47|Prelude and Aria, "Hark how all things in one sound agree"
+48|Aria and Chorus, "Hark! Now the echoing air"
+49|Duet and Chorus, "Sure the dull god of marriage"
+50a|Prelude
+50b|Aria, "See, see, I obey"
+50c|Duet, "Turn then thine eyes"
+50d|Aria, "My torch, indeed, will from such brightness shine"
+50e-f|Trio, "They shall be as happy"
+51|Chaconne, Dance for the Chinese man and woman
+#630|The Indian Queen|1695|Semiópera
+1|1st Music (Air and Hornpipe)
+2|2nd Music (Air and Hornpipe)
+3|Overture
+4a|Trumpet Tune
+4b|Aria, "Wake Quivera, wake"
+4c|Prelude
+4d|Aria, "Why should men quarrel"
+5|Symphony
+6|Aria and Chorus, "I come to sing great Zempoalla's story"
+7|Trio, "What flatt'ring noise is this"
+8|Trumpet tune
+9|Symphony
+10|Dance
+11|2nd Act Music (Trumpet Tune)
+12|Dance
+13|Aria, "Ye twice ten hundred deities"
+14|Symphony
+15|Aria, "Seek not to know what must not be reveal'd"
+16|Trumpet Overture
+17a|Duet and Quartet, "Ah! Ah! How happy are we!"
+18|3rd Act Tune (Rondeau)
+19|Aria, "They tell us that you mighty powers above"
+20|4th Act Tune
+21a|Prelude and Chorus, "While thus we bow before your shrine"
+21b|Aria, "You who at the altar stand"
+21c|Prelude
+21d|Chorus, "All dismal sounds thus on these off'rings wait"
+22|Air
+#631|The Tempest, or The Enchanted Island|c. 1695|Semiópera (autoría discutida)
+1|Overture
+2|Duet and Chorus, "Where does the black fiend Ambition reside"
+3|Prelude and Aria, "Arise, ye subterranean winds"
+4|Dance
+5|Aria and Chorus, "Come unto these yellow sands"
+6|Prelude, Aria and Chorus, "Full fathom five"
+7|Aria, "Dry those eyes"
+8|Prelude and Aria, "Kind fortune smiles"
+9|Dance of devils
+10|Aria, "Dear pretty youth"
+11a|Recitative, "Great Neptune!"
+11b-d|Aria, "Fair and serene"
+12|Chorus, "The Nereids and the Tritons"
+13|Aria, "Aeolus, you must appear"
+14|Aria, "Your awful voice I hear"
+15|Prelude and Aria, "Halcyon days"
+16|Prelude and Aria, "See, see, the heavens smile"
+17|Duet and Chorus, "No stars again shall hurt you"
+#632|Timon of Athens|1695|Semiópera (mascarada)
+1|Overture
+2|Duet, "Hark! how the songsters of the grove"
+3|Aria, "Love in their little veins inspires"
+4|Trio, "But ah! how much are our delights"
+5|Aria, "Hence! Hence! Hence with your trifling deity"
+6|Chorus, "But over us no griefs prevail"
+7|Aria, "Come all to me"
+8|Chorus, "Who can resist such mighty charms"
+9|Aria, "Return, revolting rebels"
+10|Aria, "The cares of lovers"
+11|Aria, "Love quickly is pall'd"
+12|Duet and Chorus, "Come, let us agree"
+13|Curtain Tune on a Ground

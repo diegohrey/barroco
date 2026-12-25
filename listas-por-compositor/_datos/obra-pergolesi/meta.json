@@ -1,0 +1,52 @@
+{
+ "slug": "giovanni-battista-pergolesi",
+ "carpeta": "pergolesi-obra-completa",
+ "nombre": "Pergolesi",
+ "nombre_completo": "Giovanni Battista Pergolesi",
+ "busqueda": "Pergolesi",
+ "prefijo": "P.",
+ "sin_numero": "sin P.",
+ "catalogo": "Catálogo de Marvin E. Paymer (P.), solo donde las fuentes dan el número",
+ "fuente": "Lista de obras de la enciclopedia de la Polska Biblioteka Muzyczna (versión inglesa), completada con la lista de obras de Wikipedia en inglés, los números P. de IMSLP y algunas atribuciones de Classic Cat; consultadas en diciembre de 2026.",
+ "fuente_url": "https://polskabibliotekamuzyczna.pl/encyklopedia/pergolesi-giovanni-battista/?lang=en",
+ "incompleto": "No hay una lista completa del catálogo de Paymer al alcance: los números P. solo aparecen donde IMSLP o Wikipedia los dan, y la lista de obras atribuidas recoge solo las que nombran las fuentes consultadas (la fuente principal advierte que la antigua edición Caffarelli incluye muchas obras de autenticidad dudosa que no detalla).",
+ "intro": "Pergolesi murió a los 26 años, y tras su muerte se le atribuyó muchísima música ajena. Aquí están primero sus obras reconocidas: óperas e intermezzos como La serva padrona, música sacra con el Stabat Mater, cantatas y algo de música instrumental; al final, separadas, las obras dudosas o mal atribuidas que las fuentes señalan.",
+ "categorias": [
+  {
+   "id": "escena",
+   "titulo": "Óperas, intermezzos y drama sacro",
+   "corto": "Escena",
+   "desc": "Sus óperas serias y cómicas, los intermezzos que se cantaban entre sus actos, un drama sacro y un oratorio."
+  },
+  {
+   "id": "sacra",
+   "titulo": "Música sacra",
+   "corto": "Sacra",
+   "desc": "Misas, salmos, antífonas, motetes y el Stabat Mater."
+  },
+  {
+   "id": "cantatas",
+   "titulo": "Cantatas de cámara",
+   "corto": "Cantatas",
+   "desc": "Cantatas para una voz con cuerdas o con continuo; la fuente cita además la colección impresa 4 Cantate da camera (Nápoles, después de 1736)."
+  },
+  {
+   "id": "varios",
+   "titulo": "Solfeos y piezas vocales",
+   "corto": "Solfeos",
+   "desc": "Ejercicios de canto (solfeggi) y un scherzo vocal."
+  },
+  {
+   "id": "instrumental",
+   "titulo": "Música instrumental",
+   "corto": "Instrumental",
+   "desc": "Las obras instrumentales de la lista principal y otras que Wikipedia le asigna sin marcarlas como dudosas."
+  },
+  {
+   "id": "atribuidas",
+   "titulo": "Obras dudosas o mal atribuidas",
+   "corto": "Atribuidas",
+   "desc": "Obras que circularon con su nombre y que las fuentes consideran dudosas, mal atribuidas o ajenas a su lista de obras auténticas."
+  }
+ ]
+}

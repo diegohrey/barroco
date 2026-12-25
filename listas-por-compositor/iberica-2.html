@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escuela ibérica: listas por compositor · Barroco</title>
+<meta name="claude:search" content="Listas de escucha de música barroca por compositor, en español: 232 compositores y compositoras de 1600 a 1750, de Bach, Vivaldi y Händel a los maestros de capilla de los virreinatos, con unas 1.300 obras en orden de escucha, número de catálogo y una línea de por qué escuchar cada una, y enlaces a YouTube, Spotify y YouTube Music.">
+<style>
+:root{color-scheme:light dark;--bg:#fbf7f0;--ink:#2a2220;--muted:#6b5d55;--line:#d8c8ad;--card:#fffdf9;--gold:#9a6b12;--wine:#7a1f2b;--teal:#245e63;--hl:#ffe08a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#4d4339;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--hl:#7a5c00}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#191514;--ink:#efe7dc;--muted:#b4a79a;--line:#4d4339;--card:#241e1c;--gold:#e0b45a;--wine:#e0848f;--teal:#7cc3c8;--hl:#7a5c00}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--wine)}
+.w{max-width:880px;margin:0 auto;padding:18px 18px 40px}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 8px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(26px,5vw,36px);margin:0 0 4px;color:var(--wine)}
+h2{font-family:Georgia,serif;font-weight:600;color:var(--gold);font-size:21px;margin:26px 0 8px}
+h3{font-family:Georgia,serif;font-weight:600;font-size:19px;margin:0;color:var(--teal)}
+.meta{color:var(--muted);font-size:13.5px;margin:0 0 10px}
+.intro{margin:8px 0 14px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:6px}
+.bar input{font:inherit;width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px;padding:0;list-style:none}
+.toc a{font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--card)}
+ol.l{list-style:none;counter-reset:o;margin:0;padding:0}
+ol.l>li{counter-increment:o;position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;margin:6px 0;padding:8px 40px 8px 44px;cursor:pointer}
+ol.l>li::before{content:counter(o);position:absolute;left:12px;top:9px;width:22px;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+ol.l>li::after{content:"▶";position:absolute;right:14px;top:10px;font-size:11px;color:var(--teal)}
+ol.l>li.open::after{content:"✕"}
+ol.l>li:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.t{font-weight:600}
+.c{font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:4px;padding:0 4px;font-size:13px;white-space:nowrap;margin-left:6px}
+.y{color:var(--muted);font-size:13px;margin-left:6px}
+.why{display:block;color:var(--muted);font-size:14px;margin-top:2px}
+.ls{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.ls a{font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--ink);background:var(--bg)}
+.ls a:hover{border-color:var(--wine)}
+.sec{font-size:14px;font-weight:600;color:var(--gold);margin:16px 0 2px;text-transform:uppercase;letter-spacing:.04em}
+.comp{border-top:2px solid var(--line);padding-top:16px;margin-top:22px}
+.comp .meta{margin:2px 0 4px}
+.own{display:block;background:var(--card);border:1.5px solid var(--teal);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink);margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.card{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px}
+.card:hover,.own:hover{border-color:var(--wine)}
+.card b{font-family:Georgia,serif;color:var(--wine);font-size:16.5px}
+.card span{font-size:13px;color:var(--muted)}
+ul.all{columns:2 260px;padding-left:18px;margin:4px 0}
+ul.all li{break-inside:avoid;margin:2px 0}
+ul.all small{color:var(--muted)}
+.hide{display:none!important}
+footer{color:var(--muted);font-size:13px;margin-top:30px;border-top:1px solid var(--line);padding-top:10px}
+</style></head>
+<body><div class="w"><p class="crumb"><a href="index.html">← Todos los compositores</a></p><h1>Escuela ibérica</h1><p class="meta">España y Portugal · 5 compositores · 21 obras · parte 2 de 2</p><ul class="toc"><li><a href="iberica.html">Parte 1: Comes a Lobo</a></li><li><a href="iberica-2.html">Parte 2: Cardoso a Teixeira</a></li></ul><ul class="toc"><li><a href="#manuel-cardoso">Manuel Cardoso</a></li><li><a href="#joao-lourenco-rebelo">João Lourenço Rebelo</a></li><li><a href="#francisco-antonio-de-almeida">Francisco António de Almeida</a></li><li><a href="#carlos-seixas">Carlos Seixas</a></li><li><a href="#antonio-teixeira">António Teixeira</a></li></ul><div class="bar"><input id="f" type="search" placeholder="Filtrar compositores u obras…" aria-label="Filtrar"></div><h2>Portugal</h2><div class="comp" id="manuel-cardoso"><h3 data-s>Manuel Cardoso</h3><p class="meta">1566–1650 · Évora, Lisboa (convento carmelita)</p><p class="intro">Fraile carmelita y uno de los grandes de la polifonía portuguesa. Su escritura, todavía renacentista, tiene una intensidad armónica sorprendente.</p><ol class="l"><li tabindex="0" data-s data-q="Cardoso Requiem" title="Toca para escuchar"><span class="t">Requiem a 6</span><span class="y">1625</span><span class="why">Su obra maestra: un réquiem de belleza serena con armonías que sorprenden en cada frase.</span></li><li tabindex="0" data-s data-q="Cardoso &quot;Non mortui&quot;" title="Toca para escuchar"><span class="t">Non mortui</span><span class="why">Motete de difuntos breve y luminoso.</span></li><li tabindex="0" data-s data-q="Cardoso &quot;Sitivit anima mea&quot;" title="Toca para escuchar"><span class="t">Sitivit anima mea</span><span class="why">Motete de gran expresividad sobre el alma sedienta de Dios.</span></li><li tabindex="0" data-s data-q="Cardoso &quot;Mulier quae erat&quot;" title="Toca para escuchar"><span class="t">Mulier quae erat</span><span class="why">Motete sobre María Magdalena, de tono íntimo.</span></li><li tabindex="0" data-s data-q="Cardoso Magnificat secundi toni" title="Toca para escuchar"><span class="t">Magnificat secundi toni</span><span class="why">Alterna canto gregoriano y polifonía, de gran esplendor sonoro.</span></li></ol></div><div class="comp" id="joao-lourenco-rebelo"><h3 data-s>João Lourenço Rebelo</h3><p class="meta">1610–1661 · Vila Viçosa, corte de Juan IV</p><p class="intro">Músico y amigo íntimo del rey Juan IV de Portugal, que mandó imprimir su obra en Roma (1657). Su polifonía policoral es ya plenamente barroca.</p><ol class="l"><li tabindex="0" data-s data-q="Rebelo &quot;Laetatus sum&quot;" title="Toca para escuchar"><span class="t">Laetatus sum</span><span class="y">1657</span><span class="why">Salmo de vísperas para varios coros, de sonido amplio y luminoso.</span></li><li tabindex="0" data-s data-q="João Lourenço Rebelo Magnificat" title="Toca para escuchar"><span class="t">Magnificat</span><span class="y">1657</span><span class="why">Cántico de María en estilo policoral, de gran brillo.</span></li><li tabindex="0" data-s data-q="Rebelo &quot;Laudate pueri&quot;" title="Toca para escuchar"><span class="t">Laudate pueri</span><span class="y">1657</span><span class="why">Salmo festivo con juego de coros que se responden.</span></li><li tabindex="0" data-s data-q="Rebelo Lamentationes" title="Toca para escuchar"><span class="t">Lamentationes</span><span class="why">Lamentaciones de Jeremías para Semana Santa: lentas, graves y muy expresivas.</span></li></ol></div><div class="comp" id="francisco-antonio-de-almeida"><h3 data-s>Francisco António de Almeida</h3><p class="meta">c. 1702–1755 · Roma, Lisboa</p><p class="intro">Portugués formado en Roma, pionero de la ópera italiana en Lisboa. Gran parte de su obra se perdió en el terremoto de 1755.</p><ol class="l"><li tabindex="0" data-s data-q="Almeida &quot;La Giuditta&quot;" title="Toca para escuchar"><span class="t">La Giuditta</span><span class="y">1726</span><span class="why">Oratorio sobre Judit y Holofernes, de dramatismo italiano y arias de gran belleza; grabado por René Jacobs.</span></li><li tabindex="0" data-s data-q="Almeida &quot;La Spinalba&quot;" title="Toca para escuchar"><span class="t">La Spinalba, ovvero Il vecchio matto</span><span class="y">1739</span><span class="why">Ópera cómica, la única ópera portuguesa del período conservada completa; chispeante y divertida.</span></li><li tabindex="0" data-s data-q="Almeida &quot;Il trionfo d&#x27;amore&quot;" title="Toca para escuchar"><span class="t">Il trionfo d&#x27;amore</span><span class="why">Serenata cortesana con arias brillantes.</span></li><li tabindex="0" data-s data-q="Francisco António de Almeida Te Deum" title="Toca para escuchar"><span class="t">Te Deum</span><span class="why">Himno de acción de gracias, festivo y solemne.</span></li></ol></div><div class="comp" id="carlos-seixas"><h3 data-s>Carlos Seixas</h3><p class="meta">1704–1742 · Coímbra, Lisboa (catedral y corte)</p><p class="intro">Organista de la catedral de Lisboa, contemporáneo de Domenico Scarlatti en la corte portuguesa. Sus sonatas para tecla tienen un sello propio: lirismo, energía y mucha imaginación.</p><ol class="l"><li tabindex="0" data-s data-q="Seixas Harpsichord Concerto in A major" title="Toca para escuchar"><span class="t">Concierto para clave en la mayor</span><span class="why">Concierto con cuerdas de aire italiano, alegre y brillante; muy buena puerta de entrada.</span></li><li tabindex="0" data-s data-q="Seixas sonata re menor clave" title="Toca para escuchar"><span class="t">Sonata en re menor</span><span class="why">Sonata de carácter apasionado, con figuras rápidas y contrastes marcados.</span></li><li tabindex="0" data-s data-q="Seixas sonata do menor clave" title="Toca para escuchar"><span class="t">Sonata en do menor</span><span class="why">Una de sus sonatas más grabadas, de melodía intensa y melancólica.</span></li><li tabindex="0" data-s data-q="Seixas sonata sol menor" title="Toca para escuchar"><span class="t">Sonata en sol menor</span><span class="why">Contraste entre movimientos rápidos y un minueto final, rasgo típico de Seixas.</span></li><li tabindex="0" data-s data-q="Seixas Sinfonia in B flat" title="Toca para escuchar"><span class="t">Sinfonía en si bemol mayor</span><span class="why">Obra orquestal breve en estilo italiano, viva y transparente.</span></li></ol></div><div class="comp" id="antonio-teixeira"><h3 data-s>António Teixeira</h3><p class="meta">1707–después de 1769 · Roma, Lisboa (catedral)</p><p class="intro">Portugués formado en Roma, maestro de la catedral de Lisboa. Compuso un monumental Te Deum y, según la atribución habitual, la música de las óperas de títeres de António José da Silva.</p><ol class="l"><li tabindex="0" data-s data-q="Teixeira &quot;Te Deum&quot;" title="Toca para escuchar"><span class="t">Te Deum</span><span class="y">1734</span><span class="why">Obra gigantesca a 20 voces en varios coros con orquesta: esplendor de la corte de Juan V.</span></li><li tabindex="0" data-s data-q="Teixeira &quot;Variedades de Proteu&quot;" title="Toca para escuchar"><span class="t">As variedades de Proteu</span><span class="y">1737</span><span class="why">Ópera para marionetas con texto de António José da Silva; atribuida a Teixeira y grabada.</span></li><li tabindex="0" data-s data-q="&quot;Guerras do alecrim e manjerona&quot; Teixeira" title="Toca para escuchar"><span class="t">Guerras do alecrim e manjerona</span><span class="y">1737</span><span class="why">Ópera cómica para títeres (atribuida a Teixeira). Las grabaciones son muy escasas.</span></li></ol></div>
+<footer>Listas basadas en el “Mapa del barroco por escuelas” y ampliadas obra por obra (24 de diciembre de 2026). Toca una obra (▶) para buscarla en YouTube, Spotify o YouTube Music: los enlaces abren la búsqueda con el compositor y la obra ya escritos. Los números de catálogo van resaltados; donde no hay uno fiable se deja en blanco.</footer>
+</div><script>(function(){
+function q(li){return li.getAttribute('data-q');}
+function open(li){var b=li.querySelector('.ls');
+ if(b){b.hidden=!b.hidden;li.classList.toggle('open',!b.hidden);return;}
+ var s=encodeURIComponent(q(li));b=document.createElement('span');b.className='ls';
+ [['YouTube','https://www.youtube.com/results?search_query='],['Spotify','https://open.spotify.com/search/'],['YouTube Music','https://music.youtube.com/search?q=']].forEach(function(x){
+  var a=document.createElement('a');a.href=x[1]+s;a.target='_blank';a.rel='noopener';a.textContent='▶ '+x[0];b.appendChild(a);});
+ li.appendChild(b);li.classList.add('open');}
+document.addEventListener('click',function(e){if(e.target.closest('a'))return;var li=e.target.closest('ol.l>li');if(li)open(li);});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.matches('ol.l>li')){e.preventDefault();open(e.target);}});
+var f=document.getElementById('f');if(!f)return;
+function n(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+f.addEventListener('input',function(){var t=n(f.value.trim());
+ document.querySelectorAll('[data-s]').forEach(function(el){var hit=!t||n(el.textContent).indexOf(t)>=0;el.classList.toggle('hide',!hit);});
+ document.querySelectorAll('.comp').forEach(function(c){var h=c.querySelector('[data-s]');if(t&&h&&h.tagName!=='LI'&&!h.classList.contains('hide'))c.querySelectorAll('[data-s]').forEach(function(x){x.classList.remove('hide');});});
+ document.querySelectorAll('.comp,.grp').forEach(function(c){var any=!t||c.querySelector('[data-s]:not(.hide)');c.classList.toggle('hide',!any);});});
+})();</script></body></html>

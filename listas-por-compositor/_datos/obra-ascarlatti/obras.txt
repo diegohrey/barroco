@@ -1,0 +1,394 @@
+s/n|operas|1679–1689|Gli equivoci nel sembiante||1679|drama para música; 3 actos; libreto de Pietro Filippo Bernini; Roma, teatro privado de Giovanni Battista Contini|
+s/n|operas|1679–1689|L'honestà negli amori||1680|drama para música; 3 actos; libreto de Pietro Filippo Bernini; Roma, Teatro della Pace|
+s/n|operas|1679–1689|Tutto il mal non vien per nuocere||1681|comedia para música; 3 actos; libreto de Giuseppe Domenico de Totis; Roma, Teatro Capranica; revisada como Dal male il bene (Nápoles, 1687)|
+s/n|operas|1679–1689|Il Pompeo||1683|drama para música; 3 actos; libreto de Nicolò Minato; Roma, Teatro Colonna|
+s/n|operas|1679–1689|L'Arsate||1683|3 actos; libreto de Flavio Orsini; Roma, palacio Orsini «a Pasquino»|
+s/n|operas|1679–1689|L'Aldimiro overo Favor per favore||1683|drama para música; 3 actos; libreto de Giuseppe Domenico de Totis; Nápoles, Palazzo Reale|
+s/n|operas|1679–1689|La Psiche overo Amore innamorato||1683|drama para música; 3 actos; libreto de Giuseppe Domenico de Totis; Nápoles, Palazzo Reale|
+s/n|operas|1679–1689|Olimpia vendicata||1685|drama para música; 3 actos; libreto de Aurelio Aureli, según Ludovico Ariosto; Nápoles, Palazzo Reale|
+s/n|operas|1679–1689|La Rosmene overo L'infedeltà fedele||1686|melodrama; 3 actos; libreto de Giuseppe Domenico de Totis; Roma, Palazzo Doria Pamphili|
+s/n|operas|1679–1689|Clearco in Negroponte||1686|drama para música; 3 actos; libreto de Antonio Arcoleo; Nápoles, Palazzo Reale|
+s/n|operas|1679–1689|La santa Dimna||1687|comedia para música; 3 actos; libreto de Benedetto Pamphili; Roma, Palazzo Doria Pamphili|
+s/n|operas|1679–1689|Il Flavio||1688?|drama para música; 3 actos; libreto de según Matteo Noris; Nápoles, Palazzo Reale|
+s/n|operas|1679–1689|L'Amazzone corsara overo L'Alvilda||1689|drama para música; 3 actos; libreto de Giulio Cesare Corradi; Nápoles, Palazzo Reale|
+s/n|operas|1690–1699|La Statira||1690|drama para música; 3 actos; libreto de Pietro Ottoboni; Roma, Teatro Tordinona|
+s/n|operas|1690–1699|Gli equivoci in amore overo La Rosaura||1690|melodrama; 3 actos; libreto de Giovanni Battista Lucini; Roma, Palazzo della Cancelleria|
+s/n|operas|1690–1699|L'humanità nelle fiere overo Il Lucullo||1691|drama para música; 3 actos; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1690–1699|La Teodora augusta||1692|drama para música; 3 actos; libreto de Adriano Morselli; Nápoles, Palazzo Reale|
+s/n|operas|1690–1699|Gerone tiranno di Siracusa||1692|drama para música; 3 actos; libreto de Aurelio Aureli; Nápoles, Palazzo Reale|
+s/n|operas|1690–1699|Il nemico di sé stesso||1693|Roma, Teatro Capranica|
+s/n|operas|1690–1699|L'amante doppio overo Il Ceccobimbi||1693|melodrama; 3 actos; Nápoles, Palazzo Reale|
+s/n|operas|1690–1699|Pirro e Demetrio||1694|drama para música; 3 actos; libreto de Adriano Morselli; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1690–1699|Il Bassiano overo Il maggior impossibile||1694|melodrama; 3 actos; libreto de Matteo Noris; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1690–1699|La santa Genuinda overo L'innocenza difesa dall'inganno||1694|drama sacro para música; 3 actos; libreto de Pietro Ottoboni; Roma, Palazzo Doria Pamphili|
+s/n|operas|1690–1699|Le nozze con l'inimico overo L'Analinda||1695|melodrama; 3 actos; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1690–1699|Nerone fatto Cesare||1695|melodrama; 3 actos; libreto de Matteo Noris; Nápoles, Palazzo Reale|
+s/n|operas|1690–1699|Massimo Puppieno||1695|melodrama; 3 actos; libreto de Aurelio Aureli; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1690–1699|Penelope la casta||1696?|drama para música; 3 actos; libreto de Matteo Noris; Nápoles, Teatro San Bartolomeo, o Palermo (fecha y lugar inseguros; quizá 1694)|
+s/n|operas|1690–1699|La Didone delirante||1696|ópera dramática; 3 actos; libreto de Francesco Maria Paglia, según Antonio Franceschi; Nápoles, Teatro San Bartolomeo; Rostirolla R. 344.30|
+s/n|operas|1690–1699|Comodo Antonino||1696|drama para música; 3 actos; libreto de Francesco Maria Paglia, según Giacomo Francesco Bussani; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1690–1699|L'Emireno ovvero Il consiglio dell'ombra||1697|ópera dramática; 3 actos; libreto de Francesco Maria Paglia; Nápoles, Teatro San Bartolomeo; Rostirolla R. 345.32|
+s/n|operas|1690–1699|La caduta de' Decemviri||1697|drama para música; 3 actos; libreto de Silvio Stampiglia; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1690–1699|Il prigioniero fortunato||1698|drama para música; 3 actos; libreto de Francesco Maria Paglia; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1690–1699|Anacreonte||1698|drama para música; 3 actos; libreto de Giacomo Francesco Bussani; Pratolino, Villa Medicea|
+s/n|operas|1690–1699|La donna ancora è fedele||1698|drama para música; 3 actos; libreto de Domenico Filippo Contini; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1690–1699|Gl'inganni felici||1699|drama para música; 3 actos; libreto de Apostolo Zeno; Nápoles, Palazzo Reale|
+s/n|operas|1700–1709|L'Eraclea||1700|drama para música; 3 actos; libreto de Silvio Stampiglia; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1700–1709|Odoardo||1700|drama para música; 3 actos; libreto de Apostolo Zeno; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1700–1709|Dafni||1700|fábula pastoril; 3 actos; libreto de Francesco Maria Paglia; Nápoles, villa del virrey en Posillipo|
+s/n|operas|1700–1709|Laodicea e Berenice||1701|drama para música; 3 actos; libreto de según Matteo Noris; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1700–1709|Il pastore di Corinto||1701|fábula pastoril; 3 actos; libreto de Francesco Maria Paglia; Nápoles, villa del virrey en Posillipo|
+s/n|operas|1700–1709|Tito Sempronio Gracco||1702|drama para música; 3 actos; libreto de Silvio Stampiglia; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1700–1709|Tiberio imperatore d'oriente||1702|drama para música; 3 actos; libreto de Giovanni Domenico Pallavicino; Nápoles, Palazzo Reale|
+s/n|operas|1700–1709|Il Flavio Cuniberto||1702?|drama para música; 3 actos; libreto de Matteo Noris; Pratolino, Villa Medicea|
+s/n|operas|1700–1709|Arminio||1703|drama para música; 3 actos; libreto de Antonio Salvi; Pratolino, Villa Medicea|
+s/n|operas|1700–1709|Turno Aricino||1704|drama para música; 3 actos; libreto de Silvio Stampiglia; Pratolino, Villa Medicea|
+s/n|operas|1700–1709|Lucio Manlio l'imperioso||1706|drama para música; 3 actos; libreto de Silvio Stampiglia; Pratolino, Villa Medicea|
+s/n|operas|1700–1709|Il gran Tamerlano||1706|drama para música; 3 actos; libreto de Antonio Salvi, según Jacques Pradon; Pratolino, Villa Medicea|
+s/n|operas|1700–1709|Il Mitridate Eupatore||1707|tragedia en música; 5 actos; libreto de Girolamo Frigimelica Roberti; Venecia, Teatro San Giovanni Grisostomo|
+s/n|operas|1700–1709|Il trionfo della libertà||1707|tragedia en música; 5 actos; libreto de Girolamo Frigimelica Roberti; Venecia, Teatro San Giovanni Grisostomo|
+s/n|operas|1700–1709|Il Teodosio||1709|drama para música; 3 actos; libreto de ¿Vincenzo Grimani?; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1700–1709|L'amor volubile e tiranno||1709|drama para música; 3 actos; libreto de Giovan Domenico Pioli y Giuseppe Papis; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1710–1721|La principessa fedele||1710|drama para música; 3 actos; libreto de Agostino Piovene; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1710–1721|La fede riconosciuta||1710|drama pastoral; 3 actos; libreto de ¿Benedetto Marcello?; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1710–1721|Giunio Bruto overo La caduta dei Tarquini|||drama para música; 3 actos; libreto de ¿Sinibaldi?; destinada a Viena, pero no se estrenó|
+s/n|operas|1710–1721|Il Ciro||1712|drama para música; 3 actos; libreto de Pietro Ottoboni; Roma, Palazzo della Cancelleria|
+s/n|operas|1710–1721|Scipione nelle Spagne||1714|drama para música; 3 actos; libreto de Apostolo Zeno; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1710–1721|L'amor generoso||1714|drama para música; 3 actos; libreto de Giuseppe Papis y Silvio Stampiglia; Nápoles, Palazzo Reale|
+s/n|operas|1710–1721|Tigrane||1715|drama para música; 3 actos; libreto de Domenico Lalli; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1710–1721|Carlo re d'Allemagna||1716?|drama para música; 3 actos; libreto de Francesco Silvani; Nápoles, Teatro San Bartolomeo|
+s/n|operas|1710–1721|La virtù trionfante dell'odio e dell'amore||1716|drama para música; 3 actos; libreto de Francesco Silvani; Nápoles, Palazzo Reale|
+s/n|operas|1710–1721|Telemaco||1718|drama para música; 3 actos; libreto de Carlo Sigismondo Capece; Roma, Teatro Capranica|
+s/n|operas|1710–1721|Il trionfo dell'onore||1718|comedia; 3 actos; libreto de Francesco Antonio Tullio; Nápoles, Teatro dei Fiorentini|
+s/n|operas|1710–1721|Il Cambise||1719|drama para música; 3 actos; libreto de Domenico Lalli; Nápoles, Teatro San Bartolomeo; Rostirolla R. 356.64|
+s/n|operas|1710–1721|Marco Attilio Regolo||1719|drama para música; 3 actos; libreto de Matteo Noris; Roma, Teatro Capranica|
+s/n|operas|1710–1721|Griselda||1721|drama para música; 3 actos; libreto de Apostolo Zeno, revisado por Francesco Maria Ruspoli; Roma, Teatro Capranica|
+s/n|serenatas||Diana et Endimione||entre 1680 y 1685|Roma; en IMSLP como Diana ed Endimione, Rostirolla R. 369.1|
+s/n|serenatas||L'Olimpo in Mergellina||1686|Nápoles, Mergellina, 25 de agosto de 1686; repuesta en el Palazzo Reale, 16 de septiembre de 1686|
+s/n|serenatas||Venere, Adone et Amore||1696|Nápoles, Posillipo, 15 de julio de 1696; repuesta en Roma, agosto de 1706|
+s/n|serenatas||Il trionfo delle stagioni||1696|Nápoles, Posillipo, 26 de julio de 1696|
+s/n|serenatas||Il Genio di Partenope, la Gloria del Sebeto, il Piacere di Mergellina||1696|Nápoles, Mergellina, 5 de agosto de 1696|
+s/n|serenatas||Venere e Amore||c. 1700|Nápoles, Posillipo|
+s/n|serenatas||Clori, Lidia e Filli||c. 1700|Nápoles|
+s/n|serenatas||Venere e Adone: Il giardino d'amore||entre 1700 y 1705|Nápoles|
+s/n|serenatas||Clori, Dorino e Amore||1702|Nápoles, Palazzo Reale, 1 de mayo de 1702|
+s/n|serenatas||La contesa d'onore tra la Gloria, la Fama et il Valore||1704|Roma, Piazza San Marco, 22 de julio de 1704|
+s/n|serenatas||Endimione e Cintia||1705|Roma|
+s/n|serenatas||Flora pellegrina||1705|Roma, Villa Corsini, 14 de septiembre de 1705|
+s/n|serenatas||Il trionfo della Virtù||1706|Roma|
+s/n|serenatas||Il trionfo dell'Onestà||1706|Roma; serenata para dos sopranos con violines|
+s/n|serenatas||Serenata a Filli||1706|Roma|
+s/n|serenatas||Le muse Urania e Clio lodano le bellezze di Filli||1706|Roma|
+s/n|serenatas||Venere havendo perso Amore lo ritrova fra le ninfe e i pastori dei Sette Colli||1706|Roma|
+s/n|serenatas||Amore, Pace e Providenza||1711|Nápoles, Palazzo Reale, 4 de noviembre de 1711; comienza «Al fragor di lieta tromba»|
+s/n|serenatas||Il genio austriaco||1713|Nápoles, Palazzo Reale, 28 de agosto de 1713|
+s/n|serenatas||Filli, Clori e Tirsi||1716|Nápoles, Palazzo Reale, 4 de diciembre de 1716; repuesta en Roma el 24 de junio de 1721 como La ninfa del Tago|
+s/n|serenatas||La gloria di primavera||1716|Nápoles, Palazzo Carafa della Spina, 22 o 23 de mayo de 1716|
+s/n|serenatas||Partenope, Teti, Nettuno, Proteo e Glauco||1718|Nápoles, Palazzo Reale, 4 de noviembre de 1718|
+s/n|serenatas||La virtù degli amori||1721|Roma, Palazzo Cesarini, 16 de noviembre de 1721; repuesta en el Teatro Capranica|
+s/n|serenatas||Erminia, Tancredi, Polidoro e Pastore||1723|Nápoles, Palazzo Stigliano, 13 de junio de 1723; Rostirolla R. 374.26|
+s/n|oratorios|Oratorios conservados|Passio Domini Nostri Jesu Christi secundum Ioannem||c. 1680|Roma|
+s/n|oratorios|Oratorios conservados|Agar et Ismaele esiliati||1683|Roma; repuesto en Palermo en 1691 (L'Abramo) y en Florencia en 1695 (Ismaele soccorso dall'Angelo)|
+s/n|oratorios|Oratorios conservados|Il martirio di Santa Teodosia||1683|Roma; repuesto en Módena (1685), Mantua (1686) y Florencia (1693)|
+s/n|oratorios|Oratorios conservados|La Maddalena penitente||1685|Roma, 1685, 1695 y 1699; repuesto en Módena, Florencia, Bolonia y Viena; Rostirolla R. 499.6|
+s/n|oratorios|Oratorios conservados|La Giuditta «de Cambridge»||1690|a 3 voces; Rostirolla R. 500.9|
+s/n|oratorios|Oratorios conservados|La Giuditta «de Nápoles»||1693|a 5 voces; Roma; repuesto en Nápoles en 1695|
+s/n|oratorios|Oratorios conservados|Il martirio di Santa Orsola||c. 1695|Roma; repuesto en Lyon en 1718|
+s/n|oratorios|Oratorios conservados|La religione giardiniera||1698|Nápoles|
+s/n|oratorios|Oratorios conservados|Il giardino di rose, o sia La Santissima Vergine del Rosario||1707|Roma, Palacio Ruspoli, Pascua de 1707; a 5 voces; nueva versión de La religione giardiniera|
+s/n|oratorios|Oratorios conservados|Davidis pugna et victoria||1700|Roma|
+s/n|oratorios|Oratorios conservados|La Santissima Annunziata||1700|Roma; repuesto en 1708|
+s/n|oratorios|Oratorios conservados|La concettione della Beata Vergine||1703|Roma|
+s/n|oratorios|Oratorios conservados|Cantata per l'assunzione della Beatissima Vergine||1703|Roma; repuesta en Roma (1705), Florencia (1706) y Nápoles (1710)|
+s/n|oratorios|Oratorios conservados|Humanità e Lucifero||1704|Roma|
+s/n|oratorios|Oratorios conservados|San Casimiro re di Polonia||1704|Roma; repuesto en Florencia en 1705|
+s/n|oratorios|Oratorios conservados|Il martirio di Santa Susanna||1705|Roma; repuesto en Florencia en 1706|
+s/n|oratorios|Oratorios conservados|San Filippo Neri||1705|Roma; repuesto en Florencia en 1707|
+s/n|oratorios|Oratorios conservados|San Casimiro, Rè di Polonia||1705|figura dos veces en la fuente|
+s/n|oratorios|Oratorios conservados|Il Sedecia, re di Gerusalemme||1705|Urbino; repuesto en Roma en 1706|
+s/n|oratorios|Oratorios conservados|Tre cantate per la notte del Santissimo Natale||1705–07|Roma, 1705, 1706 y 1707|
+s/n|oratorios|Oratorios conservados|La Colpa, il Pentimento, la Grazia||1708|oratorio para la Pasión|
+s/n|oratorios|Oratorios conservados|Cain overo Il primo omicidio||1707|Venecia|
+s/n|oratorios|Oratorios conservados|Per la Passione di Nostro Signor Gesù Cristo||1708|Roma; repuesto en 1725|
+s/n|oratorios|Oratorios conservados|Il martirio di santa Cecilia||1708|Roma; repuesto en 1709|
+s/n|oratorios|Oratorios conservados|Oratorio per la Santissima Trinità||1715|Nápoles|
+s/n|oratorios|Oratorios conservados|Oratorio in onore della Vergine Addolorata||1717|Nápoles|
+s/n|oratorios|Oratorios conservados|Il Dolore di Maria Vergine||1717||
+s/n|oratorios|Oratorios conservados|San Michaelis Arcangelis cum Lucifer pugna et victoria||1705|Roma|
+s/n|oratorios|Oratorios conservados|San Francesco di Paola||1706|Urbino|
+s/n|oratorios|Oratorios conservados|Il trionfo del valore||1709|Nápoles; oratorio para la fiesta de san José|
+s/n|oratorios|Oratorios conservados|La gloriosa gara tra la Santità e la Sapienza||1720|Roma|
+s/n|oratorios|Oratorios perdidos|Tres oratorios en latín||1679, 1680, 1682|Roma; perdidos|P
+s/n|oratorios|Oratorios perdidos|I dolori di Maria sempre vergine||1693|Nápoles; perdido; repuesto en Roma en 1703 como La concettione della Beata Vergine|P
+s/n|oratorios|Oratorios perdidos|Samson vindicatus||1695|Roma; perdido|P
+2*|cantatas|H. 1–99|A chi t'inganna bella tiranna|||cantata de cámara|
+3*|cantatas|H. 1–99|A piè d'un faggio ombroso|||cantata de cámara|
+4|cantatas|H. 1–99|A piè d'un verde colle|||cantata de cámara|
+6|cantatas|H. 1–99|A privarmi del bel per cui sospiro|||cantata de cámara|
+8|cantatas|H. 1–99|A te, Lisa gentile|||cantata de cámara|
+9|cantatas|H. 1–99|A voi che l'accendeste|||cantata de cámara|
+10|cantatas|H. 1–99|Abbandonar Fileno dovea|||cantata de cámara|
+11|cantatas|H. 1–99|Abbandonato e solo|||cantata de cámara|
+12|cantatas|H. 1–99|Ad altr'uso serbate|||cantata de cámara|
+14|cantatas|H. 1–99|Agitato sen cade|||cantata de cámara|
+15|cantatas|H. 1–99|Ah ben lo vedi o core|||cantata de cámara|
+17|cantatas|H. 1–99|Ah, fuggi, si, mio core|||cantata de cámara|
+19|cantatas|H. 1–99|Ahi che sarà di me|||cantata de cámara|
+20*|cantatas|H. 1–99|Al fin diviene amante|||cantata de cámara|
+21|cantatas|H. 1–99|Al fin m'ucciderete|||cantata de cámara|
+22*|cantatas|H. 1–99|Al fine, oh Clori amata|||cantata de cámara|
+23|cantatas|H. 1–99|Al mare, al bosco, al rio|||cantata de cámara|
+24*|cantatas|H. 1–99|Al mormorio d'un vago ruscelletto|||cantata de cámara|
+27|cantatas|H. 1–99|Al seren di sì bel giorno|||cantata de cámara|
+28|cantatas|H. 1–99|Al voler del bene amato|||cantata de cámara|
+30|cantatas|H. 1–99|Alle Troiane antenne|||cantata de cámara|
+31|cantatas|H. 1–99|Allor ch'il Dio di Delo|||cantata de cámara|
+35|cantatas|H. 1–99|Alme voi che provaste|||cantata de cámara|
+40|cantatas|H. 1–99|Ammore, brutto figlio de Pottana|||cantata de cámara|
+41|cantatas|H. 1–99|Amo e godo d'amare|||cantata de cámara|
+44*|cantatas|H. 1–99|Amo, peno e languisco|||cantata de cámara|
+45|cantatas|H. 1–99|Amo, peno, gioisco|||cantata de cámara|
+48|cantatas|H. 1–99|Amor, fabro ingegnoso|||cantata de cámara|
+49|cantatas|H. 1–99|Amor, Mitilde è morta|||cantata de cámara|
+51|cantatas|H. 1–99|Amor, tu che sì bella fiamma accendesti|||cantata de cámara|
+53|cantatas|H. 1–99|Andate, o miei sospiri (1)|||cantata de cámara|
+54|cantatas|H. 1–99|Andate, o miei sospiri (2)|||cantata de cámara|
+55*|cantatas|H. 1–99|Api industri che volate|||cantata de cámara|
+56|cantatas|H. 1–99|Appena chiudo gl'occhi|||cantata de cámara|
+58|cantatas|H. 1–99|Ardea per Coridone Clori|||cantata de cámara|
+59|cantatas|H. 1–99|Arder per due pupille|||cantata de cámara|
+60|cantatas|H. 1–99|Ardo d'amore e impatiente|||cantata de cámara|
+62|cantatas|H. 1–99|Ardo, è ver, per te d'amore|||cantata de cámara|
+66|cantatas|H. 1–99|Augelletti semplicetti|||cantata de cámara|
+67|cantatas|H. 1–99|Augellin, sospendi i vanni|||cantata de cámara|
+70|cantatas|H. 1–99|Aure io son di voi geloso|||cantata de cámara|
+72|cantatas|H. 1–99|Bei prati, freschi rivi|||cantata de cámara|
+73|cantatas|H. 1–99|Bei prati, verdi colli|||cantata de cámara|
+76|cantatas|H. 1–99|Bella per te d'amore|||cantata de cámara|
+78*|cantatas|H. 1–99|Bella rosa adorata|||cantata de cámara|
+81|cantatas|H. 1–99|Ben folle è chi non parte|||cantata de cámara|
+83|cantatas|H. 1–99|Benché, o sirena bella|||cantata de cámara|
+84|cantatas|H. 1–99|Benché porti nel volto|||cantata de cámara|
+85|cantatas|H. 1–99|Benché, vezzosa Irene|||cantata de cámara|
+88|cantatas|H. 1–99|Cara sempre à gl'occhi miei|||cantata de cámara|
+89*|cantatas|H. 1–99|Care pupille belle|||cantata de cámara|
+91|cantatas|H. 1–99|Care selve gradite|||cantata de cámara|
+94*|cantatas|H. 1–99|Caro laccio, dolce nodo|||cantata de cámara|
+99*|cantatas|H. 1–99|Ch’io scopri il mio affetto|||cantata de cámara|
+100*|cantatas|H. 100–199|Ch'io ti manchi di fede|||cantata de cámara|
+101|cantatas|H. 100–199|Che fai, mio cor, che fai ?|||cantata de cámara|
+106|cantatas|H. 100–199|Che pretendi, o tiranna|||cantata de cámara|
+108*|cantatas|H. 100–199|Che Sisifo infelice|||cantata de cámara|
+110|cantatas|H. 100–199|Chi m'insegna ov'è quel bene|||cantata de cámara|
+113|cantatas|H. 100–199|Chi vedesse la ferita|||cantata de cámara|
+114|cantatas|H. 100–199|Chi vidde mai, o chi provò|||cantata de cámara|
+115*|cantatas|H. 100–199|Chiudea presso d'un fonte|||cantata de cámara|
+116|cantatas|H. 100–199|Chiudetevi per sempre|||cantata de cámara|
+117|cantatas|H. 100–199|Chiusa tra fosche bende|||cantata de cámara|
+118|cantatas|H. 100–199|Cinta dei più bei fiori|||cantata de cámara|
+125|cantatas|H. 100–199|Clori bell'idol mio|||cantata de cámara|
+126|cantatas|H. 100–199|Clori io tacqui a bastanza|||cantata de cámara|
+129|cantatas|H. 100–199|Clori mia, Clori bella|||cantata de cámara|
+130*|cantatas|H. 100–199|Clori mia|||cantata de cámara|
+131|cantatas|H. 100–199|Clori mia, se t'amo, è poco|||cantata de cámara|
+133|cantatas|H. 100–199|Clori superba, e come mai|||cantata de cámara|
+133|cantatas|H. 100–199|Cruda Irene superba|||cantata de cámara; IMSLP le da el mismo número que «Clori superba, e come mai»|
+134|cantatas|H. 100–199|Clori vezzosa e bella|||cantata de cámara|
+135|cantatas|H. 100–199|Clorinda è bella|||cantata de cámara|
+139|cantatas|H. 100–199|Come può non esser bella|||cantata de cámara|
+140|cantatas|H. 100–199|Come volubil gira la ruota|||cantata de cámara|
+142|cantatas|H. 100–199|Con non inteso affanno|||cantata de cámara|
+143|cantatas|H. 100–199|Con trasparente velo|||cantata de cámara|
+146|cantatas|H. 100–199|Correa nel seno amato|||cantata de cámara|
+147|cantatas|H. 100–199|Cruda Filli spietata|||cantata de cámara|
+150*|cantatas|H. 100–199|Crudelissimo Amore|||cantata de cámara|
+153|cantatas|H. 100–199|Crudo Amor, saper vorrei|||cantata de cámara|
+155|cantatas|H. 100–199|Da che Tirsi mirai|||cantata de cámara|
+158|cantatas|H. 100–199|Da quel dì che Mitilde|||cantata de cámara|
+159|cantatas|H. 100–199|Da quell'ora fatale (1)|||cantata de cámara|
+161|cantatas|H. 100–199|Da sventura a sventura|||cantata de cámara|
+165|cantatas|H. 100–199|Dal bel volto d'Irene|||cantata de cámara|
+166|cantatas|H. 100–199|Dal colle al pian discesa|||cantata de cámara|
+167|cantatas|H. 100–199|Dal crudele Daliso|||cantata de cámara|
+168|cantatas|H. 100–199|Dal dì ch'Amor m'accese|||cantata de cámara|
+169|cantatas|H. 100–199|Dal dì che l'empio fato|||cantata de cámara|
+173|cantatas|H. 100–199|Dall'oscura maggion - L'Orfeo|||cantata de cámara|
+175|cantatas|H. 100–199|Dalla nativa sfera scese|||cantata de cámara|
+176|cantatas|H. 100–199|Dalla speme deluso|||cantata de cámara|
+180*|cantatas|H. 100–199|Deh, per mercé l'ignudo Dio|||cantata de cámara|
+181|cantatas|H. 100–199|Deh, torna amico sonno|||cantata de cámara|
+182|cantatas|H. 100–199|Del faretrato nume, Amor tiranno|||cantata de cámara|
+185|cantatas|H. 100–199|Del Tebro in su le sponde|||cantata de cámara|
+186|cantatas|H. 100–199|Del Tirreno a le sponde|||cantata de cámara|
+187|cantatas|H. 100–199|Del Tirreno sul lido|||cantata de cámara|
+188|cantatas|H. 100–199|Della spietata Irene|||cantata de cámara|
+189*|cantatas|H. 100–199|Delle patrie contrade|||cantata de cámara|
+191*|cantatas|H. 100–199|Di che havete paura|||cantata de cámara|
+192|cantatas|H. 100–199|Di cipresso funesto|||cantata de cámara|
+198|cantatas|H. 100–199|Dimmi Clori superba|||cantata de cámara|
+200|cantatas|H. 200–299|Dimmi, mio ben, perché|||cantata de cámara|
+201|cantatas|H. 200–299|Disperate pupille, hor si, piangete|||cantata de cámara|
+202|cantatas|H. 200–299|Dispettoso pensiero|||cantata de cámara|
+205|cantatas|H. 200–299|Dorisbe, i miei lamenti|||cantata de cámara|
+206|cantatas|H. 200–299|Dormono l'aure estive|||cantata de cámara|
+207|cantatas|H. 200–299|Dov'è Filli, dov'è|||cantata de cámara|
+208|cantatas|H. 200–299|Dov'io mi volga o vada|||cantata de cámara|
+209|cantatas|H. 200–299|Dove alfin mi traeste|||cantata de cámara|
+210|cantatas|H. 200–299|Dove fuggi, o bella Clori|||cantata de cámara|
+212|cantatas|H. 200–299|Dove fuggo, a che penso|||cantata de cámara|
+214|cantatas|H. 200–299|Dove una quercia annosa|||cantata de cámara|
+217|cantatas|H. 200–299|Dunque ingrato spergiuro|||cantata de cámara|
+221*|cantatas|H. 200–299|E come, o Dio, tacito e fido amante|||cantata de cámara|
+224*|cantatas|H. 200–299|E con qual core, oh Dio|||cantata de cámara|
+226*|cantatas|H. 200–299|È gran pena l'amare|||cantata de cámara|
+227|cantatas|H. 200–299|È la speme un desio tormentoso|||cantata de cámara|
+229|cantatas|H. 200–299|È penar degg'io ancora|||cantata de cámara|
+231*|cantatas|H. 200–299|E pur odo e non moro|||cantata de cámara|
+232|cantatas|H. 200–299|E pur tenti il ritorno|||cantata de cámara|
+233|cantatas|H. 200–299|E pur vuole il cielo e amore|||cantata de cámara|
+234|cantatas|H. 200–299|È pure il gran tormento|||cantata de cámara|
+235|cantatas|H. 200–299|E quando ingrata Nice|||cantata de cámara|
+238|cantatas|H. 200–299|E sia pur vero, oh Dio|||cantata de cámara|
+242|cantatas|H. 200–299|Ebra d'amor fuggia|||cantata de cámara|
+243*|cantatas|H. 200–299|Ecco ch'a voi ritorno|||cantata de cámara|
+246|cantatas|H. 200–299|Entro romito speco|||cantata de cámara|
+252|cantatas|H. 200–299|Eurilla, amata Eurilla|||cantata de cámara|
+256|cantatas|H. 200–299|Farfalla che s'aggira|||cantata de cámara|
+258|cantatas|H. 200–299|Fatto d'amor seguace|||cantata de cámara|
+260|cantatas|H. 200–299|Fiamma ch'avvampa|||cantata de cámara|
+261|cantatas|H. 200–299|Fida compagna, del tuo alato amante|||cantata de cámara|
+262|cantatas|H. 200–299|Fiero acerbo destin|||cantata de cámara|
+263|cantatas|H. 200–299|Filen, mio caro bene|||cantata de cámara|
+265|cantatas|H. 200–299|Fileno, ove t'en vai|||cantata de cámara|
+268|cantatas|H. 200–299|Fille, dolente Fille|||cantata de cámara|
+269|cantatas|H. 200–299|Fille, mia cara Fille|||cantata de cámara|
+270*|cantatas|H. 200–299|Fille, tu parti, oh Dio|||cantata de cámara|
+272|cantatas|H. 200–299|Filli adorata e cara, Filli che fosti|||cantata de cámara|
+273|cantatas|H. 200–299|Filli adorata e cara, io parto|||cantata de cámara|
+274|cantatas|H. 200–299|Filli altera e spietata|||cantata de cámara|
+275*|cantatas|H. 200–299|Filli che del mio core|||cantata de cámara|
+281|cantatas|H. 200–299|Filli la tua bellezza|||cantata de cámara|
+282|cantatas|H. 200–299|Filli mia, Filli cara|||cantata de cámara|
+283*|cantatas|H. 200–299|Filli mia, tu mi consoli|||cantata de cámara|
+312*|cantatas|H. 300 en adelante|Il cor che vive oppresso|||cantata de cámara|
+s/n|cantatas|Sin número de Hanley|Balze alpestri e romite|||cantata de cámara|
+s/n|cantatas|Sin número de Hanley|Belle faci del cielo|||cantata de cámara|
+s/n|cantatas|Sin número de Hanley|Di dolor in dolor, di pena in pena|||cantata de cámara|
+s/n|cantatas|Sin número de Hanley|Era un giorno Fileno|||cantata de cámara|
+s/n|misas||Messa Clementina I||1705|dedicada al papa Clemente XI; se conocen 25 copias manuscritas de los siglos XVIII y XIX|
+s/n|misas||Messa breve a Palestrina||||
+s/n|misas||Messa per il Santissimo Natale||1707|a dos coros|
+s/n|misas||Missa breve, e concertata a cinque voci|||a 5 voces|
+s/n|misas||Messa Clementina II||1716|dedicada al papa|
+s/n|misas||Messa defunctorum|||a 4 voces|
+s/n|misas||Messa ad usum capellae pontificiae||||
+s/n|misas||Messa ad canonem||||
+s/n|misas||Messa tutta in canone di diversi specie||||
+s/n|misas||Messa di Santa Cecilia||1720||
+s/n|sacra|Motetes|Ad te Dominum||||
+s/n|sacra|Motetes|Infirmata, vulnerata||||
+s/n|sacra|Motetes|De tenebroso lacu||||
+s/n|sacra|Motetes|Exsultate Deo||||
+s/n|sacra|Motetes|O magnum mysterium||1705|a 8 voces; Navidad de 1705; manuscrito autógrafo en la catedral de Lisboa|
+s/n|sacra|Motetes|Domine refugium factus es nobis||||
+s/n|sacra|Motetes|Totus amore languens||||
+s/n|sacra|Motetes|Quae est ista||||
+s/n|sacra|Salmos y cánticos|Beatus vir||||
+s/n|sacra|Salmos y cánticos|Confitebor [I]||||
+s/n|sacra|Salmos y cánticos|Dixit Dominus [I]||1720–21|5 voces y coro a 5|
+s/n|sacra|Salmos y cánticos|Dixit Dominus [II]|||coro a 5|
+s/n|sacra|Salmos y cánticos|Dixit Dominus [III]||antes de 1716|5 voces y coro a 5|
+s/n|sacra|Salmos y cánticos|Dixit Dominus [IV]|||3 voces y coro a 4|
+s/n|sacra|Salmos y cánticos|Dixit Dominus [V]|||a 4 voces; perdido|P
+s/n|sacra|Salmos y cánticos|Dixit Dominus [VI]||entre 1680 y 1700|a 5 voces; autenticidad dudosa|D
+s/n|sacra|Salmos y cánticos|Laetatus sum [I]||||
+s/n|sacra|Salmos y cánticos|Laetatus sum [II]||||
+s/n|sacra|Salmos y cánticos|Lauda Jerusalem||||
+s/n|sacra|Salmos y cánticos|Laudate Dominum omnes gentes||||
+s/n|sacra|Salmos y cánticos|Laudate pueri [I]||||
+s/n|sacra|Salmos y cánticos|Laudate pueri [II]||||
+s/n|sacra|Salmos y cánticos|Laudate pueri [III]||||
+s/n|sacra|Salmos y cánticos|Memento Domine||||
+s/n|sacra|Salmos y cánticos|Miserere mei Deus [I]||||
+s/n|sacra|Salmos y cánticos|Miserere mei Deus [II]||||
+s/n|sacra|Salmos y cánticos|Miserere mei Deus [III]||||
+s/n|sacra|Salmos y cánticos|Miserere mei Deus [IV]||||
+s/n|sacra|Salmos y cánticos|Nisi Dominus [I]||||
+s/n|sacra|Salmos y cánticos|Nisi Dominus [II]||||
+s/n|sacra|Salmos y cánticos|Nisi Dominus [III]||||
+s/n|sacra|Salmos y cánticos|Ave maris stella [I]||||
+s/n|sacra|Salmos y cánticos|Ave maris stella [II]||||
+s/n|sacra|Salmos y cánticos|Magnificat [I]||||
+s/n|sacra|Salmos y cánticos|Magnificat [II]||||
+s/n|sacra|Salmos y cánticos|Magnificat [III]||||
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Stabat Mater [I]||1723||
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Stabat Mater [II]||1715|perdido|P
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Stabat Mater [III]|||perdido|P
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Te Deum||||
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Lamentazioni per la settimana santa||c. 1706||
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Nigra sum [I]||||
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Salve Regina [I]||1703|coro a 4; Roma, febrero de 1703|
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Salve Regina [II]||c. 1706|coro a 4|
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Salve Regina [III]|do menor|antes de 1716|soprano|
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Salve Regina [IV]||después de 1716|soprano|
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Salve Regina [V]|fa menor||soprano y contralto|
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Tu es Petrus|do mayor||doble coro a 4; se conocen 45 copias manuscritas; Rostirolla R. 530.64|
+s/n|sacra|Stabat Mater, Te Deum, lamentaciones y antífonas|Volo Pater||||
+s/n|sacra|Otras obras sacras en IMSLP|Ad Dominum dum tribularer||||
+s/n|sacra|Otras obras sacras en IMSLP|Ad te Domine levavi animam meam||||
+s/n|sacra|Otras obras sacras en IMSLP|Audi filia||||
+s/n|sacra|Otras obras sacras en IMSLP|Ave Regina coelorum||||
+s/n|sacra|Otras obras sacras en IMSLP|Cantantibus organis Cecilia||||
+s/n|sacra|Otras obras sacras en IMSLP|Caro mea vere est cibus||||
+s/n|sacra|Otras obras sacras en IMSLP|Domine in auxilium meum||||
+s/n|sacra|Otras obras sacras en IMSLP|Exaltabo te Domine||||
+s/n|sacra|Otras obras sacras en IMSLP|Exsurge Domine||||
+s/n|madrigales|Madrigales|Intenerite voi lagrime mie|||a 5 voces|
+s/n|madrigales|Madrigales|O selce, o tigre o ninfa|||a 5 voces|
+s/n|madrigales|Madrigales|Sdegno la fiamma estinse|||a 5 voces|
+s/n|madrigales|Madrigales|O Morte agl'altri fosca|||a 5 voces|
+s/n|madrigales|Madrigales|Arsi un tempo|||a 5 voces|
+s/n|madrigales|Madrigales|Mori mi dici|||a 5 voces|
+s/n|madrigales|Madrigales|Or che da te||||
+s/n|madrigales|Madrigales|Cor mio, deh non languire|||a 5 voces|
+s/n|madrigales|Arias sueltas|Per dar lampo a' tuoi lumi|do mayor||soprano y teclado|
+s/n|madrigales|Arias sueltas|Chi d'amor paventa il foco|fa menor||soprano y teclado|
+s/n|madrigales|Arias sueltas|Amor se mi feristi|sol mayor||soprano, violín y teclado|
+s/n|instrumental|Teclado|Toccate per cembalo||||
+s/n|instrumental|Teclado|Toccata d'intavolatura per cembalo o pure organo d'otta stesa|||clave u órgano|
+s/n|instrumental|Teclado|Primo libro di toccate||||
+s/n|instrumental|Teclado|Secondo libro di toccate||||
+s/n|instrumental|Teclado|Variaciones sobre La Folía|||29 variaciones; séptima tocata|
+s/n|instrumental|Teclado|Due sinfonie per cembalo||1699|fechadas el 16 de junio de 1699|
+s/n|instrumental|Teclado|Dieci partite sopra basso obligato||1716||
+s/n|instrumental|Teclado|Toccata per studio di cembalo||1717||
+s/n|instrumental|Teclado|Tres tocatas, cada una seguida de fuga y minueto||1717||
+s/n|instrumental|Teclado|Tocata y fuga en sol mayor|sol mayor||Rostirolla R. 538/9 (según la fuente)|
+s/n|instrumental|Teclado|Tocata y fuga en re menor|re menor||Rostirolla R. 538/9 (según la fuente)|
+s/n|instrumental|Sonatas|Sonata a quattro||||
+s/n|instrumental|Sonatas|Sonata n.º 4|fa mayor||tonalidad con interrogación en la fuente|
+s/n|instrumental|Sonatas|Sonata IX|la menor|||
+s/n|instrumental|Sonatas|Sonata para violonchelo y continuo n.º 1|re menor|c. 1700|de 3 sonatas para violonchelo; Nápoles|
+s/n|instrumental|Sonatas|Sonata para violonchelo y continuo n.º 2|do menor|c. 1700|de 3 sonatas para violonchelo; Nápoles|
+s/n|instrumental|Sonatas|Sonata para violonchelo y continuo n.º 3|do mayor|c. 1700|de 3 sonatas para violonchelo; Nápoles|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 1|fa mayor|1715|dos flautas dulces, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 2|re mayor|1715|flauta dulce, trompeta, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 3|re menor|1715|flauta dulce, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 4|mi menor|1715|flauta dulce, oboe, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 5|re menor|1715|dos flautas dulces, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 6|la menor|1715|flauta dulce, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 7|sol menor|1715|flauta dulce, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 8|sol mayor|1715|flauta dulce, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 9|sol menor|1715|flauta dulce, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 10|la menor|1715|flauta dulce, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 11|do mayor|1715|flauta dulce, cuerdas y continuo|
+s/n|instrumental|Sinfonie di concerto grosso (1715)|Sinfonia di concerto grosso n.º 12|do menor|1715|flauta dulce, cuerdas y continuo; «La geniale»|
+s/n|instrumental|Concerti grossi|Concerto grosso n.º 1|fa menor|1740|cuerdas y continuo; publicado en Londres por Benjamin Cooke en 1740|
+s/n|instrumental|Concerti grossi|Concerto grosso n.º 2|do menor|1740|cuerdas y continuo; publicado en Londres por Benjamin Cooke en 1740|
+s/n|instrumental|Concerti grossi|Concerto grosso n.º 3|fa mayor|1740|cuerdas y continuo; publicado en Londres por Benjamin Cooke en 1740|
+s/n|instrumental|Concerti grossi|Concerto grosso n.º 4|sol menor|1740|cuerdas y continuo; publicado en Londres por Benjamin Cooke en 1740|
+s/n|instrumental|Concerti grossi|Concerto grosso n.º 5|re menor|1740|cuerdas y continuo; publicado en Londres por Benjamin Cooke en 1740|
+s/n|instrumental|Concerti grossi|Concerto grosso n.º 6|mi mayor|1740|cuerdas y continuo; publicado en Londres por Benjamin Cooke en 1740|
+s/n|instrumental|Otras obras instrumentales|Concierto para flauta n.º 7|||en el manuscrito napolitano «Concerti di flauto... di diversi autori»|
+s/n|instrumental|Otras obras instrumentales|Sinfonia en re mayor|re mayor||fragmento|P
+s/n|instrumental|Otras obras instrumentales|Concerto grosso en la menor|la menor|||
